@@ -1,0 +1,20 @@
+{
+  "enabledMcpjsonServers": ["heygen", "higgsfield"],
+  "permissions": {
+    "ask": [
+      "mcp__heygen__create_video_agent",
+      "mcp__heygen__create_avatar_video",
+      "mcp__heygen__create_video_translate",
+      "mcp__heygen__delete_video"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/scripts/session-start.sh\"" }
+        ]
+      }
+    ]
+  }
+}

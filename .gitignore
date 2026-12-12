@@ -1,0 +1,9 @@
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+.env
+.env.*
+.claude/settings.local.json
+.DS_Store
