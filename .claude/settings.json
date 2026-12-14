@@ -5,14 +5,15 @@
       "mcp__heygen__create_video_agent",
       "mcp__heygen__create_avatar_video",
       "mcp__heygen__create_video_translate",
-      "mcp__heygen__delete_video"
+      "mcp__heygen__delete_video",
+      "mcp__higgsfield"
     ]
   },
   "hooks": {
     "SessionStart": [
       {
         "hooks": [
-          { "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/scripts/session-start.sh\"" }
+          { "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/_tools/session-start.sh\"" }
         ]
       }
     ]

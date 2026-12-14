@@ -4,17 +4,19 @@ Repo compartido para que los dos socios trabajemos con Claude Code con **las mis
 
 ## Qué hay aquí
 
+El repo está organizado con ICM (*Interpretable Context Methodology*): las carpetas son el proceso, y cada carpeta dice en su `CONTEXT.md` qué lee, qué hace, qué escribe y quién lo comprueba. Claude empieza siempre por [`AGENTS.md`](AGENTS.md) (el mapa); `CLAUDE.md` solo apunta ahí.
+
 | Carpeta | Para qué |
 |---|---|
-| `CLAUDE.md` | Reglas que Claude sigue siempre en este repo (las lee al empezar). |
-| `.mcp.json` | Conectores compartidos: HeyGen y Higgsfield. |
-| `.claude/skills/` | Formas de trabajar comunes: post de LinkedIn, guion de Instagram, vídeo HeyGen, vídeo Higgsfield, empezar y cerrar sesión. |
-| `.claude/settings.json` | Hook que al abrir Claude hace `git pull` y te enseña lo último que hizo tu socio. |
-| `brand/` | Voz de marca, audiencia y pilares de contenido. **Rellenar entre los dos primero.** |
-| `memory/` | Memoria compartida: decisiones, aprendizajes y prompts que funcionan. |
+| `AGENTS.md` | Mapa de entrada: dónde está cada cosa y a dónde ir para cada tarea. |
+| `CONTEXT.md` | El proceso de una pieza: brief → texto → vídeo → publicar. |
+| `pasos/` | Un contrato por paso (entradas, proceso, salida, comprobación). |
+| `piezas/` | Una carpeta por pieza (`AAAA-MM-DD-slug/`): ficha con estado, `texto.md`, `video.md`. `_index.md` se genera solo. |
+| `_shared/` | Lo que no cambia: marca (**rellenar entre los dos primero**), listón por canal, notas de HeyGen/Higgsfield, reglas de créditos y la memoria compartida. |
 | `logs/<persona>/` | Un log por sesión: qué se hizo, cómo, coste en créditos y resultado. |
-| `content/` | Borradores y piezas finales (texto y enlaces a vídeos, no los .mp4). |
-| `templates/` | Plantillas de log y de brief. |
+| `_templates/` | Plantillas de pieza, texto, vídeo y log. |
+| `_tools/` | Hook de inicio, `nueva-pieza.sh`, `index.py` (índice de piezas) y `links.py` (comprueba que ningún enlace está roto). |
+| `.claude/` | Skills (atajos que apuntan a los contratos), permisos y hook. `.mcp.json`: conectores HeyGen e Higgsfield. |
 
 ## Puesta en marcha (cada socio, una vez)
 
@@ -24,7 +26,7 @@ Repo compartido para que los dos socios trabajemos con Claude Code con **las mis
    git clone https://github.com/samuelparafita-ops/clutchharness.git
    cd clutchharness
    ```
-3. Ponte tu nombre para los logs (usa `samu` o `socio`, o cambia la carpeta):
+3. Ponte tu nombre para los logs (usa `samu` o `fabian`, el nombre de tu carpeta en `logs/`):
    ```bash
    git config user.name "Samu"
    echo 'export HARNESS_USER=samu' >> ~/.zshrc   # o ~/.bashrc
@@ -39,8 +41,9 @@ Repo compartido para que los dos socios trabajemos con Claude Code con **las mis
 
 ## Flujo de trabajo diario
 
-1. Abre `claude` en el repo. El hook hace `git pull` y te resume los últimos logs.
+1. Abre `claude` en el repo. El hook hace `git pull` y te enseña las piezas abiertas y los últimos logs.
 2. Pide lo que necesites, por ejemplo: *"post de LinkedIn sobre X"*, *"guion de reel de 30s sobre Y"*, *"vídeo con avatar en HeyGen del guion Z"*.
-3. Antes de salir, escribe `/cerrar-sesion`. Claude escribe tu log, actualiza la memoria si aprendisteis algo y hace commit + push.
+3. Cuando publiques algo, díselo (*"publicado, este es el enlace"*): guarda el enlace, las métricas y lo aprendido.
+4. Antes de salir, escribe `/cerrar-sesion`. Claude escribe tu log, actualiza la memoria si aprendisteis algo y hace commit + push.
 
 Regla de oro: **nada de credenciales en el repo**. Las sesiones de HeyGen y Higgsfield viven en el Claude de cada uno.
