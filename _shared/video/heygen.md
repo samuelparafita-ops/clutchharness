@@ -10,3 +10,5 @@ Herramientas:
 Estado: `get_video` hasta que tenga URL, consultando cada 30-60 s, no en bucle rápido.
 
 Formato: 9:16 para Instagram y TikTok; 1:1 o 16:9 para LinkedIn.
+
+En Clutch, HeyGen es para el avatar a cámara: tips y explicaciones. Fondo oscuro (gris pista `#222222`) y subtítulos según `../marca/visual.md`. La presentación en 30 s de `../marca/mensajes.md` sirve de guion base.

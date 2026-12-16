@@ -12,7 +12,7 @@ El repo está organizado con ICM (*Interpretable Context Methodology*): las carp
 | `CONTEXT.md` | El proceso de una pieza: brief → texto → vídeo → publicar. |
 | `pasos/` | Un contrato por paso (entradas, proceso, salida, comprobación). |
 | `piezas/` | Una carpeta por pieza (`AAAA-MM-DD-slug/`): ficha con estado, `texto.md`, `video.md`. `_index.md` se genera solo. |
-| `_shared/` | Lo que no cambia: marca (**rellenar entre los dos primero**), listón por canal, notas de HeyGen/Higgsfield, reglas de créditos y la memoria compartida. |
+| `_shared/` | Lo que no cambia: marca (sacada del manual de marca v1.1; lo pendiente, en `marca/abierto.md`), listón por canal, notas de HeyGen/Higgsfield, reglas de créditos y la memoria compartida. |
 | `logs/<persona>/` | Un log por sesión: qué se hizo, cómo, coste en créditos y resultado. |
 | `_templates/` | Plantillas de pieza, texto, vídeo y log. |
 | `_tools/` | Hook de inicio, `nueva-pieza.sh`, `index.py` (índice de piezas) y `links.py` (comprueba que ningún enlace está roto). |
