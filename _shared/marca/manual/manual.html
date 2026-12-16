@@ -6,8 +6,8 @@
 <style>
 @page { size: A4; margin: 0; }
 :root{
-  --ink:#0D0F12; --ink2:#1A1D23; --orange:#FF5B14; --bone:#F5F3EE; --steel:#8A8F98; --line:#D9D6CF;
-  --green:#22C55E; --amber:#F5A524; --red:#EF4444;
+  --ink:#222222; --ink2:#2C2C2C; --orange:#FF6049; --red:#FF3734; --orange2:#FF8F4C; --grad:linear-gradient(90deg,#FF3734,#FF8F4C); --bone:#F2F2F2; --steel:#8A8A8A; --line:#DADADA;
+  --green:#22C55E; --amber:#F5A524; --alert:#E5484D;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{font-family:'Inter',sans-serif;color:var(--ink);font-size:10.5pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -45,7 +45,7 @@ td.r,th.r{text-align:right}
 .score{font-family:'JetBrains Mono',monospace;display:flex;gap:6mm;align-items:center;font-size:11pt;color:var(--steel);letter-spacing:.1em}
 .score .clock{color:var(--orange);font-size:30pt;font-weight:700;letter-spacing:.02em}
 .wordmark{font-family:'Inter Display','Inter',sans-serif;font-weight:900;font-size:92pt;letter-spacing:-.04em;line-height:.9}
-.wordmark .dot{color:var(--orange)}
+.wordmark .dot{color:#FF6049}
 /* values */
 .value{display:grid;grid-template-columns:38mm 1fr;gap:6mm;padding:4.2mm 0;border-bottom:1px solid var(--line)}
 .value .vn{font-family:'Inter Display';font-weight:800;font-size:17pt;line-height:1.05}
@@ -60,7 +60,7 @@ td.r,th.r{text-align:right}
 .toc div{display:flex;justify-content:space-between;border-bottom:1px solid #2A2E36}
 .toc .num{color:var(--orange);margin-right:6mm}
 .yes li::marker{content:"✓  ";color:var(--green)}
-.no li::marker{content:"✕  ";color:var(--red)}
+.no li::marker{content:"✕  ";color:var(--alert)}
 .big{font-family:'Inter Display';font-weight:800;font-size:24pt;line-height:1.1;letter-spacing:-.01em}
 .plan{border-radius:2mm;padding:6mm}
 .plan .price{font-family:'Inter Display';font-weight:800;font-size:30pt;line-height:1}
@@ -74,12 +74,13 @@ td.r,th.r{text-align:right}
 <section class="page dark cover">
   <div class="score"><span class="clock">04:59</span><span>Q4 · DIF. 5 PTS</span></div>
   <div>
+    <img src="logo/clutch-simbolo-ajustado.png" style="width:62mm;display:block;margin:0 0 8mm -2mm">
     <div class="wordmark">Clutch<span class="dot">.</span></div>
     <p style="font-size:16pt;font-weight:300;margin-top:6mm;max-width:140mm">Manual de marca e identidad</p>
     <p class="muted" style="font-size:11pt;max-width:140mm">Quiénes somos, en qué creemos, para quién trabajamos, qué ofrecemos y cómo nos vemos y sonamos.</p>
   </div>
   <div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:8pt;color:var(--steel);letter-spacing:.1em;text-transform:uppercase">
-    <span>Versión 1 · borrador</span><span>Diciembre 2026</span><span>Uso interno</span>
+    <span>Versión 1.1 · borrador</span><span>Diciembre 2026</span><span>Uso interno</span>
   </div>
 </section>
 
@@ -428,36 +429,35 @@ td.r,th.r{text-align:right}
 
 <!-- 09 IDENTIDAD VISUAL -->
 <section class="page">
-  <div class="kicker">09 · Identidad visual <span class="tag">Propuesta</span></div>
+  <div class="kicker">09 · Identidad visual</div>
   <h1>Cómo nos vemos</h1>
-  <p class="lead">Dirección visual de partida mientras no haya logotipo ni colores definitivos. Inspiración: el pabellón en el último cuarto. Fondo oscuro, marcador encendido, máxima claridad.</p>
+  <p class="lead" style="font-size:11.5pt;margin-bottom:3mm">La identidad parte del logotipo oficial: un símbolo en forma de C sobre fondo gris muy oscuro, con un degradado de rojo a naranja y otro de blanco a gris. Inspiración: el pabellón en el último cuarto.</p>
   <h2>Paleta de color</h2>
   <div class="grid3" style="grid-template-columns:repeat(4,1fr);gap:3mm">
-    <div class="sw" style="background:#0D0F12;color:#F5F3EE"><span class="n">Negro pista</span><span class="c">#0D0F12</span><span class="c">Fondo principal</span></div>
-    <div class="sw" style="background:#FF5B14;color:#0D0F12"><span class="n">Naranja Clutch</span><span class="c">#FF5B14</span><span class="c">Acento, CTA, datos clave</span></div>
-    <div class="sw" style="background:#F5F3EE;color:#0D0F12;border:1px solid var(--line)"><span class="n">Blanco marcador</span><span class="c">#F5F3EE</span><span class="c">Texto y fondos claros</span></div>
-    <div class="sw" style="background:#8A8F98;color:#0D0F12"><span class="n">Gris acero</span><span class="c">#8A8F98</span><span class="c">Texto secundario</span></div>
+    <div class="sw" style="background:#222222;color:#FFFFFF"><span class="n">Gris pista</span><span class="c">#222222</span><span class="c">Fondo principal</span></div>
+    <div class="sw" style="background:linear-gradient(135deg,#FF3734,#FF8F4C);color:#222222"><span class="n">Degradado Clutch</span><span class="c">#FF3734 → #FF8F4C</span><span class="c">Acento, CTA, dato clave</span></div>
+    <div class="sw" style="background:linear-gradient(135deg,#8A8A8A,#FFFFFF);color:#222222"><span class="n">Degradado plata</span><span class="c">#8A8A8A → #FFFFFF</span><span class="c">Detalles, superficies</span></div>
+    <div class="sw" style="background:#FFFFFF;color:#222222;border:1px solid var(--line)"><span class="n">Blanco</span><span class="c">#FFFFFF</span><span class="c">Texto sobre oscuro</span></div>
   </div>
-  <p style="margin-top:3mm;font-size:9pt">Semáforo de datos, solo en gráficos y producto: <span style="color:var(--green);font-weight:700">● verde #22C55E</span> en zona, <span style="color:var(--amber);font-weight:700">● ámbar #F5A524</span> precaución, <span style="color:var(--red);font-weight:700">● rojo #EF4444</span> alerta. Proporción orientativa: 60 % negro, 25 % blanco, 10 % gris, 5 % naranja. El naranja es escaso a propósito: si todo es naranja, nada destaca.</p>
-  <h2>Tipografía</h2>
+  <p style="margin-top:3mm;font-size:9pt">Semáforo de datos, solo en gráficos y producto: <span style="color:var(--green);font-weight:700">● verde #22C55E</span> en zona, <span style="color:var(--amber);font-weight:700">● ámbar #F5A524</span> precaución, <span style="color:var(--alert);font-weight:700">● rojo #E5484D</span> alerta. Acento plano cuando no cabe degradado: <b style="color:#FF6049">rojo-naranja #FF6049</b>. Proporción orientativa: 60 % gris pista, 25 % blanco, 10 % plata, 5 % degradado Clutch. El acento es escaso a propósito: si todo es naranja, nada destaca.</p>
+  <h2>Tipografía <span class="tag">Propuesta</span></h2>
   <div class="grid3">
     <div class="card"><div style="font-family:'Inter Display';font-weight:800;font-size:26pt;line-height:1">Aa</div><h3>Inter Display</h3><p style="margin:0;font-size:9pt">Titulares. Extra Bold, interlineado apretado.</p></div>
     <div class="card"><div style="font-family:'Inter';font-size:26pt;line-height:1">Aa</div><h3>Inter</h3><p style="margin:0;font-size:9pt">Texto corrido e interfaz. Regular y Semibold.</p></div>
     <div class="card"><div style="font-family:'JetBrains Mono';font-weight:700;font-size:26pt;line-height:1;color:var(--orange)">04:59</div><h3>JetBrains Mono</h3><p style="margin:0;font-size:9pt">Cifras, datos, etiquetas. Estilo marcador.</p></div>
   </div>
-  <p class="muted" style="font-size:9pt">Las tres son gratuitas (licencia libre) y funcionan en web, app, Canva y redes.</p>
   <h2>Logotipo</h2>
   <div class="grid2">
-    <div class="card dk" style="display:flex;align-items:center;justify-content:center;height:34mm"><span class="wordmark" style="font-size:44pt;color:var(--bone)">Clutch<span class="dot">.</span></span></div>
-    <div><p style="font-size:9.5pt">Mientras no exista logotipo definitivo, se usa este logotipo tipográfico provisional: «Clutch» en Inter Display Black con un punto naranja final (el punto = la decisión tomada, el último tiro). </p>
-    <ul style="font-size:9.5pt"><li>Espacio de respeto: la altura de la «C» alrededor.</li><li>Sobre fondo negro o blanco, nunca sobre fotos sin contraste.</li><li>No deformar, no cambiar colores, no añadir sombras.</li></ul></div>
+    <div class="card" style="background:#222222;border:none;display:flex;align-items:center;justify-content:center;height:38mm;padding:2mm"><img src="logo/clutch-simbolo-ajustado.png" style="height:34mm"></div>
+    <div><p style="font-size:9.5pt">El símbolo es una <b>C</b> formada por dos arcos que se entrelazan: uno en degradado rojo-naranja y otro en blanco-plata. Evoca la trayectoria y el giro del balón, y dos fuerzas que se encuentran: lo sencillo y lo profundo.</p>
+    <ul style="font-size:9.5pt"><li>Siempre sobre gris pista #222222 u otro fondo oscuro.</li><li>Espacio de respeto: la mitad del ancho del símbolo alrededor.</li><li>No deformar, no girar, no cambiar los degradados, no añadir sombras.</li></ul></div>
   </div>
   <div class="folio"><span>Clutch · Manual de marca</span><span>15</span></div>
 </section>
 
 <section class="page dark">
-  <div class="kicker">09 · Identidad visual <span class="tag">Propuesta</span></div>
-  <h2 style="margin-top:0">Fotografía y vídeo</h2>
+  <div class="kicker">09 · Identidad visual</div>
+  <h2 style="margin-top:0">Fotografía y vídeo <span class="tag">Propuesta</span></h2>
   <div class="grid2">
     <div><h3>Sí</h3><ul class="yes">
       <li>Profesionales reales trabajando: camilla, gimnasio, campo, pabellón.</li>
@@ -476,12 +476,12 @@ td.r,th.r{text-align:right}
   <div class="grid3">
     <div class="card dk"><div class="num o" style="font-size:22pt">04:59</div><h3>El reloj</h3><p style="margin:0;font-size:9pt">Cuenta atrás tipo marcador para titulares, portadas de carrusel e inicios de vídeo.</p></div>
     <div class="card dk"><div class="num" style="font-size:22pt">Q4 <span class="o">·</span> +5</div><h3>El marcador</h3><p style="margin:0;font-size:9pt">Etiquetas en mono para datos, fases y categorías, como un scoreboard.</p></div>
-    <div class="card dk"><div style="height:9mm;display:flex;gap:1.2mm;align-items:flex-end"><span style="width:5mm;height:40%;background:#2A2E36"></span><span style="width:5mm;height:60%;background:#2A2E36"></span><span style="width:5mm;height:75%;background:#2A2E36"></span><span style="width:5mm;height:100%;background:var(--orange)"></span></div><h3>El dato destacado</h3><p style="margin:0;font-size:9pt">Gráficos limpios en gris con un único dato en naranja: el que importa.</p></div>
+    <div class="card dk"><div style="height:9mm;display:flex;gap:1.2mm;align-items:flex-end"><span style="width:5mm;height:40%;background:#2A2E36"></span><span style="width:5mm;height:60%;background:#2A2E36"></span><span style="width:5mm;height:75%;background:#2A2E36"></span><span style="width:5mm;height:100%;background:linear-gradient(0deg,#FF3734,#FF8F4C)"></span></div><h3>El dato destacado</h3><p style="margin:0;font-size:9pt">Gráficos limpios en gris con un único dato en naranja: el que importa.</p></div>
   </div>
   <h2>Formato en redes</h2>
   <ul>
     <li>Vídeo vertical 9:16, de 30 a 60 segundos. Gancho en los 3 primeros segundos con texto en pantalla.</li>
-    <li>Subtítulos siempre: blanco marcador sobre negro, palabra clave en naranja.</li>
+    <li>Subtítulos siempre: blanco sobre gris pista, palabra clave en rojo-naranja.</li>
     <li>Carruseles 4:5 con portada oscura, titular grande y el reloj o el marcador como sello.</li>
     <li>Avatar a cámara (HeyGen) para tips y explicaciones; planos cinematográficos (Higgsfield) para b-roll de pabellón, campo y gimnasio.</li>
   </ul>
@@ -544,7 +544,7 @@ td.r,th.r{text-align:right}
   <div class="q"><span class="num">09</span><span>¿Hay deporte prioritario (fútbol, baloncesto…) o es multideporte? ¿Mercado: España, Latinoamérica o ambos?</span></div>
   <div class="q"><span class="num">10</span><span>¿Competidores que conocéis o que usan hoy vuestros clientes potenciales?</span></div>
   <h3>Imagen</h3>
-  <div class="q"><span class="num">11</span><span>¿Tenéis ya logotipo, colores o tipografía? Si no, ¿os encaja la dirección «último cuarto» (negro + naranja)?</span></div>
+  <div class="q"><span class="num">11</span><span>¿Hay versión del logotipo con el nombre «Clutch» y otra para fondos claros? ¿Tenéis tipografía oficial o validáis Inter?</span></div>
   <div class="q"><span class="num">12</span><span>¿Tú o usted? ¿Cuentas de redes ya creadas (nombres de usuario)? ¿Web o dominio?</span></div>
   <div class="q"><span class="num">13</span><span>¿Marcas que admiréis como referencia de estilo (dentro o fuera del deporte)?</span></div>
   <div class="q"><span class="num">14</span><span>¿Hay algo que Clutch nunca debería decir o parecer?</span></div>

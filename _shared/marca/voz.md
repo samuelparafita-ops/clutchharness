@@ -1,6 +1,6 @@
 # Voz de marca
 
-> Fuente: Fabián, 2026-12-16 (lo definido por él) + manual de marca v1 ([PDF](manual/Clutch_Manual_de_Marca_v1.pdf)).
+> Fuente: Fabián, 2026-12-16 (lo definido por él) + manual de marca v1 ([PDF](manual/Clutch_Manual_de_Marca_v1.1.pdf)).
 > Lo marcado **(propuesta)** está por validar entre Fabián y Samu.
 
 - **Quiénes somos en una frase:** Clutch es la app que reúne valoración, programación, carga y readaptación de atletas en un solo sistema sencillo, que permite hilar fino en cada decisión.
@@ -12,5 +12,7 @@
 - **Tú o usted (propuesta):** tú. Español de España; se mantienen términos técnicos de la profesión (RTP, ACWR, LSI, match day, wellness).
 - **Metáfora de marca (propuesta):** el último cuarto: reloj 04:59, marcador, tiempo muerto, último tiro. Como recurso, no en cada frase.
 - **Eslóganes (propuesta):** «Decide como un clutch» · «Sencillo de usar. Profundo cuando lo necesitas» · «Los últimos 5 minutos se ganan con datos».
-- **Identidad visual (propuesta):** negro pista #0D0F12, naranja Clutch #FF5B14 (acento escaso), blanco marcador #F5F3EE, gris acero #8A8F98. Tipos: Inter Display (titulares), Inter (texto), JetBrains Mono (cifras). Sin logotipo definitivo aún.
+- **Logotipo (oficial, Fabián 2026-12-16):** [logo-clutch.png](logo-clutch.png). Símbolo en C de dos arcos: uno degradado rojo→naranja, otro blanco→gris, sobre fondo gris muy oscuro.
+- **Colores (oficiales, del logo):** gris pista #222222 (fondo), degradado Clutch #FF3734 → #FF8F4C, degradado plata #8A8A8A → #FFFFFF, blanco #FFFFFF. Acento plano: #FF6049.
+- **Tipografía (propuesta):** Inter Display (titulares), Inter (texto), JetBrains Mono (cifras).
 - **Ejemplos de posts nuestros que nos gustan:** pendiente.
