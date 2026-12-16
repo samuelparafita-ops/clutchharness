@@ -1,4 +1,4 @@
-# Clutch Harness (AIR) · mapa de entrada
+# Clutch Harness · mapa de entrada
 
 Repo compartido por Samu y Fabián para crear contenido de redes con IA: posts de LinkedIn, guiones de Instagram y vídeos con HeyGen e Higgsfield. Lo que sale de aquí es una pieza publicada. Responde en español salvo que se pida otro idioma.
 
@@ -27,7 +27,7 @@ Quién soy: `$HARNESS_USER`, o `git config user.name` en minúsculas.
 | la pieza se ha publicado | [04_publicar](pasos/04_publicar/CONTEXT.md) | enlace y métricas guardados |
 | preguntan "cómo va todo" o "qué ha hecho mi socio" | [piezas/_index.md](piezas/_index.md) y los últimos `logs/` | informar de lo que hay |
 | dicen "cerrar", "terminamos", "me voy" | [logs/CONTEXT.md](logs/CONTEXT.md) | commit y push hechos |
-| la marca está sin rellenar | `_shared/marca/` | pedir que la rellenen antes de producir en serio |
+| dudan de algo de marca (plan, precio, tono, eslogan) | [_shared/marca/abierto.md](_shared/marca/abierto.md) | si está ahí, decir que está pendiente y no prometerlo |
 
 ## Las reglas que no se saltan
 

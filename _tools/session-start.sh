@@ -5,7 +5,7 @@ ME="${HARNESS_USER:-$(git config user.name | tr '[:upper:]' '[:lower:]')}"
 
 git pull --rebase --autostash --quiet 2>/dev/null || echo "⚠️ No se pudo hacer git pull (¿sin red o con conflictos?)."
 
-echo "== Harness AIR · usuario: ${ME:-desconocido} =="
+echo "== Harness Clutch · usuario: ${ME:-desconocido} =="
 echo
 echo "== Piezas abiertas (estado distinto de publicado) =="
 grep -l '^estado:' piezas/*/CONTEXT.md 2>/dev/null | while read -r f; do

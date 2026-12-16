@@ -4,9 +4,14 @@ Lo que no cambia de una pieza a otra. Los contratos de `pasos/` dicen qué fiche
 
 | Fichero | Qué fija | Quién lo edita |
 |---|---|---|
-| [marca/voz.md](marca/voz.md) | cómo sonamos | los dos, a mano |
-| [marca/audiencia.md](marca/audiencia.md) | para quién escribimos | los dos, a mano |
-| [marca/pilares.md](marca/pilares.md) | de qué hablamos y dónde | los dos, a mano |
+| [marca/identidad.md](marca/identidad.md) | nombre, propósito, misión, valores y test de cada pieza | los dos, a mano |
+| [marca/voz.md](marca/voz.md) | cómo sonamos: rasgos, vocabulario, reglas de estilo | los dos, a mano |
+| [marca/audiencia.md](marca/audiencia.md) | para quién escribimos: perfiles, problemas, objeciones | los dos, a mano |
+| [marca/pilares.md](marca/pilares.md) | de qué hablamos, dónde y con qué CTA | los dos, a mano |
+| [marca/mensajes.md](marca/mensajes.md) | eslóganes, presentación en una frase y en 30 s, bio | los dos, a mano |
+| [marca/producto.md](marca/producto.md) | la app, qué nos diferencia, planes y precios | los dos, a mano |
+| [marca/visual.md](marca/visual.md) | paleta, tipografía, logo, foto y vídeo, formatos | los dos, a mano |
+| [marca/abierto.md](marca/abierto.md) | preguntas pendientes del manual; qué no prometer aún | los dos, a mano |
 | [canales/linkedin.md](canales/linkedin.md) | listón de un post de LinkedIn | se afina con los aprendizajes |
 | [canales/instagram.md](canales/instagram.md) | listón de un guion de Instagram | se afina con los aprendizajes |
 | [video/heygen.md](video/heygen.md) | cuándo y cómo usar HeyGen | |
@@ -17,3 +22,5 @@ Lo que no cambia de una pieza a otra. Los contratos de `pasos/` dicen qué fiche
 | [memoria/prompts.md](memoria/prompts.md) | prompts que han dado buen resultado, con enlace | se añade en 03_video |
 
 En `memoria/`: no dupliques, actualiza la entrada que ya existe, y firma cada entrada con fecha y autor.
+
+La marca sale del [manual de marca v1.1](marca/fuente/Clutch_Manual_de_Marca_v1.1.pdf) (borrador). Si el manual cambia, actualiza los ficheros de `marca/`: son lo que leen los pasos.
