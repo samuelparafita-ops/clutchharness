@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Clutch · Manual de marca v1</title>
+<style>
+@page { size: A4; margin: 0; }
+:root{
+  --ink:#0D0F12; --ink2:#1A1D23; --orange:#FF5B14; --bone:#F5F3EE; --steel:#8A8F98; --line:#D9D6CF;
+  --green:#22C55E; --amber:#F5A524; --red:#EF4444;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:'Inter',sans-serif;color:var(--ink);font-size:10.5pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;padding:22mm 20mm 20mm;position:relative;page-break-after:always;overflow:hidden;background:#fff}
+.page:last-child{page-break-after:auto}
+.dark{background:var(--ink);color:var(--bone)}
+.bone{background:var(--bone)}
+.folio{position:absolute;bottom:10mm;left:20mm;right:20mm;display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:7.5pt;color:var(--steel);letter-spacing:.08em;text-transform:uppercase}
+.kicker{font-family:'JetBrains Mono',monospace;font-size:8pt;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:5mm}
+h1{font-family:'Inter Display','Inter',sans-serif;font-weight:800;font-size:34pt;line-height:1.02;letter-spacing:-.02em;margin-bottom:7mm}
+h2{font-family:'Inter Display','Inter',sans-serif;font-weight:700;font-size:15pt;letter-spacing:-.01em;margin:7mm 0 3mm}
+h3{font-weight:700;font-size:11pt;margin:4mm 0 1.5mm}
+p{margin-bottom:3mm}
+.lead{font-size:13pt;line-height:1.45;font-weight:400;margin-bottom:6mm;max-width:150mm}
+.muted{color:var(--steel)}
+.o{color:var(--orange)}
+.tag{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:7pt;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--orange);color:var(--orange);padding:.6mm 2mm;border-radius:1mm;vertical-align:middle;margin-left:2mm}
+ul{margin:0 0 3mm 5mm}
+li{margin-bottom:1.2mm}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5mm}
+.card{border:1px solid var(--line);border-radius:2mm;padding:5mm}
+.card.dk{background:var(--ink2);border-color:#2A2E36;color:var(--bone)}
+.card h3{margin-top:0}
+.num{font-family:'JetBrains Mono',monospace;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:9.5pt;margin:2mm 0 4mm}
+th{text-align:left;font-family:'JetBrains Mono',monospace;font-size:7.5pt;letter-spacing:.08em;text-transform:uppercase;color:var(--steel);border-bottom:2px solid var(--ink);padding:2mm 2mm}
+td{border-bottom:1px solid var(--line);padding:1.8mm 2mm;vertical-align:top}
+td.r,th.r{text-align:right}
+.quote{border-left:3px solid var(--orange);padding:1mm 0 1mm 5mm;font-size:12pt;font-weight:500;margin:4mm 0 5mm}
+.note{background:#FFF2EB;border-left:3px solid var(--orange);padding:3mm 4mm;font-size:9pt;margin:3mm 0}
+.dark .note{background:#22160F}
+/* cover */
+.cover{display:flex;flex-direction:column;justify-content:space-between;padding:22mm 20mm}
+.score{font-family:'JetBrains Mono',monospace;display:flex;gap:6mm;align-items:center;font-size:11pt;color:var(--steel);letter-spacing:.1em}
+.score .clock{color:var(--orange);font-size:30pt;font-weight:700;letter-spacing:.02em}
+.wordmark{font-family:'Inter Display','Inter',sans-serif;font-weight:900;font-size:92pt;letter-spacing:-.04em;line-height:.9}
+.wordmark .dot{color:var(--orange)}
+/* values */
+.value{display:grid;grid-template-columns:38mm 1fr;gap:6mm;padding:4.2mm 0;border-bottom:1px solid var(--line)}
+.value .vn{font-family:'Inter Display';font-weight:800;font-size:17pt;line-height:1.05}
+.value .vi{font-family:'JetBrains Mono',monospace;color:var(--orange);font-size:8pt;margin-bottom:1mm}
+.value p{margin-bottom:1.2mm;font-size:9.6pt}
+.value b{font-weight:600}
+/* swatches */
+.sw{border-radius:2mm;height:30mm;padding:3mm;display:flex;flex-direction:column;justify-content:flex-end;font-size:8.5pt}
+.sw .n{font-weight:700;font-size:10pt}
+.sw .c{font-family:'JetBrains Mono',monospace;font-size:7.5pt;opacity:.85}
+.toc{font-size:12pt;line-height:2.05}
+.toc div{display:flex;justify-content:space-between;border-bottom:1px solid #2A2E36}
+.toc .num{color:var(--orange);margin-right:6mm}
+.yes li::marker{content:"✓  ";color:var(--green)}
+.no li::marker{content:"✕  ";color:var(--red)}
+.big{font-family:'Inter Display';font-weight:800;font-size:24pt;line-height:1.1;letter-spacing:-.01em}
+.plan{border-radius:2mm;padding:6mm}
+.plan .price{font-family:'Inter Display';font-weight:800;font-size:30pt;line-height:1}
+.q{display:grid;grid-template-columns:9mm 1fr;padding:2mm 0;border-bottom:1px solid var(--line);font-size:9.6pt}
+.q .num{color:var(--orange)}
+</style>
+</head>
+<body>
+
+<!-- PORTADA -->
+<section class="page dark cover">
+  <div class="score"><span class="clock">04:59</span><span>Q4 · DIF. 5 PTS</span></div>
+  <div>
+    <div class="wordmark">Clutch<span class="dot">.</span></div>
+    <p style="font-size:16pt;font-weight:300;margin-top:6mm;max-width:140mm">Manual de marca e identidad</p>
+    <p class="muted" style="font-size:11pt;max-width:140mm">Quiénes somos, en qué creemos, para quién trabajamos, qué ofrecemos y cómo nos vemos y sonamos.</p>
+  </div>
+  <div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:8pt;color:var(--steel);letter-spacing:.1em;text-transform:uppercase">
+    <span>Versión 1 · borrador</span><span>Diciembre 2026</span><span>Uso interno</span>
+  </div>
+</section>
+
+<!-- ÍNDICE -->
+<section class="page dark">
+  <div class="kicker">Contenido</div>
+  <h1>Índice</h1>
+  <div class="toc">
+    <div><span><span class="num">01</span>El nombre: qué significa Clutch</span><span>3</span></div>
+    <div><span><span class="num">02</span>Propósito, misión y visión</span><span>4</span></div>
+    <div><span><span class="num">03</span>Valores de marca</span><span>5</span></div>
+    <div><span><span class="num">04</span>Para quién trabajamos</span><span>7</span></div>
+    <div><span><span class="num">05</span>Posicionamiento y propuesta de valor</span><span>9</span></div>
+    <div><span><span class="num">06</span>Qué ofrecemos: la plataforma</span><span>10</span></div>
+    <div><span><span class="num">07</span>Planes y tarifas</span><span>12</span></div>
+    <div><span><span class="num">08</span>Personalidad y voz</span><span>13</span></div>
+    <div><span><span class="num">09</span>Identidad visual</span><span>15</span></div>
+    <div><span><span class="num">10</span>Clutch en redes</span><span>17</span></div>
+    <div><span><span class="num">11</span>Mensajes clave</span><span>18</span></div>
+    <div><span><span class="num">12</span>Preguntas abiertas para la v2</span><span>19</span></div>
+  </div>
+  <div class="note" style="margin-top:12mm;color:var(--bone)">Cómo leer este documento: lo que no lleva etiqueta lo ha definido el equipo. Lo marcado como <span class="tag" style="margin-left:0">Propuesta</span> es una sugerencia para validar entre Fabián y Samu antes de darlo por cerrado.</div>
+  <div class="folio"><span>Clutch · Manual de marca</span><span>02</span></div>
+</section>
+
+<!-- 01 NOMBRE -->
+<section class="page">
+  <div class="kicker">01 · El nombre</div>
+  <h1>Ser decisivo<br>cuando más importa.</h1>
+  <p class="lead">En baloncesto, <b>clutch</b> es el jugador que aparece en los últimos cinco minutos de un partido igualado, con cinco puntos o menos de diferencia. Cuando la presión es máxima y cada posesión decide el resultado, el jugador clutch no se esconde: toma la decisión correcta y la ejecuta bien.</p>
+  <div class="grid2" style="margin-top:4mm">
+    <div class="card"><h3>Lo que el nombre dice de nosotros</h3>
+      <ul>
+        <li>Rendimiento bajo presión, no solo en condiciones ideales.</li>
+        <li>Decisiones basadas en lectura fina del juego: datos, contexto, criterio.</li>
+        <li>Fiabilidad: estar ahí en el momento que cuenta.</li>
+        <li>Mentalidad competitiva y de alto nivel.</li>
+      </ul></div>
+    <div class="card"><h3>Lo que significa para nuestros usuarios</h3>
+      <p>El fisio, el readaptador o el preparador físico vive sus propios «últimos cinco minutos» cada semana: decidir si un jugador está listo para volver, si la carga es excesiva, si una fase de la readaptación se puede dar por superada.</p>
+      <p style="margin:0">Clutch es la herramienta que les permite <b>tomar esa decisión con seguridad</b>.</p></div>
+  </div>
+  <div class="quote" style="margin-top:8mm">«Clutch no es un software de gestión. Es lo que te permite acertar en la decisión que importa.»</div>
+  <h2>Cómo usar el nombre</h2>
+  <ul>
+    <li>Siempre <b>Clutch</b>, con mayúscula inicial y el resto en minúscula en el texto corrido. En el logotipo puede ir en mayúsculas.</li>
+    <li>No se traduce ni se explica en cada pieza: el significado se cuenta en la bio, la web y el contenido de marca, y el resto del tiempo se demuestra.</li>
+    <li>Se puede usar como adjetivo dentro de la comunicación con moderación («una decisión clutch», «momento clutch»), sin convertirlo en muletilla. <span class="tag">Propuesta</span></li>
+  </ul>
+  <div class="folio"><span>Clutch · Manual de marca</span><span>03</span></div>
+</section>
+
+<!-- 02 PROPÓSITO -->
+<section class="page bone">
+  <div class="kicker">02 · Propósito, misión y visión</div>
+  <h1>Por qué existimos</h1>
+  <h2>Propósito</h2>
+  <p class="lead">Que los profesionales del rendimiento y la salud deportiva tomen mejores decisiones, en menos tiempo, sin renunciar al detalle.</p>
+  <h2>Misión</h2>
+  <p>Dar a fisioterapeutas, readaptadores, preparadores físicos y clínicas privadas un sistema de trabajo <b>eficiente y sencillo</b> que les facilite el día a día y que, a la vez, les permita <b>hilar fino</b>: valorar con precisión, programar con criterio y seguir a cada atleta con datos fiables. Un servicio top que eleva su rendimiento profesional.</p>
+  <h2>Visión <span class="tag">Propuesta</span></h2>
+  <p>Ser la plataforma de referencia en habla hispana para gestionar el rendimiento y la readaptación de atletas: la herramienta que un profesional exigente elige porque le hace mejor en su trabajo, no solo más ordenado.</p>
+  <h2>El problema que resolvemos</h2>
+  <div class="grid3">
+    <div class="card"><h3>Información dispersa</h3><p style="margin:0">Excel, hojas de papel, WhatsApp, el software del GPS, la plataforma de fuerza… Cada dato vive en un sitio distinto.</p></div>
+    <div class="card"><h3>Tiempo perdido</h3><p style="margin:0">Horas pasando datos a mano, montando informes y buscando el histórico de un atleta en lugar de estar con él.</p></div>
+    <div class="card"><h3>Decisiones a ciegas</h3><p style="margin:0">Sin ver juntos dolor, carga, wellness y tests, decidir un alta o un cambio de fase depende demasiado de la intuición.</p></div>
+  </div>
+  <div class="quote" style="margin-top:8mm">Sencillo de usar. Profundo cuando lo necesitas.</div>
+  <div class="folio"><span>Clutch · Manual de marca</span><span>04</span></div>
+</section>
+
+<!-- 03 VALORES -->
+<section class="page">
+  <div class="kicker">03 · Valores de marca</div>
+  <h1>En qué creemos</h1>
+  <p class="lead" style="margin-bottom:3mm">Cinco valores que guían cómo construimos el producto, cómo atendemos a los clientes y cómo comunicamos.</p>
+
+  <div class="value"><div><div class="vi">01</div><div class="vn">Perfección</div></div><div>
+    <p><b>Qué significa.</b> Cuidar el detalle hasta el final. Un dato mal calculado o una pantalla confusa no son aceptables cuando de ellos depende la salud de un atleta.</p>
+    <p><b>En el producto.</b> Cálculos revisados (ACWR, LSI, asimetrías), umbrales configurables, cada vista pensada para el profesional que la usa.</p>
+    <p><b>En la comunicación.</b> Piezas cuidadas, sin erratas, con rigor técnico. Mejor publicar menos y bien.</p>
+    <p class="muted"><b>No es</b> perfeccionismo paralizante ni lanzar nunca nada.</p></div></div>
+
+  <div class="value"><div><div class="vi">02</div><div class="vn">Sinceridad</div></div><div>
+    <p><b>Qué significa.</b> Decir las cosas como son, a los clientes y entre nosotros.</p>
+    <p><b>En el producto.</b> Precios claros, sin letra pequeña. Si algo aún no existe (p. ej. la conexión por API), lo decimos.</p>
+    <p><b>En la comunicación.</b> Nada de promesas infladas ni cifras sin respaldo. Si un dato científico tiene matices, se cuentan.</p>
+    <p class="muted"><b>No es</b> ser frío o brusco: se puede ser directo y cercano a la vez.</p></div></div>
+
+  <div class="value"><div><div class="vi">03</div><div class="vn">Eficiencia</div></div><div>
+    <p><b>Qué significa.</b> Conseguir más con menos: menos clics, menos tiempo, menos pasos para llegar al dato que importa.</p>
+    <p><b>En el producto.</b> Importación CSV en lugar de picar datos, plantillas y protocolos reutilizables, avisos automáticos, informes en un clic.</p>
+    <p><b>En la comunicación.</b> Mensajes que van al grano. Cada pieza deja una idea útil.</p>
+    <p class="muted"><b>No es</b> hacer las cosas rápido y mal.</p></div></div>
+  <div class="folio"><span>Clutch · Manual de marca</span><span>05</span></div>
+</section>
+
+<section class="page">
+  <div class="kicker">03 · Valores de marca</div>
+  <div class="value" style="border-top:1px solid var(--line)"><div><div class="vi">04</div><div class="vn">Practicidad</div></div><div>
+    <p><b>Qué significa.</b> Todo lo que hacemos tiene que servir en el día a día real: en la camilla, en el gimnasio, en el campo.</p>
+    <p><b>En el producto.</b> Funciones que nacen de la práctica clínica y del vestuario, no de una pizarra. Misma estructura en todos los apartados para no tener que aprender nada nuevo.</p>
+    <p><b>En la comunicación.</b> Ejemplos reales, casos concretos, consejos que se pueden aplicar mañana.</p>
+    <p class="muted"><b>No es</b> renunciar a la profundidad: práctico no significa simple de más.</p></div></div>
+
+  <div class="value"><div><div class="vi">05</div><div class="vn">Ambición</div></div><div>
+    <p><b>Qué significa.</b> Querer ser los mejores y ayudar a nuestros clientes a serlo. Pensamos en grande y competimos al máximo nivel.</p>
+    <p><b>En el producto.</b> Una hoja de ruta que no se conforma: GPS, valoración neural, metabólica, conexión futura por API con los fabricantes.</p>
+    <p><b>En la comunicación.</b> Seguridad y mentalidad ganadora, siempre respaldadas por hechos.</p>
+    <p class="muted"><b>No es</b> arrogancia ni prometer lo que no podemos cumplir.</p></div></div>
+
+  <h2>Cómo encajan los cinco</h2>
+  <div class="grid2">
+    <div class="card dk"><div class="kicker" style="margin-bottom:2mm">La tensión que nos define</div>
+      <p class="big" style="color:var(--bone)">Sencillo<br><span class="o">+ hilar fino</span></p>
+      <p style="margin:3mm 0 0;font-size:9.5pt">Eficiencia y practicidad hacen que Clutch sea fácil. Perfección y ambición hacen que sea profundo. La sinceridad lo sostiene todo.</p></div>
+    <div class="card"><h3>Test rápido para cualquier decisión</h3>
+      <ul style="font-size:9.5pt">
+        <li>¿Está cuidado hasta el detalle? <span class="muted">(perfección)</span></li>
+        <li>¿Es verdad y se puede demostrar? <span class="muted">(sinceridad)</span></li>
+        <li>¿Ahorra tiempo o pasos? <span class="muted">(eficiencia)</span></li>
+        <li>¿Sirve en el día a día real? <span class="muted">(practicidad)</span></li>
+        <li>¿Nos acerca a ser los mejores? <span class="muted">(ambición)</span></li>
+      </ul>
+      <p class="muted" style="margin:0;font-size:9pt">Si una funcionalidad o una pieza de contenido falla en dos o más, se replantea.</p></div>
+  </div>
+  <div class="folio"><span>Clutch · Manual de marca</span><span>06</span></div>
+</section>
+
+<!-- 04 AUDIENCIA -->
+<section class="page bone">
+  <div class="kicker">04 · Para quién trabajamos</div>
+  <h1>Nuestro público</h1>
+  <p class="lead">Profesionales que trabajan con atletas, sanos o lesionados, y que se toman en serio su trabajo. Usan datos, quieren criterio y no tienen tiempo que perder.</p>
+  <div class="grid2">
+    <div class="card" style="background:#fff"><div class="vi num o" style="font-size:8pt">PERFIL 1</div><h3>Fisioterapeutas</h3>
+      <p><b>Qué hacen:</b> tratan y siguen lesiones, deciden cuándo progresar y cuándo dar el alta.</p>
+      <p><b>Qué les duele:</b> historias clínicas en papel o en programas pensados para otra cosa; difícil ver la evolución de un paciente de un vistazo.</p>
+      <p style="margin:0"><b>Qué les da Clutch:</b> ficha completa del atleta, mapa de recuperación por fases con criterios, notas clínicas, consentimientos y avisos de dolor.</p></div>
+    <div class="card" style="background:#fff"><div class="vi num o" style="font-size:8pt">PERFIL 2</div><h3>Readaptadores</h3>
+      <p><b>Qué hacen:</b> llevan al atleta desde la lesión hasta la vuelta a la competición (RTP).</p>
+      <p><b>Qué les duele:</b> criterios de paso de fase dispersos, tests en distintos aparatos, poca coordinación con fisio y preparador.</p>
+      <p style="margin:0"><b>Qué les da Clutch:</b> protocolos por fases, criterios automáticos (p. ej. LSI ≥ 80 %), tests de salto y fuerza, calendario del lesionado y GPS para la vuelta al campo.</p></div>
+    <div class="card" style="background:#fff"><div class="vi num o" style="font-size:8pt">PERFIL 3</div><h3>Preparadores físicos</h3>
+      <p><b>Qué hacen:</b> planifican y controlan el entrenamiento de equipos o atletas individuales.</p>
+      <p><b>Qué les duele:</b> la carga en un Excel, el GPS en otro programa y el wellness en un formulario aparte.</p>
+      <p style="margin:0"><b>Qué les da Clutch:</b> programación con Match Day, carga interna y externa, ACWR, wellness, GPS y valoraciones en un mismo sitio.</p></div>
+    <div class="card" style="background:#fff"><div class="vi num o" style="font-size:8pt">PERFIL 4</div><h3>Clínicas privadas y centros</h3>
+      <p><b>Qué hacen:</b> coordinan a varios profesionales y a muchos pacientes.</p>
+      <p><b>Qué les duele:</b> cada profesional con su sistema, informes heterogéneos, dudas con la protección de datos de salud.</p>
+      <p style="margin:0"><b>Qué les da Clutch:</b> Mi Clínica (roles y permisos, plantillas de lesión, informes, personalización) y un flujo legal único de consentimientos.</p></div>
+  </div>
+  <p class="muted" style="margin-top:4mm;font-size:9pt">También: entrenadores y servicios médicos de clubes y equipos, que trabajan con los mismos datos desde otro rol.</p>
+  <div class="folio"><span>Clutch · Manual de marca</span><span>07</span></div>
+</section>
+
+<section class="page">
+  <div class="kicker">04 · Para quién trabajamos</div>
+  <h2 style="margin-top:0">Cliente ideal <span class="tag">Propuesta</span></h2>
+  <div class="card dk" style="margin-bottom:5mm">
+    <p class="big" style="color:var(--bone);font-size:17pt">«Soy un profesional exigente. Sé lo que hago, pero pierdo demasiadas horas en papeleo y datos sueltos. Quiero una herramienta a la altura de mi trabajo.»</p>
+    <p class="muted" style="margin:0">Profesional de 25 a 45 años, formado y en continua formación, que trabaja en clínica privada, club o de forma independiente con deportistas. Usa tecnología (plataformas de fuerza, encoders, GPS) y valora las decisiones basadas en datos.</p>
+  </div>
+  <div class="grid2">
+    <div><h3>Qué le hace parar el scroll</h3><ul>
+      <li>Un caso real de readaptación con datos.</li>
+      <li>Un error común de su profesión explicado sin rodeos.</li>
+      <li>Un truco que le ahorra tiempo esta semana.</li>
+      <li>Ver su día a día reflejado: «esto me pasa a mí».</li>
+      <li>Referencias al deporte de élite y a los momentos decisivos.</li></ul></div>
+    <div><h3>Objeciones típicas (y cómo responder)</h3>
+      <table style="font-size:9pt"><tr><td><b>«Ya tengo mi Excel.»</b></td><td>Tu Excel no te avisa cuando el ACWR se dispara ni monta el informe por ti.</td></tr>
+      <tr><td><b>«No tengo tiempo de aprender otra app.»</b></td><td>Misma estructura en todos los apartados e importación de lo que ya tienes en CSV.</td></tr>
+      <tr><td><b>«Es caro.»</b></td><td>Desde 65 € al mes. ¿Cuántas horas de trabajo te ahorra?</td></tr>
+      <tr><td><b>«¿Y los datos de salud?»</b></td><td>Consentimiento expreso y un flujo legal único, también para menores.</td></tr></table></div>
+  </div>
+  <h3>Sus tres problemas principales</h3>
+  <div class="grid3">
+    <div class="card"><div class="big o">1</div><p style="margin:0">No tiene toda la información de un atleta en un solo lugar.</p></div>
+    <div class="card"><div class="big o">2</div><p style="margin:0">Dedica demasiado tiempo a tareas que no son tratar ni entrenar.</p></div>
+    <div class="card"><div class="big o">3</div><p style="margin:0">Le cuesta justificar con datos sus decisiones ante el atleta, el club o el entrenador.</p></div>
+  </div>
+  <div class="folio"><span>Clutch · Manual de marca</span><span>08</span></div>
+</section>
+
+<!-- 05 POSICIONAMIENTO -->
+<section class="page dark">
+  <div class="kicker">05 · Posicionamiento</div>
+  <h1>Dónde nos situamos</h1>
+  <h2>Declaración de posicionamiento</h2>
+  <div class="quote" style="color:var(--bone)">Para fisioterapeutas, readaptadores, preparadores físicos y clínicas que trabajan con atletas, Clutch es la plataforma que reúne valoración, programación, carga y readaptación en un solo sistema sencillo, que permite hilar fino en cada decisión. A diferencia de las hojas de cálculo y de los programas genéricos de gestión, Clutch está pensado desde la práctica real del rendimiento y la readaptación.</div>
+  <h2>Propuesta de valor</h2>
+  <div class="grid3">
+    <div class="card dk"><div class="kicker" style="margin-bottom:2mm">Todo en uno</div><p style="margin:0">Atletas, programación, valoraciones, carga y wellness, GPS, ejercicios, formularios y clínica en una sola herramienta.</p></div>
+    <div class="card dk"><div class="kicker" style="margin-bottom:2mm">Sencillo</div><p style="margin:0">Misma lógica en todas las pantallas, plantillas reutilizables, importación CSV y avisos automáticos.</p></div>
+    <div class="card dk"><div class="kicker" style="margin-bottom:2mm">Hilar fino</div><p style="margin:0">Asimetrías, cuadrantes F-V, ACWR, criterios de fase automáticos, umbrales configurables.</p></div>
+  </div>
+  <h2>Frente a qué competimos <span class="tag">Propuesta</span></h2>
+  <table style="color:var(--bone)">
+    <tr><th>Alternativa</th><th>Su punto fuerte</th><th>Dónde gana Clutch</th></tr>
+    <tr><td>Excel / papel</td><td>Gratis y conocido</td><td>Cálculos y avisos automáticos, histórico, informes, cero datos perdidos</td></tr>
+    <tr><td>Software de gestión de clínica</td><td>Agenda y facturación</td><td>Pensado para rendimiento y readaptación, no para citas</td></tr>
+    <tr><td>Software de cada aparato (GPS, fuerza)</td><td>Análisis de su propio dato</td><td>Cruza todos los datos del atleta y los convierte en decisiones</td></tr>
+    <tr><td>Plataformas de rendimiento de élite</td><td>Muy completas</td><td>Más sencillo y a un precio accesible para clínicas y profesionales independientes</td></tr>
+  </table>
+  <div class="note" style="color:var(--bone)">Pendiente: nombrar los competidores directos que conocéis (por ejemplo, las apps que usan hoy vuestros clientes) para afinar esta tabla.</div>
+  <div class="folio"><span>Clutch · Manual de marca</span><span>09</span></div>
+</section>
+
+<!-- 06 PLATAFORMA -->
+<section class="page">
+  <div class="kicker">06 · Qué ofrecemos</div>
+  <h1>La plataforma</h1>
+  <p class="lead" style="font-size:11.5pt;margin-bottom:3mm">Clutch es una aplicación organizada en apartados que siguen el flujo natural del trabajo con un atleta: conocerlo, valorarlo, programarlo, controlar cómo lo tolera y decidir.</p>
+  <table>
+    <tr><th style="width:42mm">Apartado</th><th>Qué hace</th></tr>
+    <tr><td><b>Inicio</b></td><td>Resume lo que pasa hoy y lo que necesita atención, con accesos directos a las acciones más habituales.</td></tr>
+    <tr><td><b>Notificaciones</b></td><td>Avisos automáticos agrupados por categoría (dolor, programación, carga…) cuando algo supera un umbral.</td></tr>
+    <tr><td><b>Atletas</b></td><td>Ficha completa de cada atleta: lesión, wellness, dolor, carga, evaluaciones, imagen e informes, notas clínicas y avisos.</td></tr>
+    <tr><td><b>Programación</b></td><td>Calendario de sesiones con bloques y ejercicios, Match Day para deportes de equipo y calendario específico del lesionado.</td></tr>
+    <tr><td><b>Valoraciones y Rendimiento</b></td><td>Saltos, fuerza, velocidad, valoración neural, funcional, postural y metabólica. Evolución, déficits y asimetrías por atleta o equipo.</td></tr>
+    <tr><td><b>Carga y Wellness</b></td><td>Carga interna (RPE × minutos), carga externa, ACWR y bienestar diario para detectar quién carga de más o de menos.</td></tr>
+    <tr><td><b>GPS</b></td><td>Metros, velocidades, sprints, aceleraciones y frenadas. Comparación con lo programado, ACWR GPS y vuelta al campo.</td></tr>
+    <tr><td><b>Biblioteca de ejercicios</b></td><td>Ejercicios con explicación, puntos clave, vídeo, etiquetas y valores por defecto, reutilizables en todo el sistema.</td></tr>
+    <tr><td><b>Plantillas y Protocolos</b></td><td>Sesiones, baterías de tests y protocolos de recuperación completos, aplicables a un atleta con un clic.</td></tr>
+    <tr><td><b>Formularios</b></td><td>Cuestionarios (anamnesis, wellness, RPE…) cuyas respuestas se vuelcan solas a la ficha, la carga, la programación y los avisos.</td></tr>
+    <tr><td><b>Mi Clínica</b></td><td>Pacientes, plantillas de lesión con fases y criterios, informes, roles y permisos, y personalización de toda la app.</td></tr>
+    <tr><td><b>Consentimientos y datos</b></td><td>Flujo legal único con consentimiento expreso para datos de salud, también de menores.</td></tr>
+  </table>
+  <p class="muted" style="font-size:9pt">Fuente: «CLUTCH v2 · Documento final feedback» (noviembre 2026). Versión 1 con importación de datos por CSV; la conexión directa por API con fabricantes es una vista futura.</p>
+  <div class="folio"><span>Clutch · Manual de marca</span><span>10</span></div>
+</section>
+
+<section class="page bone">
+  <div class="kicker">06 · Qué ofrecemos</div>
+  <h2 style="margin-top:0">Lo que hace diferente a Clutch</h2>
+  <div class="grid2">
+    <div class="card" style="background:#fff"><h3>Un solo atleta, una sola ficha</h3><p style="margin:0">Todo lo que le pasa a un atleta, en un sitio. Lo que se registra en un apartado aparece donde hace falta sin volver a escribirlo.</p></div>
+    <div class="card" style="background:#fff"><h3>Readaptación por criterios</h3><p style="margin:0">Mapa de recuperación por fases con criterios automáticos o manuales. El paso de fase deja de depender solo de la intuición.</p></div>
+    <div class="card" style="background:#fff"><h3>Avisos que llegan antes que el problema</h3><p style="margin:0">Dolor alto, ACWR fuera de zona, cuestionario sin responder… Umbrales editables por la clínica.</p></div>
+    <div class="card" style="background:#fff"><h3>Trabajo reutilizable</h3><p style="margin:0">Ejercicios, sesiones, baterías y protocolos guardados una vez y aplicados en segundos.</p></div>
+    <div class="card" style="background:#fff"><h3>Rendimiento y salud juntos</h3><p style="margin:0">El mismo sistema sirve para el atleta sano que rinde y para el lesionado que vuelve.</p></div>
+    <div class="card" style="background:#fff"><h3>Hecho por profesionales</h3><p style="margin:0">Diseñado por un equipo que trabaja con atletas, a partir del feedback real de fisios y preparadores.</p></div>
+  </div>
+  <h2>Servicios alrededor del producto <span class="tag">Propuesta</span></h2>
+  <p>Para que el servicio sea realmente top, conviene definir qué acompaña a la suscripción:</p>
+  <ul>
+    <li><b>Onboarding:</b> sesión de puesta en marcha e importación de datos iniciales.</li>
+    <li><b>Soporte:</b> canal y tiempo de respuesta (por ejemplo, chat o WhatsApp en horario laboral).</li>
+    <li><b>Formación:</b> vídeos cortos por apartado y biblioteca de protocolos de ejemplo.</li>
+    <li><b>Comunidad:</b> contenido técnico y casos reales para clientes.</li>
+  </ul>
+  <div class="note">Pendiente de confirmar qué de esto existe ya y qué incluye cada plan.</div>
+  <div class="folio"><span>Clutch · Manual de marca</span><span>11</span></div>
+</section>
+
+<!-- 07 PLANES -->
+<section class="page">
+  <div class="kicker">07 · Planes y tarifas</div>
+  <h1>Dos planes. Precios claros.</h1>
+  <p class="lead">Clutch se ofrece en dos planes, <b>Básico</b> y <b>Pro</b>, con pago mensual, semestral o anual. Precios sin IVA.</p>
+  <div class="grid2">
+    <div class="plan" style="border:1px solid var(--line)">
+      <div class="kicker">Básico</div>
+      <div class="price">65 €<span style="font-size:11pt;font-weight:500" class="muted"> /mes</span></div>
+      <table style="margin-top:5mm"><tr><td>Mensual</td><td class="r num">65 €</td></tr>
+      <tr><td>Semestral</td><td class="r num">330 € <span class="muted" style="font-weight:400">(55 €/mes)</span></td></tr>
+      <tr><td>Anual</td><td class="r num">600 € <span class="muted" style="font-weight:400">(50 €/mes)</span></td></tr></table>
+    </div>
+    <div class="plan" style="background:var(--ink);color:var(--bone)">
+      <div class="kicker">Pro</div>
+      <div class="price">97 €<span style="font-size:11pt;font-weight:500" class="muted"> /mes</span></div>
+      <table style="margin-top:5mm;color:var(--bone)"><tr><td>Mensual</td><td class="r num">97 €</td></tr>
+      <tr><td>Semestral</td><td class="r num">535 € <span class="muted" style="font-weight:400">(89,17 €/mes)</span></td></tr>
+      <tr><td>Anual</td><td class="r num">970 € <span class="muted" style="font-weight:400">(80,83 €/mes)</span></td></tr></table>
+    </div>
+  </div>
+  <h2>Ahorro frente al pago mensual</h2>
+  <table>
+    <tr><th>Plan</th><th class="r">Precio</th><th class="r">Equivale a mensual</th><th class="r">Ahorro</th><th class="r">Descuento</th><th class="r">Con IVA (21 %)</th></tr>
+    <tr><td>Básico mensual</td><td class="r num">65 €</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">78,65 €</td></tr>
+    <tr><td>Básico semestral</td><td class="r num">330 €</td><td class="r">390 €</td><td class="r">60 €</td><td class="r">15,4 %</td><td class="r">399,30 €</td></tr>
+    <tr><td>Básico anual</td><td class="r num">600 €</td><td class="r">780 €</td><td class="r">180 €</td><td class="r">23,1 %</td><td class="r">726,00 €</td></tr>
+    <tr><td>Pro mensual</td><td class="r num">97 €</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">117,37 €</td></tr>
+    <tr><td>Pro semestral</td><td class="r num">535 €</td><td class="r">582 €</td><td class="r">47 €</td><td class="r">8,1 %</td><td class="r">647,35 €</td></tr>
+    <tr><td>Pro anual</td><td class="r num">970 €</td><td class="r">1.164 €</td><td class="r">194 €</td><td class="r">16,7 %</td><td class="r">1.173,70 €</td></tr>
+  </table>
+  <div class="note"><b>Para revisar:</b> el descuento del Pro es menor que el del Básico (8 % frente a 15 % en semestral y 17 % frente a 23 % en anual). Si es intencionado, bien; si no, quizá conviene igualarlos para que el mensaje «paga anual y ahorra» sea coherente. El IVA se ha calculado al 21 % general.</div>
+  <p style="font-size:9pt"><b>Cómo comunicarlos</b> <span class="tag">Propuesta</span>: indicar siempre «sin IVA» junto al precio y destacar el mensual equivalente del anual («desde 50 €/mes»). Falta definir qué incluye cada plan.</p>
+  <div class="folio"><span>Clutch · Manual de marca</span><span>12</span></div>
+</section>
+
+<!-- 08 VOZ -->
+<section class="page">
+  <div class="kicker">08 · Personalidad y voz <span class="tag">Propuesta</span></div>
+  <h1>Cómo sonamos</h1>
+  <p class="lead" style="font-size:11.5pt;margin-bottom:3mm">Si Clutch fuera una persona, sería ese compañero del cuerpo técnico que sabe muchísimo, no presume, te dice la verdad y siempre tiene una solución práctica.</p>
+  <h2>Personalidad en cuatro rasgos</h2>
+  <div class="grid2">
+    <div class="card"><h3>Experta, no académica</h3><p style="margin:0">Hablamos con rigor y usamos términos técnicos (ACWR, LSI, RTP) cuando el público los conoce, pero sin jerga gratuita.</p></div>
+    <div class="card"><h3>Directa y sincera</h3><p style="margin:0">Frases cortas, al grano. Si algo es un error, lo decimos. Sin rodeos ni adornos.</p></div>
+    <div class="card"><h3>Competitiva</h3><p style="margin:0">Energía de vestuario y de partido decisivo. Mentalidad de alto rendimiento, con los pies en el suelo.</p></div>
+    <div class="card"><h3>Cercana entre colegas</h3><p style="margin:0">Hablamos de tú, como un compañero de profesión. Sin paternalismo ni tono corporativo.</p></div>
+  </div>
+  <h2>Así sí, así no</h2>
+  <table>
+    <tr><th style="width:50%">Así sí</th><th>Así no</th></tr>
+    <tr><td>«Tu atleta tiene un 18 % de asimetría en el CMJ. ¿Le das el alta?»</td><td>«¡Descubre la revolucionaria app que cambiará tu forma de trabajar para siempre!»</td></tr>
+    <tr><td>«Deja de pasar datos del GPS a mano.»</td><td>«Optimizamos sinérgicamente tus flujos de trabajo.»</td></tr>
+    <tr><td>«Aún no conectamos por API con los fabricantes. De momento, importas el CSV en un minuto.»</td><td>«Compatible con todo.» (cuando no es verdad)</td></tr>
+    <tr><td>«Los últimos 5 minutos de una readaptación también se ganan con datos.»</td><td>«Somos la mejor app del mercado.»</td></tr>
+  </table>
+  <p style="font-size:9.5pt"><b>Tú o usted:</b> de tú en redes, web y comunicación general. <b>Idioma:</b> español de España, manteniendo los términos en inglés que usa la profesión (RTP, match day, wellness).</p>
+  <div class="folio"><span>Clutch · Manual de marca</span><span>13</span></div>
+</section>
+
+<section class="page bone">
+  <div class="kicker">08 · Personalidad y voz <span class="tag">Propuesta</span></div>
+  <h2 style="margin-top:0">Vocabulario</h2>
+  <div class="grid2">
+    <div class="card" style="background:#fff"><h3>Palabras nuestras</h3><ul class="yes">
+      <li>Decidir, decisión, criterio</li><li>Hilar fino, detalle, precisión</li><li>Rendimiento, readaptación, vuelta al juego</li>
+      <li>Datos que se convierten en decisiones</li><li>Sencillo, claro, en un clic</li><li>Momento decisivo, último cuarto, marcador</li></ul></div>
+    <div class="card" style="background:#fff"><h3>Palabras que evitamos</h3><ul class="no">
+      <li>Revolucionario, disruptivo, game changer</li><li>Sinergia, optimizar flujos, soluciones 360</li><li>«El mejor», «el único» sin pruebas</li>
+      <li>Promesas médicas («evita lesiones», «cura»)</li><li>Exceso de emojis y mayúsculas</li><li>Paciente y atleta mezclados sin criterio</li></ul></div>
+  </div>
+  <div class="note">Sobre las promesas: Clutch ayuda a <b>detectar riesgos y decidir mejor</b>; no previene lesiones por sí sola. Decirlo así es coherente con nuestro valor de sinceridad y nos protege legalmente.</div>
+  <h2>Reglas de estilo</h2>
+  <ul>
+    <li>Primera línea = gancho. Si no engancha, no se publica.</li>
+    <li>Párrafos de una a tres líneas.</li>
+    <li>Un dato concreto vale más que tres adjetivos.</li>
+    <li>Cerrar con una pregunta a la comunidad o una llamada a la acción clara.</li>
+    <li>Cifras con formato español: 1.164 €, 8,1 %.</li>
+    <li>«Atleta» en rendimiento y comunicación general; «paciente» solo en contexto clínico (Mi Clínica).</li>
+  </ul>
+  <h2>Metáfora de marca: el último cuarto</h2>
+  <p>El baloncesto y los últimos cinco minutos son nuestro territorio creativo: marcador, reloj, posesión, tiempo muerto, jugada decisiva. Se usa como recurso de marca, no en cada frase. Ejemplos:</p>
+  <ul><li>«Tiempo muerto: revisa la carga de esta semana antes del partido.»</li>
+  <li>«El alta es tu último tiro. Que no sea a ciegas.»</li>
+  <li>«04:59 en el reloj. ¿Tienes los datos para decidir?»</li></ul>
+  <div class="folio"><span>Clutch · Manual de marca</span><span>14</span></div>
+</section>
+
+<!-- 09 IDENTIDAD VISUAL -->
+<section class="page">
+  <div class="kicker">09 · Identidad visual <span class="tag">Propuesta</span></div>
+  <h1>Cómo nos vemos</h1>
+  <p class="lead">Dirección visual de partida mientras no haya logotipo ni colores definitivos. Inspiración: el pabellón en el último cuarto. Fondo oscuro, marcador encendido, máxima claridad.</p>
+  <h2>Paleta de color</h2>
+  <div class="grid3" style="grid-template-columns:repeat(4,1fr);gap:3mm">
+    <div class="sw" style="background:#0D0F12;color:#F5F3EE"><span class="n">Negro pista</span><span class="c">#0D0F12</span><span class="c">Fondo principal</span></div>
+    <div class="sw" style="background:#FF5B14;color:#0D0F12"><span class="n">Naranja Clutch</span><span class="c">#FF5B14</span><span class="c">Acento, CTA, datos clave</span></div>
+    <div class="sw" style="background:#F5F3EE;color:#0D0F12;border:1px solid var(--line)"><span class="n">Blanco marcador</span><span class="c">#F5F3EE</span><span class="c">Texto y fondos claros</span></div>
+    <div class="sw" style="background:#8A8F98;color:#0D0F12"><span class="n">Gris acero</span><span class="c">#8A8F98</span><span class="c">Texto secundario</span></div>
+  </div>
+  <p style="margin-top:3mm;font-size:9pt">Semáforo de datos, solo en gráficos y producto: <span style="color:var(--green);font-weight:700">● verde #22C55E</span> en zona, <span style="color:var(--amber);font-weight:700">● ámbar #F5A524</span> precaución, <span style="color:var(--red);font-weight:700">● rojo #EF4444</span> alerta. Proporción orientativa: 60 % negro, 25 % blanco, 10 % gris, 5 % naranja. El naranja es escaso a propósito: si todo es naranja, nada destaca.</p>
+  <h2>Tipografía</h2>
+  <div class="grid3">
+    <div class="card"><div style="font-family:'Inter Display';font-weight:800;font-size:26pt;line-height:1">Aa</div><h3>Inter Display</h3><p style="margin:0;font-size:9pt">Titulares. Extra Bold, interlineado apretado.</p></div>
+    <div class="card"><div style="font-family:'Inter';font-size:26pt;line-height:1">Aa</div><h3>Inter</h3><p style="margin:0;font-size:9pt">Texto corrido e interfaz. Regular y Semibold.</p></div>
+    <div class="card"><div style="font-family:'JetBrains Mono';font-weight:700;font-size:26pt;line-height:1;color:var(--orange)">04:59</div><h3>JetBrains Mono</h3><p style="margin:0;font-size:9pt">Cifras, datos, etiquetas. Estilo marcador.</p></div>
+  </div>
+  <p class="muted" style="font-size:9pt">Las tres son gratuitas (licencia libre) y funcionan en web, app, Canva y redes.</p>
+  <h2>Logotipo</h2>
+  <div class="grid2">
+    <div class="card dk" style="display:flex;align-items:center;justify-content:center;height:34mm"><span class="wordmark" style="font-size:44pt;color:var(--bone)">Clutch<span class="dot">.</span></span></div>
+    <div><p style="font-size:9.5pt">Mientras no exista logotipo definitivo, se usa este logotipo tipográfico provisional: «Clutch» en Inter Display Black con un punto naranja final (el punto = la decisión tomada, el último tiro). </p>
+    <ul style="font-size:9.5pt"><li>Espacio de respeto: la altura de la «C» alrededor.</li><li>Sobre fondo negro o blanco, nunca sobre fotos sin contraste.</li><li>No deformar, no cambiar colores, no añadir sombras.</li></ul></div>
+  </div>
+  <div class="folio"><span>Clutch · Manual de marca</span><span>15</span></div>
+</section>
+
+<section class="page dark">
+  <div class="kicker">09 · Identidad visual <span class="tag">Propuesta</span></div>
+  <h2 style="margin-top:0">Fotografía y vídeo</h2>
+  <div class="grid2">
+    <div><h3>Sí</h3><ul class="yes">
+      <li>Profesionales reales trabajando: camilla, gimnasio, campo, pabellón.</li>
+      <li>Luz contrastada, tonos oscuros, ambiente de último cuarto.</li>
+      <li>Detalles: manos que miden, una plataforma de fuerza, un GPS, un reloj.</li>
+      <li>La app en pantalla, nítida, con datos reales o realistas.</li>
+      <li>Movimiento: saltos, sprints, cambios de dirección.</li></ul></div>
+    <div><h3>No</h3><ul class="no">
+      <li>Fotos de banco de imágenes con sonrisas forzadas.</li>
+      <li>Ambiente hospitalario frío o blanco clínico sin vida.</li>
+      <li>Lesiones explícitas o imágenes que den miedo.</li>
+      <li>Datos de atletas reales sin consentimiento.</li>
+      <li>Filtros saturados o estética de gimnasio comercial.</li></ul></div>
+  </div>
+  <h2>Elementos gráficos de marca</h2>
+  <div class="grid3">
+    <div class="card dk"><div class="num o" style="font-size:22pt">04:59</div><h3>El reloj</h3><p style="margin:0;font-size:9pt">Cuenta atrás tipo marcador para titulares, portadas de carrusel e inicios de vídeo.</p></div>
+    <div class="card dk"><div class="num" style="font-size:22pt">Q4 <span class="o">·</span> +5</div><h3>El marcador</h3><p style="margin:0;font-size:9pt">Etiquetas en mono para datos, fases y categorías, como un scoreboard.</p></div>
+    <div class="card dk"><div style="height:9mm;display:flex;gap:1.2mm;align-items:flex-end"><span style="width:5mm;height:40%;background:#2A2E36"></span><span style="width:5mm;height:60%;background:#2A2E36"></span><span style="width:5mm;height:75%;background:#2A2E36"></span><span style="width:5mm;height:100%;background:var(--orange)"></span></div><h3>El dato destacado</h3><p style="margin:0;font-size:9pt">Gráficos limpios en gris con un único dato en naranja: el que importa.</p></div>
+  </div>
+  <h2>Formato en redes</h2>
+  <ul>
+    <li>Vídeo vertical 9:16, de 30 a 60 segundos. Gancho en los 3 primeros segundos con texto en pantalla.</li>
+    <li>Subtítulos siempre: blanco marcador sobre negro, palabra clave en naranja.</li>
+    <li>Carruseles 4:5 con portada oscura, titular grande y el reloj o el marcador como sello.</li>
+    <li>Avatar a cámara (HeyGen) para tips y explicaciones; planos cinematográficos (Higgsfield) para b-roll de pabellón, campo y gimnasio.</li>
+  </ul>
+  <div class="folio"><span>Clutch · Manual de marca</span><span>16</span></div>
+</section>
+
+<!-- 10 REDES -->
+<section class="page">
+  <div class="kicker">10 · Clutch en redes <span class="tag">Propuesta</span></div>
+  <h1>Pilares de contenido</h1>
+  <p class="lead" style="margin-bottom:2mm">Cinco temas recurrentes. Cada pieza pertenece a uno.</p>
+  <table>
+    <tr><th>Pilar</th><th>Objetivo</th><th>Ejemplos</th><th>Canal principal</th><th class="r">Peso</th></tr>
+    <tr><td><b>1. Hilar fino</b><br><span class="muted">Contenido técnico</span></td><td>Autoridad: demostrar que sabemos</td><td>Cómo leer una asimetría, qué es el ACWR, criterios de vuelta al juego</td><td>LinkedIn e Instagram</td><td class="r num">30 %</td></tr>
+    <tr><td><b>2. Último cuarto</b><br><span class="muted">Decisiones y casos</span></td><td>Identificación: «esto me pasa»</td><td>Casos reales de readaptación, decisiones de alta, errores comunes</td><td>Instagram y TikTok</td><td class="r num">25 %</td></tr>
+    <tr><td><b>3. Menos papeleo</b><br><span class="muted">Producto en acción</span></td><td>Conversión: enseñar la app</td><td>Demos de 30 s, antes y después, «cómo hago X en Clutch»</td><td>Instagram y LinkedIn</td><td class="r num">20 %</td></tr>
+    <tr><td><b>4. Vestuario</b><br><span class="muted">Detrás de Clutch</span></td><td>Confianza: quiénes somos</td><td>El equipo, cómo construimos, feedback de profesionales</td><td>LinkedIn</td><td class="r num">15 %</td></tr>
+    <tr><td><b>5. Mentalidad clutch</b><br><span class="muted">Inspiración</span></td><td>Alcance: conectar con el deporte</td><td>Momentos decisivos del deporte trasladados a la profesión</td><td>Instagram y TikTok</td><td class="r num">10 %</td></tr>
+  </table>
+  <h2>Ritmo y canales</h2>
+  <div class="grid3">
+    <div class="card"><h3>LinkedIn</h3><p style="margin:0;font-size:9.5pt">Posts con gancho en la primera línea, párrafos cortos y cierre con pregunta. Voz del equipo y de la marca. Público: clínicas y profesionales.</p></div>
+    <div class="card"><h3>Instagram</h3><p style="margin:0;font-size:9.5pt">Reels 9:16 de 30 a 60 s, aproximadamente uno cada 3 días, y carruseles técnicos. Público: profesionales jóvenes y estudiantes.</p></div>
+    <div class="card"><h3>TikTok</h3><p style="margin:0;font-size:9.5pt">Mismos reels adaptados, más directos y con más humor de profesión.</p></div>
+  </div>
+  <p style="font-size:9.5pt;margin-top:4mm"><b>Llamadas a la acción:</b> «Pide una demo» · «Guárdalo para tu próxima readaptación» · «¿Tú cómo lo decides? Te leo en comentarios».</p>
+  <div class="folio"><span>Clutch · Manual de marca</span><span>17</span></div>
+</section>
+
+<!-- 11 MENSAJES -->
+<section class="page dark">
+  <div class="kicker">11 · Mensajes clave</div>
+  <h1>Lo que decimos</h1>
+  <h2>Eslóganes <span class="tag">Propuesta</span></h2>
+  <div class="big" style="line-height:1.35;margin-bottom:4mm">Decide como un clutch.<br><span class="o">Sencillo de usar. Profundo cuando lo necesitas.</span><br>Los últimos 5 minutos se ganan con datos.<br><span class="muted">Del dato a la decisión.</span></div>
+  <h2>Presentación en una frase</h2>
+  <div class="quote" style="color:var(--bone)">Clutch es la app que reúne valoración, programación, carga y readaptación de tus atletas en un solo sistema sencillo, para que decidas mejor y pierdas menos tiempo.</div>
+  <h2>Presentación en 30 segundos</h2>
+  <p>«En baloncesto, el jugador clutch es el que decide los últimos cinco minutos de un partido igualado. Clutch es eso para fisios, readaptadores y preparadores físicos: un sistema que junta todo lo que sabes de cada atleta (tests, carga, wellness, GPS, fases de la lesión) y te avisa de lo que importa. Es sencillo de usar, pero te deja hilar tan fino como necesites. Desde 65 € al mes.»</p>
+  <h2>Bio de redes <span class="tag">Propuesta</span></h2>
+  <div class="card dk"><p style="margin:0;font-family:'JetBrains Mono',monospace;font-size:9.5pt">Clutch · La app para fisios, readaptadores y preparadores físicos<br>Valoración, programación, carga y readaptación en un solo sitio<br>Decide como un clutch 🏀<br>↓ Pide tu demo</p></div>
+  <div class="folio"><span>Clutch · Manual de marca</span><span>18</span></div>
+</section>
+
+<!-- 12 PREGUNTAS -->
+<section class="page">
+  <div class="kicker">12 · Preguntas abiertas</div>
+  <h1>Para la versión 2</h1>
+  <p class="lead" style="margin-bottom:4mm">Con estas respuestas el manual pasa de borrador a definitivo.</p>
+  <h3>Producto y planes</h3>
+  <div class="q"><span class="num">01</span><span>¿Qué incluye el plan Básico y qué añade el Pro? (apartados, número de atletas o profesionales, GPS, informes, soporte…)</span></div>
+  <div class="q"><span class="num">02</span><span>¿El menor descuento del Pro en semestral y anual es intencionado?</span></div>
+  <div class="q"><span class="num">03</span><span>¿Hay prueba gratuita, demo o periodo de permanencia? ¿Precio para clínicas con varios profesionales?</span></div>
+  <div class="q"><span class="num">04</span><span>¿Qué servicios acompañan a la app (onboarding, soporte, formación)? ¿Por qué canal y en qué horario?</span></div>
+  <div class="q"><span class="num">05</span><span>¿Fecha de lanzamiento y estado actual: beta, primeros clientes, lista de espera?</span></div>
+  <h3>Marca y equipo</h3>
+  <div class="q"><span class="num">06</span><span>¿Quiénes forman Clutch y qué papel tiene cada uno? (en el documento de producto aparecen Fabián, Javier, Jorge y Gonzalo; Samu en contenido)</span></div>
+  <div class="q"><span class="num">07</span><span>¿Cuál es la historia de origen? ¿Qué os hizo crear Clutch?</span></div>
+  <div class="q"><span class="num">08</span><span>¿Validáis la misión, la visión y los eslóganes propuestos? ¿Alguno que os guste más?</span></div>
+  <div class="q"><span class="num">09</span><span>¿Hay deporte prioritario (fútbol, baloncesto…) o es multideporte? ¿Mercado: España, Latinoamérica o ambos?</span></div>
+  <div class="q"><span class="num">10</span><span>¿Competidores que conocéis o que usan hoy vuestros clientes potenciales?</span></div>
+  <h3>Imagen</h3>
+  <div class="q"><span class="num">11</span><span>¿Tenéis ya logotipo, colores o tipografía? Si no, ¿os encaja la dirección «último cuarto» (negro + naranja)?</span></div>
+  <div class="q"><span class="num">12</span><span>¿Tú o usted? ¿Cuentas de redes ya creadas (nombres de usuario)? ¿Web o dominio?</span></div>
+  <div class="q"><span class="num">13</span><span>¿Marcas que admiréis como referencia de estilo (dentro o fuera del deporte)?</span></div>
+  <div class="q"><span class="num">14</span><span>¿Hay algo que Clutch nunca debería decir o parecer?</span></div>
+  <div class="folio"><span>Clutch · Manual de marca</span><span>19</span></div>
+</section>
+
+</body>
+</html>
