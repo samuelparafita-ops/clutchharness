@@ -16,6 +16,7 @@ Lo que no cambia de una pieza a otra. Los contratos de `pasos/` dicen qué fiche
 | [canales/instagram.md](canales/instagram.md) | listón de un guion de Instagram | se afina con los aprendizajes |
 | [video/heygen.md](video/heygen.md) | cuándo y cómo usar HeyGen | |
 | [video/higgsfield.md](video/higgsfield.md) | cuándo y cómo usar Higgsfield | |
+| [video/referencias.md](video/referencias.md) | cuentas de referencia: qué tomamos, qué no y prompts base | se amplía con cada cuenta nueva |
 | [creditos.md](creditos.md) | reglas de gasto (dinero real) | solo por decisión de los dos |
 | [memoria/decisiones.md](memoria/decisiones.md) | decisiones: fecha, quién, qué, por qué | se añade al cerrar sesión |
 | [memoria/aprendizajes.md](memoria/aprendizajes.md) | qué funciona y qué no, por canal | se añade en 04_publicar |
