@@ -10,6 +10,9 @@ Fabián trabajaba en Excel y se construyó su propio Excel, con fórmulas y hoja
 
 Es una historia para contar (pilar «Vestuario»), sin presentar al equipo ni sus cargos: eso no entra en marketing.
 
+## Mercado
+**España.** Español de España, euros, referencias del deporte y la profesión de aquí.
+
 ## Deporte
 Multideporte: los clientes de nuestros profesionales vienen de deportes muy distintos. **Prioridad: fútbol**, en ejemplos, casos y planos.
 

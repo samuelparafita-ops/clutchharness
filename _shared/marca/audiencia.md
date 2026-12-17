@@ -2,7 +2,7 @@
 
 Profesionales que trabajan con atletas, sanos o lesionados, y que se toman en serio su trabajo. Usan datos, quieren criterio y no tienen tiempo que perder.
 
-**Foco: fisioterapeutas y readaptadores deportivos.** Preparadores físicos y clínicas son perfiles secundarios. Sus atletas vienen de muchos deportes; el prioritario es el **fútbol**. Fuente: [manual de marca](fuente/Clutch_Manual_de_Marca_v1.1.pdf), sección 04.
+**Foco: fisioterapeutas y readaptadores deportivos.** Preparadores físicos y clínicas son perfiles secundarios. Sus atletas vienen de muchos deportes; el prioritario es el **fútbol**. Mercado: **España**. Fuente: [manual de marca](fuente/Clutch_Manual_de_Marca_v1.1.pdf), sección 04.
 
 ## Cliente ideal *(propuesta)*
 > «Soy un profesional exigente. Sé lo que hago, pero pierdo demasiadas horas en papeleo y datos sueltos. Quiero una herramienta a la altura de mi trabajo.»
