@@ -1,4 +1,4 @@
-# Voz · cómo sonamos *(propuesta)*
+# Voz · cómo sonamos
 
 Si Clutch fuera una persona, sería ese compañero del cuerpo técnico que sabe muchísimo, no presume, te dice la verdad y siempre tiene una solución práctica. Fuente: [manual de marca](fuente/Clutch_Manual_de_Marca_v1.1.pdf), sección 08.
 
@@ -17,12 +17,12 @@ Si Clutch fuera una persona, sería ese compañero del cuerpo técnico que sabe 
 | «Los últimos 5 minutos de una readaptación también se ganan con datos.» | «Somos la mejor app del mercado.» |
 
 ## Tratamiento e idioma
-- De **tú** en redes, web y comunicación general.
+- De **tú** en redes, web y comunicación general (decidido).
 - Español de España, con los términos en inglés que usa la profesión (RTP, match day, wellness).
 
 ## Vocabulario
 - **Nuestras:** decidir, decisión, criterio · hilar fino, detalle, precisión · rendimiento, readaptación, vuelta al juego · datos que se convierten en decisiones · sencillo, claro, en un clic · momento decisivo, último cuarto, marcador.
-- **Prohibidas:** revolucionario, disruptivo, game changer · sinergia, optimizar flujos, soluciones 360 · «el mejor», «el único» sin pruebas · promesas médicas («evita lesiones», «cura») · exceso de emojis y mayúsculas · paciente y atleta mezclados sin criterio.
+- **Prohibidas:** «una app más», «otra app» (Clutch es un **sistema de trabajo**) · revolucionario, disruptivo, game changer · sinergia, optimizar flujos, soluciones 360 · «el mejor», «el único» sin pruebas · promesas médicas («evita lesiones», «cura») · exceso de emojis y mayúsculas · paciente y atleta mezclados sin criterio.
 
 Sobre las promesas: Clutch ayuda a detectar riesgos y decidir mejor; **no previene lesiones por sí sola**. Decirlo así es sincero y nos protege legalmente.
 
@@ -34,6 +34,9 @@ Sobre las promesas: Clutch ayuda a detectar riesgos y decidir mejor; **no previe
 - Cifras en formato español: 1.164 €, 8,1 %. Precios siempre con «sin IVA».
 - «Atleta» en rendimiento y comunicación general; «paciente» solo en contexto clínico (Mi Clínica).
 - Nunca datos de atletas reales sin consentimiento.
+
+## Referentes de estilo
+Nike y Apple. Lo que tomamos de ellos (lectura nuestra, a validar): frases cortas y seguras, el producto y la persona como protagonistas, mucho aire, cero relleno. Ambición sin gritar.
 
 ## Metáfora de marca: el último cuarto
 El baloncesto y los últimos cinco minutos son nuestro territorio creativo: marcador, reloj, posesión, tiempo muerto, jugada decisiva. Es un recurso de marca, no algo para cada frase.

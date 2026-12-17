@@ -15,14 +15,20 @@ Proporción orientativa: 60 % gris pista, 25 % blanco, 10 % plata, 5 % degradado
 
 Semáforo de datos, solo en gráficos y producto: verde `#22C55E` en zona · ámbar `#F5A524` precaución · rojo `#E5484D` alerta.
 
-## Tipografía *(propuesta)*
+## Tipografía
 - **Inter Display** Extra Bold, interlineado apretado: titulares.
 - **Inter** Regular y Semibold: texto corrido e interfaz.
 - **JetBrains Mono**: cifras, datos y etiquetas, estilo marcador.
 
 ## Logotipo
+Archivos oficiales (solo el símbolo, 2000 × 2000 px):
+- [logo/clutch-simbolo-fondo-oscuro.png](logo/clutch-simbolo-fondo-oscuro.png): arco rojo-naranja + arco blanco-plata sobre gris pista `#222222`.
+- [logo/clutch-simbolo-fondo-claro.png](logo/clutch-simbolo-fondo-claro.png): arco rojo-naranja (`#FF583E` → `#FF4108`) + arco negro-grafito (`#383838` → `#060606`) sobre gris claro `#DDDDDD`.
+
+Nombre escrito: «Clutch» con la tipografía de titulares, Inter Display Extra Bold (no hay archivo de logotipo con letras).
+
 Una C formada por dos arcos que se entrelazan: uno en degradado rojo-naranja y otro en blanco-plata (la trayectoria del balón; lo sencillo y lo profundo).
-- Siempre sobre gris pista `#222222` u otro fondo oscuro.
+- Fondo oscuro: versión oscura. Fondo claro: versión clara. Nunca la oscura sobre claro.
 - Espacio de respeto: la mitad del ancho del símbolo alrededor.
 - No deformar, no girar, no cambiar los degradados, no añadir sombras.
 - No pedir a una IA que «genere» el logo: se superpone el archivo oficial en edición.
@@ -32,10 +38,13 @@ Una C formada por dos arcos que se entrelazan: uno en degradado rojo-naranja y o
 - **El marcador** (`Q4 · +5`): etiquetas en mono para datos, fases y categorías, como un scoreboard.
 - **El dato destacado:** gráficos limpios en gris con un único dato en naranja, el que importa.
 
+## Referentes
+Nike y Apple: limpieza, contraste, producto y persona en primer plano, mucho espacio negativo.
+
 ## Fotografía y vídeo *(propuesta)*
 | Sí | No |
 |---|---|
-| profesionales reales trabajando: camilla, gimnasio, campo, pabellón | banco de imágenes con sonrisas forzadas |
+| profesionales reales trabajando: camilla, gimnasio, campo (fútbol primero), pabellón | banco de imágenes con sonrisas forzadas |
 | luz contrastada, tonos oscuros, ambiente de último cuarto | ambiente hospitalario frío o blanco clínico sin vida |
 | detalles: manos que miden, una plataforma de fuerza, un GPS, un reloj | lesiones explícitas o imágenes que den miedo |
 | la app en pantalla, nítida, con datos reales o realistas | datos de atletas reales sin consentimiento |

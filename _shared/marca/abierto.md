@@ -1,25 +1,29 @@
 # Abierto · lo que falta para cerrar la marca
 
-El manual v1.1 es un **borrador**. Todo lo marcado *(propuesta)* en esta carpeta se puede usar, pero queda pendiente de validar entre Fabián y Samu. Cuando respondáis una pregunta, pasa la respuesta al fichero que toca, quita la marca *(propuesta)* si procede y apunta la decisión en `../memoria/decisiones.md`.
+El manual v1.1 es un **borrador**. Lo marcado *(propuesta)* en esta carpeta se puede usar, pero queda pendiente de validar entre Fabián y Samu. Cuando respondáis algo, pasa la respuesta al fichero que toca, quita la marca *(propuesta)* si procede y apunta la decisión en `../memoria/decisiones.md`.
 
-Hasta que se respondan: **no prometas** en una pieza lo que dependa de ellas (qué incluye cada plan, prueba gratuita, soporte, fecha de lanzamiento, integraciones por API).
+Hasta que se resuelva: **no prometas** en una pieza lo que dependa de esto.
 
-## Producto y planes
-1. ¿Qué incluye el plan Básico y qué añade el Pro? (apartados, número de atletas o profesionales, GPS, informes, soporte…)
-2. ¿El menor descuento del Pro en semestral (8,1 % frente a 15,4 %) y anual (16,7 % frente a 23,1 %) es intencionado? Si no, igualarlos haría coherente el mensaje «paga anual y ahorra».
-3. ¿Hay prueba gratuita, demo o permanencia? ¿Precio para clínicas con varios profesionales?
-4. ¿Qué servicios acompañan a la app (onboarding, soporte, formación, comunidad)? ¿Por qué canal y en qué horario?
-5. ¿Fecha de lanzamiento y estado actual: beta, primeros clientes, lista de espera?
+## Pendiente
+1. **Misión, visión y eslóganes:** ¿los validáis? ¿Alguno que os guste más? (en [identidad.md](identidad.md) y [mensajes.md](mensajes.md))
+2. **Mercado:** ¿España, Latinoamérica o ambos?
+3. **Soporte:** ¿por qué canal y en qué horario?
+4. **Web y redes:** aún no existen. ¿Nombres de usuario y dominio? Hasta entonces, la CTA de conversión no tiene destino.
+5. **Competidores:** ¿nombramos a Relay Athletic o Harbiz en alguna pieza, o solo a Excel?
+6. **Preparadores físicos y clínicas:** ¿siguen siendo público, aunque secundario, o nos centramos solo en fisios y readaptadores?
 
-## Marca y equipo
-6. ¿Quiénes forman Clutch y qué papel tiene cada uno? (en el documento de producto aparecen Fabián, Javier, Jorge y Gonzalo; Samu en contenido)
-7. ¿Cuál es la historia de origen? ¿Qué os hizo crear Clutch?
-8. ¿Validáis la misión, la visión y los eslóganes propuestos? ¿Alguno que os guste más?
-9. ¿Deporte prioritario (fútbol, baloncesto…) o multideporte? ¿Mercado: España, Latinoamérica o ambos?
-10. ¿Competidores que conocéis o que usan hoy vuestros clientes potenciales?
-
-## Imagen
-11. ¿Hay versión del logotipo con el nombre «Clutch» y otra para fondos claros? ¿Tipografía oficial o validáis Inter?
-12. ¿Tú o usted (el manual propone tú)? ¿Cuentas de redes ya creadas (nombres de usuario)? ¿Web o dominio?
-13. ¿Marcas que admiréis como referencia de estilo?
-14. ¿Hay algo que Clutch nunca debería decir o parecer?
+## Resuelto (2026-12-17, Samu)
+| Tema | Respuesta | Dónde está |
+|---|---|---|
+| Qué incluye cada plan, descuentos | no se comunican en marketing; se verán en la web | [producto.md](producto.md) |
+| Prueba gratuita | 15 días | [producto.md](producto.md), [mensajes.md](mensajes.md) |
+| Servicios | soporte | [producto.md](producto.md) |
+| Estado y lanzamiento | primera versión; semana del 21 de enero de 2027 | [producto.md](producto.md) |
+| Equipo y cargos | no entra en marketing | [identidad.md](identidad.md), [pilares.md](pilares.md) |
+| Historia de origen | el Excel de Fabián | [identidad.md](identidad.md) |
+| Deporte | multideporte, prioridad fútbol | [identidad.md](identidad.md), [audiencia.md](audiencia.md) |
+| Competidores | Relay Athletic, Harbiz, Excel | [producto.md](producto.md) |
+| Logo y tipografía | símbolo para fondo claro y oscuro; letras con la tipografía del manual | [visual.md](visual.md) |
+| Tú o usted | tú | [voz.md](voz.md) |
+| Referentes | Nike, Apple | [voz.md](voz.md), [visual.md](visual.md) |
+| Qué no decir nunca | que Clutch es «una app más»: es un sistema de trabajo | [identidad.md](identidad.md), [voz.md](voz.md) |
