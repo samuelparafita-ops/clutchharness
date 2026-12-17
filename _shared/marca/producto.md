@@ -5,7 +5,7 @@ Para piezas que enseñan la app (pilar 3, «Menos papeleo») o que citan funcion
 ## Lanzamiento, prueba y soporte
 - **Estado:** primera versión. **Lanzamiento: semana del 21 de enero de 2027.** Antes de esa fecha, nada de «ya disponible».
 - **Prueba gratuita de 15 días.**
-- **Soporte** incluido. Canal y horario aún sin definir: di «con soporte», sin prometer canal ni tiempos.
+- **Soporte por WhatsApp** incluido. El horario aún no está definido: no prometas tiempos de respuesta.
 
 ## La plataforma
 Organizada en apartados que siguen el flujo natural del trabajo con un atleta: conocerlo, valorarlo, programarlo, controlar cómo lo tolera y decidir.
@@ -48,7 +48,7 @@ Organizada en apartados que siguen el flujo natural del trabajo con un atleta: c
 | Software de cada aparato (GPS, fuerza) | análisis de su propio dato | cruza todos los datos del atleta y los convierte en decisiones |
 | Plataformas de rendimiento de élite | muy completas | más sencillo y a precio accesible para clínicas e independientes |
 
-Competidores directos: **Relay Athletic** (relayathletic.com/es), **Harbiz** y **Excel**. Excel lo podemos citar sin problema (es el hábito que queremos cambiar); a Relay y Harbiz no los nombramos en piezas salvo que lo decidáis.
+Competidores directos: **Relay Athletic** (relayathletic.com/es), **Harbiz** y **Excel**. **No nombramos a la competencia directa en ninguna pieza.** Excel sí se puede citar: es el hábito que queremos cambiar, no una marca rival.
 
 ## Planes y tarifas (sin IVA)
 Qué incluye cada plan y los descuentos por pago semestral o anual **no se comunican en el contenido** (top of funnel): se verán en la web. En piezas, como mucho «desde 65 €/mes sin IVA» o la prueba gratis.

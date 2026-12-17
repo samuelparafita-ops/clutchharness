@@ -6,11 +6,10 @@ Hasta que se resuelva: **no prometas** en una pieza lo que dependa de esto.
 
 ## Pendiente
 1. **Misión, visión y eslóganes:** ¿los validáis? ¿Alguno que os guste más? (en [identidad.md](identidad.md) y [mensajes.md](mensajes.md))
-2. **Mercado:** ¿España, Latinoamérica o ambos?
-3. **Soporte:** ¿por qué canal y en qué horario?
-4. **Web y redes:** aún no existen. ¿Nombres de usuario y dominio? Hasta entonces, la CTA de conversión no tiene destino.
-5. **Competidores:** ¿nombramos a Relay Athletic o Harbiz en alguna pieza, o solo a Excel?
-6. **Preparadores físicos y clínicas:** ¿siguen siendo público, aunque secundario, o nos centramos solo en fisios y readaptadores?
+   La visión propuesta dice «en habla hispana»; con el mercado en España quizá conviene ajustarla.
+2. **Web y redes:** nombres por definir. Hasta entonces, la CTA de conversión no tiene destino.
+3. **Soporte:** ¿en qué horario?
+4. **Preparadores físicos y clínicas:** ¿siguen siendo público, aunque secundario, o nos centramos solo en fisios y readaptadores?
 
 ## Resuelto (2026-12-17, Samu)
 | Tema | Respuesta | Dónde está |
@@ -22,7 +21,9 @@ Hasta que se resuelva: **no prometas** en una pieza lo que dependa de esto.
 | Equipo y cargos | no entra en marketing | [identidad.md](identidad.md), [pilares.md](pilares.md) |
 | Historia de origen | el Excel de Fabián | [identidad.md](identidad.md) |
 | Deporte | multideporte, prioridad fútbol | [identidad.md](identidad.md), [audiencia.md](audiencia.md) |
-| Competidores | Relay Athletic, Harbiz, Excel | [producto.md](producto.md) |
+| Competidores | Relay Athletic, Harbiz, Excel; no se nombra a la competencia directa en piezas | [producto.md](producto.md) |
+| Mercado | España | [identidad.md](identidad.md), [audiencia.md](audiencia.md) |
+| Canal de soporte | WhatsApp | [producto.md](producto.md) |
 | Logo y tipografía | símbolo para fondo claro y oscuro; letras con la tipografía del manual | [visual.md](visual.md) |
 | Tú o usted | tú | [voz.md](voz.md) |
 | Referentes | Nike, Apple | [voz.md](voz.md), [visual.md](visual.md) |
