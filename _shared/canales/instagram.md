@@ -15,3 +15,4 @@ Un buen guion va en tabla:
 - Caption de máximo 150 palabras, 5-10 hashtags y sugerencia de audio.
 - Si lleva vídeo generado, termina con un bloque "Prompt para HeyGen" o "Prompts para Higgsfield" (uno por plano) listo para 03_video.
 - Formato 9:16. Carruseles 4:5 con portada oscura, titular grande y el reloj o el marcador como sello.
+- Ideas de formato (pantalla partida, reloj y calendario, rótulos grandes, dato con fuente, CTA de palabra clave): [../video/referencias.md](../video/referencias.md).

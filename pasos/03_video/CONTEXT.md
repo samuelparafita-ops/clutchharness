@@ -6,6 +6,7 @@ Un trabajo: convertir el texto aprobado en un vídeo, gastando los mínimos cré
 - Trabajo (esta pieza): `piezas/{pieza}/texto.md` (con la ficha en `estado: texto`)
 - Referencia (siempre): `../../_shared/creditos.md`
 - Referencia (siempre): `../../_shared/marca/visual.md`
+- Referencia (siempre): `../../_shared/video/referencias.md` (estilos de referencia y prompts base)
 - Referencia (según herramienta): `../../_shared/video/heygen.md` (avatar, presentador, traducción) o `../../_shared/video/higgsfield.md` (b-roll, cinematográfico, producto)
 - Referencia (siempre): `../../_shared/memoria/prompts.md` y los avatares, voces y personajes de `../../_shared/memoria/decisiones.md`
 
