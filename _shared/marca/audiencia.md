@@ -1,6 +1,8 @@
 # Audiencia · para quién trabajamos
 
-Profesionales que trabajan con atletas, sanos o lesionados, y que se toman en serio su trabajo. Usan datos, quieren criterio y no tienen tiempo que perder. Fuente: [manual de marca](fuente/Clutch_Manual_de_Marca_v1.1.pdf), sección 04.
+Profesionales que trabajan con atletas, sanos o lesionados, y que se toman en serio su trabajo. Usan datos, quieren criterio y no tienen tiempo que perder.
+
+**Foco: fisioterapeutas y readaptadores deportivos.** Preparadores físicos y clínicas son perfiles secundarios. Sus atletas vienen de muchos deportes; el prioritario es el **fútbol**. Fuente: [manual de marca](fuente/Clutch_Manual_de_Marca_v1.1.pdf), sección 04.
 
 ## Cliente ideal *(propuesta)*
 > «Soy un profesional exigente. Sé lo que hago, pero pierdo demasiadas horas en papeleo y datos sueltos. Quiero una herramienta a la altura de mi trabajo.»
@@ -37,4 +39,5 @@ En redes: **LinkedIn** habla a clínicas y profesionales; **Instagram y TikTok**
 | «Ya tengo mi Excel.» | Tu Excel no te avisa cuando el ACWR se dispara ni monta el informe por ti. |
 | «No tengo tiempo de aprender otra app.» | Misma estructura en todos los apartados e importación en CSV de lo que ya tienes. |
 | «Es caro.» | Desde 65 € al mes (sin IVA). ¿Cuántas horas de trabajo te ahorra? |
+| «¿Y si no me convence?» | 15 días de prueba gratis. |
 | «¿Y los datos de salud?» | Consentimiento expreso y un flujo legal único, también para menores. |

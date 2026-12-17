@@ -2,6 +2,11 @@
 
 Para piezas que enseñan la app (pilar 3, «Menos papeleo») o que citan funciones o precios. Fuente: [manual de marca](fuente/Clutch_Manual_de_Marca_v1.1.pdf), secciones 05 a 07, que a su vez parte de «CLUTCH v2 · Documento final feedback» (noviembre 2026).
 
+## Lanzamiento, prueba y soporte
+- **Estado:** primera versión. **Lanzamiento: semana del 21 de enero de 2027.** Antes de esa fecha, nada de «ya disponible».
+- **Prueba gratuita de 15 días.**
+- **Soporte** incluido. Canal y horario aún sin definir: di «con soporte», sin prometer canal ni tiempos.
+
 ## La plataforma
 Organizada en apartados que siguen el flujo natural del trabajo con un atleta: conocerlo, valorarlo, programarlo, controlar cómo lo tolera y decidir.
 
@@ -43,9 +48,11 @@ Organizada en apartados que siguen el flujo natural del trabajo con un atleta: c
 | Software de cada aparato (GPS, fuerza) | análisis de su propio dato | cruza todos los datos del atleta y los convierte en decisiones |
 | Plataformas de rendimiento de élite | muy completas | más sencillo y a precio accesible para clínicas e independientes |
 
-No nombrar competidores concretos en contenido hasta que estén definidos.
+Competidores directos: **Relay Athletic** (relayathletic.com/es), **Harbiz** y **Excel**. Excel lo podemos citar sin problema (es el hábito que queremos cambiar); a Relay y Harbiz no los nombramos en piezas salvo que lo decidáis.
 
 ## Planes y tarifas (sin IVA)
+Qué incluye cada plan y los descuentos por pago semestral o anual **no se comunican en el contenido** (top of funnel): se verán en la web. En piezas, como mucho «desde 65 €/mes sin IVA» o la prueba gratis.
+
 | Plan | Mensual | Semestral | Anual |
 |---|---|---|---|
 | Básico | 65 € | 330 € (55 €/mes) | 600 € (50 €/mes) |
@@ -53,4 +60,4 @@ No nombrar competidores concretos en contenido hasta que estén definidos.
 
 Cómo comunicarlos *(propuesta)*: siempre «sin IVA» junto al precio y destacar el mensual equivalente del anual: «desde 50 €/mes». Con IVA (21 %): Básico mensual 78,65 €, Pro mensual 117,37 €.
 
-Aún no está definido qué incluye cada plan, ni si hay prueba gratuita ni qué servicios (onboarding, soporte, formación) acompañan: no lo prometas en una pieza. Ver [abierto.md](abierto.md).
+No prometas onboarding, formación ni comunidad: lo único confirmado es el soporte. Ver [abierto.md](abierto.md).

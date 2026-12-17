@@ -1,6 +1,17 @@
 # Identidad · quiénes somos
 
-Fuente: [manual de marca v1.1](fuente/Clutch_Manual_de_Marca_v1.1.pdf) (borrador, diciembre 2026). Lo marcado *(propuesta)* está pendiente de validar entre Fabián y Samu: ver [abierto.md](abierto.md).
+Fuente: [manual de marca v1.1](fuente/Clutch_Manual_de_Marca_v1.1.pdf) (borrador, diciembre 2026) y las respuestas de Samu del 2026-12-17. Lo marcado *(propuesta)* está pendiente de validar entre Fabián y Samu: ver [abierto.md](abierto.md).
+
+## Qué es Clutch: un sistema de trabajo, no una app más
+Clutch es un **sistema de trabajo** para fisioterapeutas y readaptadores deportivos. Nunca debe parecer ni presentarse como «una app más»: buscamos la excelencia, somos ambiciosos con el proyecto, hilamos fino y somos meticulosos.
+
+## De dónde venimos
+Fabián trabajaba en Excel y se construyó su propio Excel, con fórmulas y hojas, para llevar a sus atletas. Llegaron a ofrecerle hasta 400 € por ese Excel. Ahí vio la necesidad: el sector no tenía una herramienta a la altura. De esa necesidad nació Clutch.
+
+Es una historia para contar (pilar «Vestuario»), sin presentar al equipo ni sus cargos: eso no entra en marketing.
+
+## Deporte
+Multideporte: los clientes de nuestros profesionales vienen de deportes muy distintos. **Prioridad: fútbol**, en ejemplos, casos y planos.
 
 ## El nombre
 En baloncesto, *clutch* es el jugador que aparece en los últimos cinco minutos de un partido igualado (cinco puntos o menos) y toma la decisión correcta bajo presión.
