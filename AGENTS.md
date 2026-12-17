@@ -22,8 +22,9 @@ Quién soy: `$HARNESS_USER`, o `git config user.name` en minúsculas.
 | Si | Ve a | Para en |
 |---|---|---|
 | piden una pieza nueva | [01_brief](pasos/01_brief/CONTEXT.md) | el "ok" al brief |
+| piden vídeos o una serie para Instagram | [_shared/embudo.md](_shared/embudo.md) y luego [01_brief](pasos/01_brief/CONTEXT.md) | el "ok" a los 3 briefs de la serie |
 | el brief está aprobado | [02_texto](pasos/02_texto/CONTEXT.md) | la versión elegida |
-| el texto está aprobado y lleva vídeo | [03_video](pasos/03_video/CONTEXT.md) | el "sí" al coste, y luego el "ok" al plano de prueba |
+| el texto está aprobado y lleva vídeo | [03_video](pasos/03_video/CONTEXT.md) | el "sí" al coste, el "ok" a los fotogramas y el "ok" al vídeo montado |
 | la pieza se ha publicado | [04_publicar](pasos/04_publicar/CONTEXT.md) | enlace y métricas guardados |
 | preguntan "cómo va todo" o "qué ha hecho mi socio" | [piezas/_index.md](piezas/_index.md) y los últimos `logs/` | informar de lo que hay |
 | dicen "cerrar", "terminamos", "me voy" | [logs/CONTEXT.md](logs/CONTEXT.md) | commit y push hechos |
