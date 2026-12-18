@@ -15,7 +15,7 @@ El repo está organizado con ICM (*Interpretable Context Methodology*): las carp
 | `_shared/` | Lo que no cambia: marca (sacada del manual de marca v1.1; lo pendiente, en `marca/abierto.md`), listón por canal, notas de HeyGen/Higgsfield, reglas de créditos y la memoria compartida. |
 | `logs/<persona>/` | Un log por sesión: qué se hizo, cómo, coste en créditos y resultado. |
 | `_templates/` | Plantillas de pieza, texto, vídeo y log. |
-| `_tools/` | Hook de inicio, `nueva-pieza.sh`, `index.py` (índice de piezas) y `links.py` (comprueba que ningún enlace está roto). |
+| `_tools/` | Hook de inicio, `nueva-pieza.sh`, `index.py` (índice de piezas), `links.py` (comprueba que ningún enlace está roto) y `montar.py` (monta los vídeos con voz, subtítulos y CTA; necesita `brew install ffmpeg`). |
 | `.claude/` | Skills (atajos que apuntan a los contratos), permisos y hook. `.mcp.json`: conectores HeyGen e Higgsfield. |
 
 ## Puesta en marcha (cada socio, una vez)
@@ -42,7 +42,7 @@ El repo está organizado con ICM (*Interpretable Context Methodology*): las carp
 ## Flujo de trabajo diario
 
 1. Abre `claude` en el repo. El hook hace `git pull` y te enseña las piezas abiertas y los últimos logs.
-2. Pide lo que necesites, por ejemplo: *"post de LinkedIn sobre X"*, *"guion de reel de 30s sobre Y"*, *"vídeo con avatar en HeyGen del guion Z"*.
+2. Pide lo que necesites, por ejemplo: *"post de LinkedIn sobre X"*, *"guion de reel de 30s sobre Y"*. Para un vídeo, escribe `/nuevo-video`: Claude te hace tres preguntas (tipo, guion, CTA) y lo lleva hasta el vídeo montado. Desde claude.ai, rellena y pega [_templates/video-pedido.md](_templates/video-pedido.md).
 3. Cuando publiques algo, díselo (*"publicado, este es el enlace"*): guarda el enlace, las métricas y lo aprendido.
 4. Antes de salir, escribe `/cerrar-sesion`. Claude escribe tu log, actualiza la memoria si aprendisteis algo y hace commit + push.
 

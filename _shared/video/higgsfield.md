@@ -16,7 +16,7 @@ El audio de los planos va **apagado**: la voz y la música se ponen en montaje.
 1. **Voz primero**, frase a frase, con la voz de marca. Su duración marca la de cada plano.
 2. **Fotogramas clave:** una imagen por plano, con los personajes como referencia. Se enseñan todos juntos y se aprueban antes de animar (barato y es donde se decide la calidad).
 3. **Animar** cada fotograma aprobado (3-5 s). Un plano por llamada; se repite solo el que falle.
-4. **Montaje** (lo hace la persona, o el Editing Room de Higgsfield): voz, planos, rótulos y subtítulos con la tipografía de marca, capturas reales de la app, reloj `04:59` y marcador, música y logo final.
+4. **Montaje** con `_tools/montar.py` ([montaje.md](montaje.md)): voz, planos, subtítulos, rótulos, reloj, cierre con logo y CTA, aviso de IA y música. Los enlaces que devuelve Higgsfield valen tal cual en el manifiesto. El Editing Room de Higgsfield sirve para retocar un plano (cambiar ángulo, reiluminar, quitar un objeto), no para poner voz ni subtítulos.
 
 ## Prompts
 - Un prompt por plano: sujeto, acción, cámara (movimiento y lente), luz, estilo, 9:16.
@@ -29,5 +29,6 @@ El audio de los planos va **apagado**: la voz y la música se ponen en montaje.
 El readaptador y el jugador de [../embudo.md](../embudo.md) se crean una vez como **Elements** (`elements_create`) a partir de un retrato aprobado, y se pasan como referencia en cada fotograma. Su nombre y su id van a `../memoria/decisiones.md`.
 
 ## Lo aprendido
+- 2026-12-18: el vídeo de prueba salió sin voz ni texto porque los planos se generan mudos y sin rótulos y el montaje se dejó a mano. Desde entonces el montaje es un script que no monta si falta voz, subtítulo, gancho o CTA ([estandar.md](estandar.md)).
 - 2026-12-17: la prueba en ilustración 2D (inspirada en @deporteepordeentro) se descartó: técnicamente correcta, pero plana y sin persuasión. Estilo base: realista cinematográfico.
 - Las semillas y los prompts que funcionan van a `../memoria/prompts.md`.

@@ -8,7 +8,7 @@ Un trabajo: escribir el texto de la pieza con nuestra voz y el listón de su can
 - Referencia (siempre): `../../_shared/marca/mensajes.md`
 - Referencia (si el pilar es «Menos papeleo» o el texto cita funciones o precios): `../../_shared/marca/producto.md`
 - Referencia (según canal): `../../_shared/canales/linkedin.md` o `../../_shared/canales/instagram.md`
-- Referencia (si es un vídeo): `../../_shared/embudo.md` y `../../_shared/video/voz.md`
+- Referencia (si es un vídeo): `../../_shared/embudo.md`, `../../_shared/video/voz.md`, `../../_shared/video/ctas.md` y `../../_shared/video/estandar.md`
 - Referencia (según canal): la sección del canal en `../../_shared/memoria/aprendizajes.md`
 
 No cargues: el otro canal, notas de vídeo, créditos, otras piezas.
@@ -17,7 +17,7 @@ No cargues: el otro canal, notas de vídeo, créditos, otras piezas.
 1. Si la ficha no está en `estado: brief`, para y dilo.
 2. Escribe en `piezas/{pieza}/texto.md` (copia de `_templates/texto.md`) siguiendo el listón del canal.
 3. Si la pieza lleva vídeo, añade al final el bloque de prompts que pide el listón.
-4. Si es un vídeo, puntúa la rúbrica de `embudo.md` y escribe la nota en `texto.md`; por debajo de 16/20, reescribe.
+4. Si es un vídeo: el guion va en tabla con **voz en todas las filas, también la del cierre**, rótulo en la fila 1 y el cierre con la CTA elegida, dicha y escrita como dice `ctas.md`. Puntúa la rúbrica de `embudo.md` y escribe la nota en `texto.md`; por debajo de 16/20, reescribe.
 5. Antes de enseñarlo, pásale el test rápido de `../../_shared/marca/identidad.md` (cinco preguntas) y la lista de palabras prohibidas de `voz.md`.
 
 ## Salida

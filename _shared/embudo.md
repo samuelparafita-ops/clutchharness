@@ -1,24 +1,24 @@
 # Embudo · la escalera de valor en vídeo
 
-Para cualquier vídeo de Instagram o TikTok. Cada vídeo tiene **una etapa** y solo una. Decidido por Samu el 2026-12-17: los vídeos se piensan en **series de 3**, una por etapa, sobre el mismo tema, para que quien nos descubre suba la escalera hasta probar Clutch.
+Para cualquier vídeo de Instagram o TikTok. Cada vídeo tiene **un tipo** (etapa) y solo uno: alcance, valor o conversión (Samu, 2026-12-18; antes «expertise» se llamaba así). Un vídeo nuevo se pide con la plantilla de tres preguntas, tipo, guion y CTA: [../_templates/video-pedido.md](../_templates/video-pedido.md). Decidido por Samu el 2026-12-17: los vídeos se piensan en **series de 3**, una por etapa, sobre el mismo tema, para que quien nos descubre suba la escalera hasta probar Clutch.
 
 ```
-ALCANCE  ──►  EXPERTISE  ──►  CONVERSIÓN
-«esto me pasa»   «estos saben»    «lo necesito»
-nos descubre     nos guarda       nos escribe
+ALCANCE  ──────►  VALOR  ──────►  CONVERSIÓN
+«esto me pasa»    «estos saben»    «lo necesito»
+nos descubre      nos guarda       nos escribe
 ```
 
 ## Las tres etapas
 
-| | 1 · Alcance | 2 · Expertise | 3 · Conversión |
+| | 1 · Alcance | 2 · Valor | 3 · Conversión |
 |---|---|---|---|
 | Para quién | el fisio o readaptador que no nos conoce | el que ya nos sigue | el que ya confía y tiene el problema |
 | Qué tiene que sentir | «esto me pasa a mí» | «aprendo algo que aplico mañana» | «esto me ahorra horas y errores» |
 | Pilar ([pilares.md](marca/pilares.md)) | Último cuarto · Mentalidad clutch | Hilar fino | Menos papeleo · Vestuario |
-| Métrica que manda | alcance a no seguidores, vistas completas, compartidos | guardados, comentarios, seguidores nuevos | mensajes directos, clics al enlace, altas |
+| Métrica que manda | alcance a no seguidores, vistas completas, envíos | guardados, comentarios, seguidores nuevos | mensajes directos, clics al enlace, altas |
 | Duración | 20-30 s | 35-50 s | 30-40 s |
 | Clutch aparece | solo al final, como firma | de pasada, sin vender | protagonista, **con la app real** |
-| CTA | seguir («Cada semana, una decisión que importa») | guardar o comentar palabra clave | escribir CLUTCH, prueba gratis |
+| CTA ([video/ctas.md](video/ctas.md)) | A · síguenos | B · comenta PALABRA | C · acceso a la app |
 | Voz en off | cámara lenta, pausas, tensión | precisa, didáctica, ritmo medio | segura, enérgica, al grano |
 
 ## Estructura persuasiva de cada etapa
@@ -30,7 +30,7 @@ nos descubre     nos guarda       nos escribe
 4. *Giro (20-25 s):* la idea de marca, sin producto: «los últimos 5 minutos también se ganan con datos».
 5. *Firma (últimos 3 s):* símbolo Clutch y CTA de seguir.
 
-**2 · Expertise: mito, criterio, aplicación.**
+**2 · Valor: mito, criterio, aplicación.**
 1. *Gancho:* una pregunta de decisión real («¿Le das el alta?») o un error común.
 2. *Promesa:* qué se va a llevar en concreto («tres datos»).
 3. *Contenido:* 2-3 puntos numerados, cada uno con un dato o un umbral y por qué importa. Fuente en el caption.
@@ -61,8 +61,10 @@ Cada guion se puntúa del 0 al 2 en cada punto. **Por debajo de 16 de 20 no se p
 | 3 | Una idea | se resume en una frase |
 | 4 | Especificidad | al menos un dato, umbral o escena concreta |
 | 5 | Etapa | el valor y la CTA son los de su etapa, no de otra |
-| 6 | Valor de Clutch | alcance: la idea de marca; expertise: criterio; conversión: la app real resolviendo |
+| 6 | Valor de Clutch | alcance: la idea de marca; valor: criterio; conversión: la app real resolviendo |
 | 7 | Sinceridad | nada que no podamos demostrar; sin promesas médicas ni «ya disponible» antes del lanzamiento |
 | 8 | Ritmo | cambio de plano cada 2-4 s; ninguna frase de voz de más de 3 s sin imagen nueva |
 | 9 | Voz de marca | de tú, frases cortas, ninguna palabra prohibida de [voz.md](marca/voz.md) |
-| 10 | Producción | cada plano tiene prompt, rótulo y voz; lo que no se genera (app, logo, datos) está marcado |
+| 10 | Producción | cada plano tiene prompt, voz y subtítulo; el plano 1 tiene rótulo; lo que no se genera (app, logo, datos) está marcado |
+
+Además de la rúbrica, todo vídeo cumple el [estándar de vídeo](video/estandar.md): voz, subtítulos, gancho escrito, CTA y aviso de IA, o no se entrega.

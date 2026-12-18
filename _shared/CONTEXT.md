@@ -12,11 +12,15 @@ Lo que no cambia de una pieza a otra. Los contratos de `pasos/` dicen qué fiche
 | [marca/producto.md](marca/producto.md) | la app, qué nos diferencia, planes y precios | los dos, a mano |
 | [marca/visual.md](marca/visual.md) | paleta, tipografía, logo, foto y vídeo, formatos | los dos, a mano |
 | [marca/abierto.md](marca/abierto.md) | preguntas pendientes del manual; qué no prometer aún | los dos, a mano |
-| [embudo.md](embudo.md) | las 3 etapas de vídeo (alcance, expertise, conversión), series y rúbrica | los dos, a mano |
+| [embudo.md](embudo.md) | los 3 tipos de vídeo (alcance, valor, conversión), series y rúbrica | los dos, a mano |
 | [canales/linkedin.md](canales/linkedin.md) | listón de un post de LinkedIn | se afina con los aprendizajes |
 | [canales/instagram.md](canales/instagram.md) | listón de un guion de Instagram | se afina con los aprendizajes |
 | [video/heygen.md](video/heygen.md) | cuándo y cómo usar HeyGen | |
 | [video/higgsfield.md](video/higgsfield.md) | modelos, costes y cómo se produce un vídeo en Higgsfield | se afina con cada vídeo |
+| [video/estandar.md](video/estandar.md) | lo que todo vídeo lleva (voz, subtítulos, gancho, CTA, aviso de IA), zonas seguras y revisión final | se afina con cada vídeo |
+| [video/ctas.md](video/ctas.md) | las 3 CTA (síguenos, comenta PALABRA, acceso a la app): texto, voz, mecánica | los dos, a mano |
+| [video/montaje.md](video/montaje.md) | cómo se monta un vídeo con `_tools/montar.py` | |
+| [marca/fuentes/](marca/fuentes/) | Inter Display, Inter y JetBrains Mono para el montaje | |
 | [video/voz.md](video/voz.md) | la voz en off de marca y cómo dirigirla | se fija al elegir la voz |
 | [video/referencias.md](video/referencias.md) | cuentas de referencia: qué tomamos, qué no y prompts base | se amplía con cada cuenta nueva |
 | [creditos.md](creditos.md) | reglas de gasto (dinero real) | solo por decisión de los dos |

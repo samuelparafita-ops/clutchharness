@@ -6,6 +6,19 @@
 - Avatar / voz / personaje:
 - Créditos gastados:
 
+- Montaje: `piezas/{pieza}/montaje.json` → render/{pieza}.mp4
+
+## Revisión (estandar.md)
+- [ ] Voz de principio a fin, sin cortes ni palabras raras
+- [ ] Subtítulos sin faltas, términos técnicos bien escritos
+- [ ] Gancho legible en el primer fotograma
+- [ ] Ningún texto en zonas que tapa la interfaz
+- [ ] Sin texto ni logos inventados por la IA; nada deforme
+- [ ] CTA dicha y escrita; su destino existe
+- [ ] Aviso de IA en el vídeo; etiqueta de IA al subir
+- [ ] Música con licencia para cuenta de empresa
+- [ ] Portada dentro del recorte 3:4
+
 ## Prompt completo
 ```
 ```

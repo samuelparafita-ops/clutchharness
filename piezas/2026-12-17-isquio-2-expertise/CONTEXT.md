@@ -1,12 +1,12 @@
 ---
 titulo: Tres datos antes de dar el alta de isquio
-description: Serie isquio 2/3 · expertise: fuerza, velocidad y carga antes del alta
+description: Serie isquio 2/3 · valor: fuerza, velocidad y carga antes del alta
 canal: instagram
 formato: reel 9:16
 autor: samu
 fecha: 2026-12-17
 estado: borrador
-etapa: expertise
+etapa: valor
 serie: isquio
 lleva_video: sí
 ---
@@ -16,8 +16,8 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 
 ## Brief
 - Tema: Los tres datos que conviene mirar antes de dar el alta tras una lesión de isquiotibiales en fútbol.
-- Etapa del embudo (alcance, expertise, conversión; solo vídeo): expertise
-- Serie (los 3 vídeos del mismo tema): isquio (1/3 alcance, 2/3 expertise, 3/3 conversión)
+- Etapa del embudo (alcance, valor, conversión; solo vídeo): valor
+- Serie (los 3 vídeos del mismo tema): isquio (1/3 alcance, 2/3 valor, 3/3 conversión)
 - Objetivo (alcance, leads, autoridad): autoridad
 - Pilar: 1. Hilar fino
 - Quién publica: cuenta de Clutch en Instagram (por crear)

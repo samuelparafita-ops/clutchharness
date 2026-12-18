@@ -19,7 +19,7 @@ La voz elegida se apunta en `../memoria/decisiones.md` con su `voice_id` y `voic
 | Etapa | `speech_rate` | Cómo |
 |---|---|---|
 | Alcance | -10 a 0 | más lento, pausas largas tras cada frase, tensión contenida |
-| Expertise | 0 a +10 | claro, preciso, cada número bien dicho |
+| Valor | 0 a +10 | claro, preciso, cada número bien dicho |
 | Conversión | +5 a +15 | seguro, con energía, sin prisa en el CTA |
 
 ## Escribir para que la IA lo diga bien

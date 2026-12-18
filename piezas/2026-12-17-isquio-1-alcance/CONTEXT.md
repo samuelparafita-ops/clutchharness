@@ -16,8 +16,8 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 
 ## Brief
 - Tema: La recaída de isquio tras un alta decidida a ojo, con los datos repartidos en cinco sitios.
-- Etapa del embudo (alcance, expertise, conversión; solo vídeo): alcance
-- Serie (los 3 vídeos del mismo tema): isquio (1/3 alcance, 2/3 expertise, 3/3 conversión)
+- Etapa del embudo (alcance, valor, conversión; solo vídeo): alcance
+- Serie (los 3 vídeos del mismo tema): isquio (1/3 alcance, 2/3 valor, 3/3 conversión)
 - Objetivo (alcance, leads, autoridad): alcance
 - Pilar: 2. Último cuarto
 - Quién publica: cuenta de Clutch en Instagram (por crear)

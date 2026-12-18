@@ -16,8 +16,8 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 
 ## Brief
 - Tema: La historia del Excel que valía 400 € y por qué un Excel no basta: Clutch junta los datos, avisa y marca los criterios de fase.
-- Etapa del embudo (alcance, expertise, conversión; solo vídeo): conversión
-- Serie (los 3 vídeos del mismo tema): isquio (1/3 alcance, 2/3 expertise, 3/3 conversión)
+- Etapa del embudo (alcance, valor, conversión; solo vídeo): conversión
+- Serie (los 3 vídeos del mismo tema): isquio (1/3 alcance, 2/3 valor, 3/3 conversión)
 - Objetivo (alcance, leads, autoridad): leads
 - Pilar: 3. Menos papeleo (con la historia de origen de 4. Vestuario)
 - Quién publica: cuenta de Clutch en Instagram (por crear)

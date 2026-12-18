@@ -1,6 +1,6 @@
 # Texto · Tres datos antes de dar el alta de isquio
 
-Serie **isquio** · 2/3 · etapa **expertise** · 46 s · reel 9:16
+Serie **isquio** · 2/3 · etapa **valor** · 46 s · reel 9:16
 
 Idea en una frase: *el alta de isquio no se pregunta, se mide: fuerza excéntrica, velocidad máxima y carga.*
 
@@ -20,7 +20,7 @@ Idea en una frase: *el alta de isquio no se pregunta, se mide: fuerza excéntric
 | 10 | 36-41 s | Banda del campo: el readaptador enseña la tablet al entrenador y al jugador. | Tres datos. Una decisión **que puedes explicar.** | Tres datos. Una decisión que puedes explicar al jugador, al míster y al club. |
 | 11 | 41-46 s | El readaptador a cámara, media sonrisa. Cierre con símbolo Clutch pequeño en una esquina. | **Guárdalo** para tu próxima alta · Comenta **ISQUIO** | Guárdalo para tu próxima alta. Y si quieres la plantilla con los criterios, comenta isquio. |
 
-Dirección de voz: expertise, `speech_rate` +5, cada número bien separado.
+Dirección de voz: valor, `speech_rate` +5, cada número bien separado.
 
 ## Rúbrica (embudo.md): 19/20
 Gancho 2 · Público 2 · Una idea 2 · Especificidad 2 · Etapa 2 · Valor de Clutch 1 (criterio y generosidad; la marca solo firma, a propósito) · Sinceridad 2 · Ritmo 2 · Voz 2 · Producción 2.

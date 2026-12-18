@@ -14,7 +14,7 @@ Quién soy: `$HARNESS_USER`, o `git config user.name` en minúsculas.
 | `_shared/` | fábrica: marca, listones por canal, notas de vídeo, créditos, memoria ([router](_shared/CONTEXT.md)) |
 | `logs/` | un log por sesión y socio ([contrato](logs/CONTEXT.md)) |
 | `_templates/` | plantillas: toda pieza o log nuevo es una copia |
-| `_tools/` | scripts: arranque, nueva pieza, índice, comprobar enlaces |
+| `_tools/` | scripts: arranque, nueva pieza, índice, comprobar enlaces, montar vídeo |
 | `.claude/skills/` | atajos de Claude Code; cada uno apunta a un contrato de aquí |
 
 ## Según lo que pase
@@ -22,7 +22,7 @@ Quién soy: `$HARNESS_USER`, o `git config user.name` en minúsculas.
 | Si | Ve a | Para en |
 |---|---|---|
 | piden una pieza nueva | [01_brief](pasos/01_brief/CONTEXT.md) | el "ok" al brief |
-| piden vídeos o una serie para Instagram | [_shared/embudo.md](_shared/embudo.md) y luego [01_brief](pasos/01_brief/CONTEXT.md) | el "ok" a los 3 briefs de la serie |
+| piden un vídeo o una serie para Instagram | las 3 preguntas de [_templates/video-pedido.md](_templates/video-pedido.md) (tipo, guion, CTA) y luego [01_brief](pasos/01_brief/CONTEXT.md) | el "ok" al brief (o a los 3 de la serie) |
 | el brief está aprobado | [02_texto](pasos/02_texto/CONTEXT.md) | la versión elegida |
 | el texto está aprobado y lleva vídeo | [03_video](pasos/03_video/CONTEXT.md) | el "sí" al coste, el "ok" a los fotogramas y el "ok" al vídeo montado |
 | la pieza se ha publicado | [04_publicar](pasos/04_publicar/CONTEXT.md) | enlace y métricas guardados |
@@ -35,4 +35,5 @@ Quién soy: `$HARNESS_USER`, o `git config user.name` en minúsculas.
 - Nada pasa al paso siguiente hasta que la persona aprueba el anterior.
 - HeyGen e Higgsfield cuestan dinero: [_shared/creditos.md](_shared/creditos.md) antes de cualquier generación.
 - Ningún .mp4 ni credencial en el repo.
+- Ningún vídeo sale sin voz, subtítulos, gancho escrito y CTA: se monta con `_tools/montar.py` ([estándar](_shared/video/estandar.md)).
 - Si hay algo a medias del otro socio que toca lo que se pide, dilo antes de empezar.
