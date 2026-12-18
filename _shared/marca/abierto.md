@@ -10,6 +10,10 @@ Hasta que se resuelva: **no prometas** en una pieza lo que dependa de esto.
 2. **Web y redes:** nombres por definir. Hasta entonces, la CTA de conversión no tiene destino.
 3. **Soporte:** ¿en qué horario?
 4. **Preparadores físicos y clínicas:** ¿siguen siendo público, aunque secundario, o nos centramos solo en fisios y readaptadores?
+5. **Lo que necesitan las CTA de vídeo** ([../video/ctas.md](../video/ctas.md)), sin lo cual un vídeo con esa CTA no se publica:
+   - cuenta de Instagram creada (para «Síguenos»);
+   - herramienta para responder a los comentarios con palabra clave (ManyChat, Inro…) o quién responde a mano, y los recursos que se mandan (checklist, plantilla);
+   - destino de «acceso a la app»: antes del 21-01-2027, ¿lista de espera por mensaje o una página? Después, el enlace de la bio.
 
 ## Resuelto (2026-12-17, Samu)
 | Tema | Respuesta | Dónde está |

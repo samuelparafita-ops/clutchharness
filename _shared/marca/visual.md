@@ -50,7 +50,7 @@ Nike y Apple: limpieza, contraste, producto y persona en primer plano, mucho esp
 | la app en pantalla, nítida, con datos reales o realistas | datos de atletas reales sin consentimiento |
 | movimiento: saltos, sprints, cambios de dirección | filtros saturados o estética de gimnasio comercial |
 
-Coletilla útil para prompts de Higgsfield: *«low-key lighting, dark arena atmosphere, high contrast, warm red-orange accent light, cinematic, 9:16»*.
+Estilo base de vídeo (2026-12-17): **realista cinematográfico**, no ilustración. Coletilla para prompts: *«cinematic photorealistic, low-key lighting, dark arena atmosphere, high contrast, subtle warm red-orange accent light, shallow depth of field, 35mm, 9:16, no text»*. Detalle en [../video/higgsfield.md](../video/higgsfield.md).
 
 ## Formato en redes
 - Vídeo vertical **9:16, de 30 a 60 s**. Gancho en los 3 primeros segundos con texto en pantalla.

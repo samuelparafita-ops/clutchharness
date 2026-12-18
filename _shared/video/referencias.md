@@ -2,6 +2,8 @@
 
 Para 03_video y para los guiones de Instagram con vídeo. Qué hacen otras cuentas que funcionan, qué tomamos y qué no. **Inspirarse, no copiar:** ni sus personajes, ni sus textos, ni su paleta.
 
+**Estado (2026-12-17):** la prueba ilustrada no convenció. De estas cuentas tomamos formatos y recursos persuasivos (pantalla partida, dato con fuente, palabra clave), no su estética. Estilo base: realista cinematográfico ([higgsfield.md](higgsfield.md)); estructura por etapa: [../embudo.md](../embudo.md).
+
 Revisado el 2026-12-17 (Samu) con los 6 últimos reels públicos de cada cuenta (miniaturas y captions; sin ver los vídeos enteros, porque Instagram pide sesión).
 
 ## @deporteepordeentro · ilustración 2D animada

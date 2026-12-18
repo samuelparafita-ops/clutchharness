@@ -9,8 +9,8 @@ Un trabajo: dejar constancia de dónde se publicó la pieza y qué enseñó.
 No cargues: la marca, los listones, otras piezas.
 
 ## Proceso
-1. Publicar lo hace la persona. Pide el enlace y anótalo en la sección "Publicación" de la ficha, con la fecha.
-2. Si ya hay métricas (días después), anótalas en la ficha.
+1. Publicar lo hace la persona. Si es un vídeo, antes recuérdale: activar la **etiqueta de IA** al subirlo, que el destino de la CTA funcione (recurso, respuesta a comentarios, enlace de la bio; ver `_shared/video/ctas.md`), máximo 5 hashtags y portada dentro del recorte 3:4. Pide el enlace y anótalo en la sección "Publicación" de la ficha, con la fecha.
+2. Si ya hay métricas (días después), anótalas en la ficha. En vídeo: visualizaciones, tiempo medio de visionado, envíos, guardados, comentarios con la palabra (CTA B) y seguidores nuevos; la que manda depende del tipo (`_shared/embudo.md`).
 3. Si la pieza enseñó algo (gancho, hora, formato), añádelo a `aprendizajes.md` en su canal, con fecha y autor. Si un prompt funcionó, a `prompts.md`.
 
 ## Salida

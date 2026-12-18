@@ -10,3 +10,7 @@
 
 __pycache__/
 *.bak
+
+# Render local de vídeos (montaje)
+render/
+.cache/
