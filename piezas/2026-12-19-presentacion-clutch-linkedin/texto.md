@@ -31,7 +31,7 @@ Escribe ACCESO en comentarios y te damos 15 días de prueba gratis.
 
 ## Ganchos alternativos (cambian solo las dos primeras líneas)
 
-- **Directo:** «Esto es Clutch. Lanzamiento esperado: 21 de enero de 2027.»
+- **Directo:** «Esto es Clutch. Y llega el 21 de enero.»
 - **Opinión:** «El problema no es que te falten datos. Es que los tienes repartidos.»
 
 ## Comprobaciones
