@@ -11,7 +11,7 @@
 
 | # | Sello | Titular | Texto |
 |---|---|---|---|
-| 1 | 04:59 · Q4 · DIF. 5 PTS | Esto es Clutch. | Y por qué se llama así. (símbolo grande, «Desliza →») |
+| 1 | 04:59 · Q4 · DIF. 5 PTS | Esto es Clutch. | Eslogan «Elite decisions. Zero noise.» · La plataforma para fisios y readaptadores que deciden con datos, no a ojo. (símbolo grande, «Desliza →») |
 | 2 | El nombre | El jugador que aparece en los **últimos 5 minutos.** | Partido igualado, cinco puntos o menos. Cada posesión decide el resultado. / El jugador clutch no se esconde: toma la decisión correcta y la ejecuta bien. |
 | 3 | Tu último cuarto | Tú vives esos 5 minutos **cada semana.** | 01 ¿Está listo para volver a jugar? · 02 ¿Esta carga es demasiado? · 03 ¿Le paso de fase o espero? |
 | 4 | El problema | Y casi siempre decides con los datos **repartidos.** | Información dispersa (Excel, papel, WhatsApp, GPS, plataforma de fuerza) · Tiempo perdido · Decisiones a ciegas |
