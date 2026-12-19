@@ -25,7 +25,7 @@ No es una app más. Es un sistema de trabajo.
 Elite decisions. Zero noise.
 
 Lanzamiento esperado: 21 de enero de 2027.
-Escribe ACCESO en comentarios y te enviamos el dossier de Clutch. Dentro, 15 días de prueba gratis.
+Escribe ACCESO en comentarios y te enviamos el dossier de Clutch. Dentro, 15 días de prueba gratis con datos reales de 5 de tus atletas.
 
 #fisioterapia #readaptaciondeportiva #preparacionfisica
 
@@ -35,4 +35,4 @@ Escribe ACCESO en comentarios y te enviamos el dossier de Clutch. Dentro, 15 dí
 - 3 hashtags (máximo del listón). El equipo no sale.
 
 ## Para Samu
-- CTA (Fabián, 2026-12-19): quien comente «ACCESO» recibe el dossier comercial, y el dossier regala los 15 días gratis. Falta decidir quién contesta y cómo se envía el PDF (mensaje privado o enlace). Ver `_shared/marca/abierto.md` punto 5.
+- CTA (Fabián, 2026-12-19): quien comente «ACCESO» recibe el dossier comercial, y el dossier regala 15 días gratis con datos reales de 5 atletas. Falta decidir quién contesta y cómo se envía el PDF (mensaje privado o enlace). Ver `_shared/marca/abierto.md` punto 5.

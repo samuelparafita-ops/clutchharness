@@ -21,7 +21,7 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 - Objetivo (alcance, leads, autoridad): leads para la prueba gratis
 - Pilar:
 - Quién publica:
-- CTA (síguenos · comenta PALABRA + recurso · acceso a la app): comenta ACCESO → se le envía el dossier comercial, que incluye 15 días de prueba gratis; lanzamiento esperado el 21-01-2027
+- CTA (síguenos · comenta PALABRA + recurso · acceso a la app): comenta ACCESO → se le envía el dossier comercial, que incluye 15 días de prueba gratis con datos reales de 5 atletas; lanzamiento esperado el 21-01-2027
 - Referencias: piezas/2026-12-19-que-es-clutch-carrusel. Pedido directo de Fabián en el chat (2026-12-19), sin brief aparte.
 
 ## Publicación
