@@ -484,10 +484,32 @@ sectionPage('12','10 · Mi Clínica y readaptación','Readaptación por <span cl
   <div class="foot"><span>Clutch · Dossier para profesionales</span><span>13</span></div>
 </section>
 
+<!-- ============ 14b QUÉ INCLUYE ============ -->
+<section class="page center">
+  <div class="kicker">14 · Qué incluye cada plan</div>
+  <h2 style="font-size:26pt">Básico para ti. <span class="red">Pro para tu equipo.</span></h2>
+  <p class="lead" style="max-width:210mm;font-size:10.5pt">El Básico trae todo lo que necesitas para trabajar bien con cada atleta. El Pro suma más atletas y todo lo que hace falta para trabajar en equipo o en una clínica.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:7mm;margin-top:7mm">
+   <script>
+   [['Básico','65 €/mes','1 profesional · hasta 25 atletas activos',0,
+     ['<b>1 profesional</b> y hasta <b>25 atletas activos</b>','Ficha de cada atleta, con sus avisos y su wellness','Programación de sesiones, biblioteca de ejercicios y plantillas','Carga, ACWR, wellness diario por enlace y reporte tras la sesión','Test de salto y cuadrante fuerza-velocidad de cada atleta','Readaptación por criterios, con fases y duración','<b>Código de referido:</b> hasta 45 días gratis por recomendación']],
+    ['Pro','97 €/mes','Hasta 5 profesionales · hasta 60 atletas activos',1,
+     ['<b>Todo lo del Básico</b>, y además:','Hasta <b>60 atletas activos</b> y <b>5 profesionales</b>, con roles y permisos','Comparativas de grupo: F-V por posición y media del equipo en carga y wellness','Mi Clínica completa: pacientes, informes y personalización','Cuestionario semanal, avisos de adherencia e informe de wellness del equipo','<b>Soporte directo con los desarrolladores</b>','<b>Código de referido:</b> hasta 60 días gratis por recomendación']]].forEach(p=>document.write(`
+    <div style="border-radius:14px;padding:7mm;${p[3]?'background:linear-gradient(160deg,#2a0f0c,#0d0d0d);border:1px solid rgba(255,83,67,.55)':'background:#0d0d0d;border:1px solid #222'}">
+     <div style="display:flex;align-items:baseline;justify-content:space-between"><div class="kicker" style="${p[3]?'':'color:#aaa'}">Plan ${p[0]}</div><span class="mono" style="font-size:15pt;font-weight:700">${p[1]}</span></div>
+     <div style="font-size:9pt;color:#999;margin-top:2mm">${p[2]}</div>
+     <ul class="bul" style="margin-top:3mm">${p[4].map(x=>`<li style="font-size:9.2pt;padding:5px 0 5px 16px">${x}</li>`).join('')}</ul>
+    </div>`));
+   </script>
+  </div>
+  <p class="note" style="margin-top:6mm;font-size:7.5pt">Precios sin IVA. Los dos planes incluyen soporte por WhatsApp y 15 días de prueba gratis. Las tarifas por semestre y año, en la página siguiente.</p>
+  <div class="foot"><span>Clutch · Dossier para profesionales</span><span>16</span></div>
+</section>
+
 <!-- ============ 14 PLANES ============ -->
 <section class="page center">
-  <div class="kicker">13 · Planes</div>
-  <h2>Dos planes. Precios claros.</h2>
+  <div class="kicker">13 · Tarifas</div>
+  <h2>Tarifas. Precios claros.</h2>
   <p class="lead" style="max-width:200mm">Paga al mes, al semestre o al año. Cuanto más largo el periodo, menor el precio mensual. Precios sin IVA.</p>
   <div style="display:grid;grid-template-columns:1fr 1fr 0.9fr;gap:6mm;margin-top:9mm">
    <script>
@@ -508,33 +530,29 @@ sectionPage('12','10 · Mi Clínica y readaptación','Readaptación por <span cl
   <div class="foot"><span>Clutch · Dossier para profesionales</span><span>14</span></div>
 </section>
 
-<!-- ============ 14b QUÉ INCLUYE ============ -->
+<!-- ============ 14c REFERIDOS ============ -->
 <section class="page center">
-  <div class="kicker">14 · Qué incluye cada plan</div>
-  <h2 style="font-size:26pt">Básico para ti. <span class="red">Pro para tu equipo.</span></h2>
-  <p class="lead" style="max-width:210mm;font-size:10.5pt">El Básico trae todo lo que necesitas para trabajar bien con cada atleta. El Pro suma más atletas y todo lo que hace falta para trabajar en equipo o en una clínica.</p>
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:7mm;margin-top:5mm">
-   <script>
-   [['Básico','65 €/mes','1 profesional · hasta 25 atletas activos',0,
-     ['<b>1 profesional</b> y hasta <b>25 atletas activos</b>','Ficha de cada atleta, con sus avisos y su wellness','Programación de sesiones, biblioteca de ejercicios y plantillas','Carga, ACWR, wellness diario por enlace y reporte tras la sesión','Test de salto y cuadrante fuerza-velocidad de cada atleta','Readaptación por criterios, con fases y duración','<b>Código de afiliado:</b> hasta 45 días gratis por recomendación']],
-    ['Pro','97 €/mes','Hasta 5 profesionales · hasta 60 atletas activos',1,
-     ['<b>Todo lo del Básico</b>, y además:','Hasta <b>60 atletas activos</b> y <b>5 profesionales</b>, con roles y permisos','Comparativas de grupo: F-V por posición y media del equipo en carga y wellness','Mi Clínica completa: pacientes, informes y personalización','Cuestionario semanal, avisos de adherencia e informe de wellness del equipo','<b>Soporte directo con los desarrolladores</b>','<b>Código de afiliado:</b> hasta 60 días gratis por recomendación']]].forEach(p=>document.write(`
-    <div style="border-radius:14px;padding:7mm;${p[3]?'background:linear-gradient(160deg,#2a0f0c,#0d0d0d);border:1px solid rgba(255,83,67,.55)':'background:#0d0d0d;border:1px solid #222'}">
-     <div style="display:flex;align-items:baseline;justify-content:space-between"><div class="kicker" style="${p[3]?'':'color:#aaa'}">Plan ${p[0]}</div><span class="mono" style="font-size:15pt;font-weight:700">${p[1]}</span></div>
-     <div style="font-size:9pt;color:#999;margin-top:2mm">${p[2]}</div>
-     <ul class="bul" style="margin-top:3mm">${p[4].map(x=>`<li style="font-size:9.2pt;padding:5px 0 5px 16px">${x}</li>`).join('')}</ul>
-    </div>`));
-   </script>
+  <div class="kicker">00 · Referidos</div>
+  <h2 style="font-size:32pt">Recomienda Clutch.<br><span class="red">Llévate meses gratis.</span></h2>
+  <p class="lead" style="max-width:200mm">Con tu plan tienes un código de referido. Cada profesional que se suscriba con él te suma días gratis. Cuanto más largo es tu periodo de pago y mejor tu plan, más días ganas.</p>
+  <div style="display:grid;grid-template-columns:.9fr 1.3fr;gap:10mm;margin-top:9mm;align-items:stretch">
+   <div style="display:flex;flex-direction:column;gap:4mm">
+    <script>
+    [['01','Comparte tu código','Con colegas, tu clínica o tu equipo.'],['02','Se suscriben con él','Cualquier profesional que entre en Clutch con tu código.'],['03','Sumas días gratis','Se añaden a tu suscripción, sin hacer nada más.']].forEach(x=>document.write(`<div style="display:flex;gap:5mm;align-items:flex-start;border-top:1px solid #2a2a2a;padding-top:4mm"><span class="mono red" style="font-size:16pt;font-weight:700">${x[0]}</span><div><h3 style="font-size:13pt">${x[1]}</h3><p style="font-size:9.5pt">${x[2]}</p></div></div>`));
+    </script>
+   </div>
+   <div style="border-radius:14px;background:linear-gradient(160deg,#2a0f0c,#0d0d0d);border:1px solid rgba(255,83,67,.55);padding:7mm">
+    <div class="kicker">Días gratis por cada referido</div>
+    <table style="width:100%;border-collapse:collapse;margin-top:5mm">
+     <tr><td></td><td class="mono" style="font-size:8pt;color:#aaa;text-align:right;padding:0 0 3mm;letter-spacing:.1em">BÁSICO</td><td class="mono red" style="font-size:8pt;text-align:right;padding:0 0 3mm;letter-spacing:.1em">PRO</td></tr>
+     <script>
+     [['Mensual','15','30'],['Semestral','30','45'],['Anual','45','60']].forEach(r=>document.write(`<tr style="border-top:1px solid #333"><td style="font-size:12pt;font-weight:600;padding:5mm 0">${r[0]}</td><td class="mono" style="font-size:24pt;font-weight:700;text-align:right">${r[1]}<span style="font-size:9pt;color:#888;font-weight:400"> días</span></td><td class="mono red" style="font-size:24pt;font-weight:700;text-align:right">${r[2]}<span style="font-size:9pt;color:#ff9a8f;font-weight:400"> días</span></td></tr>`));
+     </script>
+    </table>
+    <p style="font-size:8.5pt;margin-top:4mm;color:#999">Según tu plan y tu forma de pago. Con el Pro anual, cada referido son 2 meses gratis.</p>
+   </div>
   </div>
-  <div style="display:grid;grid-template-columns:1.1fr 1fr;gap:7mm;margin-top:5mm;align-items:center">
-   <div><div class="kicker">Código de afiliado</div><p style="font-size:9pt;margin-top:2mm">Cada profesional que se suscriba con tu código te suma días gratis. Cuantos más meses pagas y mejor es tu plan, más días ganas.</p>
-   <p class="note" style="font-size:7pt;margin-top:3mm">Precios sin IVA. Los dos planes incluyen soporte por WhatsApp y 15 días de prueba gratis.</p></div>
-   <table class="tb" style="font-size:8.5pt"><tr><th>Tu forma de pago</th><th>Básico</th><th>Pro</th></tr>
-    <tr><td>Mensual</td><td>15 días</td><td class="red">30 días</td></tr>
-    <tr><td>Semestral</td><td>30 días</td><td class="red">45 días</td></tr>
-    <tr><td>Anual</td><td>45 días</td><td class="red">60 días</td></tr></table>
-  </div>
-  <div class="foot"><span>Clutch · Dossier para profesionales</span><span>16</span></div>
+  <div class="foot"><span>Clutch · Dossier para profesionales</span><span>17</span></div>
 </section>
 
 <!-- ============ 15 CIERRE ============ -->
