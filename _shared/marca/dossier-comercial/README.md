@@ -1,7 +1,7 @@
 # Dossier comercial · para posibles clientes
 
-PDF de 16 páginas (A4 apaisado, fondo negro) para enviar a fisios, readaptadores, preparadores y clínicas.
-PDF entregado: `/mnt/project-files/comercial/Clutch_Dossier_comercial_v4.pdf` (los PDF no se suben al repo).
+PDF de 17 páginas (A4 apaisado, fondo negro) para enviar a fisios, readaptadores, preparadores y clínicas.
+PDF entregado: `/mnt/project-files/comercial/Clutch_Dossier_comercial_v5.pdf` (los PDF no se suben al repo).
 
 - Fuente: `dossier.html` (+ `img/`). Contenido sacado de `../producto.md`, `../identidad.md` y `../mensajes.md`.
 - v4 (19-12-2026): ajustado al alcance real de la v2 (doc «Alcance de la iteración CLUTCH v2»): fuera GPS, ACWR, Match Day, CSV, criterios automáticos; nueva página «En camino».
@@ -12,5 +12,6 @@ Para Samu / pendiente:
 - Confirmar si en un dossier de venta enseñamos la tabla completa de precios (en contenido de redes no se hace).
 - Contacto: CTA de WhatsApp https://wa.link/xaqfqd (botón + QR en la última página y en Planes).
 - Capturas reales de la app para sustituir las maquetas.
-- Página de comparación de planes: pendiente de que Fabián diga qué incluye cada plan (no inventarlo).
+- Página «Qué incluye cada plan» (v5, aprobada por Fabián 19-12-2026): Básico = 1 profesional y 25 atletas activos; Pro = 5 profesionales y 60 atletas activos + comparativas de grupo, Mi Clínica completa, cuestionario semanal y adherencia, informe de wellness del equipo.
+- **Para Samu:** confirmar que la app puede limitar atletas activos y profesionales por plan, y separar esas funciones entre Básico y Pro.
 - Para Samu: `_shared/marca/producto.md` describe la versión completa; no coincide con el alcance de la v2.
