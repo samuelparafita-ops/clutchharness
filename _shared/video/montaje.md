@@ -25,6 +25,7 @@ Copia de [_templates/montaje.json](../../_templates/montaje.json). Un plano por 
 | `planos[].duracion` | solo si el plano tiene que durar más que su voz |
 | `cierre.cta`, `cierre.linea` | la CTA grande y su línea ([ctas.md](ctas.md)). **CTA obligatoria** |
 | `cierre.voz`, `cierre.subtitulo` | la CTA dicha y escrita. **Obligatorias** |
+| `locucion` (en plano o cierre) | lo que dice la voz si no es igual que el subtítulo (números en letra, pausas `[pause]`). Lo usa `_tools/voz.py`, que rellena los `voz` |
 | `estilo` | ajustes finos (`palabras_por_bloque`, `pausa_tras_voz`, `recortar_silencios`, tamaños). Normalmente no se toca |
 
 Los archivos pueden ser rutas o **directamente los enlaces que devuelve Higgsfield**: el script los descarga una vez y los guarda en `.cache/`.

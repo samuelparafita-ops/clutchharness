@@ -17,7 +17,7 @@ No cargues: listones de texto, la otra herramienta de vídeo, otras piezas.
 ## Proceso
 1. Si la ficha no está en `estado: texto`, para y dilo.
 2. **Presupuesto:** sigue [creditos.md](../../_shared/creditos.md). Suma voz + fotogramas + planos del guion y espera un "sí" al total.
-3. **Voz:** genera la locución con la voz de marca ([voz.md](../../_shared/video/voz.md)): un audio por plano del guion **y uno para el cierre**. Ningún plano se queda sin voz.
+3. **Voz:** genera la locución con la voz de marca ([voz.md](../../_shared/video/voz.md)): un audio por plano del guion **y uno para el cierre**. Ningún plano se queda sin voz. Se hace con `python3 -I _tools/voz.py locucion piezas/{pieza}/montaje.json` (Google, gratis dentro de la cuota), que deja los audios en `piezas/{pieza}/voz/` y los apunta en el manifiesto.
 4. **Fotogramas clave:** una imagen por plano con los personajes de referencia. Enséñalos juntos. **Espera un "ok"**; rehaz solo los que no pasen.
 5. **Planos:** anima cada fotograma aprobado con la duración que marca su frase.
 6. **Lo que no se genera:** lista para el montaje las capturas reales de la app, rótulos, datos en pantalla, reloj y logo que pide el guion. Si faltan grabaciones de la app, pídelas.
