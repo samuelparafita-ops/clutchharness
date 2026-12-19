@@ -24,14 +24,14 @@ No es una app más. Es un sistema de trabajo.
 
 Elite decisions. Zero noise.
 
-Lanzamiento esperado en 4-6 semanas.
+Lanzamiento esperado: 21 de enero de 2027.
 Escribe ACCESO en comentarios y te damos 15 días de prueba gratis.
 
 #fisioterapia #readaptaciondeportiva #preparacionfisica
 
 ## Ganchos alternativos (cambian solo las dos primeras líneas)
 
-- **Directo:** «Esto es Clutch. Y llega en 4-6 semanas.»
+- **Directo:** «Esto es Clutch. Lanzamiento esperado: 21 de enero de 2027.»
 - **Opinión:** «El problema no es que te falten datos. Es que los tienes repartidos.»
 
 ## Comprobaciones
