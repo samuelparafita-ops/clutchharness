@@ -6,6 +6,39 @@
 - **Imagen sugerida:** el carrusel «Qué es Clutch» en PDF (`carruseles/2026-12-19-que-es-clutch/clutch-que-es-carrusel.pdf`) como documento, o solo la portada.
 - **Créditos gastados:** 0
 
+## Post v3 · directo al dolor (pedido por Fabián, 2026-12-19 18:17)
+
+Domingo, 22:30.
+Sigues con el Excel abierto.
+Y mañana tienes 20 atletas, 3 con molestias y un entrenador preguntando quién está para jugar.
+
+Si eres fisio, readaptador o preparador físico, esto te suena:
+
+→ Pides el wellness por WhatsApp y te contestan 6 de 20.
+→ Haces el test de salto y los datos se quedan en el móvil.
+→ Copias a mano la sesión de la semana pasada. Otra vez.
+→ El atleta te dice «estoy bien» y nadie ha mirado su carga.
+→ El entrenador te pregunta y abres tres archivos para responder.
+
+No te falta criterio. Te faltan los datos juntos.
+
+Por eso llevamos 6 meses desarrollando Clutch: la plataforma para fisios, readaptadores y preparadores físicos que quieren marcar la diferencia en su trabajo sin ahogarse en datos.
+
+→ Tu atleta rellena el wellness desde un enlace, sin instalar nada.
+→ El test de salto y el perfil fuerza-velocidad quedan en su ficha.
+→ Programas con bloques y RPE, y guardas tus sesiones como plantilla.
+→ Ves su carga con ACWR y un aviso cuando algo se sale de zona.
+
+Menos tiempo buscando. Más tiempo decidiendo.
+
+Elite decisions. Zero noise.
+
+Lanzamiento esperado: 21 de enero de 2027.
+
+¿Quieres verlo antes? Escribe ACCESO en comentarios y te enviamos el dossier de Clutch. Dentro, 15 días de prueba gratis con datos reales de 5 de tus atletas.
+
+#fisioterapia #readaptaciondeportiva #preparacionfisica
+
 ## Post v2 · viral con hook en escalera (pedido por Fabián, 2026-12-19 18:08)
 
 12 atletas.
