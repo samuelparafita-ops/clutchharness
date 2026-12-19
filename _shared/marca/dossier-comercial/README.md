@@ -1,7 +1,7 @@
 # Dossier comercial · para posibles clientes
 
-PDF de 15 páginas (A4 apaisado, fondo negro) para enviar a fisios, readaptadores, preparadores y clínicas.
-PDF entregado: `/mnt/project-files/comercial/Clutch_Dossier_comercial_v1.pdf` (los PDF no se suben al repo).
+PDF de 16 páginas (A4 apaisado, fondo negro) para enviar a fisios, readaptadores, preparadores y clínicas.
+PDF entregado: `/mnt/project-files/comercial/Clutch_Dossier_comercial_v2.pdf` (los PDF no se suben al repo).
 
 - Fuente: `dossier.html` (+ `img/`). Contenido sacado de `../producto.md`, `../identidad.md` y `../mensajes.md`.
 - Las pantallas de la app son **maquetas ilustrativas con datos ficticios**, hechas en HTML. Cuando haya capturas reales, se sustituyen.
@@ -11,3 +11,4 @@ Para Samu / pendiente:
 - Confirmar si en un dossier de venta enseñamos la tabla completa de precios (en contenido de redes no se hace).
 - Datos de contacto (WhatsApp, email o web) para la última página: hoy dice «Responde a este mensaje».
 - Capturas reales de la app para sustituir las maquetas.
+- Página de comparación de planes: pendiente de que Fabián diga qué incluye cada plan (no inventarlo).
