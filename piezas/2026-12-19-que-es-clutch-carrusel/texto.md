@@ -16,7 +16,7 @@
 | 3 | Qué es Clutch | Es un **sistema de trabajo** para fisios y readaptadores. | Antetítulo «No es una app más». Valoración, programación, carga y readaptación de cada atleta, en un solo sitio. Para que decidas mejor y pierdas menos tiempo. + pantalla del dashboard del atleta (ilustrativa). |
 | 4 | Un atleta · una ficha | Todo tu trabajo, **en un solo sistema.** | Mosaico de 4 pantallas con su etiqueta: Programación · Z-score y perfil F-V · Carga y wellness · Ejercicios y baterías. Nota: «Pantallas ilustrativas · datos ficticios». Sin nombres de equipo ni de jugadores: «Atleta 1», «Atleta 2»… |
 | 5 | Hilar fino | Pasa de fase **con criterio.** | Criterios por fase, automáticos o manuales. Y un aviso si algo se sale de zona. + pantalla del mapa de recuperación (ilustrativa). |
-| 6 | Q4 · DIF. 5 PTS | Logo horizontal con eslogan | Lanzamiento esperado en 4-6 semanas · Escribe **ACCESO** y te damos 15 días de prueba gratis. |
+| 6 | Q4 · DIF. 5 PTS | Logo horizontal con eslogan | Lanzamiento esperado · semana del 21·01·2027 · Escribe **ACCESO** y te damos 15 días de prueba gratis. |
 
 Las pantallas de la diapositiva 4 son maquetas con datos ficticios, no capturas de la app real. Las pantallas de las diapositivas 3, 4 y 5 son maquetas con datos ficticios.
 
@@ -26,7 +26,7 @@ Elite decisions. Zero noise. Clutch es la plataforma para fisios, readaptadores 
 
 Valoración, programación, carga y readaptación de cada atleta, en una sola ficha. Con criterios de fase, Z-score, perfil fuerza-velocidad y avisos cuando algo se sale de zona.
 
-Lanzamiento en 4-6 semanas. Escribe ACCESO en comentarios y te damos 15 días de prueba gratis.
+Lanzamiento esperado: semana del 21 de enero. Escribe ACCESO en comentarios y te damos 15 días de prueba gratis.
 
 #fisioterapia #readaptaciondeportiva #fisioterapiadeportiva #preparacionfisica #rendimientodeportivo
 
@@ -38,6 +38,6 @@ Lanzamiento en 4-6 semanas. Escribe ACCESO en comentarios y te damos 15 días de
 - Sin competencia nombrada (Excel sí, permitido). Sin precio (decidido para esta pieza).
 
 ## Para Samu
-- CTA nueva (Fabián, 2026-12-19): comentar «ACCESO» → 15 días de prueba gratis. Antes de publicar hace falta: cuenta de Instagram, quién o qué herramienta responde a «ACCESO» (ManyChat, Inro o a mano) y qué se manda (lista de espera o enlace), ver abierto.md punto 5. «4-6 semanas» cuadra con el lanzamiento de la semana del 21-01-2027.
+- CTA nueva (Fabián, 2026-12-19): comentar «ACCESO» → 15 días de prueba gratis. Antes de publicar hace falta: cuenta de Instagram, quién o qué herramienta responde a «ACCESO» (ManyChat, Inro o a mano) y qué se manda (lista de espera o enlace), ver abierto.md punto 5.
 - `_shared/marca/visual.md` aún describe el logo y la paleta antiguos (#222222). Este carrusel ya usa el logo nuevo y fondo #000 del Portfolio de marca v2.
 - Fabián pidió (2026-12-19) un carrusel corto y al grano, sin historia: se quitaron el origen del nombre y la historia del Excel.
