@@ -18,7 +18,7 @@ El salto, en una app. La carga, en un Excel. El wellness, en un WhatsApp que nad
 
 Y tú, buscando datos en vez de usarlos.
 
-Por eso llevamos 6 meses desarrollando Clutch: la plataforma para fisios, readaptadores y preparadores físicos que quieren marcar la diferencia y ser prácticos en su trabajo.
+Por eso llevamos 6 meses desarrollando Clutch: la plataforma para fisios, readaptadores y preparadores físicos que quieren marcar la diferencia en su trabajo sin ahogarse en datos.
 
 Abres la ficha del atleta y lo tienes todo:
 → La sesión programada, con bloques y RPE
