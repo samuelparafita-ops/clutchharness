@@ -6,9 +6,9 @@
 - **Imagen sugerida:** el carrusel «Qué es Clutch» en PDF (`carruseles/2026-12-19-que-es-clutch/clutch-que-es-carrusel.pdf`) como documento, o solo la portada.
 - **Créditos gastados:** 0
 
-## Post (versión recomendada, ~140 palabras)
+## Post (gancho elegido por Fabián, 2026-12-19)
 
-04:59 en el reloj. ¿Tienes los datos para decidir?
+Pasas más tiempo buscando datos que usándolos.
 
 Si eres fisio, readaptador o preparador físico, ya sabes cómo va: la valoración en un Excel, la carga en otro, el wellness por WhatsApp y el GPS en su plataforma.
 
@@ -28,11 +28,6 @@ Lanzamiento esperado: 21 de enero de 2027.
 Escribe ACCESO en comentarios y te damos 15 días de prueba gratis.
 
 #fisioterapia #readaptaciondeportiva #preparacionfisica
-
-## Ganchos alternativos (cambian solo las dos primeras líneas)
-
-- **Directo:** «Esto es Clutch. Y llega el 21 de enero.»
-- **Opinión:** «El problema no es que te falten datos. Es que los tienes repartidos.»
 
 ## Comprobaciones
 - Test de identidad: todo es verdad, sin «ya disponible», sin precio, sin «el mejor» ✓. Sin promesas médicas ✓.
