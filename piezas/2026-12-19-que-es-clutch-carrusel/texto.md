@@ -12,7 +12,7 @@
 | # | Sello | Titular | Texto |
 |---|---|---|---|
 | 1 | 04:59 · Q4 · DIF. 5 PTS | Esto es Clutch. | Eslogan «Elite decisions. Zero noise.» · La plataforma para fisios, readaptadores y preparadores físicos que quieren marcar la diferencia y ser prácticos en su trabajo. (símbolo grande, «Desliza →») |
-| 2 | El problema | Hoy decides con los datos **repartidos.** | Información dispersa (Excel, papel, WhatsApp, GPS, plataforma de fuerza) · Tiempo perdido · Decisiones a ciegas |
+| 2 | El problema | Clutch nace de un **problema real.** | Ninguna herramienta unificaba todo lo que haces con un atleta: readaptación, programación, valoración y carga. + tarjetas: Información dispersa (Excel, papel, WhatsApp, GPS, plataforma de fuerza) · Tiempo perdido · Decisiones a ciegas |
 | 3 | Qué es Clutch | Es un **sistema de trabajo** para fisios y readaptadores. | Antetítulo «No es una app más». Valoración, programación, carga y readaptación de cada atleta, en un solo sitio. Para que decidas mejor y pierdas menos tiempo. + dashboard del atleta (cabecera, test de salto, avisos, wellness 14 días, cuadrante F-V). |
 | 4 | Un atleta · una ficha | Todo tu trabajo, **en un solo sistema.** | Mosaico de 4 pantallas: Programación (sesión con objetivo, RPE y bloques) · Z-score y cuadrante F-V · Carga y wellness (ACWR, carga interna semanal y wellness) · Ejercicios y plantillas. Nota: «Pantallas ilustrativas · datos ficticios». Sin nombres: «Atleta 1»… |
 | 5 | Hilar fino | Pasa de fase **con criterio.** | Fases, duración y criterios medibles para cada lesión. Y un aviso si el dolor o la carga se disparan. + plantilla de lesión de Mi Clínica con fases y criterios (ilustrativa). |
