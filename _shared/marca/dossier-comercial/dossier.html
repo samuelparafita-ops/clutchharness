@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Clutch · Dossier para profesionales</title>
+<style>
+@page { size: 297mm 210mm; margin: 0; }
+:root{
+  --bg:#000; --ink:#fff; --mute:#9a9a9a; --dim:#5c5c5c; --line:#262626;
+  --card:#111; --card2:#171717; --red:#FF5343; --g1:#FF3734; --g2:#FF8F4C;
+  --ok:#22C55E; --warn:#F5A524; --bad:#E5484D;
+  --grad:linear-gradient(90deg,#FF3734,#FF8F4C);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#000;color:var(--ink);font-family:"Inter",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:297mm;height:210mm;position:relative;overflow:hidden;page-break-after:always;background:var(--bg);padding:16mm 16mm 14mm}
+.page.center{display:flex;flex-direction:column;justify-content:center;padding-bottom:22mm}
+.page:last-child{page-break-after:auto}
+.mono{font-family:"JetBrains Mono",monospace}
+.kicker{font-family:"JetBrains Mono",monospace;font-size:8.5pt;letter-spacing:.12em;text-transform:uppercase;color:var(--red);font-weight:700}
+h1,h2,h3{font-family:"Inter Display","Inter",sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.02}
+h2{font-size:30pt;margin:6px 0 12px}
+h3{font-size:13pt;margin-bottom:5px;letter-spacing:-.01em}
+p{font-size:10pt;line-height:1.5;color:#cfcfcf}
+.lead{font-size:12pt;line-height:1.45;color:#e6e6e6}
+.red{color:var(--red)}
+.gradtxt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.foot{position:absolute;left:16mm;right:16mm;bottom:8mm;display:flex;justify-content:space-between;font-family:"JetBrains Mono",monospace;font-size:7pt;color:var(--dim);letter-spacing:.08em;text-transform:uppercase}
+.split{display:grid;grid-template-columns:78mm 1fr;gap:10mm;height:100%}
+.split .txt{display:flex;flex-direction:column;justify-content:center;padding-bottom:8mm}
+.bul{list-style:none;margin-top:12px}
+.bul li{font-size:9.5pt;line-height:1.45;color:#d6d6d6;padding:7px 0 7px 16px;border-top:1px solid var(--line);position:relative}
+.bul li:before{content:"";position:absolute;left:0;top:13px;width:7px;height:2px;background:var(--red)}
+.bul b{color:#fff;font-weight:600}
+.note{font-family:"JetBrains Mono",monospace;font-size:7pt;color:var(--dim);margin-top:12px;letter-spacing:.04em}
+
+/* ---------- app mockup ---------- */
+.win{align-self:center;border-radius:12px;background:#0a0a0a;border:1px solid #2a2a2a;overflow:hidden;box-shadow:0 0 0 1px #000,0 30px 80px rgba(255,83,67,.10),0 10px 30px rgba(0,0,0,.8);height:158mm;display:flex;flex-direction:column}
+.bar{height:22px;background:#141414;border-bottom:1px solid #222;display:flex;align-items:center;padding:0 10px;gap:5px;flex:none}
+.bar i{width:7px;height:7px;border-radius:50%;background:#333;display:block}
+.bar span{margin-left:auto;margin-right:auto;font-family:"JetBrains Mono",monospace;font-size:6.5pt;color:#555;transform:translateX(-12px)}
+.app{display:grid;grid-template-columns:34mm 1fr;flex:1;min-height:0}
+.side{background:#0d0d0d;border-right:1px solid #1e1e1e;padding:10px 8px;display:flex;flex-direction:column;gap:1px}
+.side img{width:22mm;margin:2px 4px 10px}
+.side div{font-size:7pt;color:#8a8a8a;padding:5px 7px;border-radius:5px;display:flex;align-items:center;gap:6px}
+.side div:before{content:"";width:5px;height:5px;border-radius:2px;background:#333;flex:none}
+.side div.on{background:#1c1c1c;color:#fff;font-weight:600}
+.side div.on:before{background:var(--red)}
+.side .who{margin-top:auto;border-top:1px solid #1e1e1e;padding-top:8px;font-size:6.5pt;color:#666}
+.side .who:before{display:none}
+.main{padding:12px 14px;overflow:hidden;display:flex;flex-direction:column;gap:9px;min-height:0}
+.top{display:flex;align-items:center;justify-content:space-between}
+.top h4{font-family:"Inter Display";font-weight:800;font-size:12pt;letter-spacing:-.01em}
+.top .sub{font-size:7pt;color:#777;margin-top:1px}
+.btn{font-size:6.8pt;font-weight:600;padding:5px 9px;border-radius:6px;background:var(--grad);color:#fff}
+.btn.ghost{background:#1a1a1a;color:#bbb;border:1px solid #2a2a2a}
+.grid{display:grid;gap:8px;min-height:0}
+.c{background:var(--card);border:1px solid #1f1f1f;border-radius:8px;padding:9px 10px;min-height:0;overflow:hidden}
+.c .t{font-size:6.6pt;color:#8a8a8a;text-transform:uppercase;letter-spacing:.08em;font-family:"JetBrains Mono";margin-bottom:6px;display:flex;justify-content:space-between}
+.kpi{font-family:"JetBrains Mono";font-weight:700;font-size:17pt;letter-spacing:-.02em}
+.kpi small{font-size:7pt;color:#777;font-weight:400;margin-left:3px}
+.row{display:flex;align-items:center;gap:7px;padding:7px 0;border-top:1px solid #1c1c1c;font-size:7.2pt;color:#ddd}
+.row:first-of-type{border-top:none}
+.row .m{margin-left:auto;font-family:"JetBrains Mono";font-size:6.8pt;color:#999}
+.dot{width:6px;height:6px;border-radius:50%;flex:none}
+.pill{font-family:"JetBrains Mono";font-size:6pt;padding:2px 6px;border-radius:20px;border:1px solid #333;color:#aaa;white-space:nowrap}
+.pill.r{border-color:rgba(229,72,77,.5);color:#ff8a8d;background:rgba(229,72,77,.1)}
+.pill.a{border-color:rgba(245,165,36,.5);color:#ffc764;background:rgba(245,165,36,.1)}
+.pill.g{border-color:rgba(34,197,94,.45);color:#6ee69a;background:rgba(34,197,94,.08)}
+.pill.o{border-color:rgba(255,83,67,.6);color:#fff;background:rgba(255,83,67,.18)}
+.av{width:20px;height:20px;border-radius:50%;background:#262626;color:#ccc;font-size:6.5pt;font-weight:700;display:grid;place-items:center;flex:none}
+.tabs{display:flex;gap:4px;border-bottom:1px solid #1f1f1f;padding-bottom:6px}
+.tabs span{font-size:6.8pt;color:#777;padding:4px 8px;border-radius:5px}
+.tabs span.on{background:#1c1c1c;color:#fff;font-weight:600}
+svg text{font-family:"JetBrains Mono",monospace}
+table.tb{width:100%;border-collapse:collapse;font-size:6.8pt}
+table.tb th{font-family:"JetBrains Mono";font-weight:400;font-size:6pt;color:#777;text-align:right;padding:4px 5px;border-bottom:1px solid #222;text-transform:uppercase;letter-spacing:.05em}
+table.tb th:first-child,table.tb td:first-child{text-align:left}
+table.tb td{padding:7px 5px;border-bottom:1px solid #1a1a1a;text-align:right;font-family:"JetBrains Mono";color:#ddd}
+table.tb td:first-child{font-family:"Inter";color:#fff}
+.flow{display:flex;gap:6px;align-items:stretch}
+
+/* ---------- cover ---------- */
+.cover{padding:0;display:flex}
+.cover .glow{position:absolute;right:-60mm;top:-30mm;width:220mm;height:220mm;background:radial-gradient(circle,rgba(255,83,67,.22),rgba(255,83,67,0) 60%)}
+.cover .sym{position:absolute;right:-28mm;top:22mm;width:190mm;opacity:.95}
+.cover .inner{position:relative;padding:18mm;display:flex;flex-direction:column;height:100%;width:100%}
+.clock{font-family:"JetBrains Mono";font-weight:700;color:var(--red);font-size:20pt;letter-spacing:.02em}
+.clock span{font-size:8pt;color:#777;margin-left:8px;letter-spacing:.12em}
+</style>
+</head>
+<body>
+
+<!-- ============ 1 PORTADA ============ -->
+<section class="page cover">
+  <div class="glow"></div>
+  <img class="sym" src="img/simbolo-brillo.png" alt="">
+  <div class="inner">
+    <div class="clock">04:59<span>Q4 · +5</span></div>
+    <div style="margin-top:auto;max-width:150mm">
+      <img src="img/logo-letras-eslogan.png" style="width:95mm;margin-left:-2mm" alt="Clutch · Elite decisions. Zero noise.">
+      <h1 style="font-size:34pt;margin-top:14mm">El sistema de trabajo para<br>fisios, readaptadores y<br>preparadores físicos.</h1>
+      <p class="lead" style="margin-top:6mm;max-width:130mm;color:#bdbdbd">Valoración, programación, carga y readaptación de tus atletas en un solo sitio. Para decidir mejor y perder menos tiempo.</p>
+    </div>
+    <div class="foot" style="left:18mm;right:18mm"><span>Dossier para profesionales</span><span>Lanzamiento · enero 2027</span></div>
+  </div>
+</section>
+
+<!-- ============ 2 QUIÉNES SOMOS ============ -->
+<section class="page center">
+  <div class="kicker">00 · Quiénes somos</div>
+  <h2 style="font-size:27pt">Por qué existe Clutch<br><span class="red">y por qué se llama así.</span></h2>
+  <div style="display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:6mm;margin-top:5mm">
+    <div style="background:linear-gradient(160deg,#2a0f0c,#0d0d0d);border:1px solid rgba(255,83,67,.5);border-radius:12px;padding:6mm">
+      <div class="kicker">El nombre</div>
+      <div style="display:flex;align-items:baseline;gap:4mm;margin-top:3mm"><span style="font-family:'Inter Display';font-weight:800;font-size:22pt;letter-spacing:-.02em">clutch</span><span class="mono" style="font-size:7.5pt;color:#999">/klʌtʃ/ · baloncesto</span></div>
+      <p style="margin-top:2mm;font-size:9.3pt;color:#e0e0e0">El jugador que aparece en los <b style="color:#fff">últimos cinco minutos</b> de un partido igualado, con <b style="color:#fff">cinco puntos o menos</b> de diferencia, y toma la decisión correcta bajo presión.</p>
+      <div style="display:flex;gap:3mm;margin-top:4mm"><span class="pill o" style="font-size:7.5pt;padding:4px 10px">04:59</span><span class="pill o" style="font-size:7.5pt;padding:4px 10px">Q4 · ±5</span></div>
+      <p style="margin-top:4mm;font-size:8.8pt">Tú vives tus últimos cinco minutos cada semana: ¿está listo para volver?, ¿la carga es excesiva?, ¿paso de fase? Clutch es lo que te permite acertar en esa decisión.</p>
+    </div>
+    <div style="background:#0d0d0d;border:1px solid #1f1f1f;border-radius:12px;padding:6mm">
+      <div class="kicker" style="color:#aaa">Nuestra historia</div>
+      <h3 style="font-size:15pt;margin-top:3mm">Empezó con un Excel.</h3>
+      <p style="font-size:9pt;margin-top:2mm">Uno de nosotros llevaba a sus atletas en un Excel que se había construido él mismo, con fórmulas y hojas para todo. Otros profesionales llegaron a ofrecerle <b style="color:#fff">hasta 400 €</b> por esa hoja.</p>
+      <p style="font-size:9pt;margin-top:2mm">Ahí vimos la necesidad: el sector no tenía una herramienta a la altura. La construimos con el feedback real de fisios, readaptadores y preparadores.</p>
+    </div>
+    <div style="background:#0d0d0d;border:1px solid #1f1f1f;border-radius:12px;padding:6mm">
+      <div class="kicker" style="color:#aaa">Misión</div>
+      <p style="font-size:9.6pt;margin-top:3mm;color:#e6e6e6">Dar a fisioterapeutas, readaptadores, preparadores físicos y clínicas un <b style="color:#fff">sistema de trabajo eficiente y sencillo</b> que les facilite el día a día y les permita <span class="red" style="font-weight:600">hilar fino</span>: valorar con precisión, programar con criterio y seguir a cada atleta con datos fiables.</p>
+      <div class="kicker" style="color:#aaa;margin-top:5mm">Propósito</div>
+      <p style="font-size:9pt;margin-top:2mm">Que tomes mejores decisiones, en menos tiempo, sin renunciar al detalle.</p>
+    </div>
+  </div>
+  <div class="kicker" style="color:#aaa;margin-top:6mm">Nuestros valores</div>
+  <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:4mm;margin-top:3mm">
+   <script>
+   [['Perfección','Cuidamos el detalle hasta el final: de ello depende la salud de un atleta.'],
+    ['Sinceridad','Decimos las cosas como son. Sin promesas infladas ni cifras sin respaldo.'],
+    ['Eficiencia','Más con menos: menos clics, menos pasos, menos tiempo.'],
+    ['Practicidad','Que sirva en la camilla, en el gimnasio y en el campo.'],
+    ['Ambición','Queremos ser los mejores y que tú también lo seas.']].forEach((v,i)=>document.write(`<div style="border-top:2px solid ${i==0?'var(--red)':'#333'};padding-top:3mm"><div class="mono red" style="font-size:7.5pt;font-weight:700">0${i+1}</div><h3 style="margin-top:1.5mm;font-size:12pt">${v[0]}</h3><p style="font-size:8.3pt;line-height:1.45">${v[1]}</p></div>`));
+   </script>
+  </div>
+  <div class="foot"><span>Clutch · Dossier para profesionales</span><span>02</span></div>
+</section>
+
+<!-- ============ 2 EL PROBLEMA ============ -->
+<section class="page center">
+  <div class="kicker">01 · El problema</div>
+  <h2>Sabes mucho de cada atleta.<br><span class="red">Pero lo tienes en diez sitios.</span></h2>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8mm;margin-top:14mm">
+    <div style="border-top:2px solid var(--red);padding-top:5mm">
+      <div class="mono" style="font-size:36pt;font-weight:700">01</div>
+      <h3 style="margin-top:5mm;font-size:17pt">Información dispersa</h3>
+      <p style="font-size:11.5pt">Excel, papel, WhatsApp, el programa del GPS, el de la plataforma de fuerza. Cada dato vive en un sitio distinto y ninguno habla con los demás.</p>
+    </div>
+    <div style="border-top:2px solid #444;padding-top:5mm">
+      <div class="mono" style="font-size:36pt;font-weight:700">02</div>
+      <h3 style="margin-top:5mm;font-size:17pt">Tiempo perdido</h3>
+      <p style="font-size:11.5pt">Horas pasando datos a mano, montando informes y buscando el histórico de una lesión. Tiempo que no estás con el atleta.</p>
+    </div>
+    <div style="border-top:2px solid #444;padding-top:5mm">
+      <div class="mono" style="font-size:36pt;font-weight:700">03</div>
+      <h3 style="margin-top:5mm;font-size:17pt">Decisiones a ciegas</h3>
+      <p style="font-size:11.5pt">Sin ver juntos dolor, carga, wellness y tests, el alta o el cambio de fase dependen demasiado de la intuición.</p>
+    </div>
+  </div>
+    <div class="foot"><span>Clutch · Dossier para profesionales</span><span>02</span></div>
+</section>
+
+<!-- ============ 3 QUÉ ES ============ -->
+<section class="page center">
+  <div class="kicker">02 · Qué es Clutch</div>
+  <h2 style="max-width:220mm">Un sistema de trabajo,<br>no una app más.</h2>
+  <p class="lead" style="max-width:210mm">Clutch reúne valoración, programación, carga y readaptación de tus atletas en un solo sistema sencillo, pensado desde la práctica real del rendimiento y la readaptación. Lo que registras una vez aparece donde hace falta.</p>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;margin-top:9mm">
+    <div class="c" style="padding:6mm;border-radius:12px;background:#0d0d0d">
+      <div class="kicker">Todo en uno</div>
+      <p style="margin-top:3mm">Atletas, programación, valoraciones, carga y wellness, GPS, ejercicios, formularios y clínica en una sola herramienta.</p>
+    </div>
+    <div class="c" style="padding:6mm;border-radius:12px;background:#0d0d0d">
+      <div class="kicker">Sencillo</div>
+      <p style="margin-top:3mm">La misma lógica en todas las pantallas, plantillas reutilizables, importación por CSV y avisos automáticos.</p>
+    </div>
+    <div class="c" style="padding:6mm;border-radius:12px;background:#0d0d0d">
+      <div class="kicker">Hilar fino</div>
+      <p style="margin-top:3mm">Asimetrías, perfil fuerza-velocidad, ACWR, criterios de fase automáticos y umbrales que configuras tú.</p>
+    </div>
+  </div>
+  <div style="margin-top:9mm;display:flex;align-items:center;gap:6mm">
+    <div class="mono" style="font-size:7.5pt;color:#777;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap">Para quién</div>
+    <div style="display:flex;gap:3mm;flex-wrap:wrap">
+      <span class="pill o" style="font-size:8pt;padding:5px 12px">Fisioterapeutas</span>
+      <span class="pill o" style="font-size:8pt;padding:5px 12px">Readaptadores</span>
+      <span class="pill" style="font-size:8pt;padding:5px 12px;color:#ddd">Preparadores físicos</span>
+      <span class="pill" style="font-size:8pt;padding:5px 12px;color:#ddd">Clínicas privadas</span>
+      <span class="pill" style="font-size:8pt;padding:5px 12px;color:#ddd">Multideporte · fútbol primero</span>
+    </div>
+  </div>
+  <div class="foot"><span>Clutch · Dossier para profesionales</span><span>03</span></div>
+</section>
+
+<!-- ============ 4 FLUJO ============ -->
+<section class="page center">
+  <div class="kicker">03 · Cómo está organizado</div>
+  <h2>Sigue el flujo natural<br>de tu trabajo.</h2>
+  <p class="lead" style="max-width:200mm">Cada apartado responde a un momento del trabajo con un atleta. Del primer contacto a la decisión que importa.</p>
+  <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:4mm;margin-top:12mm">
+    <script>
+    [['01','Conocer','Atletas · Formularios · Consentimientos','Ficha única con lesión, historial, imagen e informes.'],
+     ['02','Valorar','Valoraciones y Rendimiento','Saltos, fuerza, velocidad, neural, funcional, postural, metabólica.'],
+     ['03','Programar','Programación · Biblioteca · Plantillas','Sesiones por bloques, Match Day y calendario del lesionado.'],
+     ['04','Controlar','Carga y Wellness · GPS','Carga interna y externa, ACWR y bienestar diario.'],
+     ['05','Decidir','Inicio · Notificaciones · Mi Clínica','Avisos por umbral, criterios de fase e informes.']].forEach((s,i)=>{
+      document.write(`<div style="position:relative;background:${i==4?'linear-gradient(160deg,#2a0f0c,#0d0d0d)':'#0d0d0d'};border:1px solid ${i==4?'rgba(255,83,67,.5)':'#1f1f1f'};border-radius:12px;padding:6mm 5mm;height:78mm;display:flex;flex-direction:column">
+        <div class="mono" style="color:${i==4?'var(--red)':'#555'};font-weight:700;font-size:9pt">${s[0]}</div>
+        <h3 style="font-size:17pt;margin-top:auto">${s[1]}</h3>
+        <div class="mono" style="font-size:6.8pt;color:var(--red);margin:3mm 0;line-height:1.5">${s[2]}</div>
+        <p style="font-size:8.8pt">${s[3]}</p></div>`)});
+    </script>
+  </div>
+  <div class="foot"><span>Clutch · Dossier para profesionales</span><span>04</span></div>
+</section>
+
+<script>
+const NAV=['Inicio','Notificaciones','Atletas','Programación','Valoraciones','Carga y Wellness','GPS','Ejercicios','Plantillas','Formularios','Mi Clínica'];
+function side(on){return `<div class="side"><img src="img/logo-horizontal.png">${NAV.map(n=>`<div class="${n==on?'on':''}">${n}</div>`).join('')}<div class="who">Clínica Norte · 3 profesionales</div></div>`}
+function win(on,url,inner){return `<div class="win"><div class="bar"><i></i><i></i><i></i><span>app.clutch · ${url}</span></div><div class="app">${side(on)}<div class="main">${inner}</div></div></div>`}
+function sectionPage(n,kicker,title,lead,bullets,mock,note){
+  document.write(`<section class="page"><div class="split"><div class="txt">
+   <div class="kicker">${kicker}</div><h2 style="font-size:25pt">${title}</h2><p class="lead" style="font-size:10.5pt">${lead}</p>
+   <ul class="bul">${bullets.map(b=>`<li>${b}</li>`).join('')}</ul>${note?`<div class="note">${note}</div>`:''}</div>${mock}</div>
+   <div class="foot"><span>Clutch · Dossier para profesionales</span><span>${n}</span></div></section>`)}
+// line chart helper
+function line(vals,w,h,min,max,color,opts={}){
+  const n=vals.length, X=i=>opts.pad+ i*(w-opts.pad*2)/(n-1), Y=v=>h-14-(v-min)/(max-min)*(h-26);
+  let s='';
+  if(opts.band){s+=`<rect x="${opts.pad}" y="${Y(opts.band[1])}" width="${w-opts.pad*2}" height="${Y(opts.band[0])-Y(opts.band[1])}" fill="rgba(34,197,94,.08)" stroke="rgba(34,197,94,.25)" stroke-dasharray="2 2"/>`}
+  if(opts.grid){opts.grid.forEach(g=>{s+=`<line x1="${opts.pad}" x2="${w-opts.pad}" y1="${Y(g)}" y2="${Y(g)}" stroke="#222"/><text x="2" y="${Y(g)+2}" font-size="5.5" fill="#666">${g}</text>`})}
+  const pts=vals.map((v,i)=>`${X(i)},${Y(v)}`).join(' ');
+  if(opts.area) s+=`<polygon points="${X(0)},${h-14} ${pts} ${X(n-1)},${h-14}" fill="url(#ga)" opacity=".35"/>`;
+  s+=`<polyline points="${pts}" fill="none" stroke="${color}" stroke-width="1.6" stroke-linejoin="round"/>`;
+  vals.forEach((v,i)=>{const hot=opts.hot&&opts.hot(v,i);s+=`<circle cx="${X(i)}" cy="${Y(v)}" r="${hot?2.8:1.8}" fill="${hot?'#FF5343':color}" stroke="#0a0a0a" stroke-width="1"/>`});
+  if(opts.labels) opts.labels.forEach((l,i)=>{s+=`<text x="${X(i)}" y="${h-3}" font-size="5.5" fill="#666" text-anchor="middle">${l}</text>`});
+  return `<svg viewBox="0 0 ${w} ${h}" width="100%" style="display:block"><defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF5343"/><stop offset="1" stop-color="#FF5343" stop-opacity="0"/></linearGradient></defs>${s}</svg>`;
+}
+</script>
+
+<!-- ============ 5 INICIO + NOTIFICACIONES ============ -->
+<script>
+sectionPage('05','04 · Inicio y Notificaciones','Lo urgente, <span class="red">antes de que sea un problema.</span>',
+ 'Al abrir Clutch ves qué pasa hoy y qué atleta necesita que lo mires. Los avisos llegan solos cuando algo supera un umbral.',
+ ['<b>Resumen del día:</b> sesiones, valoraciones pendientes y accesos directos.','<b>Avisos por categoría:</b> dolor, carga, programación, cuestionarios sin responder.','<b>Umbrales editables:</b> tú decides cuándo un dato merece un aviso.'],
+ win('Inicio','inicio',`
+  <div class="top"><div><h4>Buenos días, Laura</h4><div class="sub">Martes 26 de enero · 6 sesiones hoy</div></div><div class="btn">+ Nueva sesión</div></div>
+  <div class="grid" style="grid-template-columns:repeat(4,1fr)">
+    <div class="c"><div class="t">Atletas activos</div><div class="kpi">24</div></div>
+    <div class="c"><div class="t">Sesiones hoy</div><div class="kpi">6</div></div>
+    <div class="c" style="border-color:rgba(229,72,77,.4)"><div class="t">Avisos <span class="red">●</span></div><div class="kpi" style="color:#ff6b6e">3</div></div>
+    <div class="c"><div class="t">Formularios pendientes</div><div class="kpi">4<small>de 24</small></div></div>
+  </div>
+  <div class="grid" style="grid-template-columns:1.15fr 1fr;flex:1">
+    <div class="c"><div class="t">Necesita atención <span>hoy</span></div>
+      <div class="row"><div class="av">MR</div><div><b>Marcos Ruiz</b><div style="color:#888;font-size:6.4pt">Dolor 7/10 en isquio derecho tras sprint</div></div><span class="pill r" style="margin-left:auto">Dolor</span></div>
+      <div class="row"><div class="av">JO</div><div><b>Javi Ortega</b><div style="color:#888;font-size:6.4pt">ACWR 1,58 · fuera de zona</div></div><span class="pill a" style="margin-left:auto">Carga</span></div>
+      <div class="row"><div class="av">LP</div><div><b>Lucía Pardo</b><div style="color:#888;font-size:6.4pt">Wellness sin responder (2 días)</div></div><span class="pill a" style="margin-left:auto">Formulario</span></div>
+      <div class="row"><div class="av">ÁG</div><div><b>Álvaro Gil</b><div style="color:#888;font-size:6.4pt">Cumple criterios para pasar a fase 4</div></div><span class="pill g" style="margin-left:auto">Fase</span></div>
+    </div>
+    <div class="c"><div class="t">Sesiones de hoy</div>
+      <div class="row"><span class="mono" style="color:#888">09:30</span>Readaptación LCA · F3<span class="m">Álvaro G.</span></div>
+      <div class="row"><span class="mono" style="color:#888">11:00</span>Valoración CMJ + Nordic<span class="m">Marcos R.</span></div>
+      <div class="row"><span class="mono" style="color:#888">13:00</span>Fisioterapia · tobillo<span class="m">Sara M.</span></div>
+      <div class="row"><span class="mono" style="color:#888">17:30</span>Fuerza · MD-4<span class="m">Primer equipo</span></div>
+      <div class="row"><span class="mono" style="color:#888">19:00</span>Retorno al campo<span class="m">Javi O.</span></div>
+    </div>
+  </div>
+  <div class="c" style="flex:none"><div class="t">Notificaciones <span>ajustar umbrales →</span></div>
+    <div style="display:flex;gap:5px;flex-wrap:wrap"><span class="pill r">Dolor ≥ 6</span><span class="pill a">ACWR &lt; 0,8 o &gt; 1,3</span><span class="pill a">Cuestionario sin responder 48 h</span><span class="pill">Sesión no completada</span><span class="pill g">Criterio de fase cumplido</span></div>
+  </div>`),'Pantallas ilustrativas con datos ficticios.');
+</script>
+
+<!-- ============ 6 ATLETAS ============ -->
+<script>
+sectionPage('06','05 · Atletas','Un solo atleta,<br><span class="red">una sola ficha.</span>',
+ 'Todo lo que sabes de cada atleta en un sitio. Lo que registras en un apartado aparece donde hace falta, sin volver a escribirlo.',
+ ['<b>Lesión e historial:</b> diagnóstico, fase actual y días desde la lesión.','<b>Wellness, dolor y carga</b> de los últimos días, de un vistazo.','<b>Evaluaciones, imagen e informes</b> y notas clínicas en la misma ficha.','<b>Avisos propios</b> de cada atleta.'],
+ win('Atletas','atletas/marcos-ruiz',`
+  <div style="display:flex;align-items:center;gap:10px">
+    <div class="av" style="width:34px;height:34px;font-size:9pt;background:linear-gradient(135deg,#FF3734,#FF8F4C);color:#fff">MR</div>
+    <div><h4 style="font-family:'Inter Display';font-weight:800;font-size:12pt">Marcos Ruiz</h4><div class="sub" style="font-size:7pt;color:#888">Lateral derecho · Fútbol · 24 años · 1,78 m · 72 kg</div></div>
+    <div style="margin-left:auto;display:flex;gap:5px"><span class="pill r">Lesionado</span><span class="pill o">Fase 3 de 4</span></div>
+  </div>
+  <div class="tabs"><span class="on">Resumen</span><span>Lesión</span><span>Wellness</span><span>Dolor</span><span>Carga</span><span>Evaluaciones</span><span>Imagen e informes</span><span>Notas</span></div>
+  <div class="grid" style="grid-template-columns:1.2fr 1fr 1fr">
+    <div class="c"><div class="t">Lesión actual</div><div style="font-size:8pt;font-weight:600">Rotura fibrilar bíceps femoral D</div><div style="font-size:6.6pt;color:#888;margin-top:2px">Grado II · 04/01/2027</div>
+      <div style="display:flex;gap:3px;margin-top:8px">${[1,1,1,0].map((f,i)=>`<div style="flex:1;height:5px;border-radius:3px;background:${i==2?'var(--red)':f?'#555':'#222'}"></div>`).join('')}</div>
+      <div style="display:flex;justify-content:space-between;font-size:5.8pt;color:#666;margin-top:3px" class="mono"><span>F1</span><span>F2</span><span style="color:var(--red)">F3</span><span>F4</span></div></div>
+    <div class="c"><div class="t">Días de baja</div><div class="kpi">22<small>días</small></div><div style="font-size:6.4pt;color:#888">Previsión de alta: 9-14 días</div></div>
+    <div class="c"><div class="t">Dolor (EVA)</div><div class="kpi" style="color:var(--warn)">3<small>/10</small></div><div style="font-size:6.4pt;color:#888">En sprint al 80 %</div></div>
+  </div>
+  <div class="grid" style="grid-template-columns:1fr 1fr;flex:1">
+    <div class="c"><div class="t">Wellness · 14 días <span>media 3,8</span></div>${line([3.1,3.3,3.0,3.6,3.8,3.5,3.9,4.0,3.7,4.1,4.2,3.9,4.3,4.2],260,150,2.5,5,'#bbb',{pad:14,grid:[3,4,5],area:true,labels:['','','','','','','','','','','','','','hoy']})}</div>
+    <div class="c"><div class="t">Carga semanal (UA) <span>RPE × min</span></div>
+      <svg viewBox="0 0 260 150" width="100%">${[820,640,310,180,420,610,780].map((v,i)=>`<rect x="${18+i*34}" y="${136-v/7}" width="20" height="${v/7}" rx="2" fill="${i==6?'url(#gb)':'#3a3a3a'}"/><text x="${28+i*34}" y="146" font-size="5.5" fill="#666" text-anchor="middle">S${i+1}</text>`).join('')}<defs><linearGradient id="gb" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FF8F4C"/><stop offset="1" stop-color="#FF3734"/></linearGradient></defs></svg></div>
+  </div>
+  <div class="grid" style="grid-template-columns:1fr 1fr;flex:none">
+    <div class="c"><div class="t">Última evaluación</div><div class="row">Nordic excéntrico · asimetría<span class="m" style="color:var(--warn)">12 %</span></div><div class="row">CMJ<span class="m">38,4 cm</span></div></div>
+    <div class="c"><div class="t">Nota clínica · 25/01</div><div style="font-size:6.8pt;color:#bbb;line-height:1.5">Buena tolerancia a carrera al 80 %. Progresar a cambios de dirección si el dolor se mantiene ≤ 3.</div></div>
+  </div>`),'Pantallas ilustrativas con datos ficticios.');
+</script>
+
+<!-- ============ 7 PROGRAMACIÓN ============ -->
+<script>
+const days=['MD-4','MD-3','MD-2','MD-1','MD','MD+1','Libre'];
+const dn=['Lun 25','Mar 26','Mié 27','Jue 28','Vie 29','Sáb 30','Dom 31'];
+const ses=[[['Fuerza','#FF5343'],['Campo · táctico','#555']],[['Readaptación F3','#F5A524'],['Velocidad','#555']],[['Campo · intensidad','#555'],['Prevención isquios','#FF5343']],[['Activación','#555']],[['PARTIDO','#fff']],[['Recuperación','#22C55E']],[]];
+sectionPage('07','06 · Programación','Planifica la semana<br>con <span class="red">criterio.</span>',
+ 'Calendario de sesiones por bloques y ejercicios. Organiza la semana en torno al partido y lleva aparte el calendario de cada lesionado.',
+ ['<b>Sesiones por bloques</b> con ejercicios, series, cargas y notas.','<b>Match Day</b> para deportes de equipo: MD-4, MD-1, MD+1…','<b>Calendario del lesionado</b> unido a su fase de readaptación.','<b>Plantillas</b> que aplicas con un clic.'],
+ win('Programación','programacion/semana-04',`
+  <div class="top"><div><h4>Semana 4 · Primer equipo</h4><div class="sub">25 – 31 de enero · partido el viernes</div></div><div style="display:flex;gap:5px"><div class="btn ghost">Aplicar plantilla</div><div class="btn">+ Sesión</div></div></div>
+  <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:5px">
+   ${dn.map((d,i)=>`<div class="c" style="padding:6px;min-height:70px;${days[i]=='MD'?'border-color:rgba(255,83,67,.6);background:#1a0c0a':''}"><div class="mono" style="font-size:6pt;color:${days[i]=='MD'?'var(--red)':'#888'};font-weight:700">${days[i]}</div><div style="font-size:6pt;color:#666;margin-bottom:5px">${d}</div>${ses[i].map(s=>`<div style="font-size:6pt;padding:3px 4px;border-radius:3px;margin-bottom:3px;background:#1d1d1d;border-left:2px solid ${s[1]};color:#ddd">${s[0]}</div>`).join('')}</div>`).join('')}
+  </div>
+  <div class="c" style="flex:1"><div class="t">Prevención isquios · MD-2 <span>45 min · 3 bloques</span></div>
+   <table class="tb"><tr><th>Bloque / ejercicio</th><th>Series</th><th>Reps</th><th>Carga</th><th>Descanso</th></tr>
+   <tr><td><span class="pill" style="margin-right:5px">A</span>Activación · puente glúteo unilateral</td><td>2</td><td>10</td><td>PC</td><td>30 s</td></tr>
+   <tr><td><span class="pill" style="margin-right:5px">B</span>Nordic hamstring</td><td>3</td><td>6</td><td>PC</td><td>90 s</td></tr>
+   <tr><td><span class="pill" style="margin-right:5px">B</span>Peso muerto rumano</td><td>4</td><td>8</td><td>70 kg</td><td>2 min</td></tr>
+   <tr><td><span class="pill" style="margin-right:5px">B</span>Hip thrust</td><td>4</td><td>8</td><td>90 kg</td><td>2 min</td></tr>
+   <tr><td><span class="pill" style="margin-right:5px">B</span>Copenhagen plank</td><td>3</td><td>20 s</td><td>PC</td><td>60 s</td></tr><tr><td><span class="pill" style="margin-right:5px">C</span>Sprint progresivo 30 m</td><td>4</td><td>1</td><td>90 %</td><td>3 min</td></tr><tr><td><span class="pill" style="margin-right:5px">C</span>Frenadas en 10 m</td><td>3</td><td>4</td><td>—</td><td>90 s</td></tr><tr><td><span class="pill" style="margin-right:5px">D</span>Vuelta a la calma · movilidad</td><td>1</td><td>8 min</td><td>—</td><td>—</td></tr></table>
+  </div>
+  <div class="c" style="flex:none;display:flex;align-items:center;gap:8px"><div class="t" style="margin:0">Calendario del lesionado</div><span style="font-size:6.8pt">Marcos Ruiz · Fase 3</span><span class="pill a" style="margin-left:auto">3 sesiones esta semana</span><span class="pill g">Plan adaptado al MD</span></div>`),'Pantallas ilustrativas con datos ficticios.');
+</script>
+
+<!-- ============ 8 VALORACIONES ============ -->
+<script>
+function asym(lbl,d,i,u){const mx=Math.max(d,i),a=Math.round(Math.abs(d-i)/mx*100),col=a>=15?'#E5484D':a>=10?'#F5A524':'#22C55E';
+ return `<div style="display:grid;grid-template-columns:62px 1fr 1fr 34px;align-items:center;gap:4px;padding:8px 0;border-top:1px solid #1c1c1c;font-size:6.8pt"><span style="color:#ddd">${lbl}</span>
+ <div style="display:flex;justify-content:flex-end"><div style="height:7px;width:${d/mx*100}%;background:#666;border-radius:2px 0 0 2px"></div></div>
+ <div><div style="height:7px;width:${i/mx*100}%;background:${a>=10?col:'#888'};border-radius:0 2px 2px 0"></div></div><span class="mono" style="color:${col};text-align:right">${a} %</span></div>`}
+sectionPage('08','07 · Valoraciones y Rendimiento','Mide, compara<br>y detecta el <span class="red">déficit.</span>',
+ 'Registra cada test y Clutch calcula la evolución, los déficits y las asimetrías. Sin hojas de cálculo ni fórmulas.',
+ ['<b>Saltos, fuerza y velocidad</b>, más valoración neural, funcional, postural y metabólica.','<b>Asimetrías</b> entre lados con semáforo.','<b>Evolución</b> de cada test a lo largo del tiempo.','<b>Perfil fuerza-velocidad</b> por cuadrantes.'],
+ win('Valoraciones','valoraciones/marcos-ruiz',`
+  <div class="top"><div><h4>Valoraciones · Marcos Ruiz</h4><div class="sub">Batería «Retorno isquios» · 6 tests · última: 22/01</div></div><div class="btn">+ Nueva valoración</div></div>
+  <div class="grid" style="grid-template-columns:repeat(4,1fr)">
+   <div class="c"><div class="t">CMJ</div><div class="kpi">38,4<small>cm</small></div><span class="pill g">+2,1 vs anterior</span></div>
+   <div class="c"><div class="t">Nordic D</div><div class="kpi">352<small>N</small></div><span class="pill a">-12 % vs I</span></div>
+   <div class="c"><div class="t">Sprint 30 m</div><div class="kpi">4,21<small>s</small></div><span class="pill">93 % del basal</span></div>
+   <div class="c"><div class="t">RSI</div><div class="kpi">1,84</div><span class="pill g">en zona</span></div>
+  </div>
+  <div class="grid" style="grid-template-columns:1fr 1fr;flex:1">
+   <div class="c"><div class="t">Asimetrías · derecha vs izquierda <span><span style="color:#666">D</span> · I</span></div>
+    ${asym('Nordic',352,400)}${asym('Isquio 90°',188,214)}${asym('CMJ unilat.',17.2,18.4)}${asym('Single hop',161,168)}${asym('Cuádriceps',402,410)}${asym('Aductor',298,305)}
+    <div style="display:flex;gap:8px;margin-top:6px;font-size:6pt;color:#777" class="mono"><span style="color:#22C55E">● &lt;10 %</span><span style="color:#F5A524">● 10-15 %</span><span style="color:#E5484D">● &gt;15 %</span></div></div>
+   <div class="c"><div class="t">Evolución Nordic derecho (N)</div>${line([248,271,296,318,340,352],260,250,220,420,'#bbb',{pad:16,grid:[250,300,350,400],area:true,hot:(v,i)=>i==5,labels:['04/01','08/01','12/01','15/01','19/01','22/01']})}
+    <div style="font-size:6.4pt;color:#888;margin-top:4px">Objetivo para fase 4: asimetría &lt; 10 % <span class="mono" style="color:var(--red)">· faltan 12 N</span></div></div>
+  </div>`),'Pantallas ilustrativas con datos ficticios.');
+</script>
+
+<!-- ============ 9 CARGA Y WELLNESS ============ -->
+<script>
+const wl=[['Sueño',[4,4,3,4,5,4,4]],['Fatiga',[3,3,2,3,4,4,3]],['Dolor muscular',[3,2,2,3,4,3,3]],['Estrés',[4,4,4,3,4,5,4]],['Ánimo',[4,5,4,4,5,5,4]]];
+const wc=v=>v>=4?'rgba(34,197,94,.55)':v==3?'rgba(245,165,36,.55)':'rgba(229,72,77,.6)';
+sectionPage('09','08 · Carga y Wellness','Cuánto entrena<br>y <span class="red">cómo lo tolera.</span>',
+ 'Carga interna y externa, ratio agudo:crónico y bienestar diario en una sola vista. Para ajustar antes de que llegue la lesión.',
+ ['<b>Carga interna:</b> RPE × minutos, calculada sola.','<b>Carga externa</b> y <b>ACWR</b> con zona de trabajo configurable.','<b>Wellness diario:</b> sueño, fatiga, dolor muscular, estrés y ánimo.','<b>El atleta responde desde el móvil</b> y los datos se vuelcan a su ficha.'],
+ win('Carga y Wellness','carga/primer-equipo',`
+  <div class="top"><div><h4>Carga y Wellness · Primer equipo</h4><div class="sub">Últimas 8 semanas · 22 atletas</div></div><div style="display:flex;gap:5px"><span class="pill g">16 en zona</span><span class="pill a">5 precaución</span><span class="pill r">1 alerta</span></div></div>
+  <div class="grid" style="grid-template-columns:1.4fr 1fr">
+   <div class="c"><div class="t">ACWR · Javi Ortega <span>zona 0,8 – 1,3</span></div>${line([0.92,1.02,1.08,1.15,1.11,1.22,1.36,1.58],320,150,0.6,1.8,'#ddd',{pad:16,band:[0.8,1.3],grid:[0.8,1.0,1.3,1.6],hot:(v)=>v>1.3,labels:['S1','S2','S3','S4','S5','S6','S7','S8']})}</div>
+   <div class="c"><div class="t">Carga interna semanal (UA)</div>
+    <svg viewBox="0 0 200 150" width="100%">${[2100,2350,2280,2600,2450,2700,3100,3650].map((v,i)=>`<rect x="${8+i*24}" y="${136-v/30}" width="15" height="${v/30}" rx="2" fill="${i==7?'#E5484D':'#3a3a3a'}"/><text x="${15.5+i*24}" y="146" font-size="5.5" fill="#666" text-anchor="middle">S${i+1}</text>`).join('')}<text x="183" y="${136-3650/30-4}" font-size="6" fill="#ff8a8d" text-anchor="middle">3650</text></svg></div>
+  </div>
+  <div class="c" style="flex:1"><div class="t">Wellness · última semana <span>1 = mal · 5 = muy bien</span></div>
+   <div style="display:grid;grid-template-columns:70px repeat(7,1fr);gap:3px;font-size:6.3pt">
+    <span></span>${['L','M','X','J','V','S','D'].map(d=>`<span class="mono" style="text-align:center;color:#777">${d}</span>`).join('')}
+    ${wl.map(r=>`<span style="color:#ccc;align-self:center">${r[0]}</span>${r[1].map(v=>`<div class="mono" style="height:24px;border-radius:3px;background:${wc(v)};display:grid;place-items:center;color:#fff;font-size:6.3pt">${v}</div>`).join('')}`).join('')}
+   </div></div>`),'Pantallas ilustrativas con datos ficticios.');
+</script>
+
+<!-- ============ 10 GPS ============ -->
+<script>
+const gp=[['Javi Ortega',10.4,10.0,812,14,6,9.4],['Iker Sanz',9.8,10.0,640,11,5,9.1],['Pablo León',11.2,10.5,905,18,8,9.6],['Dani Vela',8.1,9.5,410,6,3,8.4],['Rubén Gil',10.1,10.0,700,12,5,9.2],['Hugo Martín',9.6,10.0,655,10,5,9.0],['Adrián Cruz',10.8,10.5,770,15,6,9.3],['Sergio Paz',7.2,9.5,380,5,3,8.1],['Óscar Lima',10.2,10.0,720,13,6,9.4]];
+sectionPage('10','09 · GPS','Lo programado frente a lo que <span class="red">pasó en el campo.</span>',
+ 'Importa los datos de tu GPS y compáralos con lo que habías planificado. Con su propio ACWR y un seguimiento de la vuelta al campo.',
+ ['<b>Métricas clave:</b> metros, velocidades, sprints, aceleraciones y frenadas.','<b>Programado vs. real</b> por sesión y por atleta.','<b>ACWR GPS</b> y progresión de la <b>vuelta al campo</b> del lesionado.'],
+ win('GPS','gps/sesion-26-01',`
+  <div class="top"><div><h4>Sesión del martes 26 · MD-3</h4><div class="sub">Importado desde CSV · 22 atletas · 78 min</div></div><span class="pill">CSV importado ✓</span></div>
+  <div class="grid" style="grid-template-columns:repeat(4,1fr)">
+   <div class="c"><div class="t">Distancia media</div><div class="kpi">9,9<small>km</small></div></div>
+   <div class="c"><div class="t">HSR &gt; 19,8 km/h</div><div class="kpi">693<small>m</small></div></div>
+   <div class="c"><div class="t">Sprints</div><div class="kpi">12<small>/atleta</small></div></div>
+   <div class="c"><div class="t">Vmax media</div><div class="kpi">31,6<small>km/h</small></div></div>
+  </div>
+  <div class="c" style="flex:1"><div class="t">Programado vs. real <span>distancia total</span></div>
+   <table class="tb"><tr><th>Atleta</th><th>Real km</th><th>Prog. km</th><th style="text-align:left;width:30%">Cumplimiento</th><th>HSR m</th><th>Sprints</th><th>Acel.+Fren.</th></tr>
+   ${gp.map(r=>{const p=Math.round(r[1]/r[2]*100),col=p>110||p<90?'#F5A524':'#22C55E';return `<tr><td>${r[0]}</td><td>${r[1].toFixed(1).replace('.',',')}</td><td style="color:#888">${r[2].toFixed(1).replace('.',',')}</td><td style="text-align:left"><div style="display:flex;align-items:center;gap:5px"><div style="flex:1;height:5px;background:#222;border-radius:3px;position:relative"><div style="position:absolute;left:0;top:0;bottom:0;width:${Math.min(p,120)/1.2}%;background:${col};border-radius:3px"></div><div style="position:absolute;left:83.3%;top:-2px;bottom:-2px;width:1px;background:#888"></div></div><span style="color:${col}">${p} %</span></div></td><td>${r[3]}</td><td>${r[4]}</td><td>${r[5]*7}</td></tr>`}).join('')}</table></div>
+  <div class="c" style="flex:none"><div class="t">Vuelta al campo · Marcos Ruiz <span>% de su carga habitual</span></div>
+   <div style="display:flex;gap:4px;align-items:flex-end;height:60px">${[25,35,45,55,62,70,0,0].map((v,i)=>`<div style="flex:1;height:${v?v*.8:3}px;background:${v?(i==5?'var(--red)':'#4a4a4a'):'#1d1d1d'};border-radius:2px"></div>`).join('')}</div></div>`),'La versión 1 importa los datos por CSV. La conexión directa con fabricantes aún no está disponible. Pantallas ilustrativas.');
+</script>
+
+<!-- ============ 11 BIBLIOTECA / PLANTILLAS / FORMULARIOS ============ -->
+<section class="page">
+  <div class="kicker">10 · Biblioteca, Plantillas y Formularios</div>
+  <h2 style="font-size:25pt">Lo haces una vez.<br><span class="red">Lo reutilizas siempre.</span></h2>
+  <p class="lead" style="font-size:10.5pt;max-width:200mm">Ejercicios, sesiones, baterías de tests y protocolos guardados una vez y aplicados en segundos. Y cuestionarios que se rellenan solos en la ficha.</p>
+  <div style="display:grid;grid-template-columns:1.25fr 1fr .62fr;gap:6mm;margin-top:7mm;height:112mm">
+   <script>
+    const ex=[['Nordic hamstring','Isquios · excéntrico'],['Copenhagen plank','Aductores · isométrico'],['Peso muerto rumano','Cadena posterior'],['Salto lateral unipodal','Pliometría · tobillo'],['Step-down excéntrico','Rodilla · control'],['Sprint resistido','Velocidad · aceleración']];
+    document.write(`<div class="win" style="height:auto;align-self:stretch"><div class="bar"><i></i><i></i><i></i><span>biblioteca</span></div><div class="main"><div class="top"><h4>Biblioteca de ejercicios</h4><div class="btn">+ Ejercicio</div></div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px">${ex.map((e,i)=>`<div class="c" style="padding:0"><div style="height:46px;background:linear-gradient(135deg,#1e1e1e,#0e0e0e);display:grid;place-items:center;position:relative"><svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7.5" fill="none" stroke="#555"/><path d="M6.3 5v6l5-3z" fill="${i==0?'#FF5343':'#777'}"/></svg><span class="mono" style="position:absolute;right:4px;bottom:3px;font-size:5.5pt;color:#666">0:${20+i*7}</span></div><div style="padding:5px 6px"><div style="font-size:6.8pt;font-weight:600">${e[0]}</div><div style="font-size:5.8pt;color:#888;margin-top:1px">${e[1]}</div></div></div>`).join('')}</div>
+    <div class="c"><div class="t">Nordic hamstring · puntos clave</div><div style="font-size:6.5pt;color:#bbb;line-height:1.55">Cadera extendida durante todo el recorrido · bajar lo más lento posible · frenar con isquios, no con lumbar.</div><div style="display:flex;gap:4px;margin-top:5px"><span class="pill">3 × 6</span><span class="pill">90 s</span><span class="pill">isquios</span><span class="pill">excéntrico</span></div></div>
+    </div></div>`);
+   </script>
+   <script>
+    document.write(`<div class="win" style="height:auto;align-self:stretch"><div class="bar"><i></i><i></i><i></i><span>plantillas</span></div><div class="main"><div class="top"><h4>Plantillas y Protocolos</h4></div>
+     ${[['Sesión','Fuerza MD-4 · primer equipo','12 ejercicios'],['Sesión','Prevención isquios','8 ejercicios'],['Batería de tests','Retorno isquios','6 tests'],['Batería de tests','Pretemporada completa','14 tests'],['Protocolo','Recuperación post-partido','MD+1'],['Lesión','Rotura fibrilar isquios','4 fases · 11 criterios'],['Lesión','LCA · post-quirúrgico','5 fases · 18 criterios']].map((p,i)=>`<div class="row" style="padding:6px 0"><span class="pill ${i==5?'o':''}" style="min-width:58px;text-align:center">${p[0]}</span><span style="font-weight:600">${p[1]}</span><span class="m">${p[2]}</span></div>`).join('')}
+     <div class="btn" style="text-align:center;margin-top:auto">Aplicar con un clic</div></div></div>`);
+   </script>
+   <div style="align-self:stretch;border-radius:22px;border:1px solid #2a2a2a;background:#0a0a0a;padding:10px 9px;display:flex;flex-direction:column;gap:6px;box-shadow:0 20px 60px rgba(255,83,67,.10)">
+    <div style="width:32px;height:4px;border-radius:2px;background:#222;margin:0 auto 4px"></div>
+    <div class="kicker" style="font-size:5.8pt">Formulario · hoy</div>
+    <div style="font-family:'Inter Display';font-weight:800;font-size:10pt;line-height:1.1">¿Cómo te encuentras, Marcos?</div>
+    <script>
+     [['Sueño',4],['Fatiga',3],['Dolor muscular',3],['Estrés',4],['Ánimo',5]].forEach(q=>document.write(`<div><div style="font-size:6.3pt;color:#bbb;margin-bottom:3px">${q[0]}</div><div style="display:flex;gap:3px">${[1,2,3,4,5].map(n=>`<div class="mono" style="flex:1;height:15px;border-radius:4px;display:grid;place-items:center;font-size:6pt;${n==q[1]?'background:linear-gradient(90deg,#FF3734,#FF8F4C);color:#fff':'background:#1a1a1a;color:#777'}">${n}</div>`).join('')}</div></div>`));
+    </script>
+    <div><div style="font-size:6.3pt;color:#bbb;margin-bottom:3px">RPE de ayer</div><div class="mono" style="font-size:13pt;font-weight:700">7<span style="font-size:6pt;color:#777"> /10 · 75 min</span></div></div>
+    <div class="btn" style="text-align:center;margin-top:auto">Enviar</div>
+   </div>
+  </div>
+  <div style="display:grid;grid-template-columns:1.25fr 1fr .62fr;gap:6mm;margin-top:4mm">
+   <p style="font-size:8.8pt"><b style="color:#fff">Biblioteca:</b> cada ejercicio con explicación, puntos clave, vídeo, etiquetas y valores por defecto.</p>
+   <p style="font-size:8.8pt"><b style="color:#fff">Plantillas:</b> sesiones, baterías de tests, protocolos y plantillas de lesión por fases.</p>
+   <p style="font-size:8.8pt"><b style="color:#fff">Formularios:</b> anamnesis, wellness o RPE que van solos a la ficha, la carga y los avisos.</p>
+  </div>
+  <div class="foot"><span>Clutch · Dossier para profesionales</span><span>11</span></div>
+</section>
+
+<!-- ============ 12 MI CLÍNICA / READAPTACIÓN ============ -->
+<script>
+const fases=[['F1','Protección','Días 0-7',1],['F2','Carga progresiva','Días 7-15',1],['F3','Fuerza y carrera','Días 15-25',2],['F4','Vuelta al campo','Días 25+',0]];
+const crit=[['Dolor ≤ 2 en sprint al 90 %',1,'auto'],['Asimetría Nordic < 10 %',0,'auto · 12 %'],['Sprint 30 m ≥ 95 % del basal',0,'auto · 93 %'],['ACWR entre 0,8 y 1,3',1,'auto'],['Fuerza isométrica 90° ≥ 90 % del lado sano',1,'auto'],['Test de agilidad sin dolor',0,'manual'],['Visto bueno del médico',1,'manual']];
+sectionPage('12','11 · Mi Clínica y readaptación','Readaptación por <span class="red">criterios,</span><br>no por calendario.',
+ 'Define las fases de cada lesión y sus criterios. Clutch comprueba los automáticos con los datos del atleta y te avisa cuando está listo para avanzar.',
+ ['<b>Plantillas de lesión</b> con fases y criterios automáticos o manuales.','<b>Pacientes, informes y roles</b> con permisos para cada profesional del equipo.','<b>Personalización</b> de la clínica: logo, plantillas y umbrales.','<b>Consentimientos:</b> un flujo legal único con consentimiento expreso para datos de salud, también de menores.'],
+ win('Mi Clínica','mi-clinica/readaptacion/marcos-ruiz',`
+  <div class="top"><div><h4>Mapa de recuperación · Marcos Ruiz</h4><div class="sub">Plantilla «Rotura fibrilar isquios» · 4 fases · 11 criterios</div></div><div class="btn ghost">Generar informe PDF</div></div>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:5px">
+   ${fases.map(f=>`<div class="c" style="${f[3]==2?'border-color:rgba(255,83,67,.6);background:#1a0c0a':''}${f[3]==0?'opacity:.55':''}"><div class="mono" style="font-size:7pt;font-weight:700;color:${f[3]==2?'var(--red)':f[3]==1?'#22C55E':'#777'}">${f[0]} ${f[3]==1?'✓':f[3]==2?'· en curso':''}</div><div style="font-size:7.5pt;font-weight:600;margin-top:3px">${f[1]}</div><div style="font-size:6pt;color:#777;margin-top:2px">${f[2]}</div></div>`).join('')}
+  </div>
+  <div class="c" style="flex:1"><div class="t">Criterios para pasar a fase 4 <span style="color:var(--warn)">4 de 7 cumplidos</span></div>
+   ${crit.map(c=>`<div class="row" style="padding:11px 0"><div style="width:13px;height:13px;border-radius:4px;display:grid;place-items:center;font-size:7pt;${c[1]?'background:rgba(34,197,94,.2);color:#22C55E':'background:rgba(245,165,36,.15);color:#F5A524'}">${c[1]?'✓':'·'}</div><span>${c[0]}</span><span class="m">${c[2]}</span></div>`).join('')}
+  </div>
+  <div class="grid" style="grid-template-columns:1fr 1fr;flex:none">
+   <div class="c"><div class="t">Equipo y permisos</div><div class="row"><div class="av">LM</div>Laura M. · Readaptadora<span class="pill o" style="margin-left:auto">Admin</span></div><div class="row"><div class="av">DS</div>Diego S. · Fisioterapeuta<span class="pill" style="margin-left:auto">Clínico</span></div></div>
+   <div class="c"><div class="t">Consentimientos</div><div class="row">Datos de salud<span class="pill g" style="margin-left:auto">Firmado</span></div><div class="row">Tutor legal (menor)<span class="pill" style="margin-left:auto">No aplica</span></div></div>
+  </div>`),'Pantallas ilustrativas con datos ficticios.');
+</script>
+
+<!-- ============ 13 DIFERENTES ============ -->
+<section class="page center">
+  <div class="kicker">12 · Por qué Clutch</div>
+  <h2>Lo que nos hace diferentes.</h2>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin-top:7mm">
+   <script>
+   [['Un solo atleta, una sola ficha','Lo que registras en un apartado aparece donde hace falta, sin reescribirlo.'],
+    ['Readaptación por criterios','Mapa de recuperación por fases con criterios automáticos o manuales.'],
+    ['Avisos que llegan antes que el problema','Dolor alto, ACWR fuera de zona, cuestionario sin responder. Con umbrales editables.'],
+    ['Trabajo reutilizable','Ejercicios, sesiones, baterías y protocolos guardados una vez y aplicados en segundos.'],
+    ['Rendimiento y salud juntos','Sirve para el atleta sano que rinde y para el lesionado que vuelve.'],
+    ['Hecho por profesionales','Diseñado por un equipo que trabaja con atletas, con feedback real de fisios y preparadores.']].forEach((d,i)=>document.write(`<div style="border-top:1px solid #2a2a2a;padding-top:4mm"><div class="mono red" style="font-size:8pt;font-weight:700">0${i+1}</div><h3 style="margin-top:2mm;font-size:15pt">${d[0]}</h3><p style="font-size:10pt">${d[1]}</p></div>`));
+   </script>
+  </div>
+  <div style="margin-top:9mm;display:grid;grid-template-columns:1fr 1fr;border:1px solid #1f1f1f;border-radius:12px;overflow:hidden">
+   <div style="padding:5mm 7mm;background:#0b0b0b"><div class="kicker" style="color:#777">Con Excel y papel</div>
+    <ul class="bul" style="margin-top:3mm"><li>Fórmulas que se rompen y datos que se pierden</li><li>El informe se monta a mano cada vez</li><li>Nadie te avisa si algo se sale de rango</li></ul></div>
+   <div style="padding:5mm 7mm;background:linear-gradient(160deg,#1f0c0a,#0b0b0b)"><div class="kicker">Con Clutch</div>
+    <ul class="bul" style="margin-top:3mm"><li>Cálculos automáticos y todo el histórico guardado</li><li>Informes listos para enviar</li><li>Avisos automáticos con tus propios umbrales</li></ul></div>
+  </div>
+  <div class="foot"><span>Clutch · Dossier para profesionales</span><span>13</span></div>
+</section>
+
+<!-- ============ 14 PLANES ============ -->
+<section class="page center">
+  <div class="kicker">13 · Planes</div>
+  <h2>Dos planes. Precios claros.</h2>
+  <p class="lead" style="max-width:200mm">Paga al mes, al semestre o al año. Cuanto más largo el periodo, menor el precio mensual. Precios sin IVA.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr 0.9fr;gap:6mm;margin-top:9mm">
+   <script>
+   [['Básico','65','330','55','600','50',0],['Pro','97','535','89,17','970','80,83',1]].forEach(p=>document.write(`
+    <div style="border-radius:14px;padding:7mm;${p[6]?'background:linear-gradient(160deg,#2a0f0c,#0d0d0d);border:1px solid rgba(255,83,67,.55)':'background:#0d0d0d;border:1px solid #222'}">
+     <div class="kicker" style="${p[6]?'':'color:#aaa'}">Plan ${p[0]}</div>
+     <div style="display:flex;align-items:baseline;gap:6px;margin-top:4mm"><span class="mono" style="font-size:38pt;font-weight:700;letter-spacing:-.03em">${p[1]} €</span><span style="color:#888;font-size:9pt">/ mes</span></div>
+     <table class="tb" style="margin-top:6mm;font-size:9.5pt"><tr><td>Mensual</td><td>${p[1]} €</td><td style="color:#777">—</td></tr><tr><td>Semestral</td><td>${p[2]} €</td><td style="color:#777">${p[3]} €/mes</td></tr><tr><td>Anual</td><td style="color:#fff">${p[4]} €</td><td class="${p[6]?'red':''}" style="${p[6]?'':'color:#ddd'}">${p[5]} €/mes</td></tr></table>
+    </div>`));
+   </script>
+   <div style="display:flex;flex-direction:column;gap:4mm">
+    <div style="border:1px solid #222;border-radius:14px;padding:6mm;flex:1"><div class="mono red" style="font-size:24pt;font-weight:700">15 días</div><h3 style="margin-top:2mm">de prueba gratis</h3><p style="font-size:9pt">Pruébalo con tus atletas antes de decidir.</p></div>
+    <div style="border:1px solid #222;border-radius:14px;padding:6mm;flex:1"><h3>Soporte por WhatsApp</h3><p style="font-size:9pt">Incluido en los dos planes. Hablas con el equipo que ha hecho Clutch.</p></div>
+   </div>
+  </div>
+  <p class="note" style="margin-top:7mm;font-size:7.5pt">Todos los precios sin IVA (21 %). Te ayudamos a elegir el plan que encaja con tu forma de trabajar.</p>
+  <div class="foot"><span>Clutch · Dossier para profesionales</span><span>14</span></div>
+</section>
+
+<!-- ============ 15 CIERRE ============ -->
+<section class="page cover">
+  <div class="glow" style="right:auto;left:50%;top:50%;transform:translate(-50%,-50%)"></div>
+  <div class="inner" style="align-items:center;justify-content:center;text-align:center">
+   <div class="clock" style="font-size:44pt">04:59</div>
+   <h1 style="font-size:36pt;margin-top:8mm">Tus últimos cinco minutos<br>se ganan con datos.</h1>
+   <p class="lead" style="margin-top:7mm;max-width:170mm;color:#bdbdbd">Clutch llega la semana del 21 de enero de 2027. Escríbenos y te reservamos el acceso con 15 días de prueba gratis y una demo con tus propios atletas.</p>
+   <div class="btn" style="font-size:11pt;padding:10px 22px;border-radius:10px;margin-top:9mm">Responde a este mensaje y te lo enseñamos</div>
+   <img src="img/logo-horizontal-eslogan.png" style="width:85mm;margin-top:16mm" alt="Clutch">
+  </div>
+</section>
+
+<script>
+document.querySelectorAll('section.page').forEach((sec,i)=>{
+ const f=sec.querySelector('.foot span:last-child'); if(f&&/^\d+$/.test(f.textContent)) f.textContent=String(i+1).padStart(2,'0');
+ const k=sec.querySelector('.kicker'); if(k&&/^\d\d · /.test(k.textContent)) k.textContent=k.textContent.replace(/^\d\d/,String(i).padStart(2,'0'));
+});
+</script>
+</body>
+</html>
