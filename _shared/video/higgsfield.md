@@ -8,7 +8,7 @@ Para los planos de los vídeos, fotogramas clave, personajes recurrentes y la vo
 | Fotograma clave de un plano | `auto` (Seedream / Nano Banana) con `use_case: film_story`, 9:16 | ~1 crédito por imagen |
 | Plano cinematográfico realista | `cinematic_studio_3_0`, 720p, sin audio, `start_image` = fotograma aprobado | ~25 créditos por 5 s (65 a 1080p) |
 | Plano con personajes de referencia (varias imágenes) | `seedance_2_5`, modo `omni_reference`, 720p, sin audio | ~35 créditos por 5 s |
-| Voz en off | `seed_audio` con la voz de marca ([voz.md](voz.md)) | ~1 crédito por frase |
+| Voz en off | **No se hace en Higgsfield**: sus voces no son nativas de España. Se usa `_tools/voz.py` (Google Chirp 3 HD, [voz.md](voz.md)) | 0 (cuota gratis de Google) |
 
 El audio de los planos va **apagado**: la voz y la música se ponen en montaje.
 

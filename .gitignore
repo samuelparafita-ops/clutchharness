@@ -14,3 +14,6 @@ __pycache__/
 # Render local de vídeos (montaje)
 render/
 .cache/
+
+# Locuciones generadas con _tools/voz.py: pesan poco y hacen el montaje reproducible
+!piezas/*/voz/*.mp3
