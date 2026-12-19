@@ -13,8 +13,8 @@
 |---|---|---|---|
 | 1 | 04:59 · Q4 · DIF. 5 PTS | Esto es Clutch. | Eslogan «Elite decisions. Zero noise.» · La plataforma para fisios, readaptadores y preparadores físicos que quieren marcar la diferencia y ser prácticos en su trabajo. (símbolo grande, «Desliza →») |
 | 2 | El problema | Hoy decides con los datos **repartidos.** | Información dispersa (Excel, papel, WhatsApp, GPS, plataforma de fuerza) · Tiempo perdido · Decisiones a ciegas |
-| 3 | Qué es Clutch | Es un **sistema de trabajo** para fisios y readaptadores. | Antetítulo «No es una app más». Valoración, programación, carga y readaptación de cada atleta, en un solo sitio. / Para que decidas mejor y pierdas menos tiempo. |
-| 4 | Un atleta · una ficha | Todo tu trabajo, **en un solo sistema.** | Mosaico de 4 pantallas de la app con su etiqueta: Mapa de recuperación · Z-score y perfil F-V · Carga y wellness · Ejercicios y baterías. Nota: «Pantallas ilustrativas · datos ficticios». Mapa y Carga salen del dossier comercial (PR 11); Z-score/F-V y Ejercicios se maquetaron con el mismo estilo. Sin nombres de equipo ni de jugadores: «Atleta 1», «Atleta 2»… |
+| 3 | Qué es Clutch | Es un **sistema de trabajo** para fisios y readaptadores. | Antetítulo «No es una app más». Valoración, programación, carga y readaptación de cada atleta, en un solo sitio. Para que decidas mejor y pierdas menos tiempo. + pantalla del dashboard del atleta (ilustrativa). |
+| 4 | Un atleta · una ficha | Todo tu trabajo, **en un solo sistema.** | Mosaico de 4 pantallas con su etiqueta: Programación · Z-score y perfil F-V · Carga y wellness · Ejercicios y baterías. Nota: «Pantallas ilustrativas · datos ficticios». Sin nombres de equipo ni de jugadores: «Atleta 1», «Atleta 2»… |
 | 5 | Hilar fino | Lo que lo hace **distinto.** | 01 Readaptación por criterios (LSI 84 % → Fase 3 ✓) · 02 Avisos antes que el problema (ACWR 1,62 ▲) · 03 Trabajo reutilizable |
 | 6 | Q4 · DIF. 5 PTS | Logo horizontal con eslogan | Lanzamos la semana del 21·01·2027 · botón «Guárdalo y síguenos» · Para estar en el primer partido. |
 
