@@ -196,7 +196,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             lineas.append(f"Dialogue: 2,{ass_tiempo(t0)},{ass_tiempo(t1)},CTA,,0,0,0,,{{\\pos({W // 2},850)\\fad(150,0)}}{ass_texto(c['cta'])}")
             if c.get("linea"):
                 lineas.append(f"Dialogue: 2,{ass_tiempo(t0 + 0.25)},{ass_tiempo(t1)},CTALinea,,0,0,0,,{{\\pos({W // 2},960)\\fad(200,0)}}{ass_texto(c['linea'])}")
-            if c.get("subtitulo"):
+            if c.get("subtitulo") and not c.get("linea"):  # con línea, la CTA ya está escrita
                 lineas.append(f"Dialogue: 1,{ass_tiempo(t0 + s['retardo'])},{ass_tiempo(t1)},Sub,,0,0,0,,{ass_texto(c['subtitulo'])}")
     aviso = m.get("aviso_ia", "")
     if aviso:
@@ -221,6 +221,15 @@ def render_segmento(salida, clip, voz, dur, retardo, imagen=False):
               "-filter_complex", f"[0:v]{vf}[v];[1:a]{af}[a]", "-map", "[v]", "-map", "[a]",
               "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16",
               "-c:a", "pcm_s16le", str(salida)])
+
+
+def recortar_silencios(voz, salida):
+    """Quita el silencio del principio y del final de una locución (las voces generadas
+    traen ~0,5 s delante y hasta 1,5 s detrás). Las pausas de dentro se respetan."""
+    corte = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.04"
+    ejecutar(["ffmpeg", "-y", "-v", "error", "-i", str(voz), "-af",
+              f"{corte},areverse,{corte},areverse", "-c:a", "pcm_s16le", str(salida)])
+    return salida if duracion(salida) > 0.2 else voz
 
 
 def render_cierre(salida, logo, voz, dur, retardo):
@@ -259,6 +268,7 @@ def montar(ruta_manifiesto, solo_comprobar=False):
 
     pausa = float(m.get("estilo", {}).get("pausa_tras_voz", 0.25))
     retardo = float(m.get("estilo", {}).get("retardo_voz", 0.08))
+    recortar = m.get("estilo", {}).get("recortar_silencios", True)
     segmentos, t = [], 0.0
     print("· preparando planos")
     for i, p in enumerate(m["planos"], 1):
@@ -266,6 +276,8 @@ def montar(ruta_manifiesto, solo_comprobar=False):
         voz = resolver(p["voz"], base, cache)
         if not tiene_stream(voz, "a"):
             fallo(f"plano {i}: el archivo de voz no tiene audio ({voz})")
+        if recortar:
+            voz = recortar_silencios(voz, trabajo / f"voz{i:02d}.wav")
         dv = duracion(voz)
         dur = float(p.get("duracion") or (retardo + dv + pausa))
         archivo = trabajo / f"{i:02d}.mkv"
@@ -278,6 +290,8 @@ def montar(ruta_manifiesto, solo_comprobar=False):
 
     c = m["cierre"]
     voz_c = resolver(c["voz"], base, cache)
+    if recortar:
+        voz_c = recortar_silencios(voz_c, trabajo / "voz-cierre.wav")
     dv = duracion(voz_c)
     dur_c = max(float(c.get("duracion_min", 2.5)), retardo + dv + 0.6)
     logo = resolver(c["logo"], base, cache) if c.get("logo") else LOGO

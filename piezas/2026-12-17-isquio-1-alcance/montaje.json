@@ -1,0 +1,20 @@
+{
+  "medios": ".",
+  "aviso_ia": "Imágenes y voz generadas con IA",
+  "musica": { "archivo": "", "volumen": 0.15 },
+  "planos": [
+    { "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261217_214953_c5c7dbdf-a785-4cac-869e-ad1eed8b0663.png", "voz": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261218_164840_f39e3b71-1cc1-4420-9eb4-fdcd53a5b6f5.mp3", "rotulo": "Volvió *el domingo.*", "subtitulo": "Volvió a jugar el *domingo.*" },
+    { "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261217_214953_cbc083fa-a172-41cf-89d8-274f3b979117.png", "voz": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261218_164839_0484ab73-d3b0-4433-a14f-e4588baedfc8.mp3", "rotulo": "El martes, *otra vez aquí.*", "subtitulo": "El martes estaba otra vez en la *camilla.*" },
+    { "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261217_214955_41cbc135-4ccc-41b5-86e1-8cfcf0c5c71e.png", "voz": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261218_164839_df33ed38-cdac-423c-b8f2-21c1945789a9.mp3", "rotulo": "¿Qué *falló?*", "subtitulo": "¿Qué *falló?*", "duracion": 2.5 },
+    { "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261217_214953_9a8b1d0e-c4e9-4a1b-8166-82258d99409d.png", "voz": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261218_164840_7cd77df8-1286-41dd-a75a-1c52a6c185f9.mp3", "rotulo": "Excel · GPS · papel · *WhatsApp*", "subtitulo": "Los datos estaban. Pero cada uno *en un sitio.*" },
+    { "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261217_214954_64ecab7a-7e53-4fb2-9b80-a5b82b6e2382.png", "voz": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261218_164840_317936de-c6ae-4e95-b6e8-4d7859c42a2c.mp3", "subtitulo": "La fuerza, en un *Excel.* El dolor, en un audio de *WhatsApp.*" },
+    { "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261217_214954_d12922f1-3d42-462b-b56a-886a9d22fb36.png", "voz": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261218_164840_96ba504f-27a9-4087-91ba-39f1f6118d12.mp3", "rotulo": "04:59", "mono": true, "subtitulo": "Y el alta se decidió como se decide casi siempre. *A ojo.*" },
+    { "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261217_214954_af9ceac2-f1b3-4934-a653-c9f1f050e051.png", "voz": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261218_164907_97511f01-ecc4-42ed-8ab4-97e73a21e363.mp3", "rotulo": "También se gana *con datos.*", "subtitulo": "Los últimos cinco minutos de una readaptación también se ganan con *datos.*" }
+  ],
+  "cierre": {
+    "cta": "*Síguenos*",
+    "linea": "Cada semana, una decisión que importa.",
+    "voz": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261218_164840_aee6a374-4e19-4a87-90c4-a6790a359a6b.mp3",
+    "subtitulo": "Síguenos. Cada semana, una decisión que importa."
+  }
+}

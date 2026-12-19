@@ -15,6 +15,8 @@ Para el paso de locución de 03_video. **Una sola voz de marca** para todos los 
 
 La voz elegida se apunta en `../memoria/decisiones.md` con su `voice_id` y `voice_type`.
 
+**Voz actual (provisional, 18-12-2026): Julian**, catálogo de Higgsfield, `voice_id` `95429266-c0ac-4137-a209-63b8812b0f23`, `voice_type` `preset`, `seed_audio`, mp3. Primera pieza: isquio 1 (alcance) con `speech_rate` -10.
+
 ## Dirección por etapa (`seed_audio`)
 | Etapa | `speech_rate` | Cómo |
 |---|---|---|
