@@ -15,7 +15,13 @@ Para el paso de locución de 03_video. **Una sola voz de marca** para todos los 
 
 La voz elegida se apunta en `../memoria/decisiones.md` con su `voice_id` y `voice_type`.
 
-**Voz actual (provisional, 18-12-2026): Julian**, catálogo de Higgsfield, `voice_id` `95429266-c0ac-4137-a209-63b8812b0f23`, `voice_type` `preset`, `seed_audio`, mp3. Primera pieza: isquio 1 (alcance) con `speech_rate` -10.
+**Descartadas (19-12-2026): las voces de catálogo de Higgsfield.** Probamos Julian y Samu la vetó: «no es una voz nativa en español». El catálogo (`list_voices`) no indica idioma ni acento y sus voces son de origen inglés: al hablar español arrastran acento. No se vuelve a usar una voz de catálogo en español. Camino: voz clonada de una persona real (opción 1).
+
+### Grabar la voz para clonar
+- Móvil a un palmo de la boca, habitación pequeña con muebles o ropa (sin eco), sin música ni ventilador. Nota de voz o grabadora, el archivo tal cual (m4a, mp3 o wav).
+- 45-60 s, leyendo con calma y en el tono del vídeo (contando algo a un compañero, no anunciando). Si te trabas, sigue: se recorta luego.
+- Texto para leer: [voz-texto-clonado.md](voz-texto-clonado.md).
+- Quien presta la voz da su permiso por escrito (vale un mensaje) y se apunta en `../memoria/decisiones.md`.
 
 ## Dirección por etapa (`seed_audio`)
 | Etapa | `speech_rate` | Cómo |
