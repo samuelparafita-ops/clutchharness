@@ -14,11 +14,11 @@
 | 1 | 04:59 · Q4 · DIF. 5 PTS | Esto es Clutch. | Eslogan «Elite decisions. Zero noise.» · La plataforma para fisios, readaptadores y preparadores físicos que quieren marcar la diferencia y ser prácticos en su trabajo. (símbolo grande, «Desliza →») |
 | 2 | El problema | Hoy decides con los datos **repartidos.** | Información dispersa (Excel, papel, WhatsApp, GPS, plataforma de fuerza) · Tiempo perdido · Decisiones a ciegas |
 | 3 | Qué es Clutch | Es un **sistema de trabajo** para fisios y readaptadores. | Antetítulo «No es una app más». Valoración, programación, carga y readaptación de cada atleta, en un solo sitio. / Para que decidas mejor y pierdas menos tiempo. |
-| 4 | Un atleta · una ficha | Lo que registras una vez aparece **donde hace falta.** | Atletas · Valoraciones · Programación · Carga y wellness · GPS · Mi Clínica (una línea cada uno) |
+| 4 | Un atleta · una ficha | Todo tu trabajo, **en un solo sistema.** | Mosaico de 6 pantallas de la app con su etiqueta: Atletas · Programación · Valoraciones · Carga y wellness · GPS · Mi Clínica. Nota: «Pantallas ilustrativas · datos ficticios». Maquetas sacadas del dossier comercial (PR 11). |
 | 5 | Hilar fino | Lo que lo hace **distinto.** | 01 Readaptación por criterios (LSI 84 % → Fase 3 ✓) · 02 Avisos antes que el problema (ACWR 1,62 ▲) · 03 Trabajo reutilizable |
 | 6 | Q4 · DIF. 5 PTS | Logo horizontal con eslogan | Lanzamos la semana del 21·01·2027 · botón «Guárdalo y síguenos» · Para estar en el primer partido. |
 
-Los datos de la diapositiva 5 (LSI 84 %, ACWR 1,62) son ilustrativos, no de un atleta real.
+Las pantallas de la diapositiva 4 son maquetas con datos ficticios, no capturas de la app real. Los datos de la diapositiva 5 (LSI 84 %, ACWR 1,62) son ilustrativos, no de un atleta real.
 
 ## Caption (84 palabras)
 
