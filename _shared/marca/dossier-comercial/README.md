@@ -1,7 +1,7 @@
 # Dossier comercial · para posibles clientes
 
 PDF de 17 páginas (A4 apaisado, fondo negro) para enviar a fisios, readaptadores, preparadores y clínicas.
-PDF entregado: `/mnt/project-files/comercial/Clutch_Dossier_comercial_v6.pdf` (los PDF no se suben al repo).
+PDF entregado: `/mnt/project-files/comercial/Clutch_Dossier_comercial_v7.pdf` (los PDF no se suben al repo).
 
 - Fuente: `dossier.html` (+ `img/`). Contenido sacado de `../producto.md`, `../identidad.md` y `../mensajes.md`.
 - v4 (19-12-2026): ajustado al alcance real de la v2 (doc «Alcance de la iteración CLUTCH v2»): fuera GPS, Match Day, CSV, criterios automáticos; nueva página «En camino».
@@ -16,3 +16,4 @@ Para Samu / pendiente:
 - **Para Samu:** confirmar que la app puede limitar atletas activos y profesionales por plan, y separar esas funciones entre Básico y Pro.
 - Para Samu: `_shared/marca/producto.md` describe la versión completa; no coincide con el alcance de la v2.
 - v6: carga interna/externa y ACWR SÍ están en la app (Fabián, 19-12-2026); solo falta decidir la fórmula. Van en el Básico.
+- v7: el Pro añade soporte directo con los desarrolladores y código de afiliado (Fabián, 19-12-2026). Para Samu: definir cómo funciona el código de afiliado.
