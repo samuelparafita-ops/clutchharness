@@ -2,7 +2,7 @@
 titulo: Qué es Clutch
 description: Carrusel de presentación: qué es Clutch, de dónde sale el nombre y qué resuelve
 canal: instagram
-formato: carrusel 4:5 (9 diapositivas)
+formato: carrusel 4:5 (6 diapositivas)
 autor: fabian
 fecha: 2026-12-19
 estado: brief
@@ -15,7 +15,7 @@ lleva_video: no
 Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CONTEXT.md` de la raíz).
 
 ## Brief
-- Tema: Presentar Clutch como sistema de trabajo (no «una app más»): el momento clutch del baloncesto trasladado a la decisión del fisio y el readaptador, los 3 problemas (datos dispersos, tiempo perdido, decisiones a ciegas), qué reúne Clutch, qué lo hace distinto y lanzamiento en enero de 2027.
+- Tema: Qué es Clutch, directo y al grano: el problema (datos repartidos), qué es (sistema de trabajo para fisios y readaptadores), qué reúne, qué lo hace distinto y CTA. Portada con el eslogan «Elite decisions. Zero noise.». Sin historia del nombre ni del origen (pedido por Fabián).
 - Tipo de vídeo: no aplica (carrusel sin vídeo).
 - Serie: pieza fija de presentación; candidata a post fijado del perfil.
 - Objetivo (alcance, leads, autoridad): alcance y reconocimiento de marca.
