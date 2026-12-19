@@ -11,7 +11,9 @@
 - **Lo que nunca decimos (propuesta):** revolucionario, disruptivo, game changer, sinergia, «el mejor/el único» sin pruebas, promesas médicas («evita lesiones»), exceso de emojis.
 - **Tú o usted (propuesta):** tú. Español de España; se mantienen términos técnicos de la profesión (RTP, ACWR, LSI, match day, wellness).
 - **Metáfora de marca (propuesta):** el último cuarto: reloj 04:59, marcador, tiempo muerto, último tiro. Como recurso, no en cada frase.
-- **Eslóganes (propuesta):** «Decide como un clutch» · «Sencillo de usar. Profundo cuando lo necesitas» · «Los últimos 5 minutos se ganan con datos».
+- **Eslogan oficial (Fabián, 2026-12-19):** «Elite decisions. Zero noise.» Va en el logo horizontal ([logo-clutch-horizontal-eslogan.png](logo-clutch-horizontal-eslogan.png)), sobre negro #000.
+- **Sistema de logo y piezas:** [branding/](branding/Clutch_Sistema_de_logo_y_piezas_v1.pdf) (bocetos de versiones y plantillas, 2026-12-19).
+- **Otros eslóganes (propuesta, secundarios):** «Decide como un clutch» · «Sencillo de usar. Profundo cuando lo necesitas» · «Los últimos 5 minutos se ganan con datos».
 - **Logotipo (final, Fabián 2026-12-17):** [logo-clutch.jpg](logo-clutch.jpg). Símbolo en C de dos arcos: uno degradado rojo→naranja, otro blanco→gris, sobre fondo gris muy oscuro.
 - **Colores (oficiales, del logo):** gris pista #222222 (fondo), degradado Clutch #FF3734 → #FF8F4C, degradado plata #8A8A8A → #FFFFFF, blanco #FFFFFF. Acento plano: #FF6049.
 - **Tipografía (propuesta):** Inter Display (titulares), Inter (texto), JetBrains Mono (cifras).
