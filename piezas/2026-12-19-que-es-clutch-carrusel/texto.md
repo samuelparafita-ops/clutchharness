@@ -11,7 +11,7 @@
 
 | # | Sello | Titular | Texto |
 |---|---|---|---|
-| 1 | 04:59 · Q4 · DIF. 5 PTS | Esto es Clutch. | Eslogan «Elite decisions. Zero noise.» · La plataforma para fisios, readaptadores y preparadores físicos que quieren ser decisivos y mantenerlo simple. (símbolo grande, «Desliza →») |
+| 1 | 04:59 · Q4 · DIF. 5 PTS | Esto es Clutch. | Eslogan «Elite decisions. Zero noise.» · La plataforma para fisios, readaptadores y preparadores físicos que quieren marcar la diferencia y ser prácticos en su trabajo. (símbolo grande, «Desliza →») |
 | 2 | El problema | Hoy decides con los datos **repartidos.** | Información dispersa (Excel, papel, WhatsApp, GPS, plataforma de fuerza) · Tiempo perdido · Decisiones a ciegas |
 | 3 | Qué es Clutch | Es un **sistema de trabajo** para fisios y readaptadores. | Antetítulo «No es una app más». Valoración, programación, carga y readaptación de cada atleta, en un solo sitio. / Para que decidas mejor y pierdas menos tiempo. |
 | 4 | Un atleta · una ficha | Lo que registras una vez aparece **donde hace falta.** | Atletas · Valoraciones · Programación · Carga y wellness · GPS · Mi Clínica (una línea cada uno) |
