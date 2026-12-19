@@ -64,6 +64,20 @@
      letter-spacing:.06em;text-transform:uppercase;background:rgba(0,0,0,.82);border:1px solid #3A3A3A;border-radius:8px;padding:5px 10px}
   .shot figcaption:before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:#FF5343;margin-right:8px;vertical-align:1px}
 
+  /* caos y junta */
+  .caos{position:relative;height:520px;margin:30px 0}
+  .caos span{position:absolute;font-family:"JetBrains Mono",monospace;font-weight:700;font-size:34px;padding:16px 26px;border-radius:14px;
+     background:#1A1A1A;border:1px solid #333;color:#CFCFCF;letter-spacing:.06em;box-shadow:0 20px 40px rgba(0,0,0,.6)}
+  .caos .t1{left:0;top:20px;transform:rotate(-6deg)} .caos .t2{left:420px;top:0;transform:rotate(5deg)}
+  .caos .t3{left:120px;top:170px;transform:rotate(3deg)} .caos .t4{left:600px;top:150px;transform:rotate(-8deg);border-color:#FF5343;color:#FF5343}
+  .caos .t5{left:0;top:340px;transform:rotate(-3deg)} .caos .t6{left:580px;top:270px;transform:rotate(7deg)}
+  .caos .t7{left:360px;top:440px;transform:rotate(-4deg)}
+  .junta{display:flex;flex-direction:column;align-items:center;gap:26px;margin:60px 0 50px}
+  .junta img{width:420px}
+  .junta .fila{display:flex;gap:22px}
+  .junta .fila span{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:30px;letter-spacing:.08em;padding:14px 24px;border-radius:12px;background:#1A1A1A;border:1px solid #333}
+  .shot.grande{margin-top:40px}
+
   /* 7 distinto */
   .dist{display:flex;flex-direction:column;gap:22px;margin-top:50px}
   .dist .card{display:grid;grid-template-columns:auto 1fr;gap:6px 30px;align-items:start}
@@ -107,26 +121,28 @@
 <section class="s">
   <div class="top mono"><span><span class="reloj">04:59</span>EL PROBLEMA</span><span>02/06</span></div>
   <div class="mid">
-  <div class="h h3" style="margin-top:80px">Hoy decides con los datos <span class="acento">repartidos.</span></div>
-  <div class="prob">
-    <div class="card"><h4>Información dispersa</h4><p>Cada dato vive en un sitio distinto.</p>
-      <div class="chips"><span class="chip">EXCEL</span><span class="chip">PAPEL</span><span class="chip">WHATSAPP</span><span class="chip">GPS</span><span class="chip">PLATAFORMA DE FUERZA</span></div></div>
-    <div class="card"><h4>Tiempo perdido</h4><p>Horas pasando datos a mano y montando informes en lugar de estar con el atleta.</p></div>
-    <div class="card"><h4>Decisiones a ciegas</h4><p>Sin ver juntos dolor, carga, wellness y tests, el alta depende demasiado de la intuición.</p></div>
+  <div class="h h2">Tus datos,<br><span class="acento">repartidos.</span></div>
+  <div class="caos">
+    <span class="t1">EXCEL</span><span class="t2">PAPEL</span><span class="t3">WHATSAPP</span>
+    <span class="t4">GPS</span><span class="t5">PLATAFORMA DE FUERZA</span><span class="t6">FORMULARIOS</span><span class="t7">NOTAS</span>
   </div>
+  <p class="p" style="color:#fff;font-weight:600">Y al final, decides a ojo.</p>
   </div>
   <div class="bot mono"><img src="letras.png" alt="Clutch"><span>→</span></div>
 </section>
 
 <!-- 3 · QUÉ ES -->
 <section class="s">
-  <div class="glow" style="width:620px;height:620px;left:-240px;top:380px;background:#FF8F4C;opacity:.22"></div>
+  <div class="glow" style="width:620px;height:620px;left:230px;top:520px;background:#FF3734;opacity:.25"></div>
   <div class="top mono"><span><span class="reloj">04:59</span>QUÉ ES CLUTCH</span><span>03/06</span></div>
   <div class="mid">
-  <div class="etq" style="margin-top:150px">No es una app más</div>
-  <div class="h h2" style="margin-top:28px">Es un <span class="acento">sistema de trabajo</span> para fisios y readaptadores.</div>
-  <p class="p" style="margin-top:56px">Valoración, programación, carga y readaptación de cada atleta, en un solo sitio.</p>
-  <p class="p" style="margin-top:28px;color:#fff;font-weight:600">Para que decidas mejor y pierdas menos tiempo.</p>
+  <div class="h h2">Clutch lo junta <span class="acento">todo.</span></div>
+  <div class="junta">
+    <div class="fila"><span>VALORACIÓN</span><span>PROGRAMACIÓN</span></div>
+    <img src="simbolo.png" alt="Clutch">
+    <div class="fila"><span>CARGA</span><span>READAPTACIÓN</span></div>
+  </div>
+  <p class="p" style="color:#fff;font-weight:600;text-align:center">Un sistema de trabajo. Una ficha por atleta.</p>
   </div>
   <div class="bot mono"><img src="letras.png" alt="Clutch"><span>→</span></div>
 </section>
@@ -135,7 +151,7 @@
 <section class="s">
   <div class="top mono"><span><span class="reloj">04:59</span>UN ATLETA · UNA FICHA</span><span>04/06</span></div>
   <div class="mid">
-  <div class="h h3" style="font-size:58px">Todo tu trabajo, <span class="acento">en un solo sistema.</span></div>
+  <div class="h h3" style="font-size:58px">Todo, en <span class="acento">un solo sitio.</span></div>
   <div class="mosaico">
     <figure class="shot"><img src="app-atletas.jpg" alt="Pantalla de Atletas"><figcaption>Atletas</figcaption></figure>
     <figure class="shot"><img src="app-rendimiento.jpg" alt="Pantalla de Z-score y perfil F-V"><figcaption>Z-score y perfil F-V</figcaption></figure>
@@ -150,19 +166,11 @@
 <section class="s">
   <div class="top mono"><span><span class="reloj">04:59</span>HILAR FINO</span><span>05/06</span></div>
   <div class="mid">
-  <div class="h h3" style="margin-top:70px">Lo que lo hace <span class="acento">distinto.</span></div>
-  <div class="dist">
-    <div class="card"><span class="n">01</span><h4>Readaptación por criterios</h4>
-      <div><p>Un mapa de recuperación por fases. Pasas de fase cuando se cumplen los criterios.</p>
-      <div class="dato"><span class="pill">LSI 84 %</span><span class="pill ok">FASE 3 ✓</span></div></div></div>
-    <div class="card"><span class="n">02</span><h4>Avisos antes que el problema</h4>
-      <div><p>Dolor alto, ACWR fuera de zona o un cuestionario sin responder. Tú pones los umbrales.</p>
-      <div class="dato"><span class="pill al">ACWR 1,62 ▲</span><span class="pill">REVISAR CARGA</span></div></div></div>
-    <div class="card"><span class="n">03</span><h4>Trabajo reutilizable</h4>
-      <p>Ejercicios, sesiones y protocolos: los guardas una vez y los aplicas en segundos.</p></div>
+  <div class="h h2">Pasa de fase<br><span class="acento">con criterio.</span></div>
+  <figure class="shot grande"><img src="app-readaptacion.jpg" alt="Mapa de recuperación por fases con criterios"></figure>
+  <div class="dato" style="margin-top:28px;font-size:26px"><span class="pill ok">CRITERIOS AUTOMÁTICOS</span><span class="pill al">AVISOS SI ALGO SE SALE</span></div>
   </div>
-  </div>
-  <div class="bot mono"><img src="letras.png" alt="Clutch"><span>→</span></div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span style="font-size:18px">PANTALLA ILUSTRATIVA · DATOS FICTICIOS</span></div>
 </section>
 
 <!-- 6 · CTA -->
@@ -173,7 +181,6 @@
   <div class="mono" style="margin-top:110px;font-size:26px;color:var(--gris);letter-spacing:.14em">LANZAMOS LA SEMANA DEL</div>
   <div class="fecha" style="margin-top:20px">21·01·2027</div>
   <div class="boton">Guárdalo y síguenos</div>
-  <p class="p" style="margin-top:40px">Para estar en el primer partido.</p>
 </section>
 
 </body>
