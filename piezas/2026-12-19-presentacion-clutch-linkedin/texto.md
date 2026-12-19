@@ -16,7 +16,7 @@ Y cuando toca decidir, decides con los datos repartidos.
 
 Por eso hemos creado Clutch: la plataforma para fisios, readaptadores y preparadores físicos que quieren marcar la diferencia y ser prácticos en su trabajo.
 
-Programación, test de salto, perfil fuerza-velocidad y wellness diario de cada atleta, en un solo sitio.
+Programación, test de salto, perfil fuerza-velocidad, carga con ACWR y wellness diario de cada atleta, en un solo sitio.
 Criterios para pasar de fase y avisos cuando el dolor o la carga se salen de zona.
 Y tu atleta responde desde un enlace, sin instalar nada.
 
@@ -35,5 +35,5 @@ Escribe ACCESO en comentarios y te enviamos el dossier de Clutch. Dentro, 15 dí
 - 3 hashtags (máximo del listón). El equipo no sale.
 
 ## Para Samu
-- Revisado (2026-12-19) contra «Alcance de la iteración CLUTCH v2» (Samu, 14-12-2026): fuera GPS, Z-score y «readaptación en una ficha», que no están activos. Criterios de fase (manuales) y aviso «Exceso de dolor y carga» están en «Entra» de esta iteración: confirmar que estarán antes de publicar.
+- Revisado (2026-12-19) contra «Alcance de la iteración CLUTCH v2» (Samu, 14-12-2026): fuera GPS, Z-score y «readaptación en una ficha», que no están activos. Criterios de fase (manuales) y aviso «Exceso de dolor y carga» están en «Entra» de esta iteración: confirmar que estarán antes de publicar. Carga y ACWR: activos según Fabián (2026-12-19), falta decidir la fórmula (media móvil 4 semanas vs EWMA 7/28).
 - CTA (Fabián, 2026-12-19): quien comente «ACCESO» recibe el dossier comercial, y el dossier regala 15 días gratis con datos reales de 5 atletas. Falta decidir quién contesta y cómo se envía el PDF (mensaje privado o enlace). Ver `_shared/marca/abierto.md` punto 5.
