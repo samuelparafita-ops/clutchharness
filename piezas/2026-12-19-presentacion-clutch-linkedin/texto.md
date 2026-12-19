@@ -6,15 +6,17 @@
 - **Imagen sugerida:** el carrusel «Qué es Clutch» en PDF (`carruseles/2026-12-19-que-es-clutch/clutch-que-es-carrusel.pdf`) como documento, o solo la portada.
 - **Créditos gastados:** 0
 
-## Post v2 · más atractivo (pedido por Fabián, 2026-12-19 18:08)
+## Post v2 · viral con hook en escalera (pedido por Fabián, 2026-12-19 18:08)
 
-Lunes, 8:00. Tienes 12 atletas para hoy y la información de cada uno está en un sitio distinto.
+12 atletas.
+4 sitios distintos.
+1 decisión que tomar antes del entreno de las 8:00.
 
 El salto, en una app. La carga, en un Excel. El wellness, en un WhatsApp que nadie ha contestado.
 
-Y aun así te toca decidir: ¿entrena con el grupo, le bajas la carga o se queda fuera?
+¿Entrena con el grupo, le bajas la carga o se queda fuera?
 
-Pasas más tiempo buscando datos que usándolos.
+Y tú, buscando datos en vez de usarlos.
 
 Por eso hemos creado Clutch: la plataforma para fisios, readaptadores y preparadores físicos que quieren marcar la diferencia y ser prácticos en su trabajo.
 
@@ -35,6 +37,8 @@ Lanzamiento esperado: 21 de enero de 2027.
 ¿Quieres verlo antes? Escribe ACCESO en comentarios y te enviamos el dossier de Clutch. Dentro, 15 días de prueba gratis con datos reales de 5 de tus atletas.
 
 #fisioterapia #readaptaciondeportiva #preparacionfisica
+
+Notas de publicación: el hook en escalera (3 líneas que crecen) cabe antes del «ver más». Subir el PDF del carrusel como documento. Responder a cada «ACCESO» en la primera hora: los comentarios empujan el alcance.
 
 ## Post v1 (anterior, gancho elegido por Fabián)
 
