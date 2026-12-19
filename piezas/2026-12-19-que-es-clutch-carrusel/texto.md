@@ -14,7 +14,7 @@
 | 1 | 04:59 · Q4 · DIF. 5 PTS | Esto es Clutch. | Eslogan «Elite decisions. Zero noise.» · La plataforma para fisios, readaptadores y preparadores físicos que quieren marcar la diferencia y ser prácticos en su trabajo. (símbolo grande, «Desliza →») |
 | 2 | El problema | Tus datos, **repartidos.** | Etiquetas desordenadas: Excel · Papel · WhatsApp · GPS · Plataforma de fuerza · Formularios · Notas. / Y al final, decides a ojo. |
 | 3 | Qué es Clutch | Clutch lo junta **todo.** | Símbolo en el centro con Valoración · Programación · Carga · Readaptación. / Un sistema de trabajo. Una ficha por atleta. |
-| 4 | Un atleta · una ficha | Todo, en **un solo sitio.** | Mosaico de 4 pantallas de la app con su etiqueta: Atletas · Z-score y perfil F-V · Carga y wellness · Ejercicios y baterías. Nota: «Pantallas ilustrativas · datos ficticios». Atletas y Carga salen del dossier comercial (PR 11); Z-score/F-V y Ejercicios se maquetaron con el mismo estilo. |
+| 4 | Un atleta · una ficha | Todo, en **un solo sitio.** | Mosaico de 4 pantallas de la app con su etiqueta: Mapa de recuperación · Z-score y perfil F-V · Carga y wellness · Ejercicios y baterías. Nota: «Pantallas ilustrativas · datos ficticios». Mapa y Carga salen del dossier comercial (PR 11); Z-score/F-V y Ejercicios se maquetaron con el mismo estilo. Sin nombres de equipo ni de jugadores: «Atleta 1», «Atleta 2»… |
 | 5 | Hilar fino | Pasa de fase **con criterio.** | Pantalla del mapa de recuperación por fases con criterios (ilustrativa). Etiquetas: Criterios automáticos · Avisos si algo se sale. |
 | 6 | Q4 · DIF. 5 PTS | Logo horizontal con eslogan | Lanzamos la semana del 21·01·2027 · botón «Guárdalo y síguenos». |
 
