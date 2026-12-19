@@ -10,15 +10,15 @@
 
 Pasas más tiempo buscando datos que usándolos.
 
-Si eres fisio, readaptador o preparador físico, ya sabes cómo va: la valoración en un Excel, la carga en otro, el wellness por WhatsApp y el GPS en su plataforma.
+Si eres fisio, readaptador o preparador físico, ya sabes cómo va: la programación en un Excel, los saltos en otra app y el wellness por WhatsApp.
 
 Y cuando toca decidir, decides con los datos repartidos.
 
 Por eso hemos creado Clutch: la plataforma para fisios, readaptadores y preparadores físicos que quieren marcar la diferencia y ser prácticos en su trabajo.
 
-Valoración, programación, carga y readaptación de cada atleta, en una sola ficha.
-Criterios para pasar de fase, Z-score y perfil fuerza-velocidad.
-Y un aviso cuando algo se sale de zona.
+Programación, test de salto, perfil fuerza-velocidad y wellness diario de cada atleta, en un solo sitio.
+Criterios para pasar de fase y avisos cuando el dolor o la carga se salen de zona.
+Y tu atleta responde desde un enlace, sin instalar nada.
 
 No es una app más. Es un sistema de trabajo.
 
@@ -35,4 +35,5 @@ Escribe ACCESO en comentarios y te enviamos el dossier de Clutch. Dentro, 15 dí
 - 3 hashtags (máximo del listón). El equipo no sale.
 
 ## Para Samu
+- Revisado (2026-12-19) contra «Alcance de la iteración CLUTCH v2» (Samu, 14-12-2026): fuera GPS, Z-score y «readaptación en una ficha», que no están activos. Criterios de fase (manuales) y aviso «Exceso de dolor y carga» están en «Entra» de esta iteración: confirmar que estarán antes de publicar.
 - CTA (Fabián, 2026-12-19): quien comente «ACCESO» recibe el dossier comercial, y el dossier regala 15 días gratis con datos reales de 5 atletas. Falta decidir quién contesta y cómo se envía el PDF (mensaje privado o enlace). Ver `_shared/marca/abierto.md` punto 5.
