@@ -3,7 +3,7 @@
 - **Título y fecha:** Presentación de Clutch · 2026-12-19
 - **Canal:** LinkedIn
 - **Estado:** borrador → para revisión de Samu
-- **Imagen:** una única imagen 1080×1350 con resumen visual + CTA: `diseno/imagen.html` (exportar con `node diseno/exportar.js`). PNG en la carpeta del proyecto `linkedin/2026-12-19-presentacion-clutch/clutch-linkedin-resumen.png`. Pantalla ilustrativa con datos ficticios; solo funciones activas.
+- **Imagen:** una única imagen 1080×1350 con resumen visual + CTA: `diseno/imagen.html` (exportar con `node diseno/exportar.js`). PNG en la carpeta del proyecto `linkedin/2026-12-19-presentacion-clutch/clutch-linkedin-resumen.png`. Logo horizontal con eslogan + mosaico de 4 pantallas (ficha, carga y wellness, programación, ejercicios), ilustrativas con datos ficticios; solo funciones activas.
 - **Créditos gastados:** 0
 
 ## Post v3 · directo al dolor (pedido por Fabián, 2026-12-19 18:17)
