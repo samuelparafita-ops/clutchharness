@@ -3,7 +3,7 @@
 - **Título y fecha:** Datos perdidos · 2026-12-20
 - **Canal:** LinkedIn
 - **Estado:** borrador → para revisión de Samu
-- **Imagen:** ninguna (solo texto)
+- **Imagen:** 1080×1350, diseño propio: `diseno/imagen.html` (`node diseno/exportar.js`). PNG en la carpeta del proyecto `linkedin/2026-12-20-datos-perdidos/clutch-linkedin-datos-perdidos.png`. Búsqueda «CMJ · Atleta 1 · septiembre» con 0 resultados y los sitios donde se perdió el dato.
 - **Créditos gastados:** 0
 - **Ángulo:** dolor puro: la información que se pierde y lo que cuesta. Sin lead magnet ni venta. Fabián pidió separarlo del ángulo «trabajar online» (va en `2026-12-20-empezar-a-trabajar-online-linkedin`).
 
