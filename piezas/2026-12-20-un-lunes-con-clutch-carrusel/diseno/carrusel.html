@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Carrusel · Un lunes con Clutch</title>
+<!-- Fuente del carrusel. Cada <section class="s"> es una diapositiva 1080×1350 (4:5).
+     Mismo sistema visual que «Qué es Clutch». Las pantallas son maquetas HTML con datos ficticios.
+     Exportar: node exportar.js. -->
+<style>
+  :root{
+    --negro:#000; --sup:#1A1A1A; --linea:#2A2A2A; --blanco:#fff; --gris:#9A9A9A;
+    --rojo:#FF5343; --deg:linear-gradient(90deg,#FF3734,#FF8F4C);
+    --plata:linear-gradient(180deg,#FFFFFF,#B2B2B2);
+    --verde:#22C55E; --ambar:#E0A030;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#111;font-family:"Inter",sans-serif;color:var(--blanco)}
+  .s{width:1080px;height:1350px;background:var(--negro);position:relative;overflow:hidden;
+     padding:84px 88px;display:flex;flex-direction:column;margin:0 auto 40px}
+  .mono{font-family:"JetBrains Mono",monospace;letter-spacing:.06em}
+  .top{display:flex;justify-content:space-between;align-items:center;font-size:24px;color:var(--gris)}
+  .top .reloj{color:var(--rojo);font-weight:800;font-size:30px;margin-right:18px}
+  .mid{flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:30px}
+  .bot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:22px;color:var(--gris)}
+  .bot img{height:44px}
+  .h{font-family:"Inter Display","Inter",sans-serif;font-weight:800;line-height:1.04;letter-spacing:-.02em}
+  .acento{background:var(--deg);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .plata{background:var(--plata);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .p{font-size:34px;line-height:1.38;color:#D6D6D6}
+  .p b{color:#fff}
+  .etq{font-family:"JetBrains Mono",monospace;font-size:24px;letter-spacing:.14em;color:var(--rojo);text-transform:uppercase}
+  .glow{position:absolute;border-radius:50%;filter:blur(120px);opacity:.35;pointer-events:none}
+  .aviso-pie{font-size:18px}
+
+  /* pantallas (maquetas) */
+  .app{background:#0B0B0B;border:1px solid #2A2A2A;border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.6);padding:30px 34px;position:relative}
+  .app .tit{font-family:"Inter Display";font-weight:800;font-size:32px}
+  .app .sub{font-size:20px;color:#8A8A8A;margin-top:4px}
+  .lbl{font-family:"JetBrains Mono",monospace;font-size:17px;letter-spacing:.1em;color:#8A8A8A;text-transform:uppercase}
+  .pill{font-family:"JetBrains Mono",monospace;font-size:18px;padding:5px 12px;border-radius:999px;border:1px solid #3A3A3A;color:#DADADA;white-space:nowrap}
+  .pill.al{border-color:#FF5343;color:#FF5343}.pill.ok{border-color:var(--verde);color:var(--verde)}.pill.am{border-color:var(--ambar);color:var(--ambar)}
+  .fila{display:flex;justify-content:space-between;align-items:center}
+  .etiq{position:absolute;left:14px;bottom:14px;font-family:"JetBrains Mono",monospace;font-size:15px;font-weight:700;color:#fff;
+     letter-spacing:.06em;text-transform:uppercase;background:rgba(0,0,0,.85);border:1px solid #3A3A3A;border-radius:8px;padding:5px 10px}
+  .etiq:before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:#FF5343;margin-right:8px;vertical-align:1px}
+
+  /* 1 portada · agenda */
+  .agenda{margin-top:56px;display:flex;flex-direction:column;gap:0;border-left:2px solid #2A2A2A;margin-left:10px}
+  .agenda div{display:flex;gap:28px;align-items:baseline;padding:12px 0 12px 32px;position:relative;font-size:32px;color:#D6D6D6}
+  .agenda div:before{content:"";position:absolute;left:-9px;top:26px;width:16px;height:16px;border-radius:50%;background:#000;border:2px solid var(--rojo)}
+  .agenda .hora{font-family:"JetBrains Mono";font-weight:800;color:var(--rojo);font-size:28px;min-width:96px}
+
+  /* 2 wellness: móvil + tabla */
+  .duo{display:flex;gap:28px;align-items:flex-start;margin-top:40px}
+  .movil{width:330px;flex:none;background:#0B0B0B;border:2px solid #333;border-radius:44px;padding:26px 22px 28px;box-shadow:0 18px 40px rgba(0,0,0,.6)}
+  .movil .url{font-family:"JetBrains Mono";font-size:14px;color:#8A8A8A;background:#161616;border-radius:999px;padding:7px 12px;text-align:center}
+  .movil h5{font-family:"Inter Display";font-size:24px;font-weight:800;margin:18px 0 4px}
+  .movil .q{margin-top:16px;font-size:18px;color:#CFCFCF}
+  .esc{display:flex;gap:6px;margin-top:8px}
+  .esc span{flex:1;height:38px;border-radius:9px;background:#1C1C1C;border:1px solid #2E2E2E;font-family:"JetBrains Mono";font-size:16px;color:#777;display:flex;align-items:center;justify-content:center}
+  .esc span.on{background:#2A1512;border-color:#FF5343;color:#fff}
+  .movil .env{margin-top:22px;background:var(--deg);color:#000;font-weight:800;text-align:center;border-radius:14px;padding:14px;font-size:20px}
+  .tabla{flex:1}
+  .tabla .r{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:6px;align-items:center;margin-top:8px;font-size:19px}
+  .tabla .r.cab{color:#8A8A8A;font-family:"JetBrains Mono";font-size:15px;letter-spacing:.06em;margin-top:18px}
+  .c{height:44px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:"JetBrains Mono";font-size:18px}
+  .c.v{background:#1B5E36}.c.a{background:#7A5A1A}.c.rj{background:#8A2B2B}.c.n{background:#1C1C1C;color:#666}
+
+  /* 3 aviso: inicio */
+  .alerta{border:1px solid #FF5343;background:linear-gradient(90deg,rgba(255,55,52,.14),rgba(255,55,52,.03));border-radius:14px;padding:22px 24px;margin-top:22px}
+  .alerta .t{font-weight:800;font-size:26px;display:flex;align-items:center;gap:12px}
+  .alerta .t:before{content:"";width:12px;height:12px;border-radius:50%;background:#FF5343;box-shadow:0 0 0 6px rgba(255,83,67,.2)}
+  .datos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+  .datos div{background:#141414;border:1px solid #2A2A2A;border-radius:12px;padding:14px 16px}
+  .datos b{display:block;font-family:"JetBrains Mono";font-size:30px;margin-top:6px}
+  .lista .it{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-top:1px solid #222;font-size:22px;color:#CFCFCF}
+
+  /* 4 sesión */
+  .ej{display:grid;grid-template-columns:1.7fr 1fr 1fr;gap:10px;align-items:center;padding:16px 0;border-top:1px solid #222;font-size:23px}
+  .ej .antes{font-family:"JetBrains Mono";color:#6A6A6A;text-decoration:line-through;font-size:20px}
+  .ej .ahora{font-family:"JetBrains Mono";color:#fff;font-weight:700;font-size:22px}
+  .ej.cab{font-family:"JetBrains Mono";font-size:15px;color:#8A8A8A;letter-spacing:.08em;border-top:none;padding-bottom:4px}
+  .ej .cambio{color:var(--rojo)}
+  .btns{display:flex;gap:12px;margin-top:22px}
+  .btn{font-size:19px;padding:12px 18px;border-radius:10px;border:1px solid #3A3A3A;color:#DADADA}
+  .btn.pri{background:var(--deg);border:none;color:#000;font-weight:800}
+
+  /* 5 informe + chat */
+  .chat{margin-top:22px;display:flex;flex-direction:column;gap:12px}
+  .burb{max-width:78%;padding:16px 20px;border-radius:18px;font-size:23px;line-height:1.35}
+  .burb.el{background:#1E1E1E;border-top-left-radius:6px;align-self:flex-start;color:#E6E6E6}
+  .burb.yo{background:#2A1512;border:1px solid #5A2620;border-top-right-radius:6px;align-self:flex-end;color:#fff}
+  .burb .quien{font-family:"JetBrains Mono";font-size:14px;color:#8A8A8A;letter-spacing:.08em;display:block;margin-bottom:6px}
+  .adj{display:flex;gap:14px;align-items:center;margin-top:10px;background:#000;border:1px solid #3A3A3A;border-radius:12px;padding:12px 14px}
+  .adj .ic{width:40px;height:48px;border-radius:6px;background:var(--deg);flex:none}
+  .adj b{font-size:20px;display:block}.adj span{font-size:16px;color:#8A8A8A}
+
+  /* 6 planes + cta */
+  .planes{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+  .plan{background:var(--sup);border:1px solid var(--linea);border-radius:20px;padding:30px 32px}
+  .plan.pro{border-color:#FF5343;background:linear-gradient(180deg,rgba(255,55,52,.12),#1A1A1A 60%)}
+  .plan .n{font-family:"JetBrains Mono";font-size:22px;letter-spacing:.14em;color:var(--rojo)}
+  .plan h4{font-family:"Inter Display";font-weight:800;font-size:44px;margin:6px 0 16px}
+  .plan li{list-style:none;font-size:24px;color:#CFCFCF;padding:7px 0 7px 26px;position:relative;line-height:1.3}
+  .plan li:before{content:"";position:absolute;left:0;top:17px;width:10px;height:10px;border-radius:2px;background:var(--rojo)}
+  .cierre{margin-top:46px;display:flex;align-items:center;gap:34px}
+  .boton{background:var(--deg);color:#000;font-weight:800;font-size:46px;padding:20px 48px;border-radius:999px;letter-spacing:.06em}
+</style>
+</head>
+<body>
+
+<!-- 1 · PORTADA -->
+<section class="s">
+  <div class="glow" style="width:700px;height:700px;right:-260px;top:160px;background:#FF3734;opacity:.3"></div>
+  <div class="top mono"><span><span class="reloj">LUN · 08:00</span>ANTES DEL PRIMER ENTRENO</span><span>01/06</span></div>
+  <div class="mid">
+    <div class="etq">Cómo se usa</div>
+    <div class="h" style="font-size:124px;margin-top:22px">Un lunes<br>con <span class="plata">Clutch.</span></div>
+    <p class="p" style="margin-top:36px;max-width:820px">Wellness, avisos, sesión e informe. <b>Todo resuelto antes de que llegue el primer atleta.</b></p>
+    <div class="agenda">
+      <div><span class="hora">08:00</span>Tus atletas rellenan el wellness</div>
+      <div><span class="hora">08:05</span>Salta un aviso de dolor y carga</div>
+      <div><span class="hora">08:15</span>Ajustas su sesión</div>
+      <div><span class="hora">08:20</span>Respondes al entrenador</div>
+    </div>
+  </div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span>DESLIZA →</span></div>
+</section>
+
+<!-- 2 · WELLNESS POR ENLACE -->
+<section class="s">
+  <div class="top mono"><span><span class="reloj">08:00</span>WELLNESS</span><span>02/06</span></div>
+  <div class="mid">
+    <div class="h" style="font-size:66px">Tus atletas responden <span class="acento">desde un enlace.</span></div>
+    <p class="p" style="margin-top:24px">Sin instalar nada. Sueño, fatiga, dolor y ánimo en menos de un minuto. <b>Tú lo ves todo en una tabla.</b></p>
+    <div class="duo">
+      <div class="movil">
+        <div class="url">clutch · wellness</div>
+        <h5>Buenos días, Atleta 3</h5>
+        <div style="font-size:16px;color:#8A8A8A">1 = mal · 5 = muy bien</div>
+        <div class="q">Sueño</div><div class="esc"><span>1</span><span class="on">2</span><span>3</span><span>4</span><span>5</span></div>
+        <div class="q">Fatiga</div><div class="esc"><span>1</span><span class="on">2</span><span>3</span><span>4</span><span>5</span></div>
+        <div class="q">Dolor muscular</div><div class="esc"><span class="on">1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
+        <div class="q">Ánimo</div><div class="esc"><span>1</span><span>2</span><span class="on">3</span><span>4</span><span>5</span></div>
+        <div class="env">Enviar</div>
+      </div>
+      <div class="app tabla" style="padding:26px 24px">
+        <div class="tit" style="font-size:26px">Wellness · hoy</div>
+        <div class="sub" style="font-size:18px">18 de 20 respondidos</div>
+        <div class="r cab"><span></span><span style="text-align:center">SUE</span><span style="text-align:center">FAT</span><span style="text-align:center">DOL</span><span style="text-align:center">ÁNI</span></div>
+        <div class="r"><span>Atleta 1</span><span class="c v">4</span><span class="c v">4</span><span class="c v">4</span><span class="c v">5</span></div>
+        <div class="r"><span>Atleta 2</span><span class="c v">4</span><span class="c a">3</span><span class="c v">4</span><span class="c v">4</span></div>
+        <div class="r" style="color:#fff;font-weight:700"><span>Atleta 3</span><span class="c rj">2</span><span class="c rj">2</span><span class="c rj">1</span><span class="c a">3</span></div>
+        <div class="r"><span>Atleta 4</span><span class="c v">5</span><span class="c v">4</span><span class="c a">3</span><span class="c v">4</span></div>
+        <div class="r"><span>Atleta 5</span><span class="c a">3</span><span class="c v">4</span><span class="c v">4</span><span class="c v">4</span></div>
+        <div class="r"><span>Atleta 6</span><span class="c n">–</span><span class="c n">–</span><span class="c n">–</span><span class="c n">–</span></div>
+        <div class="r"><span>Atleta 7</span><span class="c v">4</span><span class="c v">5</span><span class="c v">4</span><span class="c v">4</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span class="aviso-pie">PANTALLAS ILUSTRATIVAS · DATOS FICTICIOS</span></div>
+</section>
+
+<!-- 3 · AVISO -->
+<section class="s">
+  <div class="glow" style="width:620px;height:620px;right:-260px;top:520px;background:#FF3734;opacity:.22"></div>
+  <div class="top mono"><span><span class="reloj">08:05</span>EL AVISO</span><span>03/06</span></div>
+  <div class="mid">
+    <div class="h" style="font-size:66px">Clutch te avisa <span class="acento">antes del entreno,</span> no después.</div>
+    <p class="p" style="margin-top:24px">Mal descanso, dolor y la carga subiendo. <b>Lo ves nada más abrir Inicio.</b></p>
+    <div class="app" style="margin-top:40px">
+      <div class="fila"><div><div class="tit">Inicio · lunes</div><div class="sub">Requiere tu atención hoy</div></div><span class="pill al">1 aviso</span></div>
+      <div class="alerta">
+        <div class="fila"><div class="t">Exceso de dolor y carga · Atleta 3</div><span class="pill al">revisar</span></div>
+        <div class="datos">
+          <div><span class="lbl">Dolor post-sesión</span><b style="color:#FF5343">6/10</b></div>
+          <div><span class="lbl">ACWR</span><b style="color:#FF5343">1,52</b></div>
+          <div><span class="lbl">Sueño</span><b style="color:#E0A030">2/5</b></div>
+        </div>
+      </div>
+      <div class="lista" style="margin-top:18px">
+        <div class="it"><span>Wellness respondido</span><span class="pill ok">18/20</span></div>
+        <div class="it"><span>Sesiones de hoy</span><span class="pill">6</span></div>
+        <div class="it"><span>Atleta 6 sin responder</span><span class="pill am">recordar</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span class="aviso-pie">PANTALLA ILUSTRATIVA · DATOS FICTICIOS</span></div>
+</section>
+
+<!-- 4 · AJUSTAR SESIÓN -->
+<section class="s">
+  <div class="top mono"><span><span class="reloj">08:15</span>LA SESIÓN</span><span>04/06</span></div>
+  <div class="mid">
+    <div class="h" style="font-size:66px">Ajustas la sesión <span class="acento">en un minuto.</span></div>
+    <p class="p" style="margin-top:24px">Bajas el volumen, cambias el objetivo o partes de una plantilla. <b>El atleta llega con su sesión ya adaptada.</b></p>
+    <div class="app" style="margin-top:40px">
+      <div class="fila"><div><div class="tit">Sesión · Atleta 3</div><div class="sub">Fuerza tren inferior → <span style="color:#FF5343">Recuperación activa</span></div></div><span class="pill am">editada</span></div>
+      <div style="display:flex;gap:10px;margin-top:20px"><span class="pill">RPE objetivo <s style="color:#666">8</s> <b style="color:#fff">5</b></span><span class="pill">45 min</span><span class="pill">3 bloques</span></div>
+      <div style="margin-top:20px">
+        <div class="ej cab"><span>EJERCICIO</span><span>ANTES</span><span>AHORA</span></div>
+        <div class="ej"><span>Sentadilla trasera</span><span class="antes">4×6 · 80%</span><span class="ahora cambio">3×5 · 60%</span></div>
+        <div class="ej"><span>Peso muerto rumano</span><span class="antes">3×8</span><span class="ahora cambio">fuera</span></div>
+        <div class="ej"><span>Puente de glúteo</span><span class="antes">—</span><span class="ahora">3×12</span></div>
+        <div class="ej"><span>Bici · zona 2</span><span class="antes">—</span><span class="ahora">15 min</span></div>
+      </div>
+      <div class="btns"><span class="btn">Partir de plantilla</span><span class="btn">+ Ejercicio</span><span class="btn pri" style="margin-left:auto">Guardar sesión</span></div>
+    </div>
+  </div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span class="aviso-pie">PANTALLA ILUSTRATIVA · DATOS FICTICIOS</span></div>
+</section>
+
+<!-- 5 · RESPONDER AL ENTRENADOR -->
+<section class="s">
+  <div class="top mono"><span><span class="reloj">08:20</span>EL ENTRENADOR</span><span>05/06</span></div>
+  <div class="mid">
+    <div class="h" style="font-size:66px">Y respondes al entrenador <span class="acento">con datos.</span></div>
+    <p class="p" style="margin-top:24px">El informe ya está hecho. Lo compartes en segundos. <b>Sin pasar nada a mano.</b></p>
+    <div class="app" style="margin-top:40px">
+      <div class="lbl">Mensajes</div>
+      <div class="chat">
+        <div class="burb el"><span class="quien">ENTRENADOR</span>¿Cómo está el equipo hoy? ¿Cuento con el 3?</div>
+        <div class="burb yo"><span class="quien" style="color:#FF8F4C">TÚ · 08:20</span>El equipo, bien. El 3 hoy hace recuperación: dolor y carga altos. Mañana lo reviso.
+          <div class="adj"><span class="ic"></span><div><b>Informe wellness · lunes</b><span>Equipo · media y avisos · PDF</span></div></div>
+        </div>
+        <div class="burb el"><span class="quien">ENTRENADOR</span>Perfecto, gracias 👍</div>
+      </div>
+    </div>
+  </div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span class="aviso-pie">PANTALLA ILUSTRATIVA · DATOS FICTICIOS</span></div>
+</section>
+
+<!-- 6 · PLANES + CTA -->
+<section class="s">
+  <div class="glow" style="width:760px;height:760px;left:160px;top:640px;background:#FF3734;opacity:.16"></div>
+  <div class="top mono"><span><span class="reloj">08:21</span>A ENTRENAR</span><span>06/06</span></div>
+  <div class="mid">
+    <div class="h" style="font-size:66px">Dos planes. <span class="acento">El mismo lunes.</span></div>
+    <div class="planes">
+      <div class="plan"><div class="n">BÁSICO</div><h4>Para ti</h4>
+        <ul><li>1 profesional</li><li>Hasta 25 atletas</li><li>Wellness, avisos, carga y ACWR</li><li>Programación y plantillas</li></ul></div>
+      <div class="plan pro"><div class="n">PRO</div><h4>Para tu equipo</h4>
+        <ul><li>Hasta 5 profesionales</li><li>Hasta 60 atletas</li><li>Media y comparativas de equipo</li><li>Informe de wellness del equipo</li></ul></div>
+    </div>
+    <div class="mono" style="margin-top:54px;font-size:24px;color:var(--gris);letter-spacing:.14em">LANZAMIENTO ESPERADO · <span style="color:var(--rojo);font-weight:800">21·01·2027</span></div>
+    <div class="cierre">
+      <div class="boton">ACCESO</div>
+      <p class="p" style="font-size:32px;line-height:1.3">Escríbelo y te damos<br><b>15 días de prueba gratis.</b></p>
+    </div>
+  </div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span style="font-size:20px">ELITE DECISIONS. ZERO NOISE.</span></div>
+</section>
+
+</body>
+</html>
