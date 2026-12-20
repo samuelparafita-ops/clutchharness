@@ -3,13 +3,13 @@
 - **Título y fecha:** La historia de Clutch · 2026-12-20
 - **Canal:** LinkedIn (perfil personal de Fabián, en primera persona)
 - **Estado:** borrador → para revisión de Samu
-- **Imagen:** 1080×1350, diseño propio: `diseno/imagen.html` (`node diseno/exportar.js`). PNG en la carpeta del proyecto `linkedin/2026-12-20-historia-de-clutch/clutch-linkedin-historia.png`. Línea de tiempo: máster (apuntes dispersos) → su Excel (etiqueta «400 €»); titular = hook «Me ofrecieron 400 € por un Excel.» → Clutch (ficha del atleta, ilustrativa). Alternativa: foto real de Fabián o foto generada con Higgsfield (de pago, pendiente de su «sí»).
+- **Imagen:** 1080×1350, diseño propio: `diseno/imagen.html` (`node diseno/exportar.js`). PNG en la carpeta del proyecto `linkedin/2026-12-20-historia-de-clutch/clutch-linkedin-historia.png`. Línea de tiempo: máster (apuntes dispersos) → su Excel (etiqueta «500 €»); titular = hook «Me ofrecieron 500 € por un Excel.» → Clutch (ficha del atleta, ilustrativa). Alternativa: foto real de Fabián o foto generada con Higgsfield (de pago, pendiente de su «sí»).
 - **Créditos gastados:** 0
 - **Ángulo:** historia personal (máster) → importancia de tener tu propia herramienta de trabajo → Clutch explicado sin vender. Sin lead magnet.
 
 ## Post
 
-Me ofrecieron 400 € por un Excel.
+Me ofrecieron 500 € por un Excel.
 No era un Excel cualquiera.
 Era lo que había construido para no ahogarme en datos durante el máster.
 
@@ -28,7 +28,7 @@ Así que me construí el mío.
 Fórmulas, hojas, un sistema a mi medida para llevar a mis atletas como a mí me gustaba.
 
 Funcionaba tan bien que otros compañeros lo querían.
-Uno llegó a ofrecerme 400 €.
+Uno llegó a ofrecerme 500 €.
 
 Ahí entendí dos cosas:
 
@@ -48,8 +48,8 @@ Llevamos 6 meses desarrollándola y en enero la abrimos a más fisios, readaptad
 
 ## Comprobaciones
 - Primera persona por petición de Fabián (hasta ahora el equipo no salía en el marketing).
-- Hook (2026-12-20, Fabián pidió otro más viral): «Me ofrecieron 400 € por un Excel». «Uno llegó a ofrecerme» supone que fue un compañero: confirmar con Fabián.
-- Historia del Excel (400 €) tomada de `_shared/marca/identidad.md`.
+- Hook (2026-12-20, Fabián pidió otro más viral): «Me ofrecieron 500 € por un Excel». «Uno llegó a ofrecerme» supone que fue un compañero: confirmar con Fabián.
+- Historia del Excel (500 €) tomada de `_shared/marca/identidad.md`.
 - No inventa datos del máster (nombre, centro): añadirlos si Fabián quiere.
 - Funciones citadas, todas activas: ficha, programación, test de salto, carga, wellness.
 

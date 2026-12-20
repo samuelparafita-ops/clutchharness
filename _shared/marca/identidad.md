@@ -6,7 +6,7 @@ Fuente: [manual de marca v1.1](fuente/Clutch_Manual_de_Marca_v1.1.pdf) (borrador
 Clutch es un **sistema de trabajo** para fisioterapeutas y readaptadores deportivos. Nunca debe parecer ni presentarse como «una app más»: buscamos la excelencia, somos ambiciosos con el proyecto, hilamos fino y somos meticulosos.
 
 ## De dónde venimos
-Fabián trabajaba en Excel y se construyó su propio Excel, con fórmulas y hojas, para llevar a sus atletas. Llegaron a ofrecerle hasta 400 € por ese Excel. Ahí vio la necesidad: el sector no tenía una herramienta a la altura. De esa necesidad nació Clutch.
+Fabián trabajaba en Excel y se construyó su propio Excel, con fórmulas y hojas, para llevar a sus atletas. Llegaron a ofrecerle hasta 500 € (Fabián, 2026-12-20) por ese Excel. Ahí vio la necesidad: el sector no tenía una herramienta a la altura. De esa necesidad nació Clutch.
 
 Es una historia para contar (pilar «Vestuario»), sin presentar al equipo ni sus cargos: eso no entra en marketing.
 
