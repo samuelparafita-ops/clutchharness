@@ -9,14 +9,13 @@
 
 ## Post
 
+Durante el máster, sucedió algo que no esperaba...
 Me ofrecieron 500 € por un Excel.
-No era un Excel cualquiera.
-Era lo que había construido para no ahogarme en datos durante el máster.
+Uno que me había construido solo para no ahogarme en datos.
 
 Te cuento.
 
-Este año, en pleno máster, me pasó algo que no esperaba:
-cuanto más aprendía, peor trabajaba.
+Cuanto más aprendía en el máster, peor trabajaba.
 
 Cada módulo me daba algo nuevo: un test, una escala, una forma de controlar la carga, un criterio para pasar de fase.
 Y yo lo guardaba todo. En un Excel. En otro. En las notas del móvil. En papel.
@@ -28,7 +27,7 @@ Así que me construí el mío.
 Fórmulas, hojas, un sistema a mi medida para llevar a mis atletas como a mí me gustaba.
 
 Funcionaba tan bien que otros compañeros lo querían.
-Uno llegó a ofrecerme 500 €.
+Uno puso 500 € encima de la mesa.
 
 Ahí entendí dos cosas:
 
