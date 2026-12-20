@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Carrusel · La historia de Clutch</title>
+<!-- Fuente del carrusel. Cada <section class="s"> es una diapositiva 1080×1350 (4:5).
+     Mismo sistema visual que «Qué es Clutch» y «Un lunes con Clutch». Adapta el post de LinkedIn de la historia.
+     Las pantallas son maquetas HTML con datos ficticios. Exportar: node exportar.js. -->
+<style>
+  :root{
+    --negro:#000; --sup:#1A1A1A; --linea:#2A2A2A; --blanco:#fff; --gris:#9A9A9A;
+    --rojo:#FF5343; --deg:linear-gradient(90deg,#FF3734,#FF8F4C);
+    --plata:linear-gradient(180deg,#FFFFFF,#B2B2B2);
+    --verde:#22C55E; --ambar:#E0A030;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#111;font-family:"Inter",sans-serif;color:var(--blanco)}
+  .s{width:1080px;height:1350px;background:var(--negro);position:relative;overflow:hidden;
+     padding:84px 88px;display:flex;flex-direction:column;margin:0 auto 40px}
+  .mono{font-family:"JetBrains Mono",monospace;letter-spacing:.06em}
+  .top{display:flex;justify-content:space-between;align-items:center;font-size:24px;color:var(--gris)}
+  .top .reloj{color:var(--rojo);font-weight:800;font-size:30px;margin-right:18px}
+  .mid{flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:30px}
+  .bot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:22px;color:var(--gris)}
+  .bot img{height:44px}
+  .h{font-family:"Inter Display","Inter",sans-serif;font-weight:800;line-height:1.04;letter-spacing:-.02em}
+  .acento{background:var(--deg);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .plata{background:var(--plata);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .p{font-size:34px;line-height:1.38;color:#D6D6D6}
+  .p b{color:#fff}
+  .etq{font-family:"JetBrains Mono",monospace;font-size:24px;letter-spacing:.14em;color:var(--rojo);text-transform:uppercase}
+  .glow{position:absolute;border-radius:50%;filter:blur(120px);opacity:.35;pointer-events:none}
+  .aviso-pie{font-size:18px}
+
+  .app{background:#0B0B0B;border:1px solid #2A2A2A;border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.6);padding:30px 34px;position:relative}
+  .app .tit{font-family:"Inter Display";font-weight:800;font-size:32px}
+  .app .sub{font-size:20px;color:#8A8A8A;margin-top:4px}
+  .lbl{font-family:"JetBrains Mono",monospace;font-size:17px;letter-spacing:.1em;color:#8A8A8A;text-transform:uppercase}
+  .pill{font-family:"JetBrains Mono",monospace;font-size:18px;padding:5px 12px;border-radius:999px;border:1px solid #3A3A3A;color:#DADADA;white-space:nowrap}
+  .pill.al{border-color:#FF5343;color:#FF5343}.pill.ok{border-color:var(--verde);color:var(--verde)}
+  .fila{display:flex;justify-content:space-between;align-items:center}
+
+  /* 1 portada */
+  .precio{position:absolute;right:70px;top:250px;transform:rotate(8deg);background:var(--deg);color:#000;font-family:"Inter Display";
+     font-weight:800;font-size:64px;padding:16px 34px;border-radius:18px;box-shadow:0 24px 60px rgba(255,55,52,.35)}
+
+  /* 2 caos de archivos */
+  .caos{position:relative;height:470px;margin-top:50px}
+  .arch{position:absolute;font-family:"JetBrains Mono";font-size:26px;color:#D6D6D6;background:#111;border:1.5px dashed #3A3A3A;
+     border-radius:12px;padding:16px 22px;white-space:nowrap}
+  .arch i{font-style:normal;color:#FF5343;margin-right:12px}
+
+  /* 3 hoja de cálculo */
+  .hoja{margin-top:44px;border:1px solid #2A2A2A;border-radius:14px;overflow:hidden;background:#0B0B0B;box-shadow:0 18px 40px rgba(0,0,0,.6)}
+  .hoja .fx{font-family:"JetBrains Mono";font-size:20px;color:#8A8A8A;padding:14px 18px;border-bottom:1px solid #2A2A2A;background:#111}
+  .hoja .fx b{color:#22C55E;font-weight:400}
+  .hoja .r{display:grid;grid-template-columns:56px 1.5fr 1fr 1fr 1.1fr 1.3fr;font-family:"JetBrains Mono";font-size:21px}
+  .hoja .r span{padding:15px 14px;border-right:1px solid #1E1E1E;border-bottom:1px solid #1E1E1E;color:#D6D6D6}
+  .hoja .r.cab span{color:#777;background:#111;font-size:17px}
+  .hoja .r span:first-child{color:#666;text-align:center;background:#111}
+  .hoja .f{color:#22C55E!important}
+  .hoja .sel{outline:2px solid #22C55E;outline-offset:-2px}
+
+  /* 4 dos lecciones */
+  .billete{font-family:"Inter Display";font-weight:800;font-size:190px;line-height:1;letter-spacing:-.04em}
+  .lecc{display:flex;flex-direction:column;gap:18px;margin-top:40px}
+  .lecc div{display:flex;gap:26px;align-items:flex-start;background:var(--sup);border:1px solid var(--linea);border-radius:18px;padding:26px 30px;font-size:31px;line-height:1.32;color:#E6E6E6}
+  .lecc .n{font-family:"JetBrains Mono";font-weight:800;color:var(--rojo);font-size:30px;flex:none;margin-top:2px}
+
+  /* 5 ficha */
+  .av{width:64px;height:64px;border-radius:50%;background:var(--deg);color:#000;font-weight:800;font-size:24px;display:flex;align-items:center;justify-content:center;flex:none}
+  .tabs{display:flex;gap:8px;margin-top:24px;border-bottom:1px solid #222;padding-bottom:16px}
+  .tabs span{font-size:20px;color:#8A8A8A;padding:9px 16px;border-radius:9px}
+  .tabs span.on{background:#1E1E1E;color:#fff;font-weight:700}
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
+  .kpis div{background:#141414;border:1px solid #2A2A2A;border-radius:12px;padding:16px}
+  .kpis b{display:block;font-family:"JetBrains Mono";font-size:30px;margin-top:8px}
+  .kpis small{font-family:"JetBrains Mono";font-size:15px;color:#8A8A8A}
+  .hoy{margin-top:18px;display:flex;justify-content:space-between;align-items:center;background:#141414;border:1px solid #2A2A2A;border-radius:12px;padding:16px 18px;font-size:21px;color:#D6D6D6}
+
+  /* 6 cta */
+  .cierre{margin-top:46px;display:flex;align-items:center;gap:34px}
+  .boton{background:var(--deg);color:#000;font-weight:800;font-size:46px;padding:20px 48px;border-radius:999px;letter-spacing:.06em}
+</style>
+</head>
+<body>
+
+<!-- 1 · PORTADA -->
+<section class="s">
+  <div class="glow" style="width:700px;height:700px;right:-260px;top:160px;background:#FF3734;opacity:.3"></div>
+  <div class="top mono"><span><span class="reloj">04:59</span>LA HISTORIA DE CLUTCH</span><span>01/06</span></div>
+  <div class="precio">500 €</div>
+  <div class="mid">
+    <div class="etq">Una historia real</div>
+    <div class="h" style="font-size:132px;margin-top:22px">Imagínate<br>pagar <span class="acento">500 €</span><br>por un <span class="plata">Excel.</span></div>
+    <p class="p" style="margin-top:44px;max-width:860px">A mí me los ofrecieron. Por uno que me construí en el máster <b>solo para no ahogarme en datos.</b></p>
+  </div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span>DESLIZA →</span></div>
+</section>
+
+<!-- 2 · EL MÁSTER -->
+<section class="s">
+  <div class="top mono"><span><span class="reloj">01</span>EL MÁSTER</span><span>02/06</span></div>
+  <div class="mid">
+    <div class="h" style="font-size:72px">Cuanto más aprendía, <span class="acento">peor trabajaba.</span></div>
+    <p class="p" style="margin-top:26px">Cada módulo me daba un test, una escala o un criterio nuevo. <b>Y todo acababa repartido.</b></p>
+    <div class="caos">
+      <div class="arch" style="left:0;top:10px;transform:rotate(-4deg)"><i>▤</i>tests_salto.xlsx</div>
+      <div class="arch" style="left:430px;top:40px;transform:rotate(3deg)"><i>▤</i>carga_v2_FINAL.xlsx</div>
+      <div class="arch" style="left:60px;top:140px;transform:rotate(2deg)"><i>✎</i>criterios_fase (papel)</div>
+      <div class="arch" style="left:540px;top:170px;transform:rotate(-5deg)"><i>▢</i>notas del móvil</div>
+      <div class="arch" style="left:10px;top:270px;transform:rotate(-2deg)"><i>▤</i>escala_wellness.pdf</div>
+      <div class="arch" style="left:440px;top:300px;transform:rotate(4deg)"><i>▤</i>carga_v3_FINAL_bueno.xlsx</div>
+      <div class="arch" style="left:150px;top:390px;transform:rotate(1deg)"><i>✎</i>post-it en la camilla</div>
+    </div>
+  </div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span>MÁS CONOCIMIENTO QUE NUNCA</span></div>
+</section>
+
+<!-- 3 · MI EXCEL -->
+<section class="s">
+  <div class="top mono"><span><span class="reloj">02</span>MI PROPIO EXCEL</span><span>03/06</span></div>
+  <div class="mid">
+    <div class="h" style="font-size:72px">Así que me <span class="acento">construí el mío.</span></div>
+    <p class="p" style="margin-top:26px">Fórmulas y hojas a mi medida, <b>para llevar a mis atletas como a mí me gustaba.</b></p>
+    <div class="hoja">
+      <div class="fx">fx&nbsp;&nbsp;<b>=SI(D4&lt;3;"REVISAR";"OK")</b></div>
+      <div class="r cab"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div>
+      <div class="r"><span>1</span><span>Atleta</span><span>CMJ</span><span>RPE</span><span>Wellness</span><span>Estado</span></div>
+      <div class="r"><span>2</span><span>Atleta 1</span><span>38,4</span><span>7</span><span>3,7</span><span class="f">OK</span></div>
+      <div class="r"><span>3</span><span>Atleta 2</span><span>41,0</span><span>6</span><span>4,1</span><span class="f">OK</span></div>
+      <div class="r"><span>4</span><span>Atleta 3</span><span>35,2</span><span>8</span><span>2,9</span><span class="f sel" style="color:#FF5343!important">REVISAR</span></div>
+      <div class="r"><span>5</span><span>Atleta 4</span><span>39,8</span><span>5</span><span>4,4</span><span class="f">OK</span></div>
+    </div>
+  </div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span class="aviso-pie">DATOS FICTICIOS</span></div>
+</section>
+
+<!-- 4 · LOS 500 € -->
+<section class="s">
+  <div class="glow" style="width:620px;height:620px;right:-240px;top:120px;background:#FF3734;opacity:.25"></div>
+  <div class="top mono"><span><span class="reloj">03</span>LOS 500 €</span><span>04/06</span></div>
+  <div class="mid">
+    <div class="billete acento">500 €</div>
+    <div class="h" style="font-size:60px;margin-top:18px">Funcionaba tan bien que un compañero los puso encima de la mesa.</div>
+    <p class="p" style="margin-top:28px">Ahí entendí dos cosas:</p>
+    <div class="lecc">
+      <div><span class="n">01</span><span>El conocimiento no sirve de mucho <b>si tu forma de trabajar no lo sostiene.</b></span></div>
+      <div><span class="n">02</span><span><b>No era solo mi problema.</b></span></div>
+    </div>
+  </div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span>DESLIZA →</span></div>
+</section>
+
+<!-- 5 · NACE CLUTCH -->
+<section class="s">
+  <div class="top mono"><span><span class="reloj">04</span>NACE CLUTCH</span><span>05/06</span></div>
+  <div class="mid">
+    <div class="h" style="font-size:72px">De esa necesidad <span class="acento">nació Clutch.</span></div>
+    <p class="p" style="margin-top:26px">Cada atleta con su ficha. Programación, tests, carga y wellness en el mismo sitio. <b>Sin pasar datos a mano.</b></p>
+    <div class="app" style="margin-top:40px">
+      <div class="fila">
+        <div style="display:flex;gap:18px;align-items:center"><span class="av">A1</span><div><div class="tit">Atleta 1</div><div class="sub">Lateral · 1,78 m · 72 kg</div></div></div>
+        <span class="pill al">1 aviso</span>
+      </div>
+      <div class="tabs"><span class="on">Resumen</span><span>Programación</span><span>Tests</span><span>Carga</span><span>Wellness</span></div>
+      <div class="kpis">
+        <div><small>CMJ</small><b>38,4</b></div>
+        <div><small>RPE SESIÓN</small><b>7</b></div>
+        <div><small>ACWR</small><b style="color:#E0A030">1,31</b></div>
+        <div><small>WELLNESS</small><b style="color:#22C55E">3,7</b></div>
+      </div>
+      <div class="hoy"><span>Hoy · Fuerza tren inferior · 45 min</span><span class="pill ok">lista</span></div>
+    </div>
+  </div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span class="aviso-pie">PANTALLA ILUSTRATIVA · DATOS FICTICIOS</span></div>
+</section>
+
+<!-- 6 · PREGUNTA + CTA -->
+<section class="s">
+  <div class="glow" style="width:760px;height:760px;left:160px;top:640px;background:#FF3734;opacity:.16"></div>
+  <div class="top mono"><span><span class="reloj">05</span>Y AHORA, TÚ</span><span>06/06</span></div>
+  <div class="mid">
+    <div class="h" style="font-size:80px">¿Tu herramienta se adapta a ti, <span class="acento">o tú a ella?</span></div>
+    <p class="p" style="margin-top:34px">Llevamos 6 meses desarrollándola. <b>En enero la abrimos a fisios, readaptadores y preparadores físicos.</b></p>
+    <div class="mono" style="margin-top:54px;font-size:24px;color:var(--gris);letter-spacing:.14em">LANZAMIENTO ESPERADO · <span style="color:var(--rojo);font-weight:800">21·01·2027</span></div>
+    <div class="cierre">
+      <div class="boton">ACCESO</div>
+      <p class="p" style="font-size:32px;line-height:1.3">Escríbelo y te damos<br><b>15 días de prueba gratis.</b></p>
+    </div>
+  </div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span style="font-size:20px">ELITE DECISIONS. ZERO NOISE.</span></div>
+</section>
+
+</body>
+</html>
