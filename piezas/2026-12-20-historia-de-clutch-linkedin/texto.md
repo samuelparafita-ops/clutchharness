@@ -26,10 +26,13 @@ Puedes saber interpretar un CMJ, ajustar una sesión por RPE o leer la tendencia
 Tu herramienta de trabajo no es un detalle.
 Es lo que decide si lo que sabes llega al atleta o se queda en tus apuntes.
 
-Así que empecé a construir la mía.
-Una forma de trabajar como a mí me gustaba: cada atleta con su ficha, y la programación, los tests, la carga y el wellness en el mismo sitio. Sin pasar datos a mano.
+Así que empecé a construir la mía. Primero, en Excel.
+Fórmulas, hojas, un sistema a mi medida para llevar a mis atletas como a mí me gustaba.
 
-Esa herramienta se llama Clutch.
+Funcionaba tan bien que llegaron a ofrecerme 400 € por ese Excel.
+Ahí entendí que no era solo mi problema.
+
+De esa necesidad nació Clutch: cada atleta con su ficha, y la programación, los tests, la carga y el wellness en el mismo sitio. Sin pasar datos a mano.
 Llevamos 6 meses desarrollándola y en enero la abrimos a más fisios, readaptadores y preparadores físicos.
 
 Hoy solo quería contar de dónde viene.
@@ -40,6 +43,7 @@ Hoy solo quería contar de dónde viene.
 
 ## Comprobaciones
 - Primera persona por petición de Fabián (hasta ahora el equipo no salía en el marketing).
+- Historia del Excel (400 €) tomada de `_shared/marca/identidad.md`.
 - No inventa datos del máster (nombre, centro): añadirlos si Fabián quiere.
 - Funciones citadas, todas activas: ficha, programación, test de salto, carga, wellness.
 
