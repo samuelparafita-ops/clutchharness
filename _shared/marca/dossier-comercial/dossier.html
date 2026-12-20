@@ -226,7 +226,10 @@ table.tb td:first-child{font-family:"Inter";color:#fff}
 const NAV=['Inicio','Notificaciones','Atletas','Programación','Valoraciones','Carga y Wellness','Ejercicios','Plantillas','Formularios','Mi Clínica'];
 function side(on){return `<div class="side"><img src="img/logo-horizontal.png">${NAV.map(n=>`<div class="${n==on?'on':''}">${n}</div>`).join('')}<div class="who">Clínica Norte · 3 profesionales</div></div>`}
 function win(on,url,inner){return `<div class="win"><div class="bar"><i></i><i></i><i></i><span>app.clutch · ${url}</span></div><div class="app">${side(on)}<div class="main">${inner}</div></div></div>`}
+const REAL={'05':'inicio.jpg','06':'ficha.jpg','07':'programacion.jpg','08':'valoraciones.jpg','09':'carga.jpg','12':'fases.jpg'};
+function shot(f){return `<div class="win" style="height:auto;max-height:166mm"><div class="bar"><i></i><i></i><i></i><span>Clutch · captura real</span></div><img src="img/real/${f}" style="width:100%;display:block"></div>`}
 function sectionPage(n,kicker,title,lead,bullets,mock,note){
+  if(REAL[n]){mock=shot(REAL[n]);note='Captura real de la app, con datos de ejemplo.';}
   document.write(`<section class="page"><div class="split"><div class="txt">
    <div class="kicker">${kicker}</div><h2 style="font-size:25pt">${title}</h2><p class="lead" style="font-size:10.5pt">${lead}</p>
    <ul class="bul">${bullets.map(b=>`<li>${b}</li>`).join('')}</ul>${note?`<div class="note">${note}</div>`:''}</div>${mock}</div>
@@ -386,37 +389,17 @@ sectionPage('09','08 · Carga y Wellness','Cuánto entrena<br>y <span class="red
 
 <!-- ============ 11 BIBLIOTECA / PLANTILLAS / FORMULARIOS ============ -->
 <section class="page">
-  <div class="kicker">09 · Biblioteca, Plantillas y Formularios</div>
+  <div class="kicker">09 · Biblioteca y Migración</div>
   <h2 style="font-size:25pt">Lo haces una vez.<br><span class="red">Lo reutilizas siempre.</span></h2>
-  <p class="lead" style="font-size:10.5pt;max-width:200mm">Ejercicios y sesiones guardados una vez y aplicados en segundos. Y cuestionarios que el atleta responde desde un enlace y que llegan solos a su ficha.</p>
-  <div style="display:grid;grid-template-columns:1.25fr 1fr .62fr;gap:6mm;margin-top:7mm;height:112mm">
-   <script>
-    const ex=[['Nordic hamstring','Isquios','#FF5343'],['Copenhagen plank','Aductores','#F5A524'],['Peso muerto rumano','Cadena posterior','#22C55E'],['Hip thrust','Glúteo','#22C55E'],['Step-down excéntrico','Rodilla','#7aa7ff'],['Sentadilla búlgara','Tren inferior','#7aa7ff']];
-    document.write(`<div class="win" style="height:auto;align-self:stretch"><div class="bar"><i></i><i></i><i></i><span>biblioteca</span></div><div class="main"><div class="top"><h4>Ejercicios de gimnasio</h4><div class="btn">+ Ejercicio</div></div>
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px">${ex.map((e,i)=>`<div class="c" style="padding:7px 8px;${i==0?'border-color:rgba(255,83,67,.5)':''}"><div style="font-size:7pt;font-weight:600">${e[0]}</div><div style="display:flex;align-items:center;gap:4px;margin-top:5px"><span style="width:6px;height:6px;border-radius:2px;background:${e[2]}"></span><span style="font-size:6pt;color:#999">${e[1]}</span></div></div>`).join('')}</div>
-    <div class="c" style="flex:1"><div class="t">Nordic hamstring · ficha</div><div style="font-size:6.5pt;color:#bbb;line-height:1.55"><b style="color:#fff">Explicación:</b> de rodillas, con los tobillos sujetos, baja el tronco hacia delante lo más lento posible.<br><b style="color:#fff">Puntos clave:</b> cadera extendida todo el recorrido · frenar con isquios, no con la zona lumbar.</div><div style="display:flex;gap:4px;margin-top:6px;align-items:center"><span class="pill">3 × 6</span><span class="pill">90 s</span><span class="pill r">isquios</span><span class="pill a">excéntrico</span><span class="btn" style="margin-left:auto">+ Añadir a sesión</span></div></div>
-    </div></div>`);
-   </script>
-   <script>
-    document.write(`<div class="win" style="height:auto;align-self:stretch"><div class="bar"><i></i><i></i><i></i><span>plantillas</span></div><div class="main"><div class="top"><h4>Plantillas de sesión</h4><span class="pill">Tipo ▾</span></div>
-     ${[['Gimnasio','Fuerza · tren inferior','12 ejercicios'],['Readaptación','Prevención isquios','8 ejercicios'],['Readaptación','Tobillo · fase 2','9 ejercicios'],['Gimnasio','Fuerza · tren superior','10 ejercicios'],['Campo','Carrera progresiva','5 bloques'],['Recuperación','Post-partido','6 ejercicios'],['Gimnasio','Core y estabilidad','7 ejercicios']].map((p,i)=>`<div class="row" style="padding:6px 0"><span class="pill ${i==1?'o':''}" style="min-width:58px;text-align:center">${p[0]}</span><span style="font-weight:600">${p[1]}</span><span class="m">${p[2]}</span></div>`).join('')}
-     <div class="btn" style="text-align:center;margin-top:auto">Usar en una sesión</div></div></div>`);
-   </script>
-   <div style="align-self:stretch;border-radius:22px;border:1px solid #2a2a2a;background:#0a0a0a;padding:10px 9px;display:flex;flex-direction:column;gap:6px;box-shadow:0 20px 60px rgba(255,83,67,.10)">
-    <div class="mono" style="font-size:5.5pt;color:#666;background:#151515;border-radius:6px;padding:3px 6px;text-align:center">🔒 enlace de Clutch</div>
-    <div class="kicker" style="font-size:5.8pt">Wellness · hoy</div>
-    <div style="font-family:'Inter Display';font-weight:800;font-size:10pt;line-height:1.1">¿Cómo te encuentras, Marcos?</div>
-    <script>
-     [['Sueño',4],['Fatiga',3],['Dolor muscular',3],['Estrés',4],['Ánimo',5]].forEach(q=>document.write(`<div><div style="font-size:6.3pt;color:#bbb;margin-bottom:3px">${q[0]}</div><div style="display:flex;gap:3px">${[1,2,3,4,5].map(n=>`<div class="mono" style="flex:1;height:15px;border-radius:4px;display:grid;place-items:center;font-size:6pt;${n==q[1]?'background:linear-gradient(90deg,#FF3734,#FF8F4C);color:#fff':'background:#1a1a1a;color:#777'}">${n}</div>`).join('')}</div></div>`));
-    </script>
-    <div class="btn" style="text-align:center;margin-top:auto">Enviar</div>
-   </div>
+  <p class="lead" style="font-size:10.5pt;max-width:200mm">Ejercicios, sesiones y programas guardados una vez y aplicados en segundos. Y si vienes de Excel, te traes tu historial en unos clics.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:7mm;margin-top:7mm">
+   <script>document.write(shot('ejercicios.jpg')+shot('migracion.jpg'))</script>
   </div>
-  <div style="display:grid;grid-template-columns:1.25fr 1fr .62fr;gap:6mm;margin-top:4mm">
-   <p style="font-size:8.8pt"><b style="color:#fff">Biblioteca:</b> ejercicios de gimnasio con su ficha y etiquetas de color, listos para añadir a cualquier sesión.</p>
-   <p style="font-size:8.8pt"><b style="color:#fff">Plantillas:</b> sesiones guardadas con su ficha, etiquetas y filtro por tipo.</p>
-   <p style="font-size:8.8pt"><b style="color:#fff">Formularios:</b> wellness y cuestionario semanal por enlace web, con recordatorio por email.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:7mm;margin-top:4mm">
+   <p style="font-size:9pt"><b style="color:#fff">Biblioteca:</b> tus ejercicios con su ficha, categoría y etiquetas, listos para añadir a cualquier sesión. Y plantillas de sesión y programas reutilizables.</p>
+   <p style="font-size:9pt"><b style="color:#fff">Migración:</b> trae desde Excel o CSV tus atletas, tests, evolución diaria, ejercicios y sesiones. Puedes deshacer cada importación durante 7 días.</p>
   </div>
+  <p class="note">Capturas reales de la app, con datos de ejemplo.</p>
   <div class="foot"><span>Clutch · Dossier para profesionales</span><span>11</span></div>
 </section>
 

@@ -1,7 +1,7 @@
 # Dossier comercial · para posibles clientes
 
 PDF de 18 páginas (A4 apaisado, fondo negro) para enviar a fisios, readaptadores, preparadores y clínicas.
-PDF entregado: `/mnt/project-files/comercial/Clutch_Dossier_comercial_v10.pdf` (los PDF no se suben al repo).
+PDF entregado: `/mnt/project-files/comercial/Clutch_Dossier_comercial_v11.pdf` (los PDF no se suben al repo).
 
 - Fuente: `dossier.html` (+ `img/`). Contenido sacado de `../producto.md`, `../identidad.md` y `../mensajes.md`.
 - v4 (19-12-2026): ajustado al alcance real de la v2 (doc «Alcance de la iteración CLUTCH v2»): fuera GPS, Match Day, CSV, criterios automáticos; nueva página «En camino».
@@ -19,3 +19,4 @@ Para Samu / pendiente:
 - v7: el Pro añade soporte directo con los desarrolladores y código de afiliado (Fabián, 19-12-2026). Código de afiliado (v8, en los dos planes): días gratis por cada profesional que se suscribe con tu código. Mensual 15/30, semestral 30/45, anual 45/60 días (Básico/Pro).
 - v9: orden final de la parte comercial: Qué incluye cada plan → Tarifas → Referidos («Recomienda Clutch. Llévate meses gratis.»).
 - v10 (20-12-2026): textos revisados contra la app en vivo: umbrales editables, calendario, anamnesis, notas, radar de perfil físico, simetría/LSI, catálogo de tests, rendimiento de equipo, migración desde Excel/CSV, cartera y renovaciones. «En camino» reducido a 6.
+- v11 (20-12-2026): capturas reales (img/real/) de la cuenta de pruebas con datos de ejemplo (Atleta 1–8, importados por Migración; se pueden deshacer 7 días desde Migración › Importaciones anteriores). La app aún usa el logo antiguo.
