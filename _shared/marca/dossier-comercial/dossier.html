@@ -180,7 +180,7 @@ table.tb td:first-child{font-family:"Inter";color:#fff}
     </div>
     <div class="c" style="padding:6mm;border-radius:12px;background:#0d0d0d">
       <div class="kicker">Sencillo</div>
-      <p style="margin-top:3mm">La misma lógica en todas las pantallas, plantillas reutilizables y avisos automáticos. El atleta responde desde un enlace, sin instalar nada.</p>
+      <p style="margin-top:3mm">Trae tu historial desde Excel o CSV en unos clics. La misma lógica en todas las pantallas, plantillas reutilizables y avisos automáticos.</p>
     </div>
     <div class="c" style="padding:6mm;border-radius:12px;background:#0d0d0d">
       <div class="kicker">Hilar fino</div>
@@ -250,7 +250,7 @@ function line(vals,w,h,min,max,color,opts={}){
 <script>
 sectionPage('05','04 · Inicio y Notificaciones','Lo urgente, <span class="red">antes de que sea un problema.</span>',
  'Al abrir Clutch ves qué pasa hoy y qué atleta necesita que lo mires. Los avisos llegan solos, agrupados por categoría.',
- ['<b>Resumen del día:</b> indicadores, lo que necesita atención, las sesiones de hoy por hora y accesos rápidos.','<b>Avisos por categoría:</b> exceso de dolor o de carga, cuestionarios sin responder, adherencia, semana sin preparar.','<b>Filtros y acciones</b> en cada aviso, y un botón para escribir por WhatsApp.'],
+ ['<b>Resumen del día:</b> indicadores, lo que necesita atención, las sesiones de hoy por hora y accesos rápidos.','<b>Avisos por categoría:</b> exceso de dolor o de carga, cuestionarios sin responder, adherencia, semana sin preparar.','<b>Umbrales editables:</b> tú decides a partir de qué dolor, ACWR, simetría o wellness salta un aviso.','<b>Filtros y acciones</b> en cada aviso, y un botón para escribir por WhatsApp.'],
  win('Inicio','inicio',`
   <div class="top"><div><h4>Buenos días, Laura</h4><div class="sub">Martes 26 de enero · 6 sesiones hoy</div></div><div class="btn">+ Nueva sesión</div></div>
   <div class="grid" style="grid-template-columns:repeat(4,1fr)">
@@ -283,7 +283,7 @@ sectionPage('05','04 · Inicio y Notificaciones','Lo urgente, <span class="red">
 <script>
 sectionPage('06','05 · Atletas','Un solo atleta,<br><span class="red">una sola ficha.</span>',
  'Cada atleta con sus datos, su lesión, sus avisos, su wellness y sus tests de salto en un mismo sitio.',
- ['<b>Lista de atletas</b> con su estado de un vistazo.','<b>Cabecera de la ficha:</b> posición, altura, peso, lado dominante y lesión actual.','<b>Avisos y wellness</b> de cada atleta.','<b>Test de salto y cuadrante fuerza-velocidad</b> en su ficha.'],
+ ['<b>Lista de atletas</b> con su estado de un vistazo.','<b>Cabecera de la ficha:</b> posición, altura, peso, lado dominante y lesión actual.','<b>Readiness, dolor, carga y ACWR</b> de un vistazo.','<b>Calendario, anamnesis, historial, notas y avisos</b> en pestañas.','<b>Radar de perfil físico</b> y un enlace propio para que el atleta responda.'],
  win('Atletas','atletas/marcos-ruiz',`
   <div style="display:flex;align-items:center;gap:10px">
     <div class="av" style="width:34px;height:34px;font-size:9pt;background:linear-gradient(135deg,#FF3734,#FF8F4C);color:#fff">MR</div>
@@ -313,7 +313,7 @@ sectionPage('06','05 · Atletas','Un solo atleta,<br><span class="red">una sola 
 const wk=[['Lun 25','09:30','Fuerza · tren inferior','Gimnasio'],['Mié 27','09:30','Prevención isquios','Readaptación'],['Jue 28','10:00','Carrera progresiva','Campo'],['Sáb 30','11:00','Fuerza · tren superior','Gimnasio']];
 sectionPage('07','06 · Programación','Planifica la semana<br>con <span class="red">criterio.</span>',
  'Crea las sesiones de cada atleta con su objetivo, el RPE previsto y los ejercicios por bloques. O parte de una plantilla y ajústala.',
- ['<b>Sesiones con objetivo, RPE, hora y tipo.</b>','<b>Bloques y ejercicios</b> con series, repeticiones, carga y descanso, y superseries.','<b>Partir de plantilla</b> para no empezar de cero.','<b>«Semana lista»:</b> marca la semana como preparada y Clutch te avisa de la que falta.'],
+ ['<b>Sesiones con objetivo, RPE, hora y tipo.</b>','<b>Bloques y ejercicios</b> con series, repeticiones, carga y descanso, y superseries.','<b>Partir de plantilla</b> para no empezar de cero.','<b>Vista de día, semana o mes</b>, y programas completos reutilizables.','<b>«Semana lista»:</b> marca la semana como preparada y Clutch te avisa de la que falta.'],
  win('Programación','programacion/marcos-ruiz',`
   <div class="top"><div><h4>Marcos Ruiz · semana del 25 de enero</h4><div class="sub">4 sesiones · readaptación fase 3</div></div><div style="display:flex;gap:5px"><div class="btn ghost">Partir de plantilla</div><span class="pill g" style="align-self:center;padding:4px 9px">✓ Semana lista</span></div></div>
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:5px">
@@ -342,9 +342,9 @@ function fv(){const pts=[[30,60,'MR',1],[70,30,'JO',0],[55,75,'PL',0],[80,70,'IS
  s+=`<circle cx="${X(53)}" cy="${Y(51)}" r="5" fill="none" stroke="#fff" stroke-dasharray="2 2"/><text x="${X(53)+8}" y="${Y(51)+2}" font-size="6.5" fill="#fff">media laterales</text>`;
  s+=`<text x="${X(100)}" y="${Y(0)+12}" font-size="6" fill="#666" text-anchor="end">Velocidad →</text><text x="4" y="${Y(100)-4}" font-size="6" fill="#666">↑ Fuerza</text>`;
  return `<svg viewBox="0 0 290 245" width="100%" style="display:block">${s}</svg>`}
-sectionPage('08','07 · Valoraciones','Lee el perfil<br><span class="red">fuerza-velocidad.</span>',
- 'Registra el test de salto y Clutch sitúa a cada atleta en el cuadrante fuerza-velocidad. Así ves qué necesita cada uno.',
- ['<b>Test de salto</b> con su evolución en la ficha del atleta.','<b>Cuadrante F-V</b> por atleta, con la media de los atletas que elijas o de su posición.','<b>Fecha concreta</b> para comparar momentos de la temporada.','<b>Potencia máxima (Pmáx)</b> calculada.'],
+sectionPage('08','07 · Valoraciones y Rendimiento','Mide, compara<br>y detecta el <span class="red">déficit.</span>',
+ 'Registra tus tests y Clutch calcula la simetría, el perfil físico y el perfil fuerza-velocidad. Así ves qué necesita cada uno.',
+ ['<b>Tu propio catálogo de tests</b>, con la simetría (LSI) calculada sola en los unilaterales.','<b>Radar de perfil físico:</b> inicial frente a actual.','<b>Cuadrante F-V</b> con Pmáx, por atleta, posición o grupo.','<b>Rendimiento del equipo:</b> carga, readiness, ACWR y tests, y comparar atletas.'],
  win('Valoraciones','valoraciones/cuadrante-fv',`
   <div class="top"><div><h4>Cuadrante fuerza-velocidad</h4><div class="sub">Primer equipo · 22 de enero · comparar con: laterales</div></div><div class="btn">+ Test de salto</div></div>
   <div class="grid" style="grid-template-columns:repeat(4,1fr)">
@@ -426,7 +426,7 @@ const fases=[['F1','Protección','7 días',1],['F2','Carga progresiva','8 días'
 const crit=[['Dolor ≤ 2/10 en carrera al 90 %',1],['Fuerza excéntrica de isquios ≥ 90 % del lado sano',0],['Sprint 30 m ≥ 95 % del valor previo a la lesión',0],['CMJ ≥ 95 % del valor previo',1],['Test de agilidad sin dolor',0],['Visto bueno del médico',1]];
 sectionPage('12','10 · Mi Clínica y readaptación','Readaptación por <span class="red">criterios,</span><br>no por calendario.',
  'Define las fases de cada lesión, cuánto dura cada una y qué criterios medibles hay que cumplir para avanzar. Tú marcas cuándo se cumplen.',
- ['<b>Plantillas de lesión</b> con fases, duración y criterios medibles.','<b>Pacientes</b> de la clínica en un solo sitio.','<b>Informes y permisos</b> para cada profesional del equipo.','<b>Personalización</b> de la clínica.','<b>Consentimiento</b> para el tratamiento de datos de salud.'],
+ ['<b>Plantillas de lesión</b> con fases, duración y criterios medibles.','<b>Pacientes</b> de la clínica en un solo sitio.','<b>Informes y permisos</b> para cada profesional del equipo.','<b>Cartera y renovaciones</b> de tus atletas, y ocupación de tus entrenadores.','<b>Personalización</b> de la clínica: umbrales, fases, tests y apariencia.','<b>Consentimiento</b> para el tratamiento de datos de salud.'],
  win('Mi Clínica','mi-clinica/lesiones/rotura-isquios',`
   <div class="top"><div><h4>Lesiones · Rotura fibrilar de isquios</h4><div class="sub">Plantilla de la clínica · 4 fases · 32 días previstos</div></div><div class="btn ghost">Restaurar predeterminado</div></div>
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:5px">
@@ -446,12 +446,11 @@ sectionPage('12','10 · Mi Clínica y readaptación','Readaptación por <span cl
   <div class="kicker">11 · En camino</div>
   <h2>Esto es solo el principio.</h2>
   <p class="lead" style="max-width:210mm">Lanzamos con lo esencial bien hecho. Esto es lo que estamos construyendo después, con el feedback de los profesionales que nos acompañan. Sin fechas: preferimos cumplir a prometer.</p>
-  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:5mm;margin-top:9mm">
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin-top:9mm">
    <script>
    [['GPS','Métricas de campo comparadas con lo programado.'],
     ['App del atleta','Una app para el móvil del atleta. Hoy responde desde un enlace web.'],
-    ['Más valoraciones','Fuerza, velocidad, neural, funcional y asimetrías.'],
-    ['Calendario y Match Day','Vista día, semana y mes, organizada en torno al partido.'],
+    ['Match Day','La semana organizada en torno al partido.'],
     ['Criterios automáticos','Que Clutch compruebe solo los criterios de cada fase.'],
     ['Mapa de recuperación','La lesión de cada atleta, fase a fase, en su ficha.'],
     ['Avisos fuera de la app','Por email, notificación o WhatsApp.'],
