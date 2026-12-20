@@ -3,7 +3,7 @@
 - **Título y fecha:** La historia de Clutch · 2026-12-20
 - **Canal:** LinkedIn (perfil personal de Fabián, en primera persona)
 - **Estado:** borrador → para revisión de Samu
-- **Imagen:** ninguna, o una foto real de Fabián trabajando (rinde más que un diseño en un post de historia)
+- **Imagen:** 1080×1350, diseño propio: `diseno/imagen.html` (`node diseno/exportar.js`). PNG en la carpeta del proyecto `linkedin/2026-12-20-historia-de-clutch/clutch-linkedin-historia.png`. Línea de tiempo: máster (apuntes dispersos) → su Excel («Te doy 400 €») → Clutch (ficha del atleta, ilustrativa). Alternativa: foto real de Fabián o foto generada con Higgsfield (de pago, pendiente de su «sí»).
 - **Créditos gastados:** 0
 - **Ángulo:** historia personal (máster) → importancia de tener tu propia herramienta de trabajo → Clutch explicado sin vender. Sin lead magnet.
 
