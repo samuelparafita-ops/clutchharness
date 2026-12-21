@@ -1,4 +1,4 @@
-// Exporta imagen.html a PNG 1080x2160 (medio post). Uso: node exportar.js [archivo_salida]
+// Exporta imagen.html a PNG 2160x1080 (medio post horizontal). Uso: node exportar.js [archivo_salida]
 const { chromium } = require('playwright');
 const path = require('path'), url = require('url');
 (async () => {
