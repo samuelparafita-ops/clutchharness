@@ -27,7 +27,7 @@ Y no se decide ese día. Se decide cada lunes, con la carga de la semana, el wel
 
 Por eso se llama Clutch.
 En baloncesto, «clutch» es el jugador que aparece cuando el partido se decide.
-Queremos que llegues a ese momento con los datos hechos, no buscándolos en cinco Excel.
+Quiero que llegues a ese momento con los datos hechos, no buscándolos en cinco Excel.
 
 ¿Cuál ha sido tu minuto 92:48 como fisio, readaptador o preparador?
 
@@ -58,9 +58,9 @@ La suerte ayuda. La disponibilidad se trabaja.
 Y casi nunca la trabaja quien sale en la foto.
 La trabajan el fisio, el readaptador y el preparador que revisan la carga cada día y deciden quién aprieta y quién no.
 
-Para eso hacemos Clutch: la carga, el ACWR y el wellness diario de cada atleta en un sitio, con avisos cuando algo se sale de tus umbrales. Para que decida tu criterio, no la intuición del momento.
+Para eso estoy construyendo Clutch: la carga, el ACWR y el wellness diario de cada atleta en un sitio, con avisos cuando algo se sale de tus umbrales. Para que decida tu criterio, no la intuición del momento.
 
-¿Cuánto de lo que llamamos «suerte» con las lesiones es trabajo que nadie ve?
+¿Cuánto de eso que llaman «suerte» con las lesiones es trabajo que nadie ve?
 
 Elite decisions. Zero noise.
 
@@ -70,3 +70,4 @@ Elite decisions. Zero noise.
 - Hechos comprobados con fuente (ver ficha). No se dice que Clutch tenga GPS ni que evite lesiones.
 - La cita de Ramos es traducción de su declaración en el 10.º aniversario («una jugada que ensayamos durante meses»).
 - Test de identidad y palabras prohibidas pasados: sin «app», sin «revolucionario», sin promesas médicas.
+- LinkedIn en primera persona del singular (voz de Fabián); Instagram en plural (regla de Fabián, 2026-12-21).
