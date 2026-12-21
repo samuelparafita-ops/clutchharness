@@ -86,6 +86,33 @@
   /* 6 cta */
   .cierre{margin-top:46px;display:flex;align-items:center;gap:34px}
   .boton{background:var(--deg);color:#000;font-weight:800;font-size:46px;padding:20px 48px;border-radius:999px;letter-spacing:.06em}
+
+  /* fotos (fotogramas del vídeo de Fabián; no van al repo) */
+  .foto-s .foto{position:absolute;inset:0;background-size:cover}
+  .foto-s .velo-f{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,.15) 20%,rgba(0,0,0,.35) 40%,rgba(0,0,0,.92) 62%,#000 100%)}
+  .foto-s .top{color:#E6E6E6}
+  /* campo */
+  .campo{position:relative;height:640px;margin-top:34px;border:2px solid #2A2A2A;border-radius:18px;background:linear-gradient(180deg,#0E0E0E,#070707);overflow:hidden}
+  .campo .medio{position:absolute;left:0;right:0;top:0;height:0;border-top:2px solid #222}
+  .campo .circ{position:absolute;left:50%;top:-90px;width:180px;height:180px;margin-left:-90px;border:2px solid #222;border-radius:50%}
+  .campo .area{position:absolute;left:50%;border:2px solid #222}
+  .campo .a1{bottom:-2px;width:420px;margin-left:-210px;height:120px;border-bottom:none}
+  .campo .a2{bottom:-2px;width:200px;margin-left:-100px;height:50px;border-bottom:none}
+  .linea-j{position:absolute;left:0;right:0;display:flex;justify-content:space-evenly;transform:translateY(-50%)}
+  .ju{display:flex;flex-direction:column;align-items:center;gap:6px}
+  .ju i{order:-1;width:64px;height:64px;border-radius:50%;background:var(--deg);color:#000;font-style:normal;font-family:"JetBrains Mono";font-weight:800;font-size:26px;display:flex;align-items:center;justify-content:center}
+  .ju b{font-size:22px;font-weight:700}
+  .compara{display:flex;flex-direction:column;gap:6px;margin-top:26px;font-size:30px}
+  .compara b{font-family:"JetBrains Mono";font-weight:800}
+  .gris{color:var(--gris)}
+  /* puente */
+  .puente{display:grid;grid-template-columns:1fr 60px 1fr;align-items:center;gap:14px}
+  .pf{height:230px;border-radius:18px;background-size:cover;background-position:50% 35%;position:relative;border:1px solid #2A2A2A}
+  .pf span{position:absolute;left:14px;bottom:12px;font-size:16px;background:rgba(0,0,0,.7);padding:5px 10px;border-radius:8px}
+  .flecha{font-size:56px;color:var(--rojo);text-align:center;font-weight:800}
+  .pt{height:230px;border-radius:18px;background:var(--sup);border:1px solid var(--linea);padding:24px;display:flex;flex-direction:column;justify-content:space-between}
+  .pt span{font-size:16px;color:var(--rojo)}
+  .pt b{font-size:32px;line-height:1.15}
 </style>
 </head>
 <body>
@@ -103,66 +130,69 @@
   <div class="bot mono"><img src="letras.png" alt="Clutch"><span>DESLIZA →</span></div>
 </section>
 
-<!-- 2 · EL DATO -->
+<!-- 2 · EL ONCE -->
 <section class="s">
   <div class="glow" style="width:600px;height:600px;right:-260px;top:-160px;background:#FF3734;opacity:.25"></div>
-  <div class="top mono"><span><span class="reloj">01</span>EL DATO</span><span>02/06</span></div>
-  <div class="mid">
-    <div class="h" style="font-size:78px">Su once casi <span class="acento">no cambió</span> en toda la temporada.</div>
-    <p class="p" style="margin-top:26px">Jugadores que fueron titulares en <b>28 partidos de liga o más.</b></p>
-    <div class="barras">
-      <div class="cab"><span>28+ TITULARIDADES</span><span>LIGA 15-16</span></div>
-      <div class="b lei"><span class="eq">Leicester</span><div class="bar" style="width:100%"></div><span class="n">11</span></div>
-      <div class="b"><span class="eq">Arsenal</span><div class="bar" style="width:63.6%"></div><span class="n">7</span></div>
-      <div class="b"><span class="eq">Man. United</span><div class="bar" style="width:63.6%"></div><span class="n">7</span></div>
-      <div class="b"><span class="eq">Man. City</span><div class="bar" style="width:63.6%"></div><span class="n">7</span></div>
-      <div class="b"><span class="eq">Chelsea</span><div class="bar" style="width:63.6%"></div><span class="n">7</span></div>
+  <div class="top mono"><span><span class="reloj">01</span>EL ONCE DE CASI SIEMPRE</span><span>02/06</span></div>
+  <div class="mid" style="justify-content:flex-start;padding-top:40px">
+    <div class="h" style="font-size:68px">Su once casi <span class="acento">no cambió</span> en toda la temporada.</div>
+    <div class="campo">
+      <div class="area a1"></div><div class="area a2"></div><div class="circ"></div><div class="medio"></div>
+      <div class="linea-j" style="top:84%"><span class="ju"><b>Schmeichel</b><i>38</i></span></div>
+      <div class="linea-j" style="top:64%"><span class="ju"><b>Fuchs</b><i>30</i></span><span class="ju"><b>Huth</b><i>35</i></span><span class="ju"><b>Morgan</b><i>38</i></span><span class="ju"><b>Simpson</b><i>30</i></span></div>
+      <div class="linea-j" style="top:39%"><span class="ju"><b>Albrighton</b><i>34</i></span><span class="ju"><b>Drinkwater</b><i>35</i></span><span class="ju"><b>Kanté</b><i>33</i></span><span class="ju"><b>Mahrez</b><i>36</i></span></div>
+      <div class="linea-j" style="top:14%"><span class="ju"><b>Vardy</b><i>36</i></span><span class="ju"><b>Okazaki</b><i>28</i></span></div>
     </div>
-    <div class="fuente">FUENTE: ESPN · STATS PERFORM</div>
+    <div class="compara"><span><b class="acento">11</b> jugadores con 28+ titularidades en liga.</span><span class="gris">Arsenal, United, City y Chelsea: <b>7</b>.</span></div>
+    <div class="fuente">TITULARIDADES EN LIGA 15-16 · FUENTES: ESPN, FBREF</div>
   </div>
   <div class="bot mono"><img src="letras.png" alt="Clutch"><span>DISPONIBILIDAD</span></div>
 </section>
 
 <!-- 3 · 38/38 -->
-<section class="s">
+<section class="s foto-s">
+  <div class="foto" style="background-image:url(fotos/morgan-ranieri-trofeo.jpg);background-position:50% 10%"></div>
+  <div class="velo-f"></div>
   <div class="top mono"><span><span class="reloj">02</span>TODOS LOS PARTIDOS</span><span>03/06</span></div>
-  <div class="mid">
+  <div class="mid" style="justify-content:flex-end">
     <div class="num acento">38/38</div>
-    <div class="h" style="font-size:64px;margin-top:20px">Partidos de liga como titulares.</div>
+    <div class="h" style="font-size:60px;margin-top:14px">Partidos de liga como titulares.</div>
     <div class="jug">
-      <div><b>Kasper Schmeichel</b><small>PORTERO · 38/38</small><div class="cal">
-        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-      <div><b>Wes Morgan</b><small>CAPITÁN · 38/38</small><div class="cal">
-        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div><b>Kasper Schmeichel</b><small>PORTERO · 38/38</small></div>
+      <div><b>Wes Morgan</b><small>CAPITÁN · 38/38</small></div>
     </div>
-    <p class="p" style="margin-top:40px">Ranieri casi no tuvo que tocar el once. <b>Cuando todos están disponibles, el entrenador elige. No el parte médico.</b></p>
+    <p class="p" style="margin-top:30px">Ranieri casi no tuvo que tocar el once. <b>Cuando todos están disponibles, decide el entrenador. No el parte médico.</b></p>
   </div>
-  <div class="bot mono"><img src="letras.png" alt="Clutch"><span>DISPONIBILIDAD</span></div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span>MORGAN Y RANIERI, MAYO 2016</span></div>
 </section>
 
 <!-- 4 · ¿SUERTE? -->
-<section class="s">
+<section class="s foto-s">
+  <div class="foto" style="background-image:url(fotos/levantan-trofeo.jpg);background-position:50% 30%;opacity:.55"></div>
+  <div class="velo-f"></div>
   <div class="top mono"><span><span class="reloj">03</span>¿SUERTE?</span><span>04/06</span></div>
-  <div class="mid">
+  <div class="mid" style="justify-content:flex-end">
     <div class="cita">Los dioses estuvieron de nuestro lado con las lesiones.</div>
     <div class="quien">— WES MORGAN, CAPITÁN DEL LEICESTER</div>
     <div class="pero">
-      <div class="h" style="font-size:64px">Puede ser.<br><span class="acento">Pero la suerte no lo explica todo.</span></div>
-      <p class="p" style="margin-top:22px">Detrás había un staff que <b>medía cada entrenamiento de cada jugador.</b> La suerte ayuda. La disponibilidad se trabaja.</p>
+      <div class="h" style="font-size:60px">Puede ser.<br><span class="acento">Pero la suerte no lo explica todo.</span></div>
+      <p class="p" style="margin-top:20px">Detrás había un staff que <b>medía cada entrenamiento de cada jugador.</b> La suerte ayuda. La disponibilidad se trabaja.</p>
     </div>
   </div>
   <div class="bot mono"><img src="letras.png" alt="Clutch"><span>EL TRABAJO QUE NO SE VE</span></div>
 </section>
 
-<!-- 5 · CLUTCH -->
+<!-- 5 · DE LEICESTER A TU STAFF -->
 <section class="s">
   <div class="glow" style="width:640px;height:640px;left:-300px;bottom:-200px;background:#FF3734;opacity:.22"></div>
   <div class="top mono"><span><span class="reloj">04</span>PARA ESO HACEMOS CLUTCH</span><span>05/06</span></div>
-  <div class="mid">
-    <div class="h" style="font-size:70px">Tu staff, <span class="acento">con los datos de cada día</span> en un sitio.</div>
-    <p class="p" style="margin-top:22px">Carga, ACWR y wellness diario de cada atleta, con <b>avisos cuando algo se sale de tus umbrales.</b></p>
+  <div class="mid" style="justify-content:flex-start;padding-top:40px">
+    <div class="puente">
+      <div class="pf" style="background-image:url(fotos/celebracion-2.jpg)"><span class="mono">LEICESTER 15-16</span></div>
+      <div class="flecha">→</div>
+      <div class="pt"><span class="mono">TU STAFF, HOY</span><b>Lo que hizo su staff, en tu día a día.</b></div>
+    </div>
+    <div class="h" style="font-size:58px;margin-top:40px">Carga, ACWR y wellness <span class="acento">de cada atleta</span> en un sitio.</div>
     <div class="app">
       <div style="display:flex;justify-content:space-between;align-items:center"><div><div class="tit">Carga y wellness</div><div class="sub">Semana actual · 5 atletas</div></div><span class="pill">HOY</span></div>
       <div class="tabla">
@@ -171,7 +201,6 @@
         <div class="r"><span>Atleta 2</span><span>0,98</span><span>7,6</span><span><span class="pill ok">OK</span></span></div>
         <div class="r"><span>Atleta 3</span><span>1,41</span><span>5,1</span><span><span class="pill al">REVISAR</span></span></div>
         <div class="r"><span>Atleta 4</span><span>1,22</span><span>6,8</span><span><span class="pill am">OJO</span></span></div>
-        <div class="r"><span>Atleta 5</span><span>1,01</span><span>8,0</span><span><span class="pill ok">OK</span></span></div>
       </div>
       <div class="aviso-app">⚠ <span><b>Atleta 3:</b> carga y dolor por encima de tus umbrales.</span></div>
     </div>
@@ -180,12 +209,13 @@
 </section>
 
 <!-- 6 · CTA -->
-<section class="s">
-  <div class="glow" style="width:700px;height:700px;right:-260px;top:200px;background:#FF3734;opacity:.3"></div>
+<section class="s foto-s">
+  <div class="foto" style="background-image:url(fotos/celebracion.jpg);background-position:50% 30%;opacity:.45"></div>
+  <div class="velo-f"></div>
   <div class="top mono"><span><span class="reloj">05</span>Y AHORA, TÚ</span><span>06/06</span></div>
-  <div class="mid">
-    <div class="h" style="font-size:84px">¿Cuánto de lo que llaman «suerte» con las lesiones es <span class="acento">trabajo que nadie ve?</span></div>
-    <p class="p" style="margin-top:36px">Abrimos Clutch a fisios, readaptadores y preparadores físicos. <b>Lanzamiento esperado: 21·01·2027.</b></p>
+  <div class="mid" style="justify-content:flex-end">
+    <div class="h" style="font-size:80px">¿Cuánto de lo que llaman «suerte» con las lesiones es <span class="acento">trabajo que nadie ve?</span></div>
+    <p class="p" style="margin-top:32px">Abrimos Clutch a fisios, readaptadores y preparadores físicos. <b>Lanzamiento esperado: 21·01·2027.</b></p>
     <div class="cierre"><span class="boton">ACCESO</span><p class="p" style="font-size:30px">Escríbelo y te damos<br><b>15 días de prueba gratis.</b></p></div>
   </div>
   <div class="bot mono"><img src="horizontal-eslogan.png" alt="Clutch · Elite decisions. Zero noise." style="height:84px;margin-left:-10px"><span>COMENTA «ACCESO»</span></div>

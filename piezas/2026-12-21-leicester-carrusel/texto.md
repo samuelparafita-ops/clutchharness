@@ -12,11 +12,11 @@
 | # | Sello | Titular | Texto | Visual |
 |---|---|---|---|---|
 | 1 | 04:59 · Premier League 2015-16 | Salieron a **5.000 a 1.** Y la ganaron. | Os contamos el dato que casi nunca sale en los resúmenes. | **VÍDEO:** el Leicester levantando la Premier (lo pasa Fabián), con el texto encima |
-| 2 | 01 · El dato | Su once casi **no cambió** en toda la temporada. | Jugadores titulares en 28 partidos de liga o más. | Barras: Leicester 11 · Arsenal, United, City, Chelsea 7. Fuente: ESPN · Stats Perform |
-| 3 | 02 · Todos los partidos | **38/38** · Partidos de liga como titulares. | Ranieri casi no tuvo que tocar el once. Cuando todos están disponibles, el entrenador elige. No el parte médico. | Schmeichel y Morgan, 38 casillas cada uno |
-| 4 | 03 · ¿Suerte? | «Los dioses estuvieron de nuestro lado con las lesiones.» — Wes Morgan | Puede ser. **Pero la suerte no lo explica todo.** Detrás había un staff que medía cada entrenamiento de cada jugador. La suerte ayuda. La disponibilidad se trabaja. | — |
-| 5 | 04 · Para eso hacemos Clutch | Tu staff, **con los datos de cada día** en un sitio. | Carga, ACWR y wellness diario de cada atleta, con avisos cuando algo se sale de tus umbrales. | Maqueta «Carga y wellness», Atleta 1-5, datos ficticios |
-| 6 | 05 · Y ahora, tú | ¿Cuánto de lo que llaman «suerte» con las lesiones es **trabajo que nadie ve?** | Abrimos Clutch a fisios, readaptadores y preparadores físicos. Lanzamiento esperado: 21·01·2027. **ACCESO** · Escríbelo y te damos 15 días de prueba gratis. | Logo con eslogan |
+| 2 | 01 · El once de casi siempre | Su once casi **no cambió** en toda la temporada. | 11 jugadores con 28+ titularidades en liga. Arsenal, United, City y Chelsea: 7. | Alineación 4-4-2 con las titularidades de cada uno: Schmeichel 38; Simpson 30, Morgan 38, Huth 35, Fuchs 30; Mahrez 36, Kanté 33, Drinkwater 35, Albrighton 34; Okazaki 28, Vardy 36. Fuentes: ESPN, FBref |
+| 3 | 02 · Todos los partidos | **38/38** · Partidos de liga como titulares. | Ranieri casi no tuvo que tocar el once. Cuando todos están disponibles, el entrenador elige. No el parte médico. | Foto: Morgan y Ranieri con el trofeo (fotograma del vídeo) |
+| 4 | 03 · ¿Suerte? | «Los dioses estuvieron de nuestro lado con las lesiones.» — Wes Morgan | Puede ser. **Pero la suerte no lo explica todo.** Detrás había un staff que medía cada entrenamiento de cada jugador. La suerte ayuda. La disponibilidad se trabaja. | Foto de fondo: levantan el trofeo |
+| 5 | 04 · Para eso hacemos Clutch | Tu staff, **con los datos de cada día** en un sitio. | Carga, ACWR y wellness diario de cada atleta, con avisos cuando algo se sale de tus umbrales. | Foto del Leicester → «Lo que hizo su staff, en tu día a día» + maqueta «Carga y wellness» (datos ficticios) |
+| 6 | 05 · Y ahora, tú | ¿Cuánto de lo que llaman «suerte» con las lesiones es **trabajo que nadie ve?** | Abrimos Clutch a fisios, readaptadores y preparadores físicos. Lanzamiento esperado: 21·01·2027. **ACCESO** · Escríbelo y te damos 15 días de prueba gratis. | Foto de fondo: celebración. Logo con eslogan |
 
 ## Caption
 
@@ -35,4 +35,6 @@ Para eso hacemos Clutch. Lanzamiento esperado: 21 de enero. Escribe ACCESO en co
 - Funciones citadas activas: carga, ACWR, wellness, avisos por umbrales. Sin GPS, sin precios, sin promesas de evitar lesiones.
 
 ## Para Samu
+- Las fotos de las diapos 3-6 son fotogramas del mismo vídeo; no van al repo (público), están en la carpeta del proyecto `carruseles/2026-12-21-leicester/fotos/`. Para exportar, cópialas a `diseno/fotos/`.
+- Fuente de titularidades por jugador: [FBref](https://fbref.com/en/squads/a2d435b3/2015-2016/c9/Leicester-City-Stats-Premier-League).
 - El vídeo de la portada es metraje de la Premier/TV sacado de YouTube: tiene derechos. Instagram puede silenciarlo, limitarlo o quitarlo. Fabián lo asume; publicar sin el audio original.
