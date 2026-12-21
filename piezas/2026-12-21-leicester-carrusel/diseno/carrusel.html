@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Carrusel · El Leicester de los 5.000 a 1</title>
+<!-- Fuente del carrusel. Cada <section class="s"> es una diapositiva 1080×1350 (4:5).
+     La 1 va SOBRE UN VÍDEO (regla: la primera diapositiva de un carrusel de IG lleva vídeo):
+     exportar.js la saca como capa transparente (portada-capa.png) y como portada fija de reserva.
+     Mismo sistema visual que los carruseles anteriores. Exportar: node exportar.js -->
+<style>
+  :root{
+    --negro:#000; --sup:#1A1A1A; --linea:#2A2A2A; --blanco:#fff; --gris:#9A9A9A;
+    --rojo:#FF5343; --deg:linear-gradient(90deg,#FF3734,#FF8F4C);
+    --plata:linear-gradient(180deg,#FFFFFF,#B2B2B2);
+    --verde:#22C55E; --ambar:#E0A030;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#111;font-family:"Inter",sans-serif;color:var(--blanco)}
+  body.capa{background:transparent}
+  .s{width:1080px;height:1350px;background:var(--negro);position:relative;overflow:hidden;
+     padding:84px 88px;display:flex;flex-direction:column;margin:0 auto 40px}
+  .mono{font-family:"JetBrains Mono",monospace;letter-spacing:.06em}
+  .top{display:flex;justify-content:space-between;align-items:center;font-size:24px;color:var(--gris);position:relative}
+  .top .reloj{color:var(--rojo);font-weight:800;font-size:30px;margin-right:18px}
+  .mid{flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:30px;position:relative}
+  .bot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:22px;color:var(--gris);position:relative}
+  .bot img{height:44px}
+  .h{font-family:"Inter Display","Inter",sans-serif;font-weight:800;line-height:1.04;letter-spacing:-.02em}
+  .acento{background:var(--deg);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .p{font-size:34px;line-height:1.38;color:#D6D6D6}
+  .p b{color:#fff}
+  .etq{font-family:"JetBrains Mono",monospace;font-size:24px;letter-spacing:.14em;color:var(--rojo);text-transform:uppercase}
+  .glow{position:absolute;border-radius:50%;filter:blur(120px);opacity:.35;pointer-events:none}
+  .fuente{font-family:"JetBrains Mono";font-size:18px;color:#6A6A6A;margin-top:26px;letter-spacing:.06em}
+
+  /* 1 portada sobre vídeo */
+  .s.video{background:transparent;justify-content:flex-end}
+  .s.video .velo{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 38%,rgba(0,0,0,.85) 66%,#000 100%)}
+  .s.video .mid{flex:none;justify-content:flex-end;padding-bottom:40px}
+  .s.video .top{margin-bottom:auto;color:#E6E6E6}
+  .reserva{position:absolute;inset:0;background:
+     radial-gradient(60% 45% at 50% 30%,#1D3E8A 0%,#0B1A3D 55%,#000 100%)}
+  .reserva .aviso{position:absolute;left:0;right:0;top:300px;text-align:center;font-family:"JetBrains Mono";font-size:22px;color:rgba(255,255,255,.55);letter-spacing:.14em}
+
+  /* 2 barras */
+  .barras{margin-top:60px;background:#0C0C0C;border:1px solid var(--linea);border-radius:22px;padding:40px 40px 34px}
+  .barras .cab{display:flex;justify-content:space-between;font-family:"JetBrains Mono";font-size:20px;color:var(--gris);letter-spacing:.08em}
+  .b{display:grid;grid-template-columns:200px 1fr 70px;align-items:center;gap:22px;margin-top:26px}
+  .b .eq{font-size:30px;font-weight:700;color:#BDBDBD}
+  .b .bar{height:40px;border-radius:10px;background:#2E2E2E}
+  .b .n{font-family:"JetBrains Mono";font-size:40px;font-weight:800;text-align:right;color:#BDBDBD}
+  .b.lei .eq,.b.lei .n{color:#fff}
+  .b.lei .bar{background:var(--deg)}
+
+  /* 3 38/38 */
+  .num{font-family:"JetBrains Mono";font-weight:800;font-size:230px;line-height:1;letter-spacing:-.04em}
+  .jug{display:flex;gap:18px;margin-top:40px}
+  .jug div{flex:1;background:var(--sup);border:1px solid var(--linea);border-radius:18px;padding:24px 28px}
+  .jug b{display:block;font-size:32px}
+  .jug small{display:block;font-family:"JetBrains Mono";font-size:18px;color:var(--gris);margin-top:8px;letter-spacing:.08em}
+  .cal{display:grid;grid-template-columns:repeat(19,1fr);gap:6px;margin-top:18px}
+  .cal i{height:16px;border-radius:3px;background:var(--deg)}
+
+  /* 4 cita */
+  .cita{font-family:"Inter Display";font-weight:800;font-size:66px;line-height:1.1;letter-spacing:-.02em}
+  .cita:before{content:"«";color:var(--rojo)}
+  .cita:after{content:"»";color:var(--rojo)}
+  .quien{font-family:"JetBrains Mono";font-size:22px;color:var(--gris);margin-top:24px;letter-spacing:.08em}
+  .pero{margin-top:60px;border-left:4px solid var(--rojo);padding-left:30px}
+
+  /* 5 app */
+  .app{background:#0B0B0B;border:1px solid #2A2A2A;border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.6);padding:30px 34px;margin-top:44px}
+  .app .tit{font-family:"Inter Display";font-weight:800;font-size:30px}
+  .app .sub{font-size:19px;color:#8A8A8A;margin-top:4px}
+  .lbl{font-family:"JetBrains Mono",monospace;font-size:16px;letter-spacing:.1em;color:#8A8A8A;text-transform:uppercase}
+  .pill{font-family:"JetBrains Mono",monospace;font-size:17px;padding:5px 12px;border-radius:999px;border:1px solid #3A3A3A;color:#DADADA;white-space:nowrap}
+  .pill.al{border-color:#FF5343;color:#FF5343}.pill.ok{border-color:var(--verde);color:var(--verde)}.pill.am{border-color:var(--ambar);color:var(--ambar)}
+  .tabla{margin-top:22px}
+  .tabla .r{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;align-items:center;padding:15px 0;border-top:1px solid #1E1E1E;font-size:22px;color:#D6D6D6}
+  .tabla .r.cab{border-top:none;padding-top:0}
+  .tabla .r span:not(:first-child){font-family:"JetBrains Mono"}
+  .aviso-app{margin-top:18px;display:flex;gap:14px;align-items:center;background:rgba(255,83,67,.08);border:1px solid rgba(255,83,67,.45);border-radius:12px;padding:16px 18px;font-size:21px;color:#FFD0CA}
+  .aviso-app b{color:#FF5343}
+
+  /* 6 cta */
+  .cierre{margin-top:46px;display:flex;align-items:center;gap:34px}
+  .boton{background:var(--deg);color:#000;font-weight:800;font-size:46px;padding:20px 48px;border-radius:999px;letter-spacing:.06em}
+</style>
+</head>
+<body>
+
+<!-- 1 · PORTADA (va sobre el vídeo del Leicester levantando la Premier) -->
+<section class="s video" id="portada">
+  <div class="reserva"><div class="aviso">[ AQUÍ VA EL VÍDEO ]</div></div>
+  <div class="velo"></div>
+  <div class="top mono"><span><span class="reloj">04:59</span>PREMIER LEAGUE · 2015-16</span><span>01/06</span></div>
+  <div class="mid">
+    <div class="etq">Una historia real</div>
+    <div class="h" style="font-size:118px;margin-top:20px">Salieron a<br><span class="acento">5.000 a 1.</span><br>Y la ganaron.</div>
+    <p class="p" style="margin-top:34px;max-width:860px">Os contamos el dato que <b>casi nunca sale en los resúmenes.</b></p>
+  </div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span>DESLIZA →</span></div>
+</section>
+
+<!-- 2 · EL DATO -->
+<section class="s">
+  <div class="glow" style="width:600px;height:600px;right:-260px;top:-160px;background:#FF3734;opacity:.25"></div>
+  <div class="top mono"><span><span class="reloj">01</span>EL DATO</span><span>02/06</span></div>
+  <div class="mid">
+    <div class="h" style="font-size:78px">Su once casi <span class="acento">no cambió</span> en toda la temporada.</div>
+    <p class="p" style="margin-top:26px">Jugadores que fueron titulares en <b>28 partidos de liga o más.</b></p>
+    <div class="barras">
+      <div class="cab"><span>28+ TITULARIDADES</span><span>LIGA 15-16</span></div>
+      <div class="b lei"><span class="eq">Leicester</span><div class="bar" style="width:100%"></div><span class="n">11</span></div>
+      <div class="b"><span class="eq">Arsenal</span><div class="bar" style="width:63.6%"></div><span class="n">7</span></div>
+      <div class="b"><span class="eq">Man. United</span><div class="bar" style="width:63.6%"></div><span class="n">7</span></div>
+      <div class="b"><span class="eq">Man. City</span><div class="bar" style="width:63.6%"></div><span class="n">7</span></div>
+      <div class="b"><span class="eq">Chelsea</span><div class="bar" style="width:63.6%"></div><span class="n">7</span></div>
+    </div>
+    <div class="fuente">FUENTE: ESPN · STATS PERFORM</div>
+  </div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span>DISPONIBILIDAD</span></div>
+</section>
+
+<!-- 3 · 38/38 -->
+<section class="s">
+  <div class="top mono"><span><span class="reloj">02</span>TODOS LOS PARTIDOS</span><span>03/06</span></div>
+  <div class="mid">
+    <div class="num acento">38/38</div>
+    <div class="h" style="font-size:64px;margin-top:20px">Partidos de liga como titulares.</div>
+    <div class="jug">
+      <div><b>Kasper Schmeichel</b><small>PORTERO · 38/38</small><div class="cal">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div><b>Wes Morgan</b><small>CAPITÁN · 38/38</small><div class="cal">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    </div>
+    <p class="p" style="margin-top:40px">Ranieri casi no tuvo que tocar el once. <b>Cuando todos están disponibles, el entrenador elige. No el parte médico.</b></p>
+  </div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span>DISPONIBILIDAD</span></div>
+</section>
+
+<!-- 4 · ¿SUERTE? -->
+<section class="s">
+  <div class="top mono"><span><span class="reloj">03</span>¿SUERTE?</span><span>04/06</span></div>
+  <div class="mid">
+    <div class="cita">Los dioses estuvieron de nuestro lado con las lesiones.</div>
+    <div class="quien">— WES MORGAN, CAPITÁN DEL LEICESTER</div>
+    <div class="pero">
+      <div class="h" style="font-size:64px">Puede ser.<br><span class="acento">Pero la suerte no lo explica todo.</span></div>
+      <p class="p" style="margin-top:22px">Detrás había un staff que <b>medía cada entrenamiento de cada jugador.</b> La suerte ayuda. La disponibilidad se trabaja.</p>
+    </div>
+  </div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span>EL TRABAJO QUE NO SE VE</span></div>
+</section>
+
+<!-- 5 · CLUTCH -->
+<section class="s">
+  <div class="glow" style="width:640px;height:640px;left:-300px;bottom:-200px;background:#FF3734;opacity:.22"></div>
+  <div class="top mono"><span><span class="reloj">04</span>PARA ESO HACEMOS CLUTCH</span><span>05/06</span></div>
+  <div class="mid">
+    <div class="h" style="font-size:70px">Tu staff, <span class="acento">con los datos de cada día</span> en un sitio.</div>
+    <p class="p" style="margin-top:22px">Carga, ACWR y wellness diario de cada atleta, con <b>avisos cuando algo se sale de tus umbrales.</b></p>
+    <div class="app">
+      <div style="display:flex;justify-content:space-between;align-items:center"><div><div class="tit">Carga y wellness</div><div class="sub">Semana actual · 5 atletas</div></div><span class="pill">HOY</span></div>
+      <div class="tabla">
+        <div class="r cab lbl"><span>Atleta</span><span>ACWR</span><span>Wellness</span><span>Estado</span></div>
+        <div class="r"><span>Atleta 1</span><span>1,05</span><span>8,2</span><span><span class="pill ok">OK</span></span></div>
+        <div class="r"><span>Atleta 2</span><span>0,98</span><span>7,6</span><span><span class="pill ok">OK</span></span></div>
+        <div class="r"><span>Atleta 3</span><span>1,41</span><span>5,1</span><span><span class="pill al">REVISAR</span></span></div>
+        <div class="r"><span>Atleta 4</span><span>1,22</span><span>6,8</span><span><span class="pill am">OJO</span></span></div>
+        <div class="r"><span>Atleta 5</span><span>1,01</span><span>8,0</span><span><span class="pill ok">OK</span></span></div>
+      </div>
+      <div class="aviso-app">⚠ <span><b>Atleta 3:</b> carga y dolor por encima de tus umbrales.</span></div>
+    </div>
+  </div>
+  <div class="bot mono"><img src="letras.png" alt="Clutch"><span>DATOS FICTICIOS</span></div>
+</section>
+
+<!-- 6 · CTA -->
+<section class="s">
+  <div class="glow" style="width:700px;height:700px;right:-260px;top:200px;background:#FF3734;opacity:.3"></div>
+  <div class="top mono"><span><span class="reloj">05</span>Y AHORA, TÚ</span><span>06/06</span></div>
+  <div class="mid">
+    <div class="h" style="font-size:84px">¿Cuánto de lo que llaman «suerte» con las lesiones es <span class="acento">trabajo que nadie ve?</span></div>
+    <p class="p" style="margin-top:36px">Abrimos Clutch a fisios, readaptadores y preparadores físicos. <b>Lanzamiento esperado: 21·01·2027.</b></p>
+    <div class="cierre"><span class="boton">ACCESO</span><p class="p" style="font-size:30px">Escríbelo y te damos<br><b>15 días de prueba gratis.</b></p></div>
+  </div>
+  <div class="bot mono"><img src="horizontal-eslogan.png" alt="Clutch · Elite decisions. Zero noise." style="height:84px;margin-left:-10px"><span>COMENTA «ACCESO»</span></div>
+</section>
+
+</body>
+</html>
