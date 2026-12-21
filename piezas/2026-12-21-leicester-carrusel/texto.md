@@ -3,7 +3,7 @@
 - **Título y fecha:** El Leicester de los 5.000 a 1 · 2026-12-21
 - **Canal:** Instagram (carrusel 4:5, 6 diapositivas, 1080×1350), cuenta conjunta, en plural
 - **Estado:** borrador → para revisión de Samu
-- **Diseño:** `diseno/carrusel.html`. Exportar: `node diseno/exportar.js`. La 1 va sobre vídeo: `bash diseno/montar-portada.sh <video> [inicio] [duración]` (el .mp4 no va al repo).
+- **Diseño:** `diseno/carrusel.html`. Exportar: `node diseno/exportar.js`. La 1 va sobre vídeo: `RECORTE=963:1204:819:2 bash diseno/montar-portada.sh <video> 0 14.39` con la grabación de Fabián (el .mp4 no va al repo; está en la carpeta del proyecto: clutch-leicester-01.mp4, 14 s, 1080×1350, sin audio).
 - **Créditos gastados:** 0 (diseño propio; el vídeo de la portada lo aporta Fabián)
 - **Origen:** post de LinkedIn `piezas/2026-12-21-futbol-momento-decisivo-linkedin` (versión B). Fuentes en su ficha.
 
