@@ -1,0 +1,39 @@
+# Texto · Así es Clutch por dentro
+
+- **Título y fecha:** Así es Clutch por dentro · 2026-12-22
+- **Canal:** Instagram (carrusel 4:5, 6 vídeos, 1080×1350, 30 fps)
+- **Estado:** borrador → para revisión de Samu
+- **Vídeos:** carpeta del proyecto `carruseles/2026-12-22-app-por-dentro/` (`clutch-app-01.mp4` a `06`). No van en el repo.
+- **Herramienta y créditos:** montaje propio en HTML + ffmpeg, 0 créditos (sin HeyGen ni Higgsfield)
+
+## Diapositivas
+
+| # | Dur. | Titular | Texto | Qué se ve |
+|---|---|---|---|---|
+| 1 | 7,5 s | Así es Clutch **por dentro.** | Lo abres y ya sabes a quién mirar primero. | Inicio → Atención → clic en Carga → aviso de ACWR 1,90 |
+| 2 | 7 s | Un atleta. **Una sola ficha.** | Dolor, carga, ACWR y perfil físico, juntos. | Ficha: indicadores y radar |
+| 3 | 8 s | El pico de carga, **a la vista.** | ACWR, carga semanal y wellness, todo junto. | Pestaña Datos |
+| 4 | 8 s | La semana, **de un vistazo.** | Y en cada sesión: bloques, series y reps. | Programación → clic en una sesión → bloques |
+| 5 | 7,5 s | Tu biblioteca, **en un segundo.** | Buscas «isquio» y ya tienes los ejercicios delante. | Buscador de ejercicios |
+| 6 | 6 s | Pruébala **con tus atletas.** | ACCESO · Escríbelo en comentarios y te damos 15 días de prueba gratis. Lanzamiento esperado · 21·01·2027 | Logo y CTA |
+
+## Caption
+
+Así es Clutch por dentro. Sin maquetas: es la app real.
+
+Abres y ves qué atletas necesitan atención. Entras en su ficha y tienes dolor, carga, ACWR y perfil físico. Preparas la semana y buscas ejercicios sin salir de ahí.
+
+Lanzamiento esperado: 21 de enero. Escribe ACCESO en comentarios y te damos 15 días de prueba gratis.
+
+#fisioterapia #readaptaciondeportiva #fisioterapiadeportiva #preparacionfisica #rendimientodeportivo
+
+## Cómo está hecho
+- Capturas a doble resolución de la app en vivo desde el Chrome de Fabián. El cursor, el desplazamiento, el tecleo y los clics se animan después sobre esas capturas: no es una grabación de pantalla continua.
+- Nombres de atletas y profesionales cambiados a «Atleta N» y «Fisio 1» solo en pantalla; en la app no se ha modificado ni guardado nada.
+- Rehacer: copiar `fuente/capturas/` del proyecto como `diseno/shots/` y descomprimir los logos en `diseno/logos/`; después `node exportar.js 0` … `5`.
+
+## Para Samu
+- La barra lateral queda fuera de plano porque la app aún muestra el logo antiguo.
+- Los niveles de intensidad salen en inglés («Low», «Moderate») en Programación.
+- La ficha usada muestra «Semana 5 de 2» en los criterios de fase (no sale en el vídeo): conviene revisarlo.
+- Los vídeos llevan pista de audio en silencio; la música se elige al publicar.
