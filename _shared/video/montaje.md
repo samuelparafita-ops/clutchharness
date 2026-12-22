@@ -25,14 +25,16 @@ Copia de [_templates/montaje.json](../../_templates/montaje.json). Un plano por 
 | `planos[].duracion` | solo si el plano tiene que durar más que su voz |
 | `cierre.cta`, `cierre.linea` | la CTA grande y su línea ([ctas.md](ctas.md)). **CTA obligatoria** |
 | `cierre.voz`, `cierre.subtitulo` | la CTA dicha y escrita. **Obligatorias** |
-| `estilo` | ajustes finos (`palabras_por_bloque`, `pausa_tras_voz`, tamaños). Normalmente no se toca |
+| `locucion` (en plano o cierre) | lo que dice la voz si no es igual que el subtítulo (números en letra, pausas `[pause]`). Lo usa `_tools/voz.py`, que rellena los `voz` |
+| `estilo` | ajustes finos (`palabras_por_bloque`, `pausa_tras_voz`, `recortar_silencios`, tamaños). Normalmente no se toca |
 
 Los archivos pueden ser rutas o **directamente los enlaces que devuelve Higgsfield**: el script los descarga una vez y los guarda en `.cache/`.
 
 ## Cómo decide los tiempos
+- Antes de medir, el script quita el silencio del principio y del final de cada locución (las voces de Higgsfield traen medio segundo delante y hasta segundo y medio detrás; en un vídeo de 8 planos eso eran 8 s de aire). Las pausas de dentro de la frase se quedan. Se desactiva con `"estilo": {"recortar_silencios": false}`.
 - Cada plano dura lo que su voz, más un respiro de 0,25 s. **La voz manda**: si el clip es más corto, se congela el último fotograma; si es más largo, se corta.
 - Los subtítulos se trocean en bloques de hasta 4 palabras, cortando en la puntuación, y cada bloque dura en proporción a sus letras.
-- El cierre dura lo que su voz más 0,6 s, con un mínimo de 2,5 s.
+- El cierre dura lo que su voz más 0,6 s, con un mínimo de 2,5 s. Si el cierre lleva `linea`, no se pinta el subtítulo: la CTA y la línea ya son la versión escrita de lo que se dice.
 - La música se baja sola cuando habla la voz y se funde al final. Todo se normaliza a -14 LUFS.
 
 ## Lo que no hace
