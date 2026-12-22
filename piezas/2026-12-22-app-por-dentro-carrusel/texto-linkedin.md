@@ -8,11 +8,17 @@
 
 ## Post
 
-Seis meses construyéndola.
-Muchas horas que no se ven.
-Hoy te enseño Clutch por dentro.
+Mis pacientes se quejaban del Excel.
+Y tenían razón.
+Yo quería un sistema de trabajo del que no se quejara nadie.
 
-En el vídeo tienes 40 segundos de la app. Esto es lo que vas a ver:
+Ni ellos, por tener que rellenar celdas desde el móvil.
+Ni yo, por pasar después esos datos a mano.
+
+Llevo 6 meses construyéndolo. Se llama Clutch y hoy te lo enseño por dentro.
+
+Para el paciente es un enlace: lo abre, responde cómo está y listo. Sin instalar nada.
+Para mí es lo que ves en el vídeo:
 
 → Abro Inicio y ya sé a quién mirar primero. Un atleta tiene el ACWR en 1,90 y el aviso está ahí, sin buscarlo.
 
@@ -27,7 +33,7 @@ En el vídeo tienes 40 segundos de la app. Esto es lo que vas a ver:
 Nada de esto decide por ti.
 Te quita el rato de buscar para que lo dediques a decidir.
 
-La estoy haciendo para fisios, readaptadores y preparadores físicos que quieren marcar la diferencia y ser prácticos en su trabajo.
+Lo estoy haciendo para fisios, readaptadores y preparadores físicos que quieren marcar la diferencia y ser prácticos en su trabajo.
 
 Lanzamiento esperado: 21 de enero de 2027.
 Escribe ACCESO en comentarios y te doy 15 días de prueba gratis.
@@ -39,6 +45,7 @@ Elite decisions. Zero noise.
 #Readaptación #Fisioterapia #PreparaciónFísica
 
 ## Para Samu
-- Todo lo que cita sale en el vídeo. El ACWR de 1,90 es de la cuenta usada para las capturas.
+- Gancho pedido por Fabián (2026-12-22): el problema de los pacientes con el Excel. El detalle de «rellenar celdas desde el móvil» es redacción nuestra: lo confirma él.
+- Todo lo que cita sale en el vídeo, salvo el enlace del paciente (función activa). El ACWR de 1,90 es de la cuenta usada para las capturas.
 - Sin precios, sin fórmula de ACWR y sin promesas médicas.
 - El listón de LinkedIn pide vídeo 1:1 o 16:9; se hizo en 4:5 para ocupar más pantalla en el móvil.
