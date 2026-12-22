@@ -29,7 +29,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 API = "https://texttospeech.googleapis.com/v1"
 IDIOMA = "es-ES"
 MODELO = "Chirp3-HD"
-VOZ_MARCA = "Charon"   # cambia cuando se elija la voz de marca (video/voz.md)
+VOZ_MARCA = "Charon"   # elegida por Samu el 22-12-2026 (video/voz.md)
 RITMO_MARCA = 1.0
 CASTING = ["Charon", "Orus", "Algieba", "Alnilam", "Iapetus", "Schedar"]
 

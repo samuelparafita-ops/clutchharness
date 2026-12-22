@@ -11,7 +11,7 @@ Para el paso de locución de 03_video. **Una sola voz de marca** para todos los 
 ## Motor: Google Cloud Text-to-Speech, Chirp 3 HD (decidido 19-12-2026)
 - Voces nativas de España (`es-ES-Chirp3-HD-<Voz>`), gratis hasta 1 millón de caracteres al mes (un vídeo gasta ~500), uso comercial permitido.
 - Script: `_tools/voz.py` (`voces`, `casting`, `locucion`). La clave va en el entorno (Network secret de `texttospeech.googleapis.com`, cabecera `X-Goog-Api-Key`) o en `GOOGLE_TTS_API_KEY` en local; nunca en el repo ni en el chat.
-- Voz de marca: **pendiente del casting** (candidatas masculinas: Charon, Orus, Algieba, Alnilam, Iapetus, Schedar). Cuando se elija, se cambia `VOZ_MARCA` en el script y se apunta en `../memoria/decisiones.md`.
+- Voz de marca: **`es-ES-Chirp3-HD-Charon`**, elegida por Samu de oídas el 22-12-2026 entre 6 candidatas (Charon, Orus, Algieba, Alnilam, Iapetus, Schedar). Es el valor por defecto de `_tools/voz.py`. Alcance a ritmo 0,95.
 - Ritmo con `--ritmo` (0,25-2,0; 1 = normal) y pausas en el campo `locucion` del manifiesto: `[pause short]`, `[pause]`, `[pause long]`.
 - Samu no quiere usar su voz (19-12-2026). Clonar la de Fabián o la de un locutor con permiso sigue siendo posible.
 
