@@ -28,7 +28,8 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 FUENTES = RAIZ / "_shared/marca/fuentes"
-LOGO = RAIZ / "_shared/marca/logo/clutch-simbolo-fondo-oscuro.png"
+LOGO = RAIZ / "_shared/marca/logos/vertical-eslogan/clutch-vertical-eslogan-color.png"
+FONDO_CIERRE = "#000000"  # el negro del logo oficial (decisión del 2026-12-22)
 W, H = 1080, 1920
 IMAGENES = (".png", ".jpg", ".jpeg", ".webp")
 
@@ -370,10 +371,10 @@ def escribir_ass(ruta, segmentos, m):
                     lineas.append(linea_ass(1, a, min(b, t1), "Sub", pop + ass_texto(txt)))
         else:  # cierre: CTA centrada bajo el logo
             c = s["cierre"]
-            lineas.append(linea_ass(2, t0, t1, "CTA", f"{{\\pos({W // 2},850)\\fad(150,0)}}{ass_texto(c['cta'])}"))
+            lineas.append(linea_ass(2, t0, t1, "CTA", f"{{\\pos({W // 2},940)\\fad(150,0)}}{ass_texto(c['cta'])}"))
             if c.get("linea"):
                 lineas.append(linea_ass(2, t0 + 0.25, t1, "CTALinea",
-                                        f"{{\\pos({W // 2},960)\\fad(200,0)}}{ass_texto(c['linea'])}"))
+                                        f"{{\\pos({W // 2},1050)\\fad(200,0)}}{ass_texto(c['linea'])}"))
             else:  # con línea, la CTA ya está escrita entera
                 lineas.append(linea_ass(1, t0 + s["retardo"], t1, "Sub", ass_texto(c["subtitulo"])))
     aviso = m.get("aviso_ia", "")
@@ -480,8 +481,8 @@ def render_plano(s, fps, velo):
 
 def render_cierre(s, fps, logo):
     c = s["cierre"]
-    fondo = c.get("fondo", "#222222").lstrip("#")
-    ancho = int(c.get("logo_ancho", 300))
+    fondo = c.get("fondo", FONDO_CIERRE).lstrip("#")
+    ancho = int(c.get("logo_ancho", 500))
     # el logo entra subiendo un poco y se posa; su centro queda a 590 px
     vf = (f"color=c=0x{fondo}:s={W}x{H}:r={fps:g}:d={s['dur']:.3f},format=gbrp[f];"
           f"[0:v]format=rgba,scale={ancho}:-1:flags=lanczos,fade=t=in:d=0.25:alpha=1[l];"
@@ -583,9 +584,8 @@ def montar(ruta_manifiesto, solo_comprobar=False):
         errores, avisos = errores + e, avisos + a
         print(f"  plano {s['n']}: {s['dur']:.2f} s (voz {s['dur_voz']:.2f} s)")
     logo = resolver(m["cierre"]["logo"], base, cache) if m["cierre"].get("logo") else LOGO
-    fondo = m["cierre"].get("fondo", "#222222").lower()
-    if fondo != "#222222" and "a" not in flujo(logo, "v")["pix_fmt"]:
-        errores.append("cierre: con otro «fondo», el logo tiene que ser un PNG transparente (si no, se ve el recuadro)")
+    if "a" not in flujo(logo, "v")["pix_fmt"]:
+        errores.append("cierre: el logo tiene que ser un PNG transparente (si no, se ve el recuadro)")
     ficha = ruta_manifiesto.parent / "CONTEXT.md"
     etapa = re.search(r"^etapa: *(\w+)", ficha.read_text(encoding="utf-8"), re.M) if ficha.exists() else None
     lo, hi = DURACION_ETAPA.get(etapa.group(1).replace("ó", "o") if etapa else "", (0, 60))

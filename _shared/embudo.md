@@ -28,7 +28,7 @@ nos descubre      nos guarda       nos escribe
 2. *Problema (3-10 s):* concreto y reconocible: la recaída, el alta a ojo, los datos en cinco sitios.
 3. *Agitación (10-20 s):* el coste: el jugador, el míster, la duda, las horas.
 4. *Giro (20-25 s):* la idea de marca, sin producto: «los últimos 5 minutos también se ganan con datos».
-5. *Firma (últimos 3 s):* símbolo Clutch y CTA de seguir.
+5. *Firma (últimos 3 s):* logo Clutch sobre negro y CTA de seguir.
 
 **2 · Valor: mito, criterio, aplicación.**
 1. *Gancho:* una pregunta de decisión real («¿Le das el alta?») o un error común.

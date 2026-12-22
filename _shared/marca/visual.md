@@ -24,6 +24,7 @@ Semáforo de datos, solo en gráficos y producto: verde `#22C55E` en zona · ám
 Archivos oficiales (solo el símbolo, 2000 × 2000 px):
 - [logo/clutch-simbolo-fondo-oscuro.png](logo/clutch-simbolo-fondo-oscuro.png): arco rojo-naranja + arco blanco-plata sobre gris pista `#222222`.
 - [logo/clutch-simbolo-fondo-claro.png](logo/clutch-simbolo-fondo-claro.png): arco rojo-naranja (`#FF583E` → `#FF4108`) + arco negro-grafito (`#383838` → `#060606`) sobre gris claro `#DDDDDD`.
+- [logos/vertical-eslogan/clutch-vertical-eslogan-color.png](logos/vertical-eslogan/clutch-vertical-eslogan-color.png): logo nuevo de Fabián, con CLUTCH y «Elite decisions. Zero noise.», sobre negro `#000000`. **Es el cierre de todos los vídeos** (Samu, 22-12-2026).
 
 Nombre escrito: «Clutch» con la tipografía de titulares, Inter Display Extra Bold (no hay archivo de logotipo con letras).
 

@@ -6,7 +6,7 @@ El listón fijo de cualquier vídeo, sea del tipo que sea. Si un punto de **No s
 1. **Voz en off en todo el vídeo**, con la voz de marca ([voz.md](voz.md)). Ningún plano mudo.
 2. **Subtítulos quemados** de toda la locución, en bloques de 2 a 5 palabras, sincronizados con la voz. No los automáticos de Instagram: no llevan nuestra tipografía y se equivocan con los términos técnicos.
 3. **Gancho escrito** en pantalla desde el primer fotograma (rótulo del plano 1). Sin logo, sin «hola», sin intro.
-4. **Cierre con la CTA** del vídeo, dicha y escrita, sobre gris pista con el símbolo Clutch ([ctas.md](ctas.md)).
+4. **Cierre con la CTA** del vídeo, dicha y escrita, sobre negro `#000000` con el logo CLUTCH y su eslogan ([ctas.md](ctas.md)).
 5. **Aviso de IA:** si hay imagen o voz realista generada con IA, rótulo «Imágenes y voz generadas con IA» al inicio y en el cierre, **y** la etiqueta de IA activada al subir el reel en Instagram (ver abajo).
 6. **Lo de la app es real:** capturas o grabación de pantalla de Clutch, nunca generadas.
 7. **Formato:** 1080 × 1920, 9:16, los fps de los clips (24 en Higgsfield; Instagram admite 23-60), H.264 + AAC, sonoridad -14 LUFS.

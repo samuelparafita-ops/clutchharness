@@ -15,7 +15,7 @@ Idea en una frase: *una recaída de isquio casi nunca es mala suerte; es un alta
 | 5 | 13-17 s | Detalle: el móvil vibra con un audio; una mano pasa páginas de la libreta. | La fuerza, en un Excel. El dolor, en un audio. | La fuerza, en un Excel. El dolor, en un audio de WhatsApp. |
 | 6 | 17-21 s | El readaptador solo, de espaldas, al borde del campo vacío bajo los focos. | **04:59** (reloj en mono, montaje) | Y el alta se decidió como se decide casi siempre. A ojo. |
 | 7 | 21-25 s | Se gira hacia cámara, decidido. Acercamiento lento. | Los últimos 5 minutos también se ganan con **datos**. | Los últimos cinco minutos de una readaptación también se ganan con datos. |
-| 8 | 25-28 s | Fondo gris pista, símbolo Clutch (montaje). | Cada semana, una decisión que importa. **Síguenos.** | Síguenos. Cada semana, una decisión que importa. |
+| 8 | 25-28 s | Fondo negro, logo Clutch con eslogan (montaje). | Cada semana, una decisión que importa. **Síguenos.** | Síguenos. Cada semana, una decisión que importa. |
 
 Dirección de voz: alcance, `speech_rate` -10, pausa larga tras «¿Qué falló?» y tras «A ojo.».
 
@@ -56,4 +56,4 @@ Estilo (al final de cada prompt): *cinematic photorealistic, low-key lighting, d
 ## Para montaje
 - Rótulos y subtítulos: Inter Display Extra Bold, blanco sobre gris pista, palabra clave en rojo-naranja.
 - Plano 6: reloj `04:59` en JetBrains Mono, arriba, en el espacio vacío.
-- Plano 8: símbolo `_shared/marca/logo/clutch-simbolo-fondo-oscuro.png` sobre `#222222`.
+- Plano 8: el cierre lo pone el script (negro + `_shared/marca/logos/vertical-eslogan/clutch-vertical-eslogan-color.png`).
