@@ -5,3 +5,4 @@
 - [Tres datos antes de dar el alta de isquio](2026-12-17-isquio-2-expertise/CONTEXT.md) · instagram · samu - Serie isquio 2/3 · valor: fuerza, velocidad y carga antes del alta (borrador)
 - [Tu Excel no te avisa](2026-12-17-isquio-3-conversion/CONTEXT.md) · instagram · samu - Serie isquio 3/3 · conversión: del Excel de 400 € a Clutch, con la app real (borrador)
 - [Así es Clutch por dentro](2026-12-22-app-por-dentro-carrusel/CONTEXT.md) · instagram · fabian - Carrusel de 6 vídeos cortos con la app real en movimiento (avisos, ficha, carga, sesión, biblioteca) (borrador)
+- [La máquina que hacía llorar a los niños](2026-12-22-doug-dietz-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn con la historia de Doug Dietz (resonancias de GE), guardado para otro día (borrador)
