@@ -29,7 +29,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 API = "https://texttospeech.googleapis.com/v1"
 IDIOMA = "es-ES"
 MODELO = "Chirp3-HD"
-VOZ_MARCA = "Charon"   # cambia cuando se elija la voz de marca (video/voz.md)
+VOZ_MARCA = "Charon"   # elegida por Samu el 22-12-2026 (video/voz.md)
 RITMO_MARCA = 1.0
 CASTING = ["Charon", "Orus", "Algieba", "Alnilam", "Iapetus", "Schedar"]
 
@@ -127,7 +127,7 @@ def cmd_locucion(args):
         print(f"  ✓ {nombre}: {texto}")
     m["locucion"] = {"motor": f"google {MODELO}", "voz": nombre_voz(voz), "ritmo": ritmo}
     ruta.write_text(json.dumps(m, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"✓ locución en {carpeta.relative_to(RAIZ)} · {caracteres} caracteres · voz {nombre_voz(voz)} · ritmo {ritmo}")
+    print(f"✓ locución en {os.path.relpath(carpeta, RAIZ)} · {caracteres} caracteres · voz {nombre_voz(voz)} · ritmo {ritmo}")
 
 
 if __name__ == "__main__":
