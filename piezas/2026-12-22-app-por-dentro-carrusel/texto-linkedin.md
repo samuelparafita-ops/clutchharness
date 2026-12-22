@@ -8,9 +8,13 @@
 
 ## Post
 
-Mis pacientes se quejaban del Excel.
-Y tenían razón.
-Yo quería un sistema de trabajo del que no se quejara nadie.
+No era el dolor.
+No eran los ejercicios.
+Mis pacientes se quejaban de algo que les mandaba yo.
+
+Un Excel.
+
+Y tenían razón. Así que me propuse crear un sistema de trabajo del que no se quejara nadie.
 
 Ni ellos, por tener que rellenar celdas desde el móvil.
 Ni yo, por pasar después esos datos a mano.
@@ -43,6 +47,10 @@ Y dime: ¿qué pantalla usarías primero mañana por la mañana?
 Elite decisions. Zero noise.
 
 #Readaptación #Fisioterapia #PreparaciónFísica
+
+## Otros ganchos
+- B: «Mis pacientes odiaban abrir un archivo. / Lo había hecho yo. / Y encima estaba orgulloso de él.»
+- C: «Había algo de mi forma de trabajar que mis pacientes no soportaban. / Tardé en verlo. / Lo tenía abierto en la pantalla todos los días.»
 
 ## Para Samu
 - Gancho pedido por Fabián (2026-12-22): el problema de los pacientes con el Excel. El detalle de «rellenar celdas desde el móvil» es redacción nuestra: lo confirma él.
