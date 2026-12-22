@@ -46,7 +46,7 @@ window.load=async n=>{N=S[n];window.D=N.d;
  q('cta').innerHTML=`<img id=cl src="logos/Clutch_logos/horizontal-eslogan/clutch-horizontal-eslogan-color.png" style="left:180px;top:130px;width:720px">
  <div id=c1 style="left:0;width:1080px;top:520px;text-align:center;font:800 88px/1.03 'Inter Display';letter-spacing:-.035em">Pruébala<br><span style="background:linear-gradient(90deg,#FF3734,#FF8F4C);-webkit-background-clip:text;color:transparent">con tus atletas.</span></div>
  <div id=c2 style="left:310px;width:460px;top:780px;height:128px;border-radius:64px;background:linear-gradient(90deg,#FF3734,#FF8F4C);color:#160302;text-align:center;font:800 64px/128px Inter;letter-spacing:.04em">ACCESO</div>
- <div id=c3 style="left:0;width:1080px;top:944px;text-align:center;font:400 38px/1.36 Inter;color:#ddd">Escríbelo en comentarios y te damos<br><b style="color:#fff">15 días de prueba gratis.</b></div>
+ <div id=c3 style="left:0;width:1080px;top:944px;text-align:center;font:400 38px/1.36 Inter;color:#ddd">Escríbelo en comentarios y ${location.hash=='#v'?'te damos':'te doy'}<br><b style="color:#fff">15 días de prueba gratis.</b></div>
  <div id=c4 style="left:0;width:1080px;top:1140px;text-align:center;font:400 27px 'JetBrains Mono';letter-spacing:.1em;color:#a5a5a5">LANZAMIENTO ESPERADO · <b style="color:#FF5343">21·01·2027</b></div>`}
  else{q('h').innerHTML=N.h;q('sub').textContent=N.s;q('sub').style.top=(q('h').offsetTop+q('h').offsetHeight+18)+'px';
  for(const p of new Set(N.cam.map(c=>c[1])))W.insertAdjacentHTML('beforeend',`<div class=pg id=${p}><img src="shots/${p}.png">${p=='ficha'?'<div class=av>A11</div>':''}${p=='ej0'?'<div id=tw style="display:none"><img id=fld src="shots/ej1.png"><div id=mask></div></div>':''}</div>`);

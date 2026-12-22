@@ -39,8 +39,8 @@ Lanzamiento esperado: 21 de enero. Escribe ACCESO en comentarios y te damos 15 d
 - Los vídeos llevan pista de audio en silencio; la música se elige al publicar.
 
 ## Versión en un solo vídeo (pedida por Fabián, 2026-12-22)
-- 39,6 s, 30 fps, 0 créditos. Dos medidas: `clutch-app-video-unico-reel-9x16.mp4` (1080×1920) y `clutch-app-video-unico-carrusel-4x5.mp4` (1080×1350), en la carpeta del proyecto.
-- Intro (0-4 s): las letras de CLUTCH entran una a una, se dibuja la estrella, aparece el eslogan y una espiral central con los colores de marca se traga el logo y se abre a la app.
+- 41 s, 30 fps, 0 créditos. Dos medidas en la carpeta del proyecto: `clutch-app-reel-9x16.mp4` (1080×1920, Instagram, cierre en plural: «te damos») y `clutch-app-linkedin-4x5.mp4` (1080×1350, LinkedIn, cierre en singular: «te doy»).
+- Intro (0-5,5 s), pedida por Fabián: símbolo de la C solo, se desplaza a la izquierda, sale CLUTCH letra a letra con la estrella, aparece «Elite decisions. Zero noise.» y el símbolo vuelve al centro, gira y se convierte en la espiral que abre la app.
 - Después, las 5 pantallas del carrusel a 1,2× y el cierre con ACCESO.
 - Fuente: `diseno/video-unico/` (`v.html` + `rv.js`; necesita `shots/` y `logos/` al lado y un servidor local en el puerto 8123).
 - Para Samu: no lleva voz ni subtítulos, que pide `_shared/video/estandar.md`. Decidir si se añaden antes de publicar.
