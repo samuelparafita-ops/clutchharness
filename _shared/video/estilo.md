@@ -4,7 +4,7 @@ Para 03_video y para escribir prompts en 02_texto. **Única fuente del estilo:**
 
 **La regla (Samu, 2026-12-22):** nada de vídeos realistas ni personas realistas. Todo lo que se genera es dibujado, en la línea de las cuentas de [referencias.md](referencias.md). Lo único real que sale en pantalla es la app, grabada.
 
-**Estado:** la regla está decidida. La definición de abajo es una *propuesta* hasta que Samu apruebe la lámina de estilo; cuando la apruebe, se anotan aquí sus enlaces y sus id.
+**Estado:** aprobado por Samu el 2026-12-22 con la lámina de estilo de abajo. Falta comprobar que el dibujo aguanta al animarlo.
 
 ## Cómo es
 Cómic deportivo animado en 2D, de noche, con peso y profundidad. No es un dibujo plano de vectores.
@@ -47,7 +47,7 @@ Se copian igual y se pasan además como referencia. Rasgos exagerados a propósi
 - **READAPTADOR:** `the REHAB SPECIALIST, a drawn adult man in his early 30s, tall and lean, angular face, short full dark beard, dark hair combed back, dark grey technical jacket with a high zipped collar, black smartwatch on the left wrist`
 - **JUGADOR:** `the FOOTBALLER, a drawn adult man aged 23, athletic, clean-shaven round face, thick curly dark hair with shaved sides, plain charcoal football kit with a thin silver line down the shorts, no crest, no number`
 
-## Lámina de estilo (2026-12-22, pendiente del «ok» de Samu)
+## Lámina de estilo (aprobada por Samu, 2026-12-22)
 Trabajos de Higgsfield (`nano_banana_3`) que se pasan como `image_references`:
 
 | Qué | Id |
@@ -67,7 +67,7 @@ the skin of the back of the thigh, between the buttock and the knee, becomes tra
 Limpia y sin sangre. Un profesional la va a mirar: si el músculo no está donde toca, el plano se rechaza.
 
 ## Orden de trabajo
-1. **Lámina de estilo, una vez para siempre:** los dos personajes y dos escenas (estadio y sala), los cuatro con `use_case: illustration` para que los haga el mismo modelo. La aprueba Samu.
+1. **Lámina de estilo (hecha):** los dos personajes y dos escenas (estadio y sala), los cuatro con `use_case: illustration` para que los haga el mismo modelo. Solo se repite si Samu cambia el estilo.
 2. Cada fotograma lleva como `image_references` la lámina y los personajes que salen, además de la coletilla. Las palabras solas no mantienen el estilo de un plano a otro.
 3. Modelo de imagen: `auto` con `use_case: illustration` (0,75 créditos por imagen a 2K el 22-12-2026).
 4. Vídeo: desde el fotograma aprobado. Qué modelo respeta mejor el dibujo **está sin probar**: el primer plano animado se hace en borrador barato y se compara con su fotograma.
