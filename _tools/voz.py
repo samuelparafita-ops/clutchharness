@@ -127,7 +127,7 @@ def cmd_locucion(args):
         print(f"  ✓ {nombre}: {texto}")
     m["locucion"] = {"motor": f"google {MODELO}", "voz": nombre_voz(voz), "ritmo": ritmo}
     ruta.write_text(json.dumps(m, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"✓ locución en {carpeta.relative_to(RAIZ)} · {caracteres} caracteres · voz {nombre_voz(voz)} · ritmo {ritmo}")
+    print(f"✓ locución en {os.path.relpath(carpeta, RAIZ)} · {caracteres} caracteres · voz {nombre_voz(voz)} · ritmo {ritmo}")
 
 
 if __name__ == "__main__":
