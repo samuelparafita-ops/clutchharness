@@ -47,6 +47,18 @@ Se copian igual y se pasan además como referencia. Rasgos exagerados a propósi
 - **READAPTADOR:** `the REHAB SPECIALIST, a drawn adult man in his early 30s, tall and lean, angular face, short full dark beard, dark hair combed back, dark grey technical jacket with a high zipped collar, black smartwatch on the left wrist`
 - **JUGADOR:** `the FOOTBALLER, a drawn adult man aged 23, athletic, clean-shaven round face, thick curly dark hair with shaved sides, plain charcoal football kit with a thin silver line down the shorts, no crest, no number`
 
+## Lámina de estilo (2026-12-22, pendiente del «ok» de Samu)
+Trabajos de Higgsfield (`nano_banana_3`) que se pasan como `image_references`:
+
+| Qué | Id |
+|---|---|
+| READAPTADOR, hoja | `749d2147-36fa-4deb-b7a7-10814933ea7b` |
+| JUGADOR, hoja | `3e45a575-bb44-49f2-ad56-a5d4885978c9` |
+| Estadio (sale el isquio derecho; en la lámina va volteado para que sea el izquierdo, como en la sala) | `6e8f268a-ceac-4848-ae74-14981763364c` |
+| Sala | `ac9932c7-30fe-4c0c-a5f4-62a7e2e20112` |
+
+Lo aprendido al hacerla: la segunda hoja con la primera como referencia de estilo sale con la misma mano; la transparencia se extendió al gemelo hasta pedir que *solo* el muslo fuera transparente; un detalle se corrige mejor pasando la imagen y diciendo «redraw this exact image, change only…» que repitiendo el prompt entero. La pierna lesionada es siempre la misma en toda la pieza: se comprueba plano a plano.
+
 ## Cuando toca explicar: anatomía dibujada
 El recurso de @clinify.es, con nuestra línea. En el mismo dibujo, la piel de la zona se vuelve transparente y deja ver el músculo:
 ```
