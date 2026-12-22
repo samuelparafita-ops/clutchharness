@@ -8,47 +8,49 @@
 
 ## Post
 
-Había algo de mi forma de trabajar que mis pacientes no soportaban.
-Tardé en verlo.
-Lo tenía abierto en la pantalla todos los días.
+Había algo en su trabajo que los pacientes no soportaban.
+Él tardó en verlo.
+Y era justo lo que más orgullo le daba.
 
-Todo empezó en el máster.
+Doug Dietz diseñaba máquinas de resonancia para General Electric.
 
-Cada módulo me daba algo nuevo: un test, una escala, un criterio para pasar de fase.
-Y yo quería usarlo todo.
+Dedicó dos años y medio a una de ellas. Puntera. Presentada a un premio de diseño.
 
-Así que me construí un Excel.
-Mis fórmulas, mis hojas, todo a mi medida.
+Un día fue a un hospital a verla funcionar.
 
-Funcionaba tan bien que un compañero me ofreció 500 € por él.
+Por el pasillo venía una niña de la mano de sus padres.
+Su padre le pedía que fuera valiente.
+Ella lloraba.
 
-500 €. Por una hoja de cálculo.
-Pensé que había dado con la forma perfecta de trabajar.
+Aquel día no hubo resonancia.
 
-Mis pacientes no pensaban lo mismo.
+Dietz miró la sala por primera vez con los ojos de la niña.
+Él veía una obra de ingeniería.
+Ella veía algo enorme, oscuro y ruidoso.
 
-Se quejaban de tener que abrirlo.
-De buscar su casilla en el móvil.
-De no saber si lo habían rellenado bien.
+Según él, 8 de cada 10 niños de 3 a 8 años necesitaban sedación para hacerse la prueba.
 
-Al principio lo achaqué a la falta de compromiso.
-Si quieres recuperarte, ¿qué te cuesta rellenar una hoja?
+Podía haber diseñado otra máquina.
+No la tocó por dentro.
 
-Hasta que me hice otra pregunta:
-¿para quién había hecho yo ese Excel?
+Cambió lo que vivía el niño.
+Convirtió la sala en un barco pirata. En un campamento. En una nave espacial donde el ruido eran los motores.
 
-Para mí.
+La máquina era la misma.
+Y muchos menos niños necesitaron sedación.
 
-Mi compañero veía fórmulas.
-Mis pacientes veían deberes.
+Una niña de 6 años, al terminar, le preguntó a su madre:
+«¿Podemos volver mañana?».
 
-Y un sistema que tu paciente no quiere usar no te da datos.
-Te da huecos.
+Me quedo con esto: puedes tener la mejor herramienta del mundo, que si tu paciente la sufre, no funciona.
 
-De ahí nació Clutch.
+Piensa en lo que les pides tú cada semana.
+El Excel. El formulario eterno. El «mándame un WhatsApp con cómo has dormido».
 
-Mi paciente abre un enlace y responde cómo está. Sin instalar nada.
-Yo abro su ficha y tengo el dolor, la carga, los tests y las sesiones en el mismo sitio. Es lo que ves en el vídeo.
+Con Clutch he querido empezar por ahí.
+
+Tu paciente abre un enlace y responde cómo está. Sin instalar nada.
+Tú abres su ficha y tienes el dolor, la carga, los tests y las sesiones en el mismo sitio. En el vídeo te lo enseño por dentro.
 
 Lanzamiento esperado: 21 de enero de 2027. Escribe ACCESO en comentarios y te doy 15 días de prueba gratis.
 
@@ -56,10 +58,12 @@ Lanzamiento esperado: 21 de enero de 2027. Escribe ACCESO en comentarios y te do
 
 #Readaptación #Fisioterapia #PreparaciónFísica
 
+## Fuentes (consultadas el 22-12-2026)
+- [Slate, extracto de «Creative Confidence» (Tom y David Kelley)](https://slate.com/human-interest/2013/10/creative-confidence-a-new-book-from-ideo-s-tom-and-david-kelley.html): dos años y medio, premio de diseño, la niña y su padre, menos sedación, «¿podemos volver mañana?».
+- [Milwaukee Magazine, 02-12-2013](https://www.milwaukeemag.com/2013/12/02/AScannerNotSoDarkly/): ese día no hubo resonancia; 80 % de sedación entre 3 y 8 años, según Dietz; solo cambió el exterior y la sala; barco pirata, campamento y nave espacial.
+
 ## Para Samu
-- Historia pedida por Fabián (2026-12-22): gancho elegido por él, relato largo y Clutch solo en el 20-30 % final.
-- Hechos que contó Fabián: el máster, el Excel propio con fórmulas, los 500 € del compañero y que sus pacientes se quejaban del Excel.
-- Supuestos pendientes de su confirmación: de qué se quejaban exactamente (abrirlo, buscar la casilla en el móvil, no saber si estaba bien) y que al principio lo achacó a falta de compromiso.
-- Repite los 500 € del post de la historia (PR 13): no publicar los dos seguidos.
+- Fabián pidió (2026-12-22) una historia original, porque la del máster y el Excel ya está publicada, con Clutch solo al final.
+- El 80 % va atribuido a Dietz porque no hay estudio detrás. No se cita el «90 % más de satisfacción» que circula: tampoco tiene fuente.
 - Sin precios, sin fórmula de ACWR y sin promesas médicas. El enlace del paciente es función activa, pero no sale en el vídeo.
 - El listón de LinkedIn pide vídeo 1:1 o 16:9; se hizo en 4:5 para ocupar más pantalla en el móvil.
