@@ -8,52 +8,58 @@
 
 ## Post
 
-No era el dolor.
-No eran los ejercicios.
-Mis pacientes se quejaban de algo que les mandaba yo.
+Había algo de mi forma de trabajar que mis pacientes no soportaban.
+Tardé en verlo.
+Lo tenía abierto en la pantalla todos los días.
 
-Un Excel.
+Todo empezó en el máster.
 
-Y tenían razón. Así que me propuse crear un sistema de trabajo del que no se quejara nadie.
+Cada módulo me daba algo nuevo: un test, una escala, un criterio para pasar de fase.
+Y yo quería usarlo todo.
 
-Ni ellos, por tener que rellenar celdas desde el móvil.
-Ni yo, por pasar después esos datos a mano.
+Así que me construí un Excel.
+Mis fórmulas, mis hojas, todo a mi medida.
 
-Llevo 6 meses construyéndolo. Se llama Clutch y hoy te lo enseño por dentro.
+Funcionaba tan bien que un compañero me ofreció 500 € por él.
 
-Para el paciente es un enlace: lo abre, responde cómo está y listo. Sin instalar nada.
-Para mí es lo que ves en el vídeo:
+500 €. Por una hoja de cálculo.
+Pensé que había dado con la forma perfecta de trabajar.
 
-→ Abro Inicio y ya sé a quién mirar primero. Un atleta tiene el ACWR en 1,90 y el aviso está ahí, sin buscarlo.
+Mis pacientes no pensaban lo mismo.
 
-→ Entro en una ficha. Dolor, carga, próxima sesión y perfil físico en la misma pantalla.
+Se quejaban de tener que abrirlo.
+De buscar su casilla en el móvil.
+De no saber si lo habían rellenado bien.
 
-→ Miro sus gráficas. El pico de carga se ve de un vistazo, con el wellness al lado.
+Al principio lo achaqué a la falta de compromiso.
+Si quieres recuperarte, ¿qué te cuesta rellenar una hoja?
 
-→ Abro la semana. Cada atleta con sus sesiones, y cada sesión con sus bloques, series y repeticiones.
+Hasta que me hice otra pregunta:
+¿para quién había hecho yo ese Excel?
 
-→ Escribo «isquio» en la biblioteca y salen los ejercicios.
+Para mí.
 
-Nada de esto decide por ti.
-Te quita el rato de buscar para que lo dediques a decidir.
+Mi compañero veía fórmulas.
+Mis pacientes veían deberes.
 
-Lo estoy haciendo para fisios, readaptadores y preparadores físicos que quieren marcar la diferencia y ser prácticos en su trabajo.
+Y un sistema que tu paciente no quiere usar no te da datos.
+Te da huecos.
 
-Lanzamiento esperado: 21 de enero de 2027.
-Escribe ACCESO en comentarios y te doy 15 días de prueba gratis.
+De ahí nació Clutch.
 
-Y dime: ¿qué pantalla usarías primero mañana por la mañana?
+Mi paciente abre un enlace y responde cómo está. Sin instalar nada.
+Yo abro su ficha y tengo el dolor, la carga, los tests y las sesiones en el mismo sitio. Es lo que ves en el vídeo.
 
-Elite decisions. Zero noise.
+Lanzamiento esperado: 21 de enero de 2027. Escribe ACCESO en comentarios y te doy 15 días de prueba gratis.
+
+¿Qué hay en tu forma de trabajar que tus pacientes no soportan y todavía no te han dicho?
 
 #Readaptación #Fisioterapia #PreparaciónFísica
 
-## Otros ganchos
-- B: «Mis pacientes odiaban abrir un archivo. / Lo había hecho yo. / Y encima estaba orgulloso de él.»
-- C: «Había algo de mi forma de trabajar que mis pacientes no soportaban. / Tardé en verlo. / Lo tenía abierto en la pantalla todos los días.»
-
 ## Para Samu
-- Gancho pedido por Fabián (2026-12-22): el problema de los pacientes con el Excel. El detalle de «rellenar celdas desde el móvil» es redacción nuestra: lo confirma él.
-- Todo lo que cita sale en el vídeo, salvo el enlace del paciente (función activa). El ACWR de 1,90 es de la cuenta usada para las capturas.
-- Sin precios, sin fórmula de ACWR y sin promesas médicas.
+- Historia pedida por Fabián (2026-12-22): gancho elegido por él, relato largo y Clutch solo en el 20-30 % final.
+- Hechos que contó Fabián: el máster, el Excel propio con fórmulas, los 500 € del compañero y que sus pacientes se quejaban del Excel.
+- Supuestos pendientes de su confirmación: de qué se quejaban exactamente (abrirlo, buscar la casilla en el móvil, no saber si estaba bien) y que al principio lo achacó a falta de compromiso.
+- Repite los 500 € del post de la historia (PR 13): no publicar los dos seguidos.
+- Sin precios, sin fórmula de ACWR y sin promesas médicas. El enlace del paciente es función activa, pero no sale en el vídeo.
 - El listón de LinkedIn pide vídeo 1:1 o 16:9; se hizo en 4:5 para ocupar más pantalla en el móvil.
