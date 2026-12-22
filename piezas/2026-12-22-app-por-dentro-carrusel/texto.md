@@ -18,14 +18,17 @@
 | 6 | 6 s | Pruébala **con tus atletas.** | ACCESO · Escríbelo en comentarios y te damos 15 días de prueba gratis. Lanzamiento esperado · 21·01·2027 | Logo y CTA |
 
 ## Caption
+Estructura pedida por Fabián (2026-12-22), como la del post de Relay. Sirve para el reel y para el carrusel.
 
-Así es Clutch por dentro. Sin maquetas: es la app real.
+Esto es Clutch.
 
-Abres y ves qué atletas necesitan atención. Entras en su ficha y tienes dolor, carga, ACWR y perfil físico. Preparas la semana y buscas ejercicios sin salir de ahí.
+Abres y ya sabes a qué atleta mirar primero. Su dolor, su carga y su perfil físico están en una sola ficha, y desde ahí preparas la semana con tu biblioteca de ejercicios.
 
-Lanzamiento esperado: 21 de enero. Escribe ACCESO en comentarios y te damos 15 días de prueba gratis.
+Tus atletas abren un enlace y te dicen cómo están. Sin instalar nada y sin rellenar un Excel.
 
-#fisioterapia #readaptaciondeportiva #fisioterapiadeportiva #preparacionfisica #rendimientodeportivo
+Hemos creado Clutch para que fisios, readaptadores y preparadores físicos dediquen menos tiempo a buscar datos y más a decidir.
+
+Escribe ACCESO en comentarios y te damos 15 días de prueba gratis. Lanzamiento esperado: 21 de enero de 2027.
 
 ## Cómo está hecho
 - Capturas a doble resolución de la app en vivo desde el Chrome de Fabián. El cursor, el desplazamiento, el tecleo y los clics se animan después sobre esas capturas: no es una grabación de pantalla continua.
