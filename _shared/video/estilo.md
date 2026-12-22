@@ -55,7 +55,7 @@ the skin of the back of the thigh, between the buttock and the knee, becomes tra
 Limpia y sin sangre. Un profesional la va a mirar: si el músculo no está donde toca, el plano se rechaza.
 
 ## Orden de trabajo
-1. **Lámina de estilo, una vez para siempre:** los dos personajes y dos escenas (estadio y sala). La aprueba Samu.
+1. **Lámina de estilo, una vez para siempre:** los dos personajes y dos escenas (estadio y sala), los cuatro con `use_case: illustration` para que los haga el mismo modelo. La aprueba Samu.
 2. Cada fotograma lleva como `image_references` la lámina y los personajes que salen, además de la coletilla. Las palabras solas no mantienen el estilo de un plano a otro.
 3. Modelo de imagen: `auto` con `use_case: illustration` (0,75 créditos por imagen a 2K el 22-12-2026).
 4. Vídeo: desde el fotograma aprobado. Qué modelo respeta mejor el dibujo **está sin probar**: el primer plano animado se hace en borrador barato y se compara con su fotograma.
