@@ -1,9 +1,10 @@
 {
+  "animatic": true,
   "medios": "~/Clutch/piezas/AAAA-MM-DD-slug",
   "aviso_ia": "Imágenes y voz generadas con IA",
-  "musica": { "archivo": "", "volumen": 0.15 },
+  "musica": { "archivo": "musica.mp3" },
   "planos": [
-    { "clip": "planos/01.mp4", "voz": "voz/01.mp3", "rotulo": "Gancho en *3-6 palabras*", "subtitulo": "Lo que dice la voz, con la *palabra clave* marcada." },
+    { "clip": "planos/01.mp4", "voz": "voz/01.mp3", "rotulo": "Gancho en *3-6 palabras*", "subtitulo": "Lo que dice la voz, con la *palabra clave* marcada.", "sfx": [{ "archivo": "sfx/golpe.mp3", "en": 0.4, "nivel_db": -10 }] },
     { "clip": "planos/02.mp4", "voz": "voz/02.mp3", "rotulo": "04:59", "mono": true, "subtitulo": "Siguiente frase de la voz." },
     { "clip": "planos/03.mp4", "voz": "voz/03.mp3", "subtitulo": "Siguiente frase de la voz." }
   ],

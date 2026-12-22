@@ -45,7 +45,7 @@ Fuentes:
 · Impellizzeri FM y cols. Int J Sports Physiol Perform 2020 (límites del ACWR)
 · van der Horst N y cols. Br J Sports Med 2017 (vuelta al juego tras lesión de isquios en fútbol, Delphi)
 
-#readaptacion #isquiotibiales #returntoplay #fisioterapiadeportiva #futbol #ACWR #preparacionfisica #fisioterapia
+#readaptacion #isquiotibiales #returntoplay #fisioterapiadeportiva #futbol
 
 Audio: base electrónica limpia, ritmo medio, sin voz cantada.
 

@@ -9,10 +9,11 @@ El listón fijo de cualquier vídeo, sea del tipo que sea. Si un punto de **No s
 4. **Cierre con la CTA** del vídeo, dicha y escrita, sobre gris pista con el símbolo Clutch ([ctas.md](ctas.md)).
 5. **Aviso de IA:** si hay imagen o voz realista generada con IA, rótulo «Imágenes y voz generadas con IA» al inicio y en el cierre, **y** la etiqueta de IA activada al subir el reel en Instagram (ver abajo).
 6. **Lo de la app es real:** capturas o grabación de pantalla de Clutch, nunca generadas.
-7. **Formato:** 1080 × 1920, 9:16, 30 fps, H.264 + AAC, sonoridad -14 LUFS.
-8. **Hoja de revisión mirada:** un fotograma por plano, comprobando que se leen el rótulo y el subtítulo y que nada queda tapado por la interfaz.
+7. **Formato:** 1080 × 1920, 9:16, los fps de los clips (24 en Higgsfield; Instagram admite 23-60), H.264 + AAC, sonoridad -14 LUFS.
+8. **Música y efectos**, por debajo de la voz ([higgsfield.md](higgsfield.md)).
+9. **Hoja de revisión mirada:** inicio, mitad y final de cada plano, comprobando que nada se deforma, que se leen el rótulo y el subtítulo y que nada queda tapado por la interfaz.
 
-Los puntos 1-4, 7 y 8 los garantiza el script de montaje: [montaje.md](montaje.md). No monta si falta una voz, un subtítulo, el gancho o la CTA, y comprueba el audio al terminar.
+Los puntos 1-4 y 7 y la música los garantiza el script de montaje: [montaje.md](montaje.md). No monta si falta una voz, un subtítulo, el gancho, la CTA o la música, ni con fotos fijas o clips que se congelarían, y comprueba el audio al terminar. **Lo que no puede juzgar es si el vídeo es bueno:** eso son los puntos 6 y 9 y la revisión final.
 
 ## Zonas seguras de Reels (1080 × 1920)
 | Zona | Qué la tapa | Regla |
@@ -56,13 +57,14 @@ Según Adam Mosseri, las tres señales que más pesan son **tiempo de visionado,
 - Lo que no hace falta etiquetar: ilustración claramente estilizada, retoques menores.
 
 ## Música
-- Solo de la **Meta Sound Collection** (la biblioteca que ven las cuentas de empresa) o de una biblioteca libre de derechos con licencia para redes. Las canciones de tendencia de la biblioteca general son para uso personal: en una cuenta de empresa se pueden silenciar o reclamar.
+- Generada en Higgsfield, de la **Meta Sound Collection** (la biblioteca que ven las cuentas de empresa) o de una biblioteca libre de derechos con licencia para redes. Las canciones de tendencia de la biblioteca general son para uso personal: en una cuenta de empresa se pueden silenciar o reclamar.
 - Si el reel también va a TikTok o YouTube, la música tiene que tener licencia para el vídeo, no solo para Instagram.
 - Bajo la voz, nunca encima: el script la baja sola cuando habla la voz.
 
 ## Revisión final (la hace quien entrega)
 Antes de enseñar el vídeo, comprobar y escribir en `video.md`:
 
+- [ ] Visto entero dos veces en un móvil: una con sonido y otra sin él.
 - [ ] Se oye la voz de principio a fin, sin cortes ni palabras raras.
 - [ ] Subtítulos sin faltas, con los términos bien escritos (ACWR, CMJ, RTP).
 - [ ] El gancho se lee en el primer fotograma.
@@ -71,11 +73,13 @@ Antes de enseñar el vídeo, comprobar y escribir en `video.md`:
 - [ ] CTA dicha y escrita, y su destino existe ([ctas.md](ctas.md)).
 - [ ] Aviso de IA en el vídeo y recordatorio de activar la etiqueta al subir.
 - [ ] Música con licencia para cuenta de empresa.
-- [ ] Portada: titular y cara dentro del recorte 3:4.
+- [ ] Música y efectos presentes, sin tapar ninguna palabra.
+- [ ] Portada (`-portada.jpg`): titular y cara dentro del recorte 3:4.
 
 ## Fuentes (consultadas el 18-12-2026)
 - Señales de ranking, originalidad, hashtags, reels de prueba: [Buffer, algoritmo de Instagram 2026](https://buffer.com/resources/instagram-algorithms/).
 - Duraciones y subtítulos según la guía de Instagram: [Social Media Today, 28-09-2026](https://www.socialmediatoday.com/news/instagram-shares-reels-creation-tips-in-new-guide/831551/).
+- Fotogramas por segundo y códec admitidos: [SocialPilot](https://www.socialpilot.co/blog/instagram-video-size) (22-12-2026).
 - Zonas seguras: [Hopper HQ](https://www.hopperhq.com/blog/instagram-reel-size/).
 - Subtítulos quemados frente a automáticos: [Opus](https://www.opus.pro/blog/instagram-reels-caption-subtitle-best-practices).
 - Etiqueta de IA en Instagram: [TechCrunch, 02-12-2026](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/), [PetaPixel, 03-12-2026](https://petapixel.com/2026/12/03/ai-generated-photos-that-look-real-now-require-a-label-on-instagram/).

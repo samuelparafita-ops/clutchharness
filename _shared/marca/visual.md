@@ -53,7 +53,7 @@ Nike y Apple: limpieza, contraste, producto y persona en primer plano, mucho esp
 Estilo base de vídeo (2026-12-17): **realista cinematográfico**, no ilustración. Coletilla para prompts: *«cinematic photorealistic, low-key lighting, dark arena atmosphere, high contrast, subtle warm red-orange accent light, shallow depth of field, 35mm, 9:16, no text»*. Detalle en [../video/higgsfield.md](../video/higgsfield.md).
 
 ## Formato en redes
-- Vídeo vertical **9:16, de 30 a 60 s**. Gancho en los 3 primeros segundos con texto en pantalla.
+- Vídeo vertical **9:16**, con la duración de su etapa ([../embudo.md](../embudo.md): de 20 a 50 s). Gancho escrito desde el primer fotograma.
 - **Subtítulos siempre:** blanco sobre gris pista, palabra clave en rojo-naranja.
 - Carruseles **4:5** con portada oscura, titular grande y el reloj o el marcador como sello.
 - **Avatar a cámara (HeyGen)** para tips y explicaciones; **planos cinematográficos (Higgsfield)** para b-roll de pabellón, campo y gimnasio.

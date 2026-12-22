@@ -33,7 +33,7 @@ Cuando la fuerza está en un Excel, el GPS en otro programa y el dolor en un aud
 
 En unos días: los tres datos que miramos antes de dar un alta de isquio.
 
-#readaptacion #fisioterapiadeportiva #isquiotibiales #futbol #returntoplay #fisioterapia #preparacionfisica
+#readaptacion #fisioterapiadeportiva #isquiotibiales #futbol #returntoplay
 
 Audio: pulso grave y tenso, minimalista, sin voz cantada, bajo la locución.
 
