@@ -1,0 +1,73 @@
+<!doctype html><meta charset=utf-8><style>
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1350px;background:#000;overflow:hidden;font-family:Inter;color:#fff;position:relative}
+#glow{position:absolute;inset:0;background:radial-gradient(600px 520px at 100% 72%,rgba(255,55,52,.20),transparent 70%)}
+h1{position:absolute;left:60px;top:84px;width:970px;font:800 80px/1.02 "Inter Display";letter-spacing:-.035em}
+h1 b{font-weight:800;background:linear-gradient(90deg,#FF3734,#FF8F4C);-webkit-background-clip:text;color:transparent;padding-right:.05em}
+#sub{position:absolute;left:62px;top:0;width:950px;font:400 35px/1.36 Inter;color:#c9c9c9}
+#win{position:absolute;left:60px;top:400px;width:960px;height:730px;border-radius:26px;overflow:hidden;background:#222;box-shadow:0 0 0 2px #3a3a3a,0 40px 90px rgba(255,60,50,.10)}
+#win .pg{position:absolute;left:0;top:0;transform-origin:0 0;opacity:0;will-change:transform}
+#win .pg img{display:block;width:1272px}
+#cur{position:absolute;left:0;top:0;width:52px;z-index:9;filter:drop-shadow(0 4px 6px rgba(0,0,0,.5))}
+#rip{position:absolute;width:90px;height:90px;margin:-45px;border-radius:50%;border:5px solid #FF6049;opacity:0;z-index:8}
+#logo{position:absolute;left:58px;bottom:78px;width:178px}
+#arr{position:absolute;right:62px;bottom:92px;width:84px}
+.av{position:absolute;left:24px;top:126px;width:40px;height:40px;border-radius:50%;background:#333;font:600 13px/40px Inter;text-align:center}
+#fld{position:absolute;left:0;top:0;width:1272px;clip-path:inset(131px 628px 597px 34px)}
+#mask{position:absolute;left:54px;top:143px;height:26px;width:60px;background:#2a2a2a;border-left:1.5px solid #fff}
+#cta{position:absolute;inset:0}#cta>*{position:absolute}
+</style><body><div id=glow></div><h1 id=h></h1><div id=sub></div><div id=win></div><img id=logo src="logos/Clutch_logos/letras/clutch-letras-color.png">
+<svg id=arr viewBox="0 0 84 48" fill=none stroke=#fff stroke-width=5 stroke-linecap=round stroke-linejoin=round><path d="M3 24H80M58 4l22 20-22 20"/></svg><div id=cta></div>
+<script>
+// cam: [t, pagina, left, top, escala] en px css de la app; cur: [t, x, y, left, top, escala]
+const A=1.55;
+const S=[
+{h:'Así es Clutch<br><b>por dentro.</b>',s:'Lo abres y ya sabes a quién mirar primero.',d:7.5,
+ cam:[[0,'inicio',0,0,.95],[.9,'inicio',0,0,.95],[2.3,'inicio',640,252,A],[3.6,'inicio',640,252,A],[3.6,'noti',122,302,A],[5,'noti',122,302,A],[6.2,'noti',116,304,1.545],[7.5,'noti',116,304,1.545]],
+ cur:[[0,560,420,0,0,.95],[.9,560,420,0,0,.95],[2.5,900,560,640,252,A],[3.3,1165,366,640,252,A],[3.9,1165,366,640,252,A],[5.2,640,622,122,302,A],[7.5,640,622,122,302,A]],clk:[3.45]},
+{h:'Un atleta.<br><b>Una sola ficha.</b>',s:'Dolor, carga, ACWR y perfil físico, juntos.',d:7,
+ cam:[[0,'ficha',4,10,1.5],[1.3,'ficha',4,10,1.5],[3.1,'ficha',330,60,1.5],[3.9,'ficha',330,60,1.5],[5.3,'ficha',742,158,1.82],[7,'ficha',742,158,1.82]],
+ cur:[[0,330,400,4,10,1.5],[1.2,110,262,4,10,1.5],[3,640,262,330,60,1.5],[3.9,640,262,330,60,1.5],[5.4,1120,480,742,158,1.82],[6.4,1072,505,742,158,1.82]],clk:[]},
+{h:'El pico de carga,<br><b>a la vista.</b>',s:'ACWR, carga semanal y wellness, todo junto.',d:8,
+ cam:[[0,'dat',632,330,1.52],[2,'dat',632,330,1.52],[3.3,'dat',8,640,1.52],[5,'dat',8,640,1.52],[6.3,'dat',616,724,1.45],[8,'dat',616,724,1.45]],
+ cur:[[0,900,700,632,330,1.52],[1.2,1158,552,632,330,1.52],[2,1158,552,632,330,1.52],[3.6,517,850,8,640,1.52],[5,517,850,8,640,1.52],[6.5,1122,1080,616,724,1.45],[7.4,1122,1140,616,724,1.45]],clk:[]},
+{h:'La semana,<br><b>de un vistazo.</b>',s:'Y en cada sesión: bloques, series y reps.',d:8,
+ cam:[[0,'prog',8,200,1.27],[2.3,'prog',8,200,1.27],[2.3,'ses',8,8,1.4],[3.6,'ses',8,8,1.4],[5.4,'ses',8,818,1.2],[6.2,'ses',8,818,1.2],[8,'ses',8,900,1.2]],
+ cur:[[0,520,620,8,200,1.27],[.5,520,620,8,200,1.27],[1.8,310,462,8,200,1.27],[2.6,310,462,8,200,1.27],[3.4,268,338,8,8,1.4],[4,268,338,8,8,1.4],[5.6,600,1240,8,818,1.2],[7.4,600,1290,8,900,1.2]],clk:[2.15]},
+{h:'Tu biblioteca,<br><b>en un segundo.</b>',s:'Buscas «isquio» y ya tienes los ejercicios delante.',d:7.5,
+ cam:[[0,'ej0',8,20,1.4],[1.2,'ej0',8,20,1.4],[2.9,'ej0',8,20,1.4],[2.9,'ej1',8,20,1.4],[3.3,'ej1',8,20,1.4],[4.6,'ej1',8,138,1.15],[5.3,'ej1',8,138,1.15],[6.7,'ej1',430,138,1.15],[7.5,'ej1',430,138,1.15]],
+ cur:[[0,430,400,8,20,1.4],[1,230,160,8,20,1.4],[2.9,230,160,8,20,1.4],[3.3,230,160,8,20,1.4],[4.7,520,640,8,138,1.15],[5.4,520,640,8,138,1.15],[6.7,1010,640,430,138,1.15]],clk:[1.15],type:[1.45,2.75]},
+{cta:1,d:6}];
+const q=x=>document.getElementById(x),W=q('win');let N;
+const E=u=>u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;
+function seg(K,t){let i=0;while(i<K.length-1&&K[i+1][0]<=t)i++;const a=K[i],b=K[i+1]||a;return[a,b,b[0]>a[0]?E(Math.min(1,(t-a[0])/(b[0]-a[0]))):0]}
+window.load=async n=>{N=S[n];window.D=N.d;
+ if(N.cta){W.style.display='none';q('sub').style.display='none';q('arr').style.display='none';q('logo').style.display='none';q('h').style.display='none';
+ q('glow').style.background='radial-gradient(760px 620px at 50% 78%,rgba(255,55,52,.30),transparent 72%)';
+ q('cta').innerHTML=`<img id=cl src="logos/Clutch_logos/horizontal-eslogan/clutch-horizontal-eslogan-color.png" style="left:180px;top:130px;width:720px">
+ <div id=c1 style="left:0;width:1080px;top:520px;text-align:center;font:800 88px/1.03 'Inter Display';letter-spacing:-.035em">Pruébala<br><span style="background:linear-gradient(90deg,#FF3734,#FF8F4C);-webkit-background-clip:text;color:transparent">con tus atletas.</span></div>
+ <div id=c2 style="left:310px;width:460px;top:780px;height:128px;border-radius:64px;background:linear-gradient(90deg,#FF3734,#FF8F4C);color:#160302;text-align:center;font:800 64px/128px Inter;letter-spacing:.04em">ACCESO</div>
+ <div id=c3 style="left:0;width:1080px;top:944px;text-align:center;font:400 38px/1.36 Inter;color:#ddd">Escríbelo en comentarios y te damos<br><b style="color:#fff">15 días de prueba gratis.</b></div>
+ <div id=c4 style="left:0;width:1080px;top:1140px;text-align:center;font:400 27px 'JetBrains Mono';letter-spacing:.1em;color:#a5a5a5">LANZAMIENTO ESPERADO · <b style="color:#FF5343">21·01·2027</b></div>`}
+ else{q('h').innerHTML=N.h;q('sub').textContent=N.s;q('sub').style.top=(q('h').offsetTop+q('h').offsetHeight+18)+'px';
+ for(const p of new Set(N.cam.map(c=>c[1])))W.insertAdjacentHTML('beforeend',`<div class=pg id=${p}><img src="shots/${p}.png">${p=='ficha'?'<div class=av>A11</div>':''}${p=='ej0'?'<div id=tw style="display:none"><img id=fld src="shots/ej1.png"><div id=mask></div></div>':''}</div>`);
+ W.insertAdjacentHTML('beforeend','<div id=rip></div><svg id=cur viewBox="0 0 26 34"><path d="M2 2v25l6-5.6 4.2 9.8 4.6-2-4.2-9.6H21z" fill="#111" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/></svg>')}
+ await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode()))};
+window.seek=t=>{
+ if(N.cta){const f=(id,d,y=26)=>{const u=Math.max(0,Math.min(1,(t-d)/.6)),e=1-Math.pow(1-u,3);q(id).style.opacity=e;q(id).style.transform=`translateY(${(1-e)*y}px)`};
+  f('cl',-.6);f('c1',-.6);f('c2',.2);f('c3',.45);f('c4',.7);const p=t>1.4?(1+.035*Math.sin((t-1.4)*Math.PI*1.3)**2):1;q('c2').style.transform+=` scale(${p})`;return}
+ const [a,b,u]=seg(N.cam,t);const L=(x,y)=>x+(y-x)*u;const s=a[4]*Math.pow(b[4]/a[4],u);
+ const cx=L(a[2]+480/a[4],b[2]+480/b[4]),cy=L(a[3]+365/a[4],b[3]+365/b[4]);
+ document.querySelectorAll('.pg').forEach(e=>e.style.opacity=e.id==a[1]?1:0);
+ q(a[1]).style.transform=`scale(${s}) translate(${-(cx-480/s)}px,${-(cy-365/s)}px)`;
+ // fundido corto al cambiar de pantalla
+ const ch=N.cam.findIndex((c,i)=>i&&c[1]!=N.cam[i-1][1]);if(ch>0){const o=N.cam[ch-1],v=(t-N.cam[ch][0])/.22;if(v>=0&&v<1&&!N.type){const e=q(o[1]);e.style.opacity=1;e.style.transform=`scale(${o[4]}) translate(${-o[2]}px,${-o[3]}px)`;q(a[1]).style.opacity=v}}
+ const P=k=>[(k[1]-k[3])*k[5],(k[2]-k[4])*k[5]];const [c,d,w]=seg(N.cur,t),m=P(c),n=P(d);const x=m[0]+(n[0]-m[0])*w,y=m[1]+(n[1]-m[1])*w;
+ let z=1,r=0;for(const k of N.clk){const v=t-k;if(Math.abs(v)<.12)z=.84;if(v>=0&&v<.45){r=v/.45;q('rip').style.left=x+4+'px';q('rip').style.top=y+4+'px'}}
+ q('rip').style.opacity=r?1-r:0;q('rip').style.transform=`scale(${.3+r})`;
+ q('cur').style.transform=`translate(${x}px,${y}px) scale(${z})`;q('cur').style.transformOrigin='4px 4px';
+ if(N.type){q('tw').style.display=t>N.clk[0]?'block':'none';const O=[54,57.6,64,72.2,80.2,83.6,93.8];const i=Math.max(0,Math.min(6,Math.ceil((t-N.type[0])/(N.type[1]-N.type[0])*6)));q('mask').style.left=O[i]+'px'}
+ q('arr').style.transform=`translateX(${6*Math.sin(t*Math.PI*1.2)}px)`};
+
+const V=location.hash=='#v';if(V){document.body.style.height='1920px';q('glow').style.background='radial-gradient(700px 640px at 100% 62%,rgba(255,55,52,.20),transparent 70%)'}
+if(location.search){q('arr').style.display='none';if(V){for(const [i,k] of [['h',84],['win',400]])q(i).style.top=k+205+'px';q('logo').style.bottom='auto';q('logo').style.top='1395px';q('cta').style.top='205px'}}
+</script>

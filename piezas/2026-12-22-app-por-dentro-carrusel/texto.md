@@ -37,3 +37,10 @@ Lanzamiento esperado: 21 de enero. Escribe ACCESO en comentarios y te damos 15 d
 - Los niveles de intensidad salen en inglés («Low», «Moderate») en Programación.
 - La ficha usada muestra «Semana 5 de 2» en los criterios de fase (no sale en el vídeo): conviene revisarlo.
 - Los vídeos llevan pista de audio en silencio; la música se elige al publicar.
+
+## Versión en un solo vídeo (pedida por Fabián, 2026-12-22)
+- 39,6 s, 30 fps, 0 créditos. Dos medidas: `clutch-app-video-unico-reel-9x16.mp4` (1080×1920) y `clutch-app-video-unico-carrusel-4x5.mp4` (1080×1350), en la carpeta del proyecto.
+- Intro (0-4 s): las letras de CLUTCH entran una a una, se dibuja la estrella, aparece el eslogan y una espiral central con los colores de marca se traga el logo y se abre a la app.
+- Después, las 5 pantallas del carrusel a 1,2× y el cierre con ACCESO.
+- Fuente: `diseno/video-unico/` (`v.html` + `rv.js`; necesita `shots/` y `logos/` al lado y un servidor local en el puerto 8123).
+- Para Samu: no lleva voz ni subtítulos, que pide `_shared/video/estandar.md`. Decidir si se añaden antes de publicar.
