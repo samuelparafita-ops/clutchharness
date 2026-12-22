@@ -46,12 +46,12 @@ Audio: ritmo ascendente, enérgico pero sobrio, que suba en el plano 5.
 **Antes de publicar:** antes del 21 de enero, nada de «ya disponible». Desde el lanzamiento, cambiar el cierre por «Pruébalo gratis 15 días» y el enlace.
 
 ## Prompts para Higgsfield
-Personajes y estilo: los mismos de la pieza 1/3 (`piezas/2026-12-17-isquio-1-alcance/texto.md`).
+Dibujado. JUGADOR, READAPTADOR y «+ estilo» se copian de `_shared/video/estilo.md`, igual que en la pieza 1/3.
 
 1. Night, dark room. Extreme close-up of READAPTADOR's face lit by a laptop screen, the glowing grid of a huge colorful spreadsheet reflected in his eyes, slow push-in. No readable text. + estilo
 2. Over-the-shoulder shot of READAPTADOR scrolling endlessly through a huge colorful spreadsheet with many tabs on a laptop, screen softly out of focus so no text is readable. + estilo
 3. READAPTADOR rubbing his tired eyes at a desk late at night, a wall clock near midnight softly out of focus in the background, medium shot. + estilo
-4. Floodlit training pitch at night: in the foreground READAPTADOR looks at his phone, frustrated; in the background, out of focus, JUGADOR stops and touches the back of his thigh. Rack focus from READAPTADOR to JUGADOR. + estilo
+4. Floodlit training pitch at night: in the foreground READAPTADOR looks at his phone, frustrated; in the background, drawn simpler and darker, JUGADOR stops and touches the back of his thigh. + estilo
 5. No se genera (montaje).
 6. a 9. No se generan: **grabaciones reales de la app** (ver «Para montaje»). Recurso si falta el 9: READAPTADOR in a dark gym nodding calmly at a laptop, medium shot. + estilo
 10. Wide shot from behind: READAPTADOR and JUGADOR walking side by side out of a tunnel onto a floodlit football pitch at night, confident, slow steadicam follow, large dark space at the top of the frame. + estilo

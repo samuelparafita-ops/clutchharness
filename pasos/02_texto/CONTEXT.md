@@ -8,7 +8,7 @@ Un trabajo: escribir el texto de la pieza con nuestra voz y el listón de su can
 - Referencia (siempre): `../../_shared/marca/mensajes.md`
 - Referencia (si el pilar es «Menos papeleo» o el texto cita funciones o precios): `../../_shared/marca/producto.md`
 - Referencia (según canal): `../../_shared/canales/linkedin.md` o `../../_shared/canales/instagram.md`
-- Referencia (si es un vídeo): `../../_shared/embudo.md`, `../../_shared/video/voz.md`, `../../_shared/video/ctas.md` y `../../_shared/video/estandar.md`
+- Referencia (si es un vídeo): `../../_shared/embudo.md`, `../../_shared/video/voz.md`, `../../_shared/video/ctas.md`, `../../_shared/video/estandar.md` y `../../_shared/video/estilo.md`
 - Referencia (según canal): la sección del canal en `../../_shared/memoria/aprendizajes.md`
 
 No cargues: el otro canal, notas de vídeo, créditos, otras piezas.

@@ -2,7 +2,7 @@
 
 Para 03_video y para los guiones de Instagram con vídeo. Qué hacen otras cuentas que funcionan, qué tomamos y qué no. **Inspirarse, no copiar:** ni sus personajes, ni sus textos, ni su paleta.
 
-**Estado (2026-12-17):** la prueba ilustrada no convenció. De estas cuentas tomamos formatos y recursos persuasivos (pantalla partida, dato con fuente, palabra clave), no su estética. Estilo base: realista cinematográfico ([higgsfield.md](higgsfield.md)); estructura por etapa: [../embudo.md](../embudo.md).
+**Estado (2026-12-22):** Samu confirma que quiere esta estética, **dibujada y no realista**. La primera prueba ilustrada no convenció por calidad, no por ser dibujo. Cómo se traduce a Clutch, con prompts: [estilo.md](estilo.md). Estructura por etapa: [../embudo.md](../embudo.md).
 
 Revisado el 2026-12-17 (Samu) con los 6 últimos reels públicos de cada cuenta (miniaturas y captions; sin ver los vídeos enteros, porque Instagram pide sesión).
 
@@ -56,14 +56,4 @@ Revisado el 2026-12-17 (Samu) con los 6 últimos reels públicos de cada cuenta 
 - Lesiones explícitas o que den miedo (ver `../marca/visual.md`).
 
 ## Cómo se pide en Higgsfield
-Un plano de prueba primero, como siempre (`../creditos.md`). Dos vías:
-
-**A · Ilustrado (inspiración @deporteepordeentro).** Imagen fija con un modelo de imagen y luego imagen a vídeo, para que el estilo no se pierda entre planos. Guarda el personaje como Soul character o Element y anótalo en `../memoria/decisiones.md`.
-> flat 2D vector illustration, bold clean outlines, footballer seen from behind on a night stadium pitch, dark charcoal #222222 background, crowd as soft dots of light, silver highlights, the right hamstring glowing in a red-orange gradient #FF3734 to #FF8F4C, minimal, high contrast, no text, 9:16
-
-**B · Anatomía 3D (inspiración @clinify.es).** Render 3D de anatomía semitransparente, cámara que orbita despacio.
-> 3D anatomical render of the knee joint, semi-transparent skin, bones in off-white, ACL highlighted in red-orange glow, dark charcoal #222222 studio background, soft rim light in silver, slow orbit camera, clean medical-tech look, no text, 9:16
-
-Los rótulos, el reloj, el marcador y el logo **no se generan**: se ponen en edición, con nuestras fuentes.
-
-Los prompts que funcionen van a `../memoria/prompts.md`.
+Con [estilo.md](estilo.md): cómic deportivo 2D para las escenas (de @deporteepordeentro) y anatomía dibujada para explicar (de @clinify.es). Los rótulos, el reloj, el marcador y el logo **no se generan**: se ponen en el montaje, con nuestras fuentes.

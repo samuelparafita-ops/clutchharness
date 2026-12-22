@@ -38,17 +38,13 @@ En unos días: los tres datos que miramos antes de dar un alta de isquio.
 Audio: pulso grave y tenso, minimalista, sin voz cantada, bajo la locución.
 
 ## Prompts para Higgsfield
-Personajes (Elements, ver `_shared/video/higgsfield.md`):
-- READAPTADOR: *a Spanish male sports rehabilitation specialist in his early 30s, short dark hair, light stubble, dark grey technical training jacket, black smartwatch*
-- JUGADOR: *a Spanish male footballer aged 23, athletic build, short dark hair, plain dark charcoal football kit with no logos, no crest, no numbers*
+Dibujado. JUGADOR, READAPTADOR y «+ estilo» se copian de `_shared/video/estilo.md` (personajes y coletilla para fotogramas).
 
-Estilo (al final de cada prompt): *cinematic photorealistic, low-key lighting, dark arena atmosphere, high contrast, subtle warm red-orange accent light, shallow depth of field, 35mm, 9:16, no text, no logos*
-
-1. JUGADOR sprinting on a floodlit football pitch at night, suddenly reaches for the back of his right thigh and pulls up, grimacing, slow motion, low tracking camera from the side. + estilo
+1. JUGADOR sprinting on a floodlit football pitch at night, suddenly reaches for the back of his right thigh and pulls up, grimacing; the back of that thigh, between the buttock and the knee, glows red-orange; low tracking camera from the side. + estilo
 2. Top-down shot of a dim physiotherapy room, JUGADOR lying face down on a black treatment table, READAPTADOR's hands gently palpating the back of his right thigh, single warm practical light. + estilo
-3. Close-up of READAPTADOR's face, side light, worried and thoughtful expression, eyes looking slightly off camera, static camera, slight breathing movement. + estilo
+3. Close-up of READAPTADOR's face, side light, worried and thoughtful expression, eyes looking slightly off camera. + estilo
 4. Overhead shot of a cluttered desk at night: printed spreadsheet with handwritten notes, a smartphone lighting up with notifications, an open notebook, a laptop showing abstract speed graphs, a coffee cup; slow overhead drift. Screens show no readable text. + estilo
-5. Macro shot of a smartphone vibrating on a desk with a voice message notification glow, then a hand flipping notebook pages, shallow focus. No readable text. + estilo
+5. Macro shot of a smartphone vibrating on a desk with a voice message notification glow, then a hand flipping notebook pages. No readable text. + estilo
 6. Wide shot from behind of READAPTADOR standing alone at the edge of an empty football pitch at night under floodlights, mist in the air, very slow push-in, large empty dark space at the top of the frame. + estilo
 7. READAPTADOR turns from the pitch to face the camera with a calm, determined look, slow push-in to a medium close-up, floodlights behind him. + estilo
 8. No se genera (montaje).

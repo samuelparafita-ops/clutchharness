@@ -9,7 +9,8 @@ Un trabajo: convertir el guion aprobado en un vídeo terminado, con voz, subtít
 - Referencia (siempre): `../../_shared/embudo.md` (etapa de la pieza: ritmo, voz y CTA)
 - Referencia (siempre): `../../_shared/video/voz.md`
 - Referencia (siempre): `../../_shared/video/estandar.md` y `../../_shared/video/montaje.md`
-- Referencia (según herramienta): `../../_shared/video/higgsfield.md` (planos, fotogramas, voz) o `../../_shared/video/heygen.md` (avatar a cámara)
+- Referencia (siempre que se genere imagen): `../../_shared/video/estilo.md` (dibujado, nunca realista)
+- Referencia (según herramienta): `../../_shared/video/higgsfield.md` (planos y fotogramas) o `../../_shared/video/heygen.md` (traducciones)
 - Referencia (siempre): `../../_shared/memoria/prompts.md` y la voz y los personajes de `../../_shared/memoria/decisiones.md`
 
 No cargues: listones de texto, la otra herramienta de vídeo, otras piezas.
@@ -18,7 +19,7 @@ No cargues: listones de texto, la otra herramienta de vídeo, otras piezas.
 1. Si la ficha no está en `estado: texto`, para y dilo.
 2. **Presupuesto:** sigue [creditos.md](../../_shared/creditos.md). Suma fotogramas + planos (qué va a 1080p y qué a 720p) + música + un 25 % para repetir los que fallen, y espera un "sí" al total.
 3. **Voz:** genera la locución con la voz de marca ([voz.md](../../_shared/video/voz.md)): un audio por plano del guion **y uno para el cierre**. Ningún plano se queda sin voz. Se hace con `python3 -I _tools/voz.py locucion piezas/{pieza}/montaje.json` (Google, gratis dentro de la cuota), que deja los audios en `piezas/{pieza}/voz/` y los apunta en el manifiesto.
-4. **Fotogramas clave:** una imagen por plano con los personajes de referencia y hueco arriba para el rótulo.
+4. **Fotogramas clave:** una imagen por plano, dibujada según [estilo.md](../../_shared/video/estilo.md), con la lámina de estilo y los personajes de referencia y hueco arriba para el rótulo. Si la lámina de estilo aún no está aprobada, se hace y se aprueba antes.
 5. **Animatic:** escribe `piezas/{pieza}/montaje.json` (copia de `_templates/montaje.json`), un plano por fila del guion, con los fotogramas como `clip` y `"animatic": true`, y móntalo. Enséñalo con los fotogramas. **Espera un "ok"**; aquí se corrigen ritmo, textos y fotogramas, que es casi gratis.
 6. **Planos:** anima primero el plano 1 y míralo entero; si el gancho funciona, anima el resto. Aplica «Qué se rechaza» de la guía de la herramienta. El "sí" al presupuesto cubre todos los planos del guion y una repetición de los que fallen si estaba sumada; más que eso se vuelve a pedir.
 7. **Lo que no se genera, y el sonido:** capturas o grabaciones reales de la app (si faltan, pídelas), música y efectos.

@@ -51,10 +51,10 @@ Nike y Apple: limpieza, contraste, producto y persona en primer plano, mucho esp
 | la app en pantalla, nítida, con datos reales o realistas | datos de atletas reales sin consentimiento |
 | movimiento: saltos, sprints, cambios de dirección | filtros saturados o estética de gimnasio comercial |
 
-Estilo base de vídeo (2026-12-17): **realista cinematográfico**, no ilustración. Coletilla para prompts: *«cinematic photorealistic, low-key lighting, dark arena atmosphere, high contrast, subtle warm red-orange accent light, shallow depth of field, 35mm, 9:16, no text»*. Detalle en [../video/higgsfield.md](../video/higgsfield.md).
+**Vídeo (Samu, 2026-12-22): dibujado, nunca realista ni con personas realistas.** La tabla vale para qué se enseña; el cómo se dibuja, con sus prompts, está en [../video/estilo.md](../video/estilo.md). La app sale siempre grabada de verdad.
 
 ## Formato en redes
 - Vídeo vertical **9:16**, con la duración de su etapa ([../embudo.md](../embudo.md): de 20 a 50 s). Gancho escrito desde el primer fotograma.
 - **Subtítulos siempre:** blanco sobre gris pista, palabra clave en rojo-naranja.
 - Carruseles **4:5** con portada oscura, titular grande y el reloj o el marcador como sello.
-- **Avatar a cámara (HeyGen)** para tips y explicaciones; **planos cinematográficos (Higgsfield)** para b-roll de pabellón, campo y gimnasio.
+- **Planos dibujados (Higgsfield)** para campo, gimnasio, camilla y anatomía. Sin avatares realistas a cámara.

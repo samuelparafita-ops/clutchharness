@@ -1,7 +1,7 @@
 {
   "animatic": true,
   "medios": "~/Clutch/piezas/AAAA-MM-DD-slug",
-  "aviso_ia": "Imágenes y voz generadas con IA",
+  "aviso_ia": "Ilustraciones y voz creadas con IA",
   "musica": { "archivo": "musica.mp3" },
   "planos": [
     { "clip": "planos/01.mp4", "voz": "voz/01.mp3", "rotulo": "Gancho en *3-6 palabras*", "subtitulo": "Lo que dice la voz, con la *palabra clave* marcada.", "sfx": [{ "archivo": "sfx/golpe.mp3", "en": 0.4, "nivel_db": -10 }] },
