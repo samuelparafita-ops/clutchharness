@@ -21,7 +21,7 @@ Clutch es el sistema de trabajo que reúne valoración, programación, carga y r
 
 Antes del lanzamiento (semana del 21 de enero de 2027) no digas «ya disponible»; desde entonces puedes cerrar con «Pruébalo gratis 15 días».
 
-Sirve casi tal cual como guion de un vídeo de avatar de presentación (HeyGen). Añade «sin IVA» al precio en el texto en pantalla.
+Sirve casi tal cual como locución de un vídeo dibujado de presentación (sin avatar realista: [estilo](../video/estilo.md)). Añade «sin IVA» al precio en el texto en pantalla.
 
 ## Bio de redes *(propuesta)*
 ```

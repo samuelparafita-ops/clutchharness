@@ -3,7 +3,7 @@
 - Enlace (Higgsfield / HeyGen):
 - Drive (subcarpeta de la pieza):
 - Herramienta y modelo:
-- Avatar / voz / personaje:
+- Voz / personajes:
 - Créditos gastados:
 
 - Montaje: `piezas/{pieza}/montaje.json` → render/{pieza}.mp4
@@ -16,6 +16,7 @@
 - [ ] Ningún texto en zonas que tapa la interfaz
 - [ ] Sin texto ni logos inventados por la IA; nada deforme
 - [ ] CTA dicha y escrita; su destino existe
+- [ ] Todo dibujado según `_shared/video/estilo.md`: ninguna persona ni escena realista
 - [ ] Aviso de IA en el vídeo; etiqueta de IA al subir
 - [ ] Música con licencia para cuenta de empresa
 - [ ] Música y efectos sin tapar ninguna palabra

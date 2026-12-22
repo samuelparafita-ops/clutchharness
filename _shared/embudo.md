@@ -28,7 +28,7 @@ nos descubre      nos guarda       nos escribe
 2. *Problema (3-10 s):* concreto y reconocible: la recaída, el alta a ojo, los datos en cinco sitios.
 3. *Agitación (10-20 s):* el coste: el jugador, el míster, la duda, las horas.
 4. *Giro (20-25 s):* la idea de marca, sin producto: «los últimos 5 minutos también se ganan con datos».
-5. *Firma (últimos 3 s):* símbolo Clutch y CTA de seguir.
+5. *Firma (últimos 3 s):* logo Clutch sobre negro y CTA de seguir.
 
 **2 · Valor: mito, criterio, aplicación.**
 1. *Gancho:* una pregunta de decisión real («¿Le das el alta?») o un error común.
@@ -47,9 +47,9 @@ nos descubre      nos guarda       nos escribe
 ## Una serie = un tema contado tres veces
 Los tres vídeos de una serie comparten tema (p. ej. el alta de isquio), protagonistas y estética. Se publican en orden, con 3 días entre uno y otro, y cada uno hace guiño al anterior («el otro día te contamos…» en el caption, nunca en el gancho).
 
-Protagonistas recurrentes (guardados como Elements en Higgsfield, ver [video/higgsfield.md](video/higgsfield.md)):
-- **El readaptador:** 30-35 años, ropa técnica gris oscuro, reloj, tablet. Serio, cercano, competente.
-- **El jugador:** futbolista de 22-25 años, equipación gris oscuro sin escudo ni marcas reales.
+Protagonistas recurrentes, **dibujados** (su descripción exacta para prompts está en [video/estilo.md](video/estilo.md); se guardan como Elements en Higgsfield):
+- **El readaptador:** 30-35 años, barba, chaqueta técnica gris oscuro, reloj, tablet. Serio, cercano, competente.
+- **El jugador:** futbolista de 23 años, pelo rizado, sin barba, equipación gris oscuro sin escudo ni marcas reales.
 
 ## El listón: rúbrica antes de producir
 Cada guion se puntúa del 0 al 2 en cada punto. **Por debajo de 16 de 20 no se produce.**

@@ -24,6 +24,7 @@ Semáforo de datos, solo en gráficos y producto: verde `#22C55E` en zona · ám
 Archivos oficiales (solo el símbolo, 2000 × 2000 px):
 - [logo/clutch-simbolo-fondo-oscuro.png](logo/clutch-simbolo-fondo-oscuro.png): arco rojo-naranja + arco blanco-plata sobre gris pista `#222222`.
 - [logo/clutch-simbolo-fondo-claro.png](logo/clutch-simbolo-fondo-claro.png): arco rojo-naranja (`#FF583E` → `#FF4108`) + arco negro-grafito (`#383838` → `#060606`) sobre gris claro `#DDDDDD`.
+- [logos/vertical-eslogan/clutch-vertical-eslogan-color.png](logos/vertical-eslogan/clutch-vertical-eslogan-color.png): logo nuevo de Fabián, con CLUTCH y «Elite decisions. Zero noise.», sobre negro `#000000`. **Es el cierre de todos los vídeos** (Samu, 22-12-2026).
 
 Nombre escrito: «Clutch» con la tipografía de titulares, Inter Display Extra Bold (no hay archivo de logotipo con letras).
 
@@ -50,10 +51,10 @@ Nike y Apple: limpieza, contraste, producto y persona en primer plano, mucho esp
 | la app en pantalla, nítida, con datos reales o realistas | datos de atletas reales sin consentimiento |
 | movimiento: saltos, sprints, cambios de dirección | filtros saturados o estética de gimnasio comercial |
 
-Estilo base de vídeo (2026-12-17): **realista cinematográfico**, no ilustración. Coletilla para prompts: *«cinematic photorealistic, low-key lighting, dark arena atmosphere, high contrast, subtle warm red-orange accent light, shallow depth of field, 35mm, 9:16, no text»*. Detalle en [../video/higgsfield.md](../video/higgsfield.md).
+**Vídeo (Samu, 2026-12-22): dibujado, nunca realista ni con personas realistas.** La tabla vale para qué se enseña; el cómo se dibuja, con sus prompts, está en [../video/estilo.md](../video/estilo.md). La app sale siempre grabada de verdad.
 
 ## Formato en redes
 - Vídeo vertical **9:16**, con la duración de su etapa ([../embudo.md](../embudo.md): de 20 a 50 s). Gancho escrito desde el primer fotograma.
 - **Subtítulos siempre:** blanco sobre gris pista, palabra clave en rojo-naranja.
 - Carruseles **4:5** con portada oscura, titular grande y el reloj o el marcador como sello.
-- **Avatar a cámara (HeyGen)** para tips y explicaciones; **planos cinematográficos (Higgsfield)** para b-roll de pabellón, campo y gimnasio.
+- **Planos dibujados (Higgsfield)** para campo, gimnasio, camilla y anatomía. Sin avatares realistas a cámara.

@@ -28,7 +28,7 @@ Copia de [_templates/montaje.json](../../_templates/montaje.json). Un plano por 
 | Campo | Qué es |
 |---|---|
 | `medios` | carpeta local con los archivos (por defecto, la de la pieza). Los .mp4 y .mp3 nunca entran en git |
-| `aviso_ia` | texto del aviso de IA, o `""` si no hay nada realista generado ([estandar.md](estandar.md)) |
+| `aviso_ia` | texto del aviso de IA, o `""` si no hay nada realista generado, tampoco la voz ([estandar.md](estandar.md)) |
 | `animatic` | `true` mientras haya fotogramas sin animar; se quita para el vídeo final |
 | `musica.archivo` | pista con licencia. El script mide su nivel y la deja 13 dB por debajo de la voz |
 | `musica.desde`, `musica.bajo_voz` | segundo en el que empieza la pista; dB por debajo de la voz si 13 no convence |

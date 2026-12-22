@@ -6,8 +6,8 @@ El listón fijo de cualquier vídeo, sea del tipo que sea. Si un punto de **No s
 1. **Voz en off en todo el vídeo**, con la voz de marca ([voz.md](voz.md)). Ningún plano mudo.
 2. **Subtítulos quemados** de toda la locución, en bloques de 2 a 5 palabras, sincronizados con la voz. No los automáticos de Instagram: no llevan nuestra tipografía y se equivocan con los términos técnicos.
 3. **Gancho escrito** en pantalla desde el primer fotograma (rótulo del plano 1). Sin logo, sin «hola», sin intro.
-4. **Cierre con la CTA** del vídeo, dicha y escrita, sobre gris pista con el símbolo Clutch ([ctas.md](ctas.md)).
-5. **Aviso de IA:** si hay imagen o voz realista generada con IA, rótulo «Imágenes y voz generadas con IA» al inicio y en el cierre, **y** la etiqueta de IA activada al subir el reel en Instagram (ver abajo).
+4. **Cierre con la CTA** del vídeo, dicha y escrita, sobre negro `#000000` con el logo CLUTCH y su eslogan ([ctas.md](ctas.md)).
+5. **Aviso de IA:** la voz es realista y está generada, así que siempre va el rótulo «Ilustraciones y voz creadas con IA» al inicio y en el cierre, **y** la etiqueta de IA activada al subir el reel en Instagram (ver abajo).
 6. **Lo de la app es real:** capturas o grabación de pantalla de Clutch, nunca generadas.
 7. **Formato:** 1080 × 1920, 9:16, los fps de los clips (24 en Higgsfield; Instagram admite 23-60), H.264 + AAC, sonoridad -14 LUFS.
 8. **Música y efectos**, por debajo de la voz ([higgsfield.md](higgsfield.md)).
@@ -54,7 +54,7 @@ Según Adam Mosseri, las tres señales que más pesan son **tiempo de visionado,
 ## IA: etiqueta obligatoria
 - **Instagram (desde el 3-12-2026):** el contenido realista hecho con IA que no lleve la etiqueta deja de recomendarse a quien no te sigue, y la cuenta que lo repite pierde las recomendaciones en todo el perfil. Al subir el reel, activar la opción de etiqueta de IA. Instagram avisa antes de publicar si detecta señales de IA en el archivo.
 - **Ley europea de IA (art. 50, desde el 2-08-2026):** quien publica imagen, audio o vídeo generado que pueda pasar por real tiene que decirlo de forma clara y visible desde el primer momento; la etiqueta de la plataforma por sí sola no basta. De ahí el rótulo en el vídeo. Multas de hasta 15 M€ o el 3 % de la facturación.
-- Lo que no hace falta etiquetar: ilustración claramente estilizada, retoques menores.
+- Lo que por sí solo no hace falta etiquetar: ilustración claramente estilizada, retoques menores. Nuestros vídeos son dibujados, pero la voz suena real: el aviso se mantiene.
 
 ## Música
 - Generada en Higgsfield, de la **Meta Sound Collection** (la biblioteca que ven las cuentas de empresa) o de una biblioteca libre de derechos con licencia para redes. Las canciones de tendencia de la biblioteca general son para uso personal: en una cuenta de empresa se pueden silenciar o reclamar.
@@ -71,6 +71,7 @@ Antes de enseñar el vídeo, comprobar y escribir en `video.md`:
 - [ ] Ningún texto en las zonas que tapa la interfaz.
 - [ ] Ni texto ni logos inventados por la IA dentro de la imagen; nada deforme (manos, caras).
 - [ ] CTA dicha y escrita, y su destino existe ([ctas.md](ctas.md)).
+- [ ] Todo dibujado según [estilo.md](estilo.md): ninguna persona ni escena realista.
 - [ ] Aviso de IA en el vídeo y recordatorio de activar la etiqueta al subir.
 - [ ] Música con licencia para cuenta de empresa.
 - [ ] Música y efectos presentes, sin tapar ninguna palabra.

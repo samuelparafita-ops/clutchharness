@@ -54,12 +54,12 @@ Audio: base electrónica limpia, ritmo medio, sin voz cantada.
 - Tener lista la plantilla de criterios que se promete con ISQUIO y el mensaje automático que la envía.
 
 ## Prompts para Higgsfield
-Personajes y estilo: los mismos de la pieza 1/3 (`piezas/2026-12-17-isquio-1-alcance/texto.md`).
+Dibujado. JUGADOR, READAPTADOR y «+ estilo» se copian de `_shared/video/estilo.md`, igual que en la pieza 1/3.
 
-1. Dim modern gym. READAPTADOR facing the camera, serious, tablet in hand; in the background, out of focus, JUGADOR hurriedly tying his football boots on a bench. Static medium shot. + estilo
+1. Dim modern gym. READAPTADOR facing the camera, serious, tablet in hand; in the background, drawn simpler and darker, JUGADOR hurriedly tying his football boots on a bench. Static medium shot. + estilo
 2. READAPTADOR gives a slight shake of the head and raises a tablet to look at it, medium close-up, gentle push-in. Tablet screen glows, no readable text. + estilo
 3. Side view in a dark gym: JUGADOR kneeling on a padded bench performing a Nordic hamstring curl, slowly lowering his torso forward, READAPTADOR kneeling behind holding his ankles. + estilo
-4. Close-up of READAPTADOR reading a tablet, screen light on his face, eyes moving, shallow focus. No readable text. + estilo
+4. Close-up of READAPTADOR reading a tablet, screen light on his face, eyes moving. No readable text. + estilo
 5. JUGADOR sprinting at full speed on a floodlit football pitch at dusk, wearing a slim black GPS vest over his kit, lateral tracking shot. + estilo
 6. Close-up of a small GPS unit in a black vest pocket between the shoulder blades of JUGADOR as he runs, then the camera pulls back to a wide shot of the sprint. + estilo
 7. JUGADOR decelerating after a sprint, hands on hips, breathing hard, calm and confident, medium shot from the front, floodlights behind. + estilo
