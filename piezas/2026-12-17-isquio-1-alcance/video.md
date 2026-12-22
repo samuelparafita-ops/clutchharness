@@ -1,10 +1,10 @@
 # Vídeo · El martes, otra vez en la camilla
 
 - Enlace (Higgsfield): fotogramas y clips en la biblioteca de la cuenta de Clutch (ids abajo)
-- Drive (subcarpeta de la pieza): pendiente de subir. Copia de trabajo en el proyecto: `videos/isquio-1/` (clips/1-7.mp4, `isquio-1-final-v1-sin-musica.mp4`)
+- Drive (subcarpeta de la pieza): pendiente de subir. Copia de trabajo en el proyecto: `videos/isquio-1/` (clips/1-7.mp4, `isquio-1-final-v1-sin-musica.mp4`, `isquio-1-final-v2-con-musica.mp4`)
 - Herramienta y modelo: fotogramas `nano_banana_3` (`use_case: illustration`), planos `seedance_2_5` 720p, `omni_reference` con `start_image`
 - Voz / personajes: Charon (Google Chirp 3 HD, ritmo 0,95); READAPTADOR y JUGADOR de `_shared/video/estilo.md`
-- Créditos gastados (22-12): fotogramas 3-7 3,75 · borrador plano 1 12 · 7 planos 720p ~231
+- Créditos gastados (22-12): fotogramas 3-7 3,75 · borrador plano 1 12 · 7 planos 720p ~231 · música 4,95
 
 - Montaje: `piezas/2026-12-17-isquio-1-alcance/montaje.json` → render/2026-12-17-isquio-1-alcance.mp4 (31,2 s)
 
@@ -31,8 +31,8 @@ Borrador 480p del plano 1: `ec87012e-ae1f-4a97-b49b-86fa87227a30` (sirvió para 
 - [ ] CTA dicha y escrita; su destino existe (falta la cuenta de Instagram)
 - [x] Todo dibujado según `_shared/video/estilo.md`
 - [x] Aviso de IA en el vídeo; etiqueta de IA al subir
-- [ ] Música con licencia para cuenta de empresa (pendiente del sí de Samu)
-- [ ] Música y efectos sin tapar ninguna palabra
+- [x] Música con licencia para cuenta de empresa: ElevenLabs Music v2.5 en Higgsfield (job 074d4577-7a9c-48dd-8f89-a9b369aecc5c), instrumental de 34 s, pulso grave y acorde final; 13 dB bajo la voz y se aparta sola cuando habla
+- [x] Música y efectos sin tapar ninguna palabra (medido: rellena los huecos entre frases, la voz manda)
 - [ ] Portada dentro del recorte 3:4
 
 ## Notas
