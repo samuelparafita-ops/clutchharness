@@ -57,7 +57,7 @@ Lanzamiento esperado: 21 de enero de 2027. Escribe ACCESO en comentarios y te do
 
 ## Comprobaciones
 - Contado por Fabián: empezó a trabajar online el año pasado, usaba un Excel, a sus pacientes les resultaba incómodo y tardó en verlo.
-- Por confirmar con Fabián (redactado por Claude): que lo rellenaban en el móvil y qué datos pedía el Excel (dolor, sueño, series, cargas, sensaciones).
+- Confirmado por Fabián (2026-12-22): sus pacientes lo abrían en el móvil y les pedía dolor, sueño, series, cargas y sensaciones.
 - No repite la historia del máster y los 500 €, ya publicada.
 
 ## Para Samu
