@@ -4,7 +4,7 @@ Para 03_video y para escribir prompts en 02_texto. **Única fuente del estilo:**
 
 **La regla (Samu, 2026-12-22):** nada de vídeos realistas ni personas realistas. Todo lo que se genera es dibujado, en la línea de las cuentas de [referencias.md](referencias.md). Lo único real que sale en pantalla es la app, grabada.
 
-**Estado:** aprobado por Samu el 2026-12-22 con la lámina de estilo de abajo. Falta comprobar que el dibujo aguanta al animarlo.
+**Estado:** aprobado por Samu el 2026-12-22 con la lámina de estilo de abajo. Probado al animar el mismo día con el vídeo isquio 1: la línea, las sombras y los colores aguantan el movimiento sin volverse 3D ni foto.
 
 ## Cómo es
 Cómic deportivo animado en 2D, de noche, con peso y profundidad. No es un dibujo plano de vectores.
@@ -70,7 +70,7 @@ Limpia y sin sangre. Un profesional la va a mirar: si el músculo no está donde
 1. **Lámina de estilo (hecha):** los dos personajes y dos escenas (estadio y sala), los cuatro con `use_case: illustration` para que los haga el mismo modelo. Solo se repite si Samu cambia el estilo.
 2. Cada fotograma lleva como `image_references` la lámina y los personajes que salen, además de la coletilla. Las palabras solas no mantienen el estilo de un plano a otro.
 3. Modelo de imagen: `auto` con `use_case: illustration` (0,75 créditos por imagen a 2K el 22-12-2026).
-4. Vídeo: desde el fotograma aprobado. Qué modelo respeta mejor el dibujo **está sin probar**: el primer plano animado se hace en borrador barato y se compara con su fotograma.
+4. Vídeo: desde el fotograma aprobado, con `seedance_2_5`, `mode: omni_reference`, el fotograma como `start_image` y la hoja del personaje que sale como `image_references`; `resolution: 720p`, `aspect_ratio: 9:16`, `generate_audio: false` y la coletilla para animar al final. Cuesta 28 créditos por 4 s, 35 por 5 s y 42 por 6 s (22-12-2026). Un borrador a 480p (`draft: true`) cuesta 12 por 4 s y sirve para probar un movimiento difícil, pero no para publicar: pasarlo a 1080p cuesta 64. Lo aprendido: el clip no siempre arranca igual que el fotograma (mirar el clip entero); si la lesión sale en la pierna que no toca, se anima el fotograma tal cual y se voltea el clip con `ffmpeg -vf hflip`; un acercamiento de cámara sube la cabeza hasta el rótulo, así que se mira el último fotograma y se ajusta `rotulo_y` o se quita el rótulo.
 
 ## Se rechaza si
 Parece una foto o un render; la línea desaparece al moverse; cambia la cara, la barba, el pelo o la ropa; el acento sale en más de un sitio o en el sitio equivocado; todo se ve gris a tamaño de móvil; se parece a alguien real. Más lo de [higgsfield.md](higgsfield.md).
