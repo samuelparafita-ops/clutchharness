@@ -18,6 +18,6 @@ Un buen guion va en tabla, un plano por fila:
 - Antes de enseñarlo, puntúa la rúbrica de [../embudo.md](../embudo.md): por debajo de 16/20 se reescribe.
 - Caption de máximo 150 palabras, con la CTA en la primera o la última línea, **máximo 5 hashtags** (límite de Instagram) y sugerencia de audio de la Meta Sound Collection o libre de derechos.
 - Para el guion, la columna «Voz en off» se rellena en **todas** las filas, cierre incluido; de ella salen los subtítulos.
-- Si lleva vídeo generado, termina con un bloque "Prompts para Higgsfield" (uno por plano, numerados como la tabla) y una lista "Para montaje" con lo que no se genera: capturas de la app, rótulos, datos, logo.
+- Si lleva vídeo generado, termina con un bloque "Prompts para Higgsfield" (dos por plano, fotograma y animación, numerados como la tabla: [../video/higgsfield.md](../video/higgsfield.md)) y una lista "Para montaje" con lo que no se genera: capturas de la app, rótulos, datos, logo.
 - Formato 9:16. Carruseles 4:5 con portada oscura, titular grande y el reloj o el marcador como sello.
 - Ideas de formato (pantalla partida, reloj y calendario, rótulos grandes, dato con fuente, CTA de palabra clave): [../video/referencias.md](../video/referencias.md).

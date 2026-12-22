@@ -1,19 +1,49 @@
 {
-  "enabledMcpjsonServers": ["heygen", "higgsfield"],
+  "enabledMcpjsonServers": [
+    "heygen",
+    "higgsfield"
+  ],
   "permissions": {
     "ask": [
       "mcp__heygen__create_video_agent",
       "mcp__heygen__create_avatar_video",
       "mcp__heygen__create_video_translate",
       "mcp__heygen__delete_video",
-      "mcp__higgsfield"
+      "mcp__higgsfield",
+      "mcp__Higgsfield__generate_video",
+      "mcp__Higgsfield__generate_video_batch",
+      "mcp__Higgsfield__generate_image",
+      "mcp__Higgsfield__generate_image_batch",
+      "mcp__Higgsfield__generate_audio",
+      "mcp__Higgsfield__generate_audio_batch",
+      "mcp__Higgsfield__generate_3d",
+      "mcp__Higgsfield__upscale_video",
+      "mcp__Higgsfield__upscale_image",
+      "mcp__Higgsfield__reframe",
+      "mcp__Higgsfield__outpaint_image",
+      "mcp__Higgsfield__motion_control",
+      "mcp__Higgsfield__execute_preset",
+      "mcp__Higgsfield__canvas_run",
+      "mcp__Higgsfield__voice_change",
+      "mcp__Higgsfield__create_voice",
+      "mcp__Higgsfield__video_analysis_create",
+      "mcp__Higgsfield__virality_predictor",
+      "mcp__Higgsfield__ads_studio_generate",
+      "mcp__Higgsfield__ai_influencer_generate",
+      "mcp__Higgsfield__moodboard_train",
+      "mcp__Higgsfield__gpu_job_start",
+      "mcp__Higgsfield__gpu_generate",
+      "mcp__Higgsfield__gpu_rent"
     ]
   },
   "hooks": {
     "SessionStart": [
       {
         "hooks": [
-          { "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/_tools/session-start.sh\"" }
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/_tools/session-start.sh\""
+          }
         ]
       }
     ]

@@ -1,9 +1,9 @@
 {
+  "animatic": true,
   "medios": ".",
   "aviso_ia": "Imágenes y voz generadas con IA",
   "musica": {
-    "archivo": "",
-    "volumen": 0.15
+    "archivo": ""
   },
   "planos": [
     {

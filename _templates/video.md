@@ -9,6 +9,7 @@
 - Montaje: `piezas/{pieza}/montaje.json` → render/{pieza}.mp4
 
 ## Revisión (estandar.md)
+- [ ] Visto entero dos veces en un móvil, con sonido y sin él
 - [ ] Voz de principio a fin, sin cortes ni palabras raras
 - [ ] Subtítulos sin faltas, términos técnicos bien escritos
 - [ ] Gancho legible en el primer fotograma
@@ -17,6 +18,7 @@
 - [ ] CTA dicha y escrita; su destino existe
 - [ ] Aviso de IA en el vídeo; etiqueta de IA al subir
 - [ ] Música con licencia para cuenta de empresa
+- [ ] Música y efectos sin tapar ninguna palabra
 - [ ] Portada dentro del recorte 3:4
 
 ## Prompt completo

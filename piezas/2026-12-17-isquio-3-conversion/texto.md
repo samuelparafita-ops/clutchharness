@@ -39,7 +39,7 @@ Lanzamos la semana del 21 de enero. 15 días de prueba gratis. Desde 65 €/mes 
 
 Escríbenos CLUTCH y te avisamos el primero.
 
-#readaptacion #fisioterapiadeportiva #returntoplay #preparacionfisica #futbol #fisioterapia #isquiotibiales
+#readaptacion #fisioterapiadeportiva #returntoplay #preparacionfisica #futbol
 
 Audio: ritmo ascendente, enérgico pero sobrio, que suba en el plano 5.
 

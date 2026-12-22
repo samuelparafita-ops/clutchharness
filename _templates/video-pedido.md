@@ -35,8 +35,8 @@ Detalle de cada CTA: [../_shared/video/ctas.md](../_shared/video/ctas.md).
 1. **Brief** en 5 líneas para tu "ok".
 2. **Guion** en tabla plano a plano (imagen, rótulo, voz), puntuado con la rúbrica: por debajo de 16/20 se reescribe antes de enseñarlo.
 3. **Presupuesto** en créditos para tu "sí".
-4. **Voz y fotogramas** para tu "ok".
-5. **Planos animados** y **montaje automático** con voz, subtítulos, rótulos, cierre y aviso de IA.
+4. **Animatic** (voz, fotogramas y textos ya montados, sin animar) para tu "ok".
+5. **Planos animados** y **montaje automático** con voz, subtítulos, rótulos, música, efectos, cierre y aviso de IA.
 6. **Vídeo terminado** con su hoja de revisión para tu "ok" final.
 
 Todo vídeo cumple el [estándar](../_shared/video/estandar.md): nunca sale sin voz, sin subtítulos, sin gancho escrito ni sin CTA.
