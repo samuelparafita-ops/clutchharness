@@ -1,0 +1,21 @@
+CLUTCH · VERSIONES DEL LOGO (PNG con fondo transparente)
+
+Carpetas (composición):
+  horizontal-eslogan  Logo principal: símbolo + CLUTCH + eslogan
+  horizontal          Símbolo + CLUTCH
+  vertical-eslogan    Símbolo arriba, CLUTCH + eslogan debajo
+  vertical            Símbolo arriba, CLUTCH debajo
+  letras-eslogan      CLUTCH + eslogan
+  letras              Solo CLUTCH con la estrella
+  simbolo             Solo el símbolo
+  eslogan             Solo «Elite decisions. Zero noise.»
+
+Versión de color (sufijo del archivo):
+  -color          Original con el brillo de la órbita. Sobre negro.
+  -color-limpio   Sin brillo. Tamaños pequeños o fondos oscuros no negros.
+  -fondo-claro    Plata pasa a grafito. Sobre blanco o fondos claros.
+  -blanco         Todo blanco. Sobre fotos, degradado o vídeo.
+  -negro          Todo negro. Impresión a una tinta.
+
+Están sacadas de los PNG originales. Para imprenta y web, pedir al diseñador los mismos archivos en SVG.
+Guía de uso: Clutch_Portfolio_de_marca_v2.pdf
