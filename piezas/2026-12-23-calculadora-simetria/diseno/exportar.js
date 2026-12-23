@@ -1,0 +1,19 @@
+// Captura el resultado de la calculadora y exporta imagen.html a 2160x2700. Uso: node exportar.js [salida.png]
+const { chromium } = require('playwright');
+const path = require('path'), url = require('url');
+(async () => {
+  const u = f => url.pathToFileURL(path.join(__dirname, f)).href;
+  const nav = await chromium.launch();
+  const p = await nav.newPage({ viewport: { width: 470, height: 1000 }, deviceScaleFactor: 4 });
+  await p.goto(u('../herramienta/index.html'));
+  await p.evaluate(() => document.fonts.ready);
+  await p.waitForTimeout(500);
+  // Solo titular, cifra y aviso: el resto no se lee en el móvil.
+  await p.evaluate(() => { document.querySelectorAll('#res .sc,#res .row').forEach(e => e.remove()); });
+  await p.locator('section[aria-label=Resultado]').screenshot({ path: path.join(__dirname, 'resultado.png') });
+  const q = await nav.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 2 });
+  await q.goto(u('imagen.html'));
+  await q.evaluate(() => document.fonts.ready);
+  await q.locator('section.s').screenshot({ path: path.resolve(process.argv[2] || path.join(__dirname, 'imagen.png')) });
+  await nav.close();
+})();
