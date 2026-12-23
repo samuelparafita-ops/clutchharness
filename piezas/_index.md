@@ -7,3 +7,5 @@
 - [Qué es Clutch](2026-12-19-que-es-clutch-carrusel/CONTEXT.md) · instagram · fabian - Carrusel de presentación: qué es Clutch, de dónde sale el nombre y qué resuelve (brief)
 - [La historia de Clutch](2026-12-20-historia-de-clutch-carrusel/CONTEXT.md) · instagram · fabian - Carrusel IG que adapta el post de LinkedIn de la historia (máster → Excel de 500 € → Clutch) (texto)
 - [Un lunes con Clutch](2026-12-20-un-lunes-con-clutch-carrusel/CONTEXT.md) · instagram · fabian - Carrusel fijado 2: cómo se usa Clutch en un lunes real, de wellness a respuesta al entrenador (texto)
+- [El minuto 92:48 / El Leicester de los 5.000 a 1](2026-12-21-futbol-momento-decisivo-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn con una historia real de fútbol (jugador o staff) enlazada con Clutch (borrador)
+- [2026-12-21-leicester-carrusel](2026-12-21-leicester-carrusel/CONTEXT.md) · instagram · fabian (borrador)
