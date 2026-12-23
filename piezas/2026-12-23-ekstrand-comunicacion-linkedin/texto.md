@@ -30,7 +30,7 @@ Imagínate tenerlo todo junto.
 
 Tu atleta responde un cuestionario desde un enlace: dolor, sueño, fatiga, esfuerzo.
 Tú lo ves en su ficha, al lado de sus tests y su carga.
-Y si algo no te cuadra, le escribes por WhatsApp desde ahí.
+Y si algo se sale de lo normal, te salta un aviso y le escribes por WhatsApp desde ahí mismo.
 
 Sin esperar a la próxima sesión para enterarte.
 
