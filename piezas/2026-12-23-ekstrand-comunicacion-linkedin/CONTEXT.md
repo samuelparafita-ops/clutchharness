@@ -20,6 +20,7 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 - Pilar: 1 · Hilar fino.
 - Quién publica: perfil de Fabián, en primera persona del singular.
 - CTA: pregunta final (nota del 1 al 10, la misma escala del estudio) + eslogan.
+- Público: fisios y preparadores que trabajan uno a uno, en clínica o por su cuenta, fuera de equipos.
 - Después: carrusel de Instagram a partir de este post.
 
 ## Hechos y fuentes

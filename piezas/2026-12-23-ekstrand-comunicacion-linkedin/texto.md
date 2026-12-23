@@ -31,18 +31,25 @@ Por cada punto más de comunicación, en una escala del 1 al 10, unos 4 días me
 Ojo: son 14 equipos y es una asociación, no una causa.
 Y no, no es una excusa para quitar el nórdico.
 
-Pero piensa en tu día a día.
+Y eso pasa en clubes con todo el staff bajo el mismo techo.
 
-El fisio sabe que ayer le dolía.
-El preparador sabe cuánto cargó el martes.
-Y se enteran el uno del otro por un audio de WhatsApp. O no se enteran.
+Ahora piensa en tu día a día.
 
-Cada uno tiene un trozo del jugador. Nadie lo tiene entero.
+Trabajas uno a uno, en clínica o por tu cuenta.
+Tu paciente llega con el informe del médico en un PDF.
+Entrena con un preparador al que no conoces.
+Y lo que hizo el martes te lo cuenta él, de memoria, en la camilla.
 
-Por eso estoy construyendo Clutch: el dolor, la carga y los tests de cada atleta en la misma ficha.
-No habla por vosotros. Pero hace que habléis de lo mismo.
+Cada uno tiene un trozo de esa persona. Nadie la tiene entera.
 
-Del 1 al 10, ¿qué nota le pones a la comunicación de tu staff?
+Imagínate tenerlo todo junto.
+Lo que dice el médico. Lo que valoras tú. Lo que carga el preparador. Y cómo ha dormido y cuánto le duele hoy.
+En una sola ficha, antes de que entre por la puerta.
+
+Eso es lo que estoy construyendo con Clutch.
+No habla por vosotros. Pero hace que todos miréis lo mismo.
+
+Del 1 al 10, ¿cómo te comunicas con los demás profesionales que llevan a tu paciente?
 
 Elite decisions. Zero noise.
 
@@ -59,6 +66,7 @@ Cuatro temporadas de lesiones de isquio.
 Y lo que se asoció con menos bajas no se entrena en el gimnasio.
 
 ## Para Samu
+- Público de este post (Fabián, 23-12): fisios y preparadores que trabajan uno a uno, en clínica o por su cuenta, fuera de equipos.
 - No quitar «es una asociación, no una causa»: el resultado es justo (p = 0,048) y los médicos puntuaron su propia comunicación.
 - No escribir «la comunicación evita lesiones» ni que Clutch las reduce.
 - El estudio también da un resultado contradictorio sobre la participación médica en la gestión de la carga. El post no lo cuenta; si alguien lo pregunta, los autores lo atribuyen a que esa participación fue irregular.
