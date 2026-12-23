@@ -18,6 +18,7 @@ Si Clutch fuera una persona, sería ese compañero del cuerpo técnico que sabe 
 
 ## Tratamiento e idioma
 - De **tú** en redes, web y comunicación general (decidido).
+- Quién habla: en **LinkedIn**, primera persona del singular (yo, el socio que publica); en **Instagram**, plural (nosotros, la marca). Decidido por Fabián, 2026-12-21.
 - Español de España, con los términos en inglés que usa la profesión (RTP, match day, wellness).
 
 ## Vocabulario

@@ -25,8 +25,9 @@ Archivos oficiales (solo el símbolo, 2000 × 2000 px):
 - [logo/clutch-simbolo-fondo-oscuro.png](logo/clutch-simbolo-fondo-oscuro.png): arco rojo-naranja + arco blanco-plata sobre gris pista `#222222`.
 - [logo/clutch-simbolo-fondo-claro.png](logo/clutch-simbolo-fondo-claro.png): arco rojo-naranja (`#FF583E` → `#FF4108`) + arco negro-grafito (`#383838` → `#060606`) sobre gris claro `#DDDDDD`.
 - [logos/vertical-eslogan/clutch-vertical-eslogan-color.png](logos/vertical-eslogan/clutch-vertical-eslogan-color.png): logo nuevo de Fabián, con CLUTCH y «Elite decisions. Zero noise.», sobre negro `#000000`. **Es el cierre de todos los vídeos** (Samu, 22-12-2026).
+- [logos/](logos/LEEME.txt): el resto de versiones del logo nuevo (horizontal, vertical, letras, símbolo y eslogan, cada una en color, sin brillo, para fondo claro, en blanco y en negro). Guía de uso: [portfolio de marca v2](Clutch_Portfolio_de_marca_v2.pdf), de uso interno porque incluye la tabla de precios.
 
-Nombre escrito: «Clutch» con la tipografía de titulares, Inter Display Extra Bold (no hay archivo de logotipo con letras).
+Nombre escrito en texto corrido: «Clutch» con la tipografía de titulares, Inter Display Extra Bold.
 
 Una C formada por dos arcos que se entrelazan: uno en degradado rojo-naranja y otro en blanco-plata (la trayectoria del balón; lo sencillo y lo profundo).
 - Fondo oscuro: versión oscura. Fondo claro: versión clara. Nunca la oscura sobre claro.
