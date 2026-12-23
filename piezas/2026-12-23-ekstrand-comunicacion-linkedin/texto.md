@@ -3,7 +3,7 @@
 - **Título y fecha:** Lo que hacían los cuatro equipos con menos bajas de isquio · 2026-12-23
 - **Canal:** LinkedIn (perfil de Fabián, en singular)
 - **Estado:** borrador → para revisión de Samu
-- **Imagen:** 4:5, 2160×2700, con foto de jugador de fondo (la que pidió Fabián): `diseno/imagen-foto.html` (`node exportar.js salida.png imagen-foto.html`). PNG en la carpeta del proyecto: `linkedin/2026-12-23-ekstrand-comunicacion/clutch-linkedin-ekstrand-foto-2.png` (la elegida por Fabián; `clutch-linkedin-ekstrand-foto.png` es la versión con la primera foto)
+- **Imagen:** 4:5, 2160×2700, con foto de jugador de fondo (la que pidió Fabián): `diseno/imagen-foto.html` (`node exportar.js salida.png imagen-foto.html`). PNG en la carpeta del proyecto: `linkedin/2026-12-23-ekstrand-comunicacion/clutch-linkedin-ekstrand-foto-3.png` (la vigente: solo titular, logo y «Foto ilustrativa», porque Fabián pidió menos texto; `-foto-2` y `-foto` son versiones anteriores)
 - **Imagen anterior, sin foto:** 4:5, 2160×2700, diseño propio: `diseno/imagen.html` (`node diseno/exportar.js`). PNG en la carpeta del proyecto: `linkedin/2026-12-23-ekstrand-comunicacion/clutch-linkedin-ekstrand.png`
 - **Créditos gastados:** 0
 
