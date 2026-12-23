@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Carrusel · Los 4 equipos con menos bajas de isquio</title>
+<!-- 6 diapositivas 1080×1350 (4:5). Exportar: node exportar.js
+     La 1 va sobre un vídeo: exportar.js saca portada-capa.png (transparente) y montar-portada.sh la pone encima.
+     foto-jugador-2.jpg no está en el repo (público): foto de prensa sin licencia conocida. Copiarla desde la
+     carpeta del proyecto: linkedin/2026-12-23-ekstrand-comunicacion/fuente/ -->
+<style>
+  :root{--sup:#1A1A1A;--linea:#2E2E2E;--gris:#A6A6A6;--rojo:#FF5343;--deg:linear-gradient(90deg,#FF3734,#FF8F4C)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#111;font-family:"Inter",sans-serif;color:#fff}
+  .s{width:1080px;height:1350px;background:#000;position:relative;overflow:hidden;padding:84px 76px 76px;display:flex;flex-direction:column;margin:0 auto 40px}
+  .s>*{position:relative}
+  .h{font-family:"Inter Display","Inter",sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.05;font-size:82px}
+  .acento{background:var(--deg);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .p{font-size:36px;line-height:1.36;color:#D6D6D6}
+  .p b{color:#fff}
+  .cuerpo{flex:1;display:flex;flex-direction:column;justify-content:center}
+  .bot{display:flex;justify-content:space-between;align-items:center;font-size:26px;color:var(--gris)}
+  .bot img{height:50px}
+
+  /* foto: 6 */
+  .foto{position:absolute;left:256px;top:0;width:918px;transform-origin:52% 74%}
+  .osc{position:absolute;inset:0;background:
+    linear-gradient(180deg,rgba(0,0,0,0) 1010px,rgba(0,0,0,.8) 1100px,#000 1148px),
+    linear-gradient(90deg,#000 258px,rgba(0,0,0,.6) 400px,rgba(0,0,0,0) 530px)}
+  .abs{position:absolute;left:76px}
+  .logo{position:absolute;left:50px;bottom:28px;width:430px}
+
+  /* 2 lista */
+  .lista{margin-top:56px;border-top:2px solid var(--linea)}
+  .f{display:grid;grid-template-columns:1fr 164px 84px;column-gap:28px;align-items:center;padding:27px 0;border-bottom:2px solid var(--linea);font-size:34px;line-height:1.25;color:var(--gris)}
+  .f .pts{display:flex;gap:12px}
+  .f i{width:32px;height:32px;border-radius:50%;background:#2E2E2E}
+  .f i.on{background:#8A8A8A}
+  .f b{font-size:38px;text-align:right}
+  .f.top{color:#fff;font-weight:700}
+  .f.top i.on{background:var(--deg)}
+
+  /* 3 dato */
+  .num{font-family:"Inter Display";font-weight:800;font-size:330px;line-height:.95;letter-spacing:-.02em;margin-left:-14px;width:max-content;padding-right:20px}
+
+  /* 4 sitios */
+  .sit{display:flex;flex-direction:column;gap:24px;margin-top:60px}
+  .c{background:var(--sup);border:2px solid var(--linea);border-radius:24px;padding:32px 36px;width:760px}
+  .c:nth-child(2){margin-left:84px}.c:nth-child(3){margin-left:168px}
+  .c span{font-size:30px;color:var(--gris)}
+  .c b{display:block;font-size:42px;line-height:1.2;margin-top:6px}
+
+  /* 5 app */
+  .cap{border-radius:22px;border:2px solid #3A3A3A;background:#222;overflow:hidden}
+  .cap img{display:block;width:100%}
+
+  .boton{display:block;width:max-content;margin:18px 0 24px;padding:14px 28px 18px;border-radius:22px;background:var(--deg);color:#000;font-size:78px;font-weight:800;line-height:1.1}
+</style>
+</head>
+<body>
+
+<!-- 1 · PORTADA (capa sobre el vídeo 9:16 que pasó Fabián, colocado entero a la derecha: x 320-1080) -->
+<section class="s" id="portada">
+  <div class="fondo" style="position:absolute;inset:0 0 0 320px;background:#3f6b34"></div>
+  <div style="position:absolute;inset:0;background:
+    linear-gradient(180deg,rgba(0,0,0,0) 1090px,rgba(0,0,0,.85) 1190px,#000 1240px),
+    linear-gradient(90deg,#000 322px,rgba(0,0,0,.72) 430px,rgba(0,0,0,.4) 540px,rgba(0,0,0,0) 680px)"></div>
+  <div class="h" style="position:absolute;left:76px;top:84px;font-size:60px;line-height:1.08">Los 4 equipos<br>de élite con
+    <div style="font-size:88px;line-height:1;margin:14px 0 26px"><span class="acento">menos<br>bajas de<br>isquio</span></div>
+    <div style="width:max-content;padding:12px 26px 17px;border-radius:18px;background:var(--deg);color:#000;font-size:58px">hacían esto →</div></div>
+  <div style="position:absolute;left:76px;top:960px;font-size:44px;font-weight:700;line-height:1.2">Y no es<br>un ejercicio.</div>
+  <img class="logo" src="horizontal-eslogan.png" alt="Clutch" style="position:absolute">
+</section>
+
+<!-- 2 · LA RESPUESTA -->
+<section class="s">
+  <div class="cuerpo">
+    <div class="h">Los cuatro coincidieron en una cosa:<br><span class="acento">la comunicación.</span></div>
+    <div class="lista">
+      <div class="f top"><span>Buena comunicación entre médicos y entrenador</span><span class="pts"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><b>4/4</b></div>
+      <div class="f top"><span>Buena comunicación entre médicos y preparadores</span><span class="pts"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><b>4/4</b></div>
+      <div class="f"><span>Médicos implicados en la gestión de la carga</span><span class="pts"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><b>3/4</b></div>
+      <div class="f"><span>Control de la carrera a alta velocidad</span><span class="pts"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><b>3/4</b></div>
+      <div class="f"><span>Preactivación individualizada</span><span class="pts"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><b>3/4</b></div>
+    </div>
+    <p class="p" style="font-size:28px;margin-top:34px;color:var(--gris)">Lo que respondieron sus jefes médicos. Ekstrand y cols., 2025.</p>
+  </div>
+  <div class="bot"><img src="letras.png" alt="Clutch"></div>
+</section>
+
+<!-- 3 · EL DATO -->
+<section class="s">
+  <div class="cuerpo">
+    <div class="num acento">−4,1</div>
+    <div class="h" style="font-size:62px;margin-top:26px">días de baja por isquio, por cada punto más de comunicación entre médicos y preparadores.</div>
+    <p class="p" style="margin-top:44px">Por cada 1.000 horas de juego y entrenamiento, en 14 equipos de Champions y Europa League durante cuatro temporadas.</p>
+    <p class="p" style="margin-top:44px;border-left:5px solid var(--rojo);padding-left:28px"><b>Es una asociación, no una causa.</b><br>Y no, no es excusa para quitar el nórdico.</p>
+  </div>
+  <div class="bot"><img src="letras.png" alt="Clutch"><span>BMJ Open Sport &amp; Exercise Medicine, 2025</span></div>
+</section>
+
+<!-- 4 · TU DÍA A DÍA -->
+<section class="s">
+  <div class="cuerpo">
+    <div class="h">Ahora piensa<br>en <span class="acento">tu día a día.</span></div>
+    <p class="p" style="margin-top:28px">Trabajas uno a uno.<br>Y lo que sabes de tu paciente está en tres sitios.</p>
+    <div class="sit">
+      <div class="c"><span>El informe del médico</span><b>En un PDF</b></div>
+      <div class="c"><span>La carga del preparador</span><b>En su Excel</b></div>
+      <div class="c"><span>Cómo ha pasado la semana</span><b>De memoria, en la camilla</b></div>
+    </div>
+  </div>
+  <div class="bot"><img src="letras.png" alt="Clutch"></div>
+</section>
+
+<!-- 5 · TODO JUNTO -->
+<section class="s">
+  <div class="cuerpo">
+    <div class="h">Imagínate<br>tenerlo <span class="acento">todo junto.</span></div>
+    <p class="p" style="margin:30px 0 18px"><b>Tu paciente</b> responde desde un enlace.</p>
+    <div class="cap"><img src="app-wellness.png" alt="Cuestionario de wellness por días"></div>
+    <p class="p" style="margin:28px 0 18px"><b>Tú</b> lo ves en su ficha, al lado de su carga.</p>
+    <div class="cap" style="padding:20px 12px 14px"><img src="app-ficha.png" alt="Ficha de un atleta en Clutch"></div>
+    <p class="p" style="margin-top:28px">Y si algo se sale de lo normal, <b>te salta un aviso.</b></p>
+  </div>
+  <div class="bot" style="margin-top:20px"><img src="letras.png" alt="Clutch"></div>
+</section>
+
+<!-- 6 · CTA -->
+<section class="s">
+  <img class="foto" src="foto-jugador-2.jpg" alt="Futbolista de espaldas con la mano en la parte posterior del muslo" style="position:absolute">
+  <div class="osc" style="position:absolute"></div>
+  <div class="abs h" style="position:absolute;top:300px;font-size:64px;line-height:1.12">Comenta<b class="boton">ISQUIOS</b>y te damos<br>30 días gratis<br>de prueba</div>
+  <img class="logo" src="horizontal-eslogan.png" alt="Clutch" style="position:absolute">
+</section>
+</body>
+</html>
