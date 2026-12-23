@@ -11,7 +11,7 @@
 
 | # | Titular | Texto | Visual |
 |---|---|---|---|
-| 1 | ¿Qué hacían los 4 equipos con menos bajas de isquio? | No era un ejercicio. | **VÍDEO:** Mbappé esprintando, a la derecha; titular a la izquierda |
+| 1 | Los 4 equipos de élite con menos bajas de isquio hacían esto → | Y no es un ejercicio. | **VÍDEO:** Mbappé esprintando, a la derecha; titular a la izquierda |
 | 2 | Los cuatro coincidieron en una cosa: la comunicación. | Buena comunicación médicos-entrenador 4/4 · médicos-preparadores 4/4 · médicos implicados en la gestión de la carga 3/4 · control de la carrera a alta velocidad 3/4 · preactivación individualizada 3/4. Lo que respondieron sus jefes médicos. Ekstrand y cols., 2025. | Marcador sobre 4 |
 | 3 | −4,1 días de baja por isquio, por cada punto más de comunicación entre médicos y preparadores. | Por cada 1.000 horas de juego y entrenamiento, en 14 equipos de Champions y Europa League durante cuatro temporadas. Es una asociación, no una causa. Y no, no es excusa para quitar el nórdico. | Cifra grande |
 | 4 | Ahora piensa en tu día a día. | Trabajas uno a uno. Y lo que sabes de tu paciente está en tres sitios. El informe del médico, en un PDF. La carga del preparador, en su Excel. Cómo ha pasado la semana, de memoria, en la camilla. | Tres tarjetas separadas |
@@ -36,6 +36,7 @@ Fuente: BMJ Open Sport & Exercise Medicine, 2025.
 [Ekstrand y cols., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11877254/). Diapositiva 2: cuadro 1 del artículo (completo salvo «entrenador que supervisa los entrenamientos», 1/4). Diapositiva 3: β = −4,1 (IC 95 % −8,2 a −0,04; p = 0,048).
 
 ## Para Samu
+- Portada: «menos bajas», no «menos lesiones». El estudio ordena a los equipos por días de baja por cada 1.000 horas, no por número de lesiones.
 - No quitar «es una asociación, no una causa»: el resultado es justo y los médicos puntuaron su propia comunicación. No escribir que la comunicación o Clutch evitan lesiones.
 - El vídeo de la portada es metraje de partido (lleva la marca de FIFA+): tiene derechos e Instagram puede silenciarlo, limitarlo o quitarlo.
 - La foto la aportó Fabián. Parece de prensa y no conocemos autor ni licencia: no está en el repo.
