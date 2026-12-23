@@ -19,7 +19,7 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 - Objetivo: alcance (post para viralizar, sin lead magnet).
 - Pilar: 1 · Hilar fino.
 - Quién publica: perfil de Fabián, en primera persona del singular.
-- CTA: pregunta final (nota del 1 al 10, la misma escala del estudio) + eslogan.
+- CTA: pregunta final (cómo te enteras de lo que pasa entre sesiones) + eslogan.
 - Público: fisios y preparadores que trabajan uno a uno, en clínica o por su cuenta, fuera de equipos.
 - Después: carrusel de Instagram a partir de este post.
 
@@ -28,7 +28,7 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
   - Los cuatro equipos con menos carga lesional por isquio citan, 4 de 4, buena comunicación con el entrenador y con el staff de rendimiento.
   - Comunicación médico-rendimiento: −4,1 días de baja por 1.000 h por cada punto (IC 95 % −8,2 a −0,04; p = 0,048).
   - Sin asociación: comunicación con el entrenador (p = 0,769), control de alta velocidad (p = 0,753), preactivación individualizada (p = 0,161), entrenador supervisando (p = 0,707).
-- Del 12 % al 24 % de las lesiones en 21 temporadas, y nórdico con hasta un 65-70 % menos de lesiones: [Ekstrand y cols., BJSM 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9985757).
+- Dato de apoyo, ya no está en el post: del 12 % al 24 % de las lesiones en 21 temporadas, y nórdico con hasta un 65-70 % menos de lesiones: [Ekstrand y cols., BJSM 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9985757).
 
 ## Publicación
 - Fecha y enlace:

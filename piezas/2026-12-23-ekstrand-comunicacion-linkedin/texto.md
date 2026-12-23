@@ -12,53 +12,38 @@ Buscaron a los 4 equipos con menos bajas de isquio.
 Preguntaron a sus médicos qué estaban haciendo.
 Y en lo que coincidieron los cuatro no fue un ejercicio.
 
-El estudio es del grupo de Jan Ekstrand, que lleva más de 20 años siguiendo las lesiones del fútbol de élite con la UEFA.
+Fue la comunicación.
 
-Su dato más conocido asusta: en 21 temporadas, el isquio pasó del 12 % al 24 % de todas las lesiones.
+Lo publicó en 2025 el grupo de Jan Ekstrand, con 14 equipos de Champions y Europa League.
+Cuanto mejor se comunicaban médicos y staff de rendimiento, menos días de baja por isquio.
 
-Pero a mí me interesa más lo que publicaron en 2025.
+Es una asociación, no una causa. Y no, no es excusa para quitar el nórdico.
 
-14 equipos de Champions y Europa League. Cuatro temporadas.
+Pero piensa en tu día a día.
 
-Miraron qué se asociaba con menos días de baja por isquio:
-
-¿Controlar la alta velocidad en los entrenos? No encontraron relación.
-¿La activación individualizada? Tampoco.
-¿Que médicos y staff de rendimiento se comunicaran bien? Ahí sí.
-
-Por cada punto más de comunicación, en una escala del 1 al 10, unos 4 días menos de baja por cada 1.000 horas.
-
-Ojo: son 14 equipos y es una asociación, no una causa.
-Y no, no es una excusa para quitar el nórdico.
-
-Y eso pasa en clubes con todo el staff bajo el mismo techo.
-
-Ahora piensa en tu día a día.
-
-Trabajas uno a uno, en clínica o por tu cuenta.
-Tu paciente llega con el informe del médico en un PDF.
-Entrena con un preparador al que no conoces.
-Y lo que hizo el martes te lo cuenta él, de memoria, en la camilla.
-
-Cada uno tiene un trozo de esa persona. Nadie la tiene entera.
+Trabajas uno a uno.
+El informe del médico está en un PDF.
+El preparador apunta la carga en su Excel.
+Y cómo ha pasado la semana te lo cuenta tu paciente, de memoria, en la camilla.
 
 Imagínate tenerlo todo junto.
-Lo que dice el médico. Lo que valoras tú. Lo que carga el preparador. Y cómo ha dormido y cuánto le duele hoy.
-En una sola ficha, antes de que entre por la puerta.
+
+Tu atleta responde un cuestionario desde un enlace: dolor, sueño, fatiga, esfuerzo.
+Tú lo ves en su ficha, al lado de sus tests y su carga.
+Y si algo no te cuadra, le escribes por WhatsApp desde ahí.
+
+Sin esperar a la próxima sesión para enterarte.
 
 Eso es lo que estoy construyendo con Clutch.
-No habla por vosotros. Pero hace que todos miréis lo mismo.
 
-Del 1 al 10, ¿cómo te comunicas con los demás profesionales que llevan a tu paciente?
+¿Cómo te enteras tú de lo que le pasa a tu paciente entre sesión y sesión?
 
 Elite decisions. Zero noise.
 
-#Readaptación #Fisioterapia #Fútbol
+#Readaptación #Fisioterapia #PreparaciónFísica
 
 ## Primer comentario
-Los dos estudios:
-· Comunicación y lesión de isquio, 14 equipos (BMJ Open Sport & Exercise Medicine, 2025): https://pmc.ncbi.nlm.nih.gov/articles/PMC11877254/
-· 21 temporadas de lesiones de isquio (Ekstrand y cols., BJSM, 2023): https://pmc.ncbi.nlm.nih.gov/articles/PMC9985757
+El estudio: 14 equipos, cuatro temporadas (BMJ Open Sport & Exercise Medicine, 2025): https://pmc.ncbi.nlm.nih.gov/articles/PMC11877254/
 
 ## Gancho alternativo
 14 equipos de élite.
@@ -66,6 +51,7 @@ Cuatro temporadas de lesiones de isquio.
 Y lo que se asoció con menos bajas no se entrena en el gimnasio.
 
 ## Para Samu
+- El contacto con el atleta es lo que hay hoy: enlace web para los cuestionarios y botón de WhatsApp. No escribir «chat» ni «app para el atleta».
 - Público de este post (Fabián, 23-12): fisios y preparadores que trabajan uno a uno, en clínica o por su cuenta, fuera de equipos.
 - No quitar «es una asociación, no una causa»: el resultado es justo (p = 0,048) y los médicos puntuaron su propia comunicación.
 - No escribir «la comunicación evita lesiones» ni que Clutch las reduce.
