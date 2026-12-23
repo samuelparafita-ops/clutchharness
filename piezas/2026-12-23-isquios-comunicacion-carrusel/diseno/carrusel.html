@@ -5,8 +5,8 @@
 <title>Carrusel · Los 4 equipos con menos bajas de isquio</title>
 <!-- 6 diapositivas 1080×1350 (4:5). Exportar: node exportar.js
      La 1 va sobre un vídeo: exportar.js saca portada-capa.png (transparente) y montar-portada.sh la pone encima.
-     foto-jugador-2.jpg no está en el repo (público): foto de prensa sin licencia conocida. Copiarla desde la
-     carpeta del proyecto: linkedin/2026-12-23-ekstrand-comunicacion/fuente/ -->
+     Las fotos (foto-*.jpg) no están en el repo (público): son de prensa, sin licencia conocida. Copiarlas desde la
+     carpeta del proyecto: carruseles/2026-12-23-isquios-comunicacion/fuente/ -->
 <style>
   :root{--sup:#1A1A1A;--linea:#2E2E2E;--gris:#A6A6A6;--rojo:#FF5343;--deg:linear-gradient(90deg,#FF3734,#FF8F4C)}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -28,6 +28,12 @@
     linear-gradient(90deg,#000 258px,rgba(0,0,0,.6) 400px,rgba(0,0,0,0) 530px)}
   .abs{position:absolute;left:76px}
   .logo{position:absolute;left:50px;bottom:28px;width:430px}
+
+  /* 2 y 3: foto arriba, texto abajo */
+  .cf{padding-bottom:64px}
+  .ff{position:absolute!important;max-width:none}
+  .vf{position:absolute!important;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.12) 0,rgba(0,0,0,.12) 420px,rgba(0,0,0,.85) 640px,#000 730px)}
+  .bajo{margin-top:auto;margin-bottom:36px}
 
   /* 2 lista */
   .lista{margin-top:56px;border-top:2px solid var(--linea)}
@@ -71,29 +77,29 @@
   <img class="logo" src="horizontal-eslogan.png" alt="Clutch" style="position:absolute">
 </section>
 
-<!-- 2 · LA RESPUESTA -->
-<section class="s">
-  <div class="cuerpo">
-    <div class="h">Los cuatro coincidieron en una cosa:<br><span class="acento">la comunicación.</span></div>
-    <div class="lista">
-      <div class="f top"><span>Buena comunicación entre médicos y entrenador</span><span class="pts"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><b>4/4</b></div>
-      <div class="f top"><span>Buena comunicación entre médicos y preparadores</span><span class="pts"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><b>4/4</b></div>
-      <div class="f"><span>Médicos implicados en la gestión de la carga</span><span class="pts"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><b>3/4</b></div>
-      <div class="f"><span>Control de la carrera a alta velocidad</span><span class="pts"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><b>3/4</b></div>
-      <div class="f"><span>Preactivación individualizada</span><span class="pts"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><b>3/4</b></div>
+<!-- 2 · LA RESPUESTA (foto del Chelsea que pasó Fabián) -->
+<section class="s cf">
+  <img class="ff" src="foto-chelsea.jpg" alt="Dos sanitarios atienden a un jugador sobre el césped" style="width:1720px;left:-352px;top:-150px">
+  <div class="vf"></div>
+  <div class="bajo">
+    <div class="h" style="font-size:76px">Los cuatro coincidieron en una cosa: <span class="acento">la comunicación.</span></div>
+    <div class="lista" style="margin-top:36px">
+      <div class="f top"><span>Entre médicos y entrenador</span><span class="pts"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><b>4/4</b></div>
+      <div class="f top"><span>Entre médicos y preparadores</span><span class="pts"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><b>4/4</b></div>
     </div>
-    <p class="p" style="font-size:28px;margin-top:34px;color:var(--gris)">Lo que respondieron sus jefes médicos. Ekstrand y cols., 2025.</p>
+    <p class="p" style="font-size:28px;margin-top:26px;color:#B8B8B8">Lo respondieron sus jefes médicos. El estudio no dice qué equipos son. Ekstrand y cols., 2025.</p>
   </div>
   <div class="bot"><img src="letras.png" alt="Clutch"></div>
 </section>
 
-<!-- 3 · EL DATO -->
-<section class="s">
-  <div class="cuerpo">
-    <div class="num acento">−4,1</div>
-    <div class="h" style="font-size:62px;margin-top:26px">días de baja por isquio, por cada punto más de comunicación entre médicos y preparadores.</div>
-    <p class="p" style="margin-top:44px">Por cada 1.000 horas de juego y entrenamiento, en 14 equipos de Champions y Europa League durante cuatro temporadas.</p>
-    <p class="p" style="margin-top:44px;border-left:5px solid var(--rojo);padding-left:28px"><b>Es una asociación, no una causa.</b><br>Y no, no es excusa para quitar el nórdico.</p>
+<!-- 3 · EL DATO (foto del Tottenham que pasó Fabián) -->
+<section class="s cf">
+  <img class="ff" src="foto-tottenham.jpg" alt="El staff médico atiende a un jugador sentado en el césped" style="width:1080px;left:0;top:-400px">
+  <div class="vf"></div>
+  <div class="bajo">
+    <div class="num acento" style="font-size:230px">−4,1</div>
+    <div class="h" style="font-size:54px;margin-top:14px">días de baja por isquio, por cada punto más de comunicación entre médicos y preparadores.</div>
+    <p class="p" style="font-size:32px;margin-top:24px">Por cada 1.000 horas, en 14 equipos de la élite europea.<br><b>Es una asociación, no una causa.</b> El nórdico se queda.</p>
   </div>
   <div class="bot"><img src="letras.png" alt="Clutch"><span>BMJ Open Sport &amp; Exercise Medicine, 2025</span></div>
 </section>

@@ -12,8 +12,8 @@
 | # | Titular | Texto | Visual |
 |---|---|---|---|
 | 1 | Los 4 equipos de élite con menos bajas de isquio hacían esto → | Y no es un ejercicio. | **VÍDEO:** Mbappé esprintando, a la derecha; titular a la izquierda |
-| 2 | Los cuatro coincidieron en una cosa: la comunicación. | Buena comunicación médicos-entrenador 4/4 · médicos-preparadores 4/4 · médicos implicados en la gestión de la carga 3/4 · control de la carrera a alta velocidad 3/4 · preactivación individualizada 3/4. Lo que respondieron sus jefes médicos. Ekstrand y cols., 2025. | Marcador sobre 4 |
-| 3 | −4,1 días de baja por isquio, por cada punto más de comunicación entre médicos y preparadores. | Por cada 1.000 horas de juego y entrenamiento, en 14 equipos de Champions y Europa League durante cuatro temporadas. Es una asociación, no una causa. Y no, no es excusa para quitar el nórdico. | Cifra grande |
+| 2 | Los cuatro coincidieron en una cosa: la comunicación. | Entre médicos y entrenador 4/4 · entre médicos y preparadores 4/4. Lo respondieron sus jefes médicos. El estudio no dice qué equipos son. Ekstrand y cols., 2025. | Foto del Chelsea (sanitarios y jugador) |
+| 3 | −4,1 días de baja por isquio, por cada punto más de comunicación entre médicos y preparadores. | Por cada 1.000 horas, en 14 equipos de la élite europea. Es una asociación, no una causa. El nórdico se queda. | Foto del Tottenham (staff y jugador) |
 | 4 | Ahora piensa en tu día a día. | Trabajas uno a uno. Y lo que sabes de tu paciente está en tres sitios. El informe del médico, en un PDF. La carga del preparador, en su Excel. Cómo ha pasado la semana, de memoria, en la camilla. | Tres tarjetas separadas |
 | 5 | Imagínate tenerlo todo junto. | Tu paciente responde desde un enlace. Tú lo ves en su ficha, al lado de su carga. Y si algo se sale de lo normal, te salta un aviso. | Capturas reales: wellness y ficha |
 | 6 | Comenta ISQUIOS y te damos 30 días gratis de prueba | (solo el CTA) | Foto del jugador y logo |
@@ -33,13 +33,14 @@ Si trabajas uno a uno, el informe del médico, la carga y cómo ha pasado la sem
 Fuente: BMJ Open Sport & Exercise Medicine, 2025.
 
 ## Fuente
-[Ekstrand y cols., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11877254/). Diapositiva 2: cuadro 1 del artículo (completo salvo «entrenador que supervisa los entrenamientos», 1/4). Diapositiva 3: β = −4,1 (IC 95 % −8,2 a −0,04; p = 0,048).
+[Ekstrand y cols., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11877254/). Diapositiva 2: cuadro 1 del artículo (solo las dos respuestas con 4/4; el resto quedó en 3/4 o 1/4). Diapositiva 3: β = −4,1 (IC 95 % −8,2 a −0,04; p = 0,048).
 
 ## Para Samu
 - Portada: «menos bajas», no «menos lesiones». El estudio ordena a los equipos por días de baja por cada 1.000 horas, no por número de lesiones.
 - No quitar «es una asociación, no una causa»: el resultado es justo y los médicos puntuaron su propia comunicación. No escribir que la comunicación o Clutch evitan lesiones.
 - El vídeo de la portada es metraje de partido (lleva la marca de FIFA+): tiene derechos e Instagram puede silenciarlo, limitarlo o quitarlo.
-- La foto la aportó Fabián. Parece de prensa y no conocemos autor ni licencia: no está en el repo.
+- Las fotos (jugador de la 6, Chelsea de la 2, Tottenham de la 3) las aportó Fabián. Parecen de prensa y no conocemos autor ni licencia: no están en el repo, sino en `fuente/` de la carpeta del proyecto.
+- Diapositiva 2: no quitar «el estudio no dice qué equipos son», para que no parezca que el Chelsea es uno de los cuatro.
 - Capturas reales de la cuenta de pruebas. La tabla de wellness está recortada a 7 días.
 - La prueba es de 30 días, como en el post de LinkedIn; los carruseles anteriores dicen 15.
 - Comparte tema con tu serie isquio y con los dos posts de LinkedIn del 23-12: separar las fechas.
