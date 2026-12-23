@@ -9,3 +9,4 @@
 - [Un lunes con Clutch](2026-12-20-un-lunes-con-clutch-carrusel/CONTEXT.md) · instagram · fabian - Carrusel fijado 2: cómo se usa Clutch en un lunes real, de wellness a respuesta al entrenador (texto)
 - [El minuto 92:48 / El Leicester de los 5.000 a 1](2026-12-21-futbol-momento-decisivo-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn con una historia real de fútbol (jugador o staff) enlazada con Clutch (borrador)
 - [2026-12-21-leicester-carrusel](2026-12-21-leicester-carrusel/CONTEXT.md) · instagram · fabian (borrador)
+- [Redondo, el fichaje que pidió no cobrar](2026-12-22-redondo-milan-lab-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn, de la lesión de Redondo al Milan Lab y a medir antes de la lesión (borrador)
