@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>LinkedIn · Ekstrand, con foto de fondo</title>
+<!-- 1080×1350 (4:5). Copia la foto a fotos/fondo.jpg (no va al repo) y: node exportar.js salida.png imagen-foto.html
+     Encuadre: object-position de .foto. Crédito de la foto: .credito -->
+<style>
+  :root{--deg:linear-gradient(90deg,#FF3734,#FF8F4C)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#111;font-family:"Inter",sans-serif;color:#fff}
+  .s{width:1080px;height:1350px;background:#1b1b1b;position:relative;overflow:hidden}
+  .foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:saturate(.75) contrast(1.05)}
+  .velo{position:absolute;inset:0;background:linear-gradient(#000b 0,#0006 26%,#0000 42%,#000a 60%,#000 78%)}
+  .etq{position:absolute;left:76px;top:64px;font:700 24px "JetBrains Mono",monospace;color:#FF5343;letter-spacing:.14em}
+  .txt{position:absolute;left:76px;right:76px;bottom:228px}
+  .h{font-family:"Inter Display","Inter",sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.04;font-size:92px}
+  .acento{background:var(--deg);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .txt p{font-size:33px;line-height:1.38;color:#DADADA;margin-top:26px}
+  .cierre{position:absolute;left:76px;right:76px;bottom:64px;display:flex;justify-content:space-between;align-items:flex-end}
+  .cierre p{font-size:36px;line-height:1.2;font-weight:700}
+  .cierre img{width:290px;margin:0 -14px -24px 0}
+  .credito{position:absolute;left:76px;bottom:22px;font-size:16px;color:#9A9A9A}
+</style>
+</head>
+<body>
+<section class="s">
+  <img class="foto" src="fotos/fondo.jpg" alt="">
+  <div class="velo"></div>
+  <div class="etq">ESTUDIO UEFA · 2025</div>
+  <div class="txt">
+    <div class="h">El isquio también<br><span class="acento">se habla.</span></div>
+    <p>14 equipos de élite: a mejor comunicación entre médicos y staff de rendimiento, menos días de baja por isquio.</p>
+  </div>
+  <div class="cierre">
+    <p>Médico, fisio y preparador,<br><span class="acento">la misma ficha.</span></p>
+    <img src="horizontal-eslogan.png" alt="Clutch · Elite decisions. Zero noise.">
+  </div>
+  <div class="credito">Imagen ilustrativa. El jugador no participó en esta pieza. Foto: AUTOR · LICENCIA</div>
+</section>
+</body>
+</html>
