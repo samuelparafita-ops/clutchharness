@@ -3,7 +3,7 @@
 - **Título y fecha:** Lo que hacían los cuatro equipos con menos bajas de isquio · 2026-12-23
 - **Canal:** LinkedIn (perfil de Fabián, en singular)
 - **Estado:** borrador → para revisión de Samu
-- **Imagen:** 4:5, 2160×2700, con foto de jugador de fondo (la que pidió Fabián): `diseno/imagen-foto.html` (`node exportar.js salida.png imagen-foto.html`). PNG en la carpeta del proyecto: `linkedin/2026-12-23-ekstrand-comunicacion/clutch-linkedin-ekstrand-foto-4.png` (la vigente: titular, CTA «Comenta ISQUIOS · 30 días gratis», logo y «Foto ilustrativa»; Fabián pidió menos texto y que llevara el CTA; `-foto-3`, `-foto-2` y `-foto` son versiones anteriores)
+- **Imagen:** 4:5, 2160×2700, con foto de jugador de fondo (la que pidió Fabián): `diseno/imagen-foto.html` (`node exportar.js salida.png imagen-foto.html`). PNG en la carpeta del proyecto: `linkedin/2026-12-23-ekstrand-comunicacion/clutch-linkedin-ekstrand-foto-5.png` (la vigente: titular, CTA «Comenta ISQUIOS y te damos 30 días gratis de prueba», en palabras de Fabián, logo y «Foto ilustrativa»; Fabián pidió menos texto y que llevara el CTA; `-foto-4`, `-foto-3`, `-foto-2` y `-foto` son versiones anteriores)
 - **Imagen anterior, sin foto:** 4:5, 2160×2700, diseño propio: `diseno/imagen.html` (`node diseno/exportar.js`). PNG en la carpeta del proyecto: `linkedin/2026-12-23-ekstrand-comunicacion/clutch-linkedin-ekstrand.png`
 - **Créditos gastados:** 0
 
