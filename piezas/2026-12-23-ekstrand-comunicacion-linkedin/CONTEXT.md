@@ -16,10 +16,10 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 
 ## Brief
 - Tema: el estudio de Ekstrand con la UEFA que asocia la comunicación entre staff médico y de rendimiento con menos días de baja por isquio.
-- Objetivo: alcance (post para viralizar, sin lead magnet).
+- Objetivo: alcance, con captación por comentarios (palabra ISQUIOS).
 - Pilar: 1 · Hilar fino.
 - Quién publica: perfil de Fabián, en primera persona del singular.
-- CTA: pregunta final (cómo te enteras de lo que pasa entre sesiones) + eslogan.
+- CTA: pregunta final (cómo te enteras de lo que pasa entre sesiones) + «Escríbeme ISQUIOS en los comentarios», prueba gratuita de 30 días + eslogan.
 - Público: fisios y preparadores que trabajan uno a uno, en clínica o por su cuenta, fuera de equipos.
 - Después: carrusel de Instagram a partir de este post.
 

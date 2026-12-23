@@ -3,7 +3,8 @@
 - **Título y fecha:** Lo que hacían los cuatro equipos con menos bajas de isquio · 2026-12-23
 - **Canal:** LinkedIn (perfil de Fabián, en singular)
 - **Estado:** borrador → para revisión de Samu
-- **Imagen:** 4:5, 2160×2700, diseño propio: `diseno/imagen.html` (`node diseno/exportar.js`). PNG en la carpeta del proyecto: `linkedin/2026-12-23-ekstrand-comunicacion/clutch-linkedin-ekstrand.png`
+- **Imagen:** 4:5, 2160×2700, con foto de jugador de fondo (la que pidió Fabián): `diseno/imagen-foto.html` (`node exportar.js salida.png imagen-foto.html`). PNG en la carpeta del proyecto: `linkedin/2026-12-23-ekstrand-comunicacion/clutch-linkedin-ekstrand-foto.png`
+- **Imagen anterior, sin foto:** 4:5, 2160×2700, diseño propio: `diseno/imagen.html` (`node diseno/exportar.js`). PNG en la carpeta del proyecto: `linkedin/2026-12-23-ekstrand-comunicacion/clutch-linkedin-ekstrand.png`
 - **Créditos gastados:** 0
 
 ## Post
@@ -38,6 +39,8 @@ Eso es lo que estoy construyendo con Clutch.
 
 ¿Cómo te enteras tú de lo que le pasa a tu paciente entre sesión y sesión?
 
+Escríbeme ISQUIOS en los comentarios y te envío una prueba gratuita de 30 días de la aplicación.
+
 Elite decisions. Zero noise.
 
 #Readaptación #Fisioterapia #PreparaciónFísica
@@ -58,3 +61,5 @@ Y lo que se asoció con menos bajas no se entrena en el gimnasio.
 - El estudio también da un resultado contradictorio sobre la participación médica en la gestión de la carga. El post no lo cuenta; si alguien lo pregunta, los autores lo atribuyen a que esa participación fue irregular.
 - Comparte tema con la pieza `2026-12-23-isquio-21-anos-linkedin` y con tu serie isquio: separar las fechas.
 - La captura es real, de la cuenta de pruebas, recortada para juntar el nombre y los indicadores.
+- La foto del jugador la aportó Fabián y parece de prensa: no conocemos autor ni licencia. Por eso no está en el repo; el original está en la carpeta del proyecto, en `fuente/`.
+- La prueba de este post es de 30 días; el resto de piezas dice 15. Falta que Fabián confirme si cambia en todo.
