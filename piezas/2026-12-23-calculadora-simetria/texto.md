@@ -24,7 +24,7 @@ Luego compararon la lesionada con otra cosa: lo que daba la pierna sana antes de
 Porque la pierna sana también pierde durante la baja.
 Y si las dos bajan, la simetría sale bonita.
 
-Es un estudio pequeño, y el 90 % no garantiza nada. Pero desde que lo leí, miro ese número de otra manera.
+Es un estudio pequeño, y el 90 % no garantiza nada. Pero ese número, solo, se queda corto.
 
 Así que he hecho una calculadora.
 
@@ -59,6 +59,5 @@ Viene con un ejemplo de cruzado; escribe encima los datos de tu paciente. No se 
 - El color sale del peor porcentaje: frente a la sana de hoy o frente a la medida anterior. Es una decisión de esta herramienta, no de la app: confirmar.
 - En el estudio, la medida «anterior» es de antes de operar, ya con la lesión. No escribir «antes de lesionarse».
 - No quitar «es un estudio pequeño» ni «el 90 % no garantiza nada».
-- «Desde que lo leí, miro ese número de otra manera» habla por Fabián: que lo confirme o lo quite.
 - La prueba dice 15 días. Se cambia en `herramienta/plantilla.html`, constante `DIAS_PRUEBA`, y luego `python3 herramienta/montar.py`.
 - `herramienta/index.html` es un solo archivo: se puede colgar tal cual en cualquier web de Clutch.
