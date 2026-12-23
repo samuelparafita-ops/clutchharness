@@ -1,0 +1,43 @@
+# Texto · Los 4 equipos con menos bajas de isquio (carrusel)
+
+- **Título y fecha:** Los 4 equipos con menos bajas de isquio · 2026-12-23
+- **Canal:** Instagram (carrusel 4:5, 6 diapositivas, 1080×1350), en plural
+- **Estado:** borrador → para revisión de Samu
+- **Diseño:** `diseno/carrusel.html`. Exportar: `node diseno/exportar.js`. La 1 es un vídeo de 7 s sin audio, animado por código sobre la foto. Archivos en la carpeta del proyecto: `carruseles/2026-12-23-isquios-comunicacion/`
+- **Créditos gastados:** 0
+- **Origen:** post de LinkedIn `2026-12-23-ekstrand-comunicacion-linkedin` (PR #27)
+
+## Diapositivas
+
+| # | Titular | Texto | Visual |
+|---|---|---|---|
+| 1 | ¿Qué hacían los 4 equipos con menos bajas de isquio? | No era un ejercicio. | **VÍDEO:** foto del jugador; la cámara se abre desde la mano y entra el texto |
+| 2 | Los cuatro coincidieron en una cosa: la comunicación. | Buena comunicación médicos-entrenador 4/4 · médicos-preparadores 4/4 · médicos implicados en la gestión de la carga 3/4 · control de la carrera a alta velocidad 3/4 · preactivación individualizada 3/4. Lo que respondieron sus jefes médicos. Ekstrand y cols., 2025. | Marcador sobre 4 |
+| 3 | −4,1 días de baja por isquio, por cada punto más de comunicación entre médicos y preparadores. | Por cada 1.000 horas de juego y entrenamiento, en 14 equipos de Champions y Europa League durante cuatro temporadas. Es una asociación, no una causa. Y no, no es excusa para quitar el nórdico. | Cifra grande |
+| 4 | Ahora piensa en tu día a día. | Trabajas uno a uno. Y lo que sabes de tu paciente está en tres sitios. El informe del médico, en un PDF. La carga del preparador, en su Excel. Cómo ha pasado la semana, de memoria, en la camilla. | Tres tarjetas separadas |
+| 5 | Imagínate tenerlo todo junto. | Tu paciente responde desde un enlace. Tú lo ves en su ficha, al lado de su carga. Y si algo se sale de lo normal, te salta un aviso. | Capturas reales: wellness y ficha |
+| 6 | El isquio también se habla. | Comenta ISQUIOS y te damos 30 días gratis de prueba | La imagen de LinkedIn |
+
+## Pie de foto
+
+Comenta ISQUIOS y te damos 30 días gratis de prueba.
+
+Los 4 equipos con menos bajas de isquio no coincidieron en un ejercicio. Coincidieron en la comunicación.
+
+Lo publicó en 2025 el grupo de Jan Ekstrand, con 14 equipos de Champions y Europa League. Es una asociación, no una causa, pero da que pensar.
+
+Si trabajas uno a uno, el informe del médico, la carga y cómo ha pasado la semana tu paciente suelen estar en sitios distintos. Por eso hacemos Clutch: para que lo tengas todo junto y te enteres antes de la próxima sesión.
+
+¿Cómo te enteras tú de lo que le pasa a tu paciente entre sesión y sesión?
+
+Fuente: BMJ Open Sport & Exercise Medicine, 2025.
+
+## Fuente
+[Ekstrand y cols., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11877254/). Diapositiva 2: cuadro 1 del artículo (completo salvo «entrenador que supervisa los entrenamientos», 1/4). Diapositiva 3: β = −4,1 (IC 95 % −8,2 a −0,04; p = 0,048).
+
+## Para Samu
+- No quitar «es una asociación, no una causa»: el resultado es justo y los médicos puntuaron su propia comunicación. No escribir que la comunicación o Clutch evitan lesiones.
+- La foto la aportó Fabián. Parece de prensa y no conocemos autor ni licencia: no está en el repo.
+- Capturas reales de la cuenta de pruebas. La tabla de wellness está recortada a 7 días.
+- La prueba es de 30 días, como en el post de LinkedIn; los carruseles anteriores dicen 15.
+- Comparte tema con tu serie isquio y con los dos posts de LinkedIn del 23-12: separar las fechas.
