@@ -39,6 +39,7 @@ Clutch no tiene relación con Lamine Yamal ni con el FC Barcelona. Anatomía 3D:
 - Parte médico y plazo: [Primicias, 3-12-2026](https://www.primicias.ec/deportes/futbol/lamine-yamal-lesion-biceps-femoral-muslo-derecho-baja-fc-barcelona-138578/) y [La Jornada, 3-12-2026](https://www.jornada.com.mx/noticia/2026/12/03/deportes/lamine-yamal-baja-hasta-despues-de-navidad-por-lesion-muscular). La Jornada recoge otra frase de Flick, más prudente: «Sintió algo, espero que no sea gran cosa».
 
 ## Para Samu
+- Música (24-12-2026): Fabián cambió la anterior por una con más intriga y más deportiva (reloj, cuerdas, palmadas y tambores), siempre baja. El vídeo bueno es `clutch-reel-lamine-yamal-final.mp4`.
 - La oferta es de 30 días por decisión de Fabián (24-12-2026): vale para esta pieza y las nuevas; las anteriores se quedan con 15.
 - El futbolista es un muñeco genérico (Quaternius, CC0) con equipación azulgrana y «LAMINE YAMAL 10», a petición de Fabián; sin escudo, patrocinadores ni parecido de cara. Usar su nombre y los colores del club para vender una app tiene riesgo de derechos: Fabián está avisado.
 - La foto del cierre la eligió Fabián (24-12-2026). Es de prensa, sin licencia conocida, con su cara, el escudo y los patrocinadores: no está en el repo, y conviene comprar la licencia o cambiarla antes de promocionar el reel como anuncio.

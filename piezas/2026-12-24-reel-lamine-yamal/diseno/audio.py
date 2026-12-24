@@ -16,7 +16,7 @@ def limpia(y): # voz: quita graves, algo de presencia, compresión suave y un po
     n=int(.16*SR);ir=rng.normal(size=n)*np.exp(-np.arange(n)/SR*34);ir=sosfilt(butter(1,[300,5000],'bp',fs=SR,output='sos'),ir);ir/=np.sqrt((ir**2).sum());y=y+.045*fftconvolve(y,ir)[:len(y)]
     return y/np.abs(y).max()*.82
 TEMPO=1.04
-MUS=.42 # volumen de la música: baja, siempre por debajo de la voz
+MUS=.36 # volumen de la música: baja, siempre por debajo de la voz
 def ritmo(y,ts,mx=.30): # acorta los silencios de más de «mx» segundos y acelera un poco, moviendo los tiempos de las palabras
     import subprocess
     h=240;r=librosa.feature.rms(y=y,frame_length=960,hop_length=h)[0];q=r<r.max()*.045;cut=[];i=0
@@ -54,17 +54,19 @@ def main():
         from scipy.signal import butter,sosfilt
         u=np.arange(int(d*SR))/SR;x=sosfilt(butter(2,[300,3500],'bp',fs=SR,output='sos'),rng.normal(size=len(u)));return v*x*((u/d)**2.4 if sube else np.exp(-u*7)*np.minimum(u*80,1))
     A=lambda k:G[k][0]
-    # música: dos pistas a 120 ppm (ver musica/). Cada momento del guion arranca en el primer tiempo de un compás, así el golpe cae con la imagen
+    # música: dos pistas de intriga y previa de partido a 120 ppm en do menor (ver musica/). «intriga» sube y golpea en el segundo 32; cada subida acaba justo en su momento del guion
     from scipy.signal import butter,sosfiltfilt
-    pista={k:sf.read(f'musica/{k}.wav')[0].mean(1) for k in ('tension','clutch')}
-    for k in pista: q=pista[k];pista[k]=q/np.sqrt((q[4*SR:40*SR]**2).mean())*.1
+    pista={k:sf.read(f'musica/{k}.wav')[0].mean(1) for k in ('intriga','reloj')}
+    for k in pista: # nivel medido sin subgraves, que es lo que se oye en un móvil; las partes calladas suben un poco para que la intriga se note
+        q=pista[k];o=sosfiltfilt(butter(2,150,'hp',fs=SR,output='sos'),q);q=.45*q+.55*o;e=np.sqrt(np.convolve(o*o,np.ones(SR)/SR,'same')).clip(1e-6);r=np.sqrt((o[32*SR:47*SR] if k=='intriga' else o[17*SR:31*SR]).var());pista[k]=q/r*.112*np.clip(r/e,.5,8)**.5
     def tramo(a,z,k,seg,corte=None,v=1.): # seg = segundo de la pista (compases de 2 s)
         i0=int((seg+.0)*SR);m=int((z-a+.06)*SR);y=pista[k][i0:i0+m].copy()
         if corte: y=sosfiltfilt(butter(2,corte,'lp',fs=SR,output='sos'),y)*1.25
         f=int(.03*SR);y[:f]*=np.linspace(0,1,f);y[-f:]*=np.linspace(1,0,f);add(mus,a,y*v)
     rom=at('g1','rompió');gol=at('g2','Lamine')+.42;ma=at('g2','mano')-.25;bic=at('g4','Bíceps')-.12;fue=at('g4','Fuera')-.1;jue=at('g6','jueves')-.1;pin=at('g6','pinchazo')-.1;noa=at('g6','No');lun=at('g6','lunes')-.15;giro=at('g7','Clutch')-.05
-    for a,z,k,seg,c,v in [(0,rom-.03,'tension',2,500,.8),(rom,A('g2')-.12,'tension',8,1400,.85),(A('g2')-.12,gol-.05,'tension',16,None,1),(gol,ma,'tension',32,None,1.1),(ma,A('g3')-.12,'tension',4,320,.9),(A('g3')-.12,A('g4')-.12,'tension',12,700,.8),
-        (A('g4')-.12,bic,'tension',18,420,.8),(bic,A('g6')-.12,'tension',34,None,1),(A('g6')-.12,pin,'tension',20,1500,.85),(pin,noa+.6,'tension',4,320,.85),(noa+.6,lun,'tension',22,900,.85),(lun,A('g7')-.12,'tension',40,None,1),(A('g7')-.12,giro,'clutch',2,600,.7),(giro,D,'clutch',8,None,1)]: tramo(a,z,k,seg,c,v)
+    sub=lambda a,z,v=1.:(a,z,'intriga',32-(z-a),None,v) # subida que desemboca en el golpe
+    for a,z,k,seg,c,v in [sub(0,rom),(rom,A('g2')-.12,'intriga',32,None,.95),(A('g2')-.12,gol-.02,'intriga',16,None,1.),(gol-.02,ma,'intriga',40,None,1.1),(ma,A('g3')-.12,'reloj',0,None,1.),(A('g3')-.12,A('g4')-.12,'intriga',24,None,1.),
+        sub(A('g4')-.12,bic),(bic,A('g6')-.12,'intriga',32,None,1),(A('g6')-.12,pin,'reloj',18,None,.9),(pin,noa+.6,'reloj',0,None,1.),sub(noa+.6,lun),(lun,A('g7')-.12,'intriga',8,None,1.),sub(A('g7')-.12,giro),(giro,D,'intriga',32,None,1)]: tramo(a,z,k,seg,c,v)
     def late(a,z,v=.22):
         while a<z: add(fx,a,golpe(v));add(fx,a+.24,golpe(v*.6));a+=.9
     def publico(d,v):
@@ -78,5 +80,6 @@ def main():
     m=at('g7','marca')+.35;add(fx,m,piano(1046,.09));add(fx,at('g7','pasa')+.1,piano(1318,.1));add(fx,at('g7','pasa')+.22,piano(1760,.08));add(fx,at('g8','jueves')-.1,golpe(.4))
     env=np.convolve(np.abs(voz),np.ones(4800)/4800,'same');duck=1-.35*np.minimum(env/.05,1);duck=np.convolve(duck,np.ones(9600)/9600,'same')
     mus*=duck*np.minimum(1,(D-T)/1.0).clip(0,1)
+    mus=sosfiltfilt(butter(1,9000,'lp',fs=SR,output='sos'),mus);mus=.45*np.tanh(mus/.45) # palmadas y golpes no pisan la voz
     sf.write('audio.wav',np.tanh((voz*1.0+mus*MUS+fx*.6)*1.05)*.93,SR);sf.write('voz_sola.wav',voz,SR);sf.write('musica_sola.wav',mus*MUS,SR)
 main()
