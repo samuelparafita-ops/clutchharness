@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Cuadrante fuerza-velocidad · Clutch</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Mete los saltos con carga de cada atleta y mira si le falta fuerza o velocidad. Gratis y sin registro.">
+<link rel="icon" href="/icono.png"><link rel="apple-touch-icon" href="/icono.png"><link rel="canonical" href="https://clutch-herramientas.vercel.app/cuadrante">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Clutch">
+<meta property="og:title" content="Cuadrante fuerza-velocidad"><meta property="og:description" content="Mete los saltos con carga de cada atleta y mira si le falta fuerza o velocidad. Gratis y sin registro."><meta property="og:url" content="https://clutch-herramientas.vercel.app/cuadrante">
+<meta property="og:image" content="https://clutch-herramientas.vercel.app/previas/cuadrante.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,800&family=JetBrains+Mono:wght@700&display=swap">
+<link rel="stylesheet" href="/base.css"></head><body>
+<header><a href="/" aria-label="Todas las herramientas de Clutch"><img src="/logo.webp" alt="Clutch"></a>
+<h1>¿Le falta fuerza o velocidad?</h1><p class="m">Mete la altura del salto sin carga y con carga. Verás a cada atleta en su cuadrante y qué le conviene trabajar primero.</p></header>
+<main><div class="g"><div>
+<section class="c" aria-label="Saltos">
+<h2>Saltos de tus atletas</h2>
+<p class="s m" id="aviso">Datos de ejemplo. Escribe encima los tuyos o vacía la tabla.</p>
+<div class="f" id="lista" role="group" aria-label="Atleta"></div>
+<div id="uno" style="margin-top:16px"></div>
+<div class="f" style="margin-top:4px"><button id="vaciar"></button><button id="quitar" class="x">Quitar atleta</button><a class="b" id="ver" href="#resultado">Ver resultado</a></div>
+<details style="margin-top:16px"><summary>Cómo hacer el test</summary>
+<ol class="s m" style="padding-left:20px;margin:8px 0">
+<li>Squat jump: sale parado desde unos 90° de rodilla, sin contramovimiento y con las manos quietas.</li>
+<li>Un salto sin carga y dos o tres con carga. Por ejemplo, 20, 40 y 60 kg. Apunta el mejor de cada carga.</li>
+<li>Impulso: longitud de la pierna estirada, de la cadera a la punta del pie, menos la altura de la cadera en la salida. Suele estar entre 30 y 45 cm.</li></ol></details>
+<details><summary>Cambiar las líneas del cuadrante</summary>
+<p class="s m" style="margin-top:8px">Con tres atletas o más, las líneas son la media de tu grupo. Con menos, estas dos cifras, que puedes cambiar.</p>
+<div class="f" role="group" aria-label="Líneas del cuadrante" style="margin-bottom:12px"><button id="lg">Media del grupo</button><button id="lm">Mis cifras</button></div>
+<div class="k2"><label>Fuerza, F0 (N/kg)<input class="num" id="cf" inputmode="decimal"></label><label>Velocidad, V0 (m/s)<input class="num" id="cv" inputmode="decimal"></label></div></details>
+</section>
+</div><div class="r" id="resultado">
+<section class="c" aria-label="Resultado"><div id="res"></div></section>
+<section class="c"><h2>Resumen para enviar</h2><pre id="msg" tabindex="0"></pre><button class="b" id="copiar">Copiar resumen</button> <span class="s" id="cop" role="status"></span>
+<p class="s m" style="margin:12px 0 0">Los datos no salen de tu navegador. Al cerrar la página, se borran.</p></section>
+</div></div>
+<section class="c cta"><div><h2>Aquí se borra. En Clutch se queda.</h2><p>Guardas los saltos en la ficha del atleta y el cuadrante sale solo. En el siguiente test ves si se ha movido, junto a su dolor, su carga y su programación.</p>
+<a class="b prueba" href="https://wa.link/xaqfqd" target="_blank" rel="noopener">Pide tu prueba gratis</a>
+<p class="s" style="margin:12px 0 0">Lanzamiento esperado: 21 de enero de 2027. Te contestamos por WhatsApp.</p></div>
+<figure><img src="/app-radar.webp" alt="Radar del perfil físico de un atleta en Clutch, con el test inicial y el actual" loading="lazy"><figcaption>El perfil físico en la ficha del atleta, con datos de ejemplo.</figcaption></figure></section></main>
+<footer><h2>Cómo leer el resultado</h2><div class="e3">
+<p class="s m"><b style="color:#fff">El cálculo.</b> Con el peso, el impulso y la altura de cada salto se estiman la fuerza y la velocidad medias (<a href="https://pubmed.ncbi.nlm.nih.gov/18789803/" target="_blank" rel="noopener">Samozino y cols., 2008</a>). La recta que las une da F0, la fuerza máxima teórica, y V0, la velocidad máxima teórica.</p>
+<p class="s m"><b style="color:#fff">Fuerza o velocidad.</b> El cuadrante lo compara con tu grupo. El porcentaje lo compara consigo mismo: su perfil frente al que le haría saltar más con la misma potencia. Por debajo del 90 % le falta fuerza y por encima del 110 %, velocidad (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5220048" target="_blank" rel="noopener">Jiménez-Reyes y cols., 2017</a>).</p>
+<p class="s m"><b style="color:#fff">Lo que no te dice.</b> Es una orientación. El perfil hecho con saltos cambia bastante de un día a otro (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7850492" target="_blank" rel="noopener">estudio de fiabilidad, 2021</a>) y, en 40 deportistas de equipo, entrenar según el perfil no mejoró más que otros planes (<a href="https://nih.brage.unit.no/nih-xmlui/handle/11250/2833742" target="_blank" rel="noopener">ver estudio</a>). Repite el test antes de cambiar un plan.</p>
+</div>
+<div class="mas"><h3>Más herramientas gratis</h3><div class="f s"><a href="https://calculadora-asimetria.vercel.app">Calculadora de asimetría</a></div></div></footer>
+<script src="/base.js"></script><script>{
+const G=9.81,CARGAS=['0','20','40','60'];
+const A=(n,m,h,s)=>({n,m,h,s:CARGAS.map((c,i)=>({c,a:s?s[i]:''}))});
+const ejemplo=()=>({i:0,modo:'g',cf:'33',cv:'3',t:[
+ A('Atleta 1','74','38',['33,3','23,4','16,3','11,0']),A('Atleta 2','81','40',['42,7','33,1','26,0','20,3']),A('Atleta 3','69','36',['30,4','21,2','14,8','9,9']),
+ A('Atleta 4','77','39',['32,6','25,7','20,3','16,0']),A('Atleta 5','72','37',['37,6','27,5','20,2','14,7']),A('Atleta 6','85','41',['30,7','23,2','17,5','12,9'])]});
+const vacio=()=>({i:0,modo:'m',cf:'33',cv:'3',t:[A('Atleta 1','','')]});
+// Altura con la potencia P (W/kg) y la pendiente s, para el impulso h (m). Samozino 2008 y 2012.
+const altura=(P,s,h)=>{const F0=2*Math.sqrt(-P*s),a=1/(2*h),b=-s/2,D=b*b-4*a*(G-F0);if(F0<=G||D<0)return 0;const v=(-b+Math.sqrt(D))/(2*a);return v*v/(2*G)};
+const optima=(P,h)=>{let a=-80,b=-.5;for(let i=0;i<120;i++){const x=a+(b-a)/3,y=b-(b-a)/3;altura(P,x,h)<altura(P,y,h)?a=x:b=y}return(a+b)/2};
+const vis=t=>t.n.trim()||'Sin nombre';
+function calc(t){const m=num(t.m),h=num(t.h)/100;
+ if(!m||!h)return{e:'Falta el peso o el impulso.'};
+ if(m<25||m>200||h<.15||h>.7)return{e:'Revisa el peso (kg) y el impulso (cm): alguno no cuadra.'};
+ const p=t.s.map(s=>[num(s.c),num(s.a)]).filter(([c,a])=>c!==null&&a>0);
+ if(new Set(p.map(x=>x[0])).size<2)return{e:'Hacen falta al menos dos saltos con cargas distintas.'};
+ const q=p.map(([c,a])=>({c,a,v:Math.sqrt(G*a/100/2),f:(m+c)*G*(a/100/h+1)/m})),N=q.length,mv=q.reduce((s,x)=>s+x.v,0)/N,mf=q.reduce((s,x)=>s+x.f,0)/N;
+ const s=q.reduce((z,x)=>z+(x.v-mv)*(x.f-mf),0)/q.reduce((z,x)=>z+(x.v-mv)**2,0),F0=mf-s*mv,V0=-F0/s;
+ if(!(s<0)||V0>12||F0>120)return{e:'Los saltos no encajan entre sí: con más carga tiene que saltar claramente menos. Revisa las alturas.'};
+ const P=F0*V0/4,o=optima(P,h),pc=s/o*100,ss=q.reduce((z,x)=>z+(x.f-mf)**2,0),r2=ss?1-q.reduce((z,x)=>z+(x.f-F0-s*x.v)**2,0)/ss:1;
+ return{t,m,h,q,s,F0,V0,P,o,pc,r2,F0o:2*Math.sqrt(-P*o),k:pc<90?'f':pc>110?'v':'e'}}
+const TIT={f:'Le falta fuerza',v:'Le falta velocidad',e:'Perfil equilibrado'};
+const HAZ={f:'Prioriza fuerza: cargas altas y pocas repeticiones.',v:'Prioriza velocidad: saltos sin carga o asistidos y cargas ligeras a máxima intención.',e:'Trabaja la potencia en todo el rango: algo de fuerza, algo de velocidad.'};
+function lineas(V){if(S.modo==='g'&&V.length>2)return{f:V.reduce((s,r)=>s+r.F0,0)/V.length,v:V.reduce((s,r)=>s+r.V0,0)/V.length,g:1};
+ return{f:num(S.cf)||33,v:num(S.cv)||3}}
+const zona=(r,L)=>r.F0>=L.f?(r.V0>=L.v?'Fuerte y rápido':'Fuerte, menos rápido'):(r.V0>=L.v?'Rápido, menos fuerte':'Por desarrollar en las dos');
+function quad(V,L,sel){const W=Math.max(280,Math.min(620,$('res').clientWidth)),H=Math.min(W,440),x0=28,x1=W-8,y0=10,y1=H-28;
+ const ext=(k,c,mi)=>Math.max(mi,...V.map(r=>Math.abs(r[k]-c)*1.38)),dx=ext('F0',L.f,4),dy=ext('V0',L.v,.5);
+ const X=f=>x0+(f-L.f+dx)/(2*dx)*(x1-x0),Y=v=>y1-(v-L.v+dy)/(2*dy)*(y1-y0),cx=X(L.f),cy=Y(L.v);
+ const et=(x,y,a,t)=>`<text class="e" x="${x}" y="${y}" text-anchor="${a}">${t}</text>`;
+ let g=`<rect x="${x0}" y="${y0}" width="${x1-x0}" height="${y1-y0}" rx="8" fill="#000"/><rect x="${cx}" y="${y0}" width="${x1-cx}" height="${cy-y0}" fill="#22c55e" fill-opacity=".13"/>
+ <path d="M${cx} ${y0}V${y1}M${x0} ${cy}H${x1}" stroke="#8a8a8a" stroke-dasharray="5 5"/>`;
+ g+=et(x0+10,y0+22,'start','Rápido')+et(x1-10,y0+22,'end','Fuerte y rápido')+et(x0+10,y1-12,'start','Por desarrollar')+et(x1-10,y1-12,'end','Fuerte');
+ g+=et((x0+x1)/2,y1+20,'middle',`Fuerza, F0 → (línea en ${es(L.f)} N/kg)`)+`<text class="e" transform="translate(14 ${(y0+y1)/2}) rotate(-90)" text-anchor="middle">Velocidad, V0 → (línea en ${es(L.v,2)} m/s)</text>`;
+ const ord=[...V].sort((a,b)=>(a===sel)-(b===sel)),cajas=[];
+ [...ord].reverse().forEach(r=>{const x=X(r.F0),y=Y(r.V0),n=vis(r.t),w=n.length*7.4+4;
+  // Prueba cuatro sitios para el nombre y se queda con el primero que no pisa a otro.
+  const op=[[x+13,y+5,'start',x+13],[x-13,y+5,'end',x-13-w],[x,y-14,'middle',x-w/2],[x,y+25,'middle',x-w/2]].filter(o=>o[3]>x0&&o[3]+w<x1);
+  const lib=o=>!cajas.some(c=>o[3]<c[0]+c[2]&&o[3]+w>c[0]&&o[1]-12<c[1]+4&&o[1]+4>c[1]-12)&&!V.some(z=>z!==r&&X(z.F0)>o[3]-8&&X(z.F0)<o[3]+w+8&&Math.abs(Y(z.V0)-o[1]+4)<13);
+  const o=op.find(lib)||(r===sel?op[0]:null);if(o)cajas.push([o[3],o[1],w]);r.et=o});
+ ord.forEach(r=>{const x=X(r.F0),y=Y(r.V0),a=r===sel;g+=`<g data-i="${S.t.indexOf(r.t)}" style="cursor:pointer"><circle cx="${x}" cy="${y}" r="22" fill="transparent"/>${a?`<circle cx="${x}" cy="${y}" r="14" fill="#ff6049" fill-opacity=".3"/>`:''}<circle cx="${x}" cy="${y}" r="7" fill="${a?'#ff6049':'#c4c4c4'}"/>${r.et?`<text x="${r.et[0]}" y="${r.et[1]}" text-anchor="${r.et[2]}" ${a?'style="fill:#ff6049"':''}>${esc(vis(r.t))}</text>`:''}</g>`});
+ return`<div class="gr"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Cuadrante fuerza-velocidad. ${V.map(r=>esc(vis(r.t))+': '+zona(r,L)).join('; ')}">${g}</svg></div>`}
+// Regla del 40 al 160 %: 100 % es su perfil óptimo.
+function regla(r){const x=v=>lim((v-40)/120*100,1,99);return`<div role="img" aria-label="${es(r.pc,0)} % de su perfil óptimo" style="position:relative;height:34px;margin:14px 0 2px"><i style="position:absolute;top:13px;left:0;right:0;height:8px;border-radius:4px;background:#000"></i><i style="position:absolute;top:13px;left:${x(90)}%;width:${x(110)-x(90)}%;height:8px;background:var(--ok)"></i><b style="position:absolute;top:7px;left:${x(r.pc)}%;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--a);border:3px solid var(--p)"></b></div><div class="f s m" style="justify-content:space-between"><span>Falta fuerza</span><span>Equilibrado</span><span>Falta velocidad</span></div>`}
+function out(){const R=S.t.map(calc),V=R.filter(r=>!r.e),r=R[S.i],L=lineas(V);
+ $('lg').setAttribute('aria-pressed',S.modo==='g');$('lm').setAttribute('aria-pressed',S.modo==='m');
+ S.t.forEach((t,i)=>{const b=$('a'+i);if(b)b.textContent=vis(t)});
+ ['m','h'].forEach(k=>revisa($(k)));S.t[S.i].s.forEach((s,j)=>{revisa($('c'+j));revisa($('s'+j))});
+ let h='';if(r.e)h=`<h2>${esc(vis(S.t[S.i]))}: aún no hay resultado</h2><p class="m">${r.e}</p>`;
+ else{const lejos=Math.abs(100-r.pc);h=`<h2>${esc(vis(r.t))}</h2><div class="big n" style="font-family:inherit;font-weight:800;font-size:clamp(34px,5vw,48px);letter-spacing:-.03em">${TIT[r.k]}</div>
+ <p>${r.k==='e'?'Su perfil está cerca del que más altura le daría con su potencia.':`Está al ${es(r.pc,0)} % de su perfil óptimo${lejos>40?', bastante lejos':''}.`} ${HAZ[r.k]}</p>${regla(r)}`}
+ if(V.length)h+=`<h3 style="margin-top:22px">${L.g?'Frente a la media de tu grupo':'Frente a tus líneas de corte'}</h3>`+quad(V,L,r.e?null:r);
+ if(!r.e){h+=`<p class="s m" style="margin-top:8px">${esc(vis(r.t))} está en «${zona(r,L)}».${V.length>1?' Toca un punto para ver a otro atleta.':''}</p>
+ <table style="margin-top:12px"><tr><td>Fuerza máxima teórica, F0</td><td class="n">${es(r.F0)} N/kg</td></tr><tr><td>Velocidad máxima teórica, V0</td><td class="n">${es(r.V0,2)} m/s</td></tr><tr><td>Potencia máxima</td><td class="n">${es(r.P)} W/kg</td></tr><tr><td>Ajuste de los saltos, R²</td><td class="n">${es(r.r2,2)}</td></tr></table>`;
+ if(r.q.length<3)h+='<p class="s mid" style="margin-top:12px">Con dos saltos, un error de un centímetro cambia mucho el resultado. Añade un tercero.</p>';
+ else if(r.r2<.9)h+='<p class="s mid" style="margin-top:12px">Los saltos no siguen bien una recta. Repite el que se aparte antes de fiarte.</p>';}
+ $('res').innerHTML=h;$('copiar').disabled=!!r.e;
+ $('msg').textContent=r.e?'Rellena los saltos para ver el resumen.':`Perfil fuerza-velocidad · ${vis(r.t)} · ${hoy()}
+
+${TIT[r.k]}: está al ${es(r.pc,0)} % de su perfil óptimo (equilibrado, entre 90 y 110 %).
+F0: ${es(r.F0)} N/kg. V0: ${es(r.V0,2)} m/s. Potencia máxima: ${es(r.P)} W/kg.
+${L.g?'Frente a la media de su grupo':'Frente a las líneas de corte'}: ${zona(r,L).toLowerCase()}.
+
+Saltos: ${r.q.map(x=>`${es(x.c)} kg, ${es(x.a)} cm`).join('; ')}.
+
+${HAZ[r.k]}
+Es una orientación: conviene repetir el test antes de cambiar el plan.
+
+Hecho con el cuadrante fuerza-velocidad de Clutch`}
+function draw(){const t=S.t[S.i];
+ $('lista').innerHTML=S.t.map((_,i)=>`<button id="a${i}" data-a="${i}" aria-pressed="${i===S.i}"></button>`).join('')+'<button id="mas" class="x">+ Añadir</button>';
+ $('uno').innerHTML=`<div class="k3"><label style="grid-column:1/-1">Nombre o código<input id="n" maxlength="24" autocomplete="off" value="${esc(t.n)}"></label></div>
+ <div class="k2"><label>Peso (kg)<input id="m" class="num" inputmode="decimal" autocomplete="off" value="${esc(t.m)}"></label><label>Impulso (cm)<input id="h" class="num" inputmode="decimal" autocomplete="off" value="${esc(t.h)}"></label></div>
+ <h3 style="margin-top:18px">Saltos</h3>${t.s.map((s,j)=>`<div class="k2"><label>Carga ${j+1} (kg)<input id="c${j}" class="num" data-j="${j}" data-k="c" inputmode="decimal" autocomplete="off" value="${esc(s.c)}"></label><label>Altura (cm)<input id="s${j}" class="num" data-j="${j}" data-k="a" inputmode="decimal" autocomplete="off" value="${esc(s.a)}"></label></div>`).join('')}`;
+ $('quitar').hidden=S.t.length<2;$('cf').value=S.cf;$('cv').value=S.cv;out()}
+$('lista').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='mas'){S.t.push(A('Atleta '+(S.t.length+1),'',''));S.i=S.t.length-1;S.modo='g';draw();$('m').focus()}else{S.i=+b.dataset.a;draw();$('a'+S.i).focus()}};
+$('uno').oninput=e=>{const x=e.target,t=S.t[S.i];x.dataset.k?t.s[x.dataset.j][x.dataset.k]=x.value:t[x.id]=x.value;out()};
+$('res').onclick=e=>{const g=e.target.closest('g[data-i]');if(g){S.i=+g.dataset.i;draw()}};
+$('quitar').onclick=()=>{S.t.splice(S.i,1);S.i=Math.max(0,S.i-1);draw()};
+$('lg').onclick=()=>{S.modo='g';out()};$('lm').onclick=()=>{S.modo='m';out()};
+for(const k of['cf','cv'])$(k).oninput=e=>{S[k]=e.target.value;S.modo='m';out()};
+copiar('copiar',()=>$('msg').textContent,'cop');
+ini(ejemplo,vacio,draw);
+}</script>
+</body></html>
