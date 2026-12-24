@@ -59,5 +59,5 @@ Viene con un ejemplo de cruzado; escribe encima los datos de tu paciente. No se 
 - El color sale del peor porcentaje: frente a la sana de hoy o frente a la medida anterior. Es una decisión de esta herramienta, no de la app: confirmar.
 - En el estudio, la medida «anterior» es de antes de operar, ya con la lesión. No escribir «antes de lesionarse».
 - No quitar «es un estudio pequeño» ni «el 90 % no garantiza nada».
-- La prueba dice 30 días (Fabián, 24-12). Se cambia en `herramienta/plantilla.html`, constante `DIAS_PRUEBA`, y luego `python3 herramienta/montar.py`.
+- La prueba dice 15 días. Los 30 días son solo desde el reel de Lamine en adelante (Fabián, 24-12). Se cambia en `herramienta/plantilla.html`, constante `DIAS_PRUEBA`, y luego `python3 herramienta/montar.py`.
 - `herramienta/index.html` es un solo archivo: se puede colgar tal cual en cualquier web de Clutch.
