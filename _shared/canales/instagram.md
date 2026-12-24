@@ -1,6 +1,6 @@
 # Listón · guion de Instagram
 
-Objetivo: un reel, story o carrusel que pare el scroll en 3 segundos y lleve a la acción. Ritmo: un reel cada 3 días aprox. Público: profesionales jóvenes y estudiantes. Lo mismo vale para TikTok, más directo y con más humor de profesión.
+Objetivo: un reel, story o carrusel que pare el scroll en 3 segundos y lleve a la acción. Ritmo: una pieza al día, según la [estructura semanal](../../calendario/CONTEXT.md). Público: profesionales jóvenes y estudiantes. Lo mismo vale para TikTok, más directo y con más humor de profesión.
 
 Todo reel se pide con la [plantilla de tres preguntas](../../_templates/video-pedido.md) y cumple el [estándar de vídeo](../video/estandar.md) (voz, subtítulos, gancho escrito, CTA, aviso de IA, zonas seguras). Tiene **un tipo** (alcance, valor o conversión) y sigue su estructura, duración y CTA: [../embudo.md](../embudo.md). Los reels van en series de 3, una por etapa.
 

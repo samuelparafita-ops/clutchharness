@@ -11,6 +11,7 @@ Quién soy: `$HARNESS_USER`, o `git config user.name` en minúsculas.
 | [CONTEXT.md](CONTEXT.md) | el proceso de una pieza, en una pantalla |
 | `pasos/` | los 4 pasos en orden; cada uno con su contrato |
 | `piezas/` | una carpeta por pieza; [índice](piezas/_index.md) generado |
+| `calendario/` | qué toca cada día: [estructura semanal fija](calendario/CONTEXT.md) y plan del trimestre |
 | `_shared/` | fábrica: marca, listones por canal, notas de vídeo, créditos, memoria ([router](_shared/CONTEXT.md)) |
 | `logs/` | un log por sesión y socio ([contrato](logs/CONTEXT.md)) |
 | `_templates/` | plantillas: toda pieza o log nuevo es una copia |
@@ -23,6 +24,7 @@ Quién soy: `$HARNESS_USER`, o `git config user.name` en minúsculas.
 |---|---|---|
 | piden una pieza nueva | [01_brief](pasos/01_brief/CONTEXT.md) | el "ok" al brief |
 | piden un vídeo o una serie para Instagram | las 3 preguntas de [_templates/video-pedido.md](_templates/video-pedido.md) (tipo, guion, CTA) y luego [01_brief](pasos/01_brief/CONTEXT.md) | el "ok" al brief (o a los 3 de la serie) |
+| preguntan qué toca publicar o piden planificar | [calendario/CONTEXT.md](calendario/CONTEXT.md) | la pieza elegida, y luego 01_brief |
 | el brief está aprobado | [02_texto](pasos/02_texto/CONTEXT.md) | la versión elegida |
 | el texto está aprobado y lleva vídeo | [03_video](pasos/03_video/CONTEXT.md) | el "sí" al coste, el "ok" a los fotogramas y el "ok" al vídeo montado |
 | la pieza se ha publicado | [04_publicar](pasos/04_publicar/CONTEXT.md) | enlace y métricas guardados |
