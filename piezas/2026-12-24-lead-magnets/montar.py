@@ -47,23 +47,25 @@ for s, t in F.items():
     papel = ""
     if "<!--PAPEL-->" in pie:
         pie, papel = pie.split("<!--PAPEL-->")
-    otras = "".join(f'<a href="/{o}">{e(fichas[o]["nombre"])}</a>' for o in F if o != s)
     out = cabeza(f["nombre"], f["desc"], s) + f"""<header><a href="/" aria-label="Todas las herramientas de Clutch"><img src="/logo.webp" alt="Clutch"></a>
 <h1>{f['h1']}</h1><p class="m">{f['intro']}</p></header>
 <main><div class="g"><div>{datos}</div><div class="r" id="resultado">{res}</div></div>
 {cta(f)}</main>
 <footer><h2>Cómo leer el resultado</h2><div class="e3">{pie}</div>
-<div class="mas"><h3>Más herramientas gratis</h3><div class="f s">{otras}<a href="{ASIM}">Calculadora de asimetría</a></div></div></footer>{papel}
+<div class="mas"><a class="b" href="/">Ver otras herramientas</a></div></footer>{papel}
 <script src="/base.js"></script><script>{{{script.replace('</script>', '}</script>')}</body></html>
 """
     (web / s).mkdir(exist_ok=True)
     (web / s / "index.html").write_text(out)
 tar = "".join(f'<a class="c tarj" href="/{s}"><h2>{e(f["nombre"])}</h2><p class="m">{e(f["desc"].replace(" Gratis y sin registro.", ""))}</p></a>' for s, f in fichas.items())
 tar += f'<a class="c tarj" href="{ASIM}"><h2>Calculadora de asimetría</h2><p class="m">Mete la fuerza y el CMJ de cada pierna y mira la diferencia en un radar.</p></a>'
-ini = {"cta": "Cada una hace una cosa. Clutch las junta.", "cta_p": "Los tests, el dolor, la carga y la programación de cada paciente, en su ficha y con su historial.", "img": "app-atencion", "alt": "Pantalla de avisos de Clutch: carga, adherencia, wellness, formularios y dolor", "pie_img": "Los avisos de la app, con datos de ejemplo."}
-(web / "index.html").write_text(cabeza("Herramientas gratis para fisios y preparadores", "Calculadoras y plantillas para tu consulta. Gratis y sin registro.", "") + f"""<style>.tj{{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}}.tarj.c{{margin:0;color:#fff;text-decoration:none;border:1px solid transparent}}.tarj:hover{{border-color:#6b6b6b}}.tarj p{{margin:0}}</style>
-<header><img src="/logo.webp" alt="Clutch"><h1>Herramientas gratis para tu consulta</h1><p class="m">Para fisios, readaptadores y preparadores físicos. Sin registro, y los datos no salen de tu navegador.</p></header>
-<main><div class="tj">{tar}</div>{cta(ini)}</main><script src="/base.js"></script></body></html>
+(web / "index.html").write_text(cabeza("Herramientas gratis para fisios y preparadores", "Calculadoras y plantillas para tu consulta. Gratis y sin registro.", "") + f"""<style>.tj{{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}}.tarj.c{{margin:0;color:#fff;text-decoration:none;border:1px solid transparent}}.tarj:hover{{border-color:#6b6b6b}}.tarj p{{margin:0}}.cta.c{{margin:0 0 32px}}@media(min-width:800px){{.cta{{grid-template-columns:1fr auto}}}}</style>
+<header><img src="/logo.webp" alt="Clutch">
+<section class="c cta"><div><h2>Cada herramienta hace una cosa. Clutch las junta.</h2><p style="margin:0">Los tests, el dolor, la carga y la programación de cada paciente, en su ficha y con su historial.</p></div>
+<div><a class="b prueba" href="{WA}" target="_blank" rel="noopener">Pide tu prueba gratis</a>
+<p class="s" style="margin:12px 0 0">Lanzamiento esperado: 21 de enero de 2027.<br>Te contestamos por WhatsApp.</p></div></section>
+<h1>Herramientas gratis para tu consulta</h1><p class="m">Para fisios, readaptadores y preparadores físicos. Sin registro, y los datos no salen de tu navegador.</p></header>
+<main><div class="tj">{tar}</div></main><script src="/base.js"></script></body></html>
 """)
 for f in (d / "base").iterdir():
     shutil.copy(f, web / f.name)

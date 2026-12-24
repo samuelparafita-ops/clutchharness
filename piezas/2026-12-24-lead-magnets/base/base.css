@@ -41,5 +41,5 @@ table{border-collapse:collapse;width:100%}th,td{padding:8px 6px;text-align:right
 @media(min-width:800px){.cta{grid-template-columns:1fr 1fr}}
 footer{padding-block:4px 40px}footer a{color:#fff}
 .e3{display:grid;gap:20px}@media(min-width:800px){.e3{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.mas{border-top:1px solid var(--l);margin-top:24px;padding-top:20px}.mas .f a{border:1px solid var(--l);border-radius:10px;padding:10px 14px;text-decoration:none;min-height:44px}
+.mas{border-top:1px solid var(--l);margin-top:24px;padding-top:20px}.mas .b{color:#000}
 @media print{body>*:not(.papel){display:none!important}body{background:#fff}}
