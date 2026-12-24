@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Evolución del dolor · Clutch</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Apunta el dolor de cada semana y enséñale a tu paciente su gráfica. Gratis y sin registro.">
+<link rel="icon" href="/icono.png"><link rel="apple-touch-icon" href="/icono.png"><link rel="canonical" href="https://clutch-herramientas.vercel.app/dolor">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Clutch">
+<meta property="og:title" content="Evolución del dolor"><meta property="og:description" content="Apunta el dolor de cada semana y enséñale a tu paciente su gráfica. Gratis y sin registro."><meta property="og:url" content="https://clutch-herramientas.vercel.app/dolor">
+<meta property="og:image" content="https://clutch-herramientas.vercel.app/previas/dolor.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,800&family=JetBrains+Mono:wght@700&display=swap">
+<link rel="stylesheet" href="/base.css"></head><body>
+<header><a href="/" aria-label="Todas las herramientas de Clutch"><img src="/logo.webp" alt="Clutch"></a>
+<h1>Dice que va igual. ¿Y la gráfica?</h1><p class="m">Apunta el dolor de cada semana, de 0 a 10. Sale una gráfica para enseñársela a tu paciente y un mensaje listo para enviar.</p></header>
+<main><div class="g"><div>
+<section class="c" aria-label="Datos">
+<h2>El dolor de cada semana</h2>
+<p class="s m" id="aviso">Datos de ejemplo. Escribe encima los de tu paciente.</p>
+<div class="k2"><label>Iniciales o código<input id="quien" maxlength="30" autocomplete="off" placeholder="Opcional"></label><label>Pregúntale siempre lo mismo<select id="que"><option>Dolor al entrenar</option><option>Peor dolor de la semana</option><option>Dolor en reposo</option><option>Dolor al levantarse</option></select></label></div>
+<div id="sem"></div>
+<div class="f" style="margin-top:4px"><button id="mas">Añadir semana</button><button id="menos" class="x">Quitar la última</button><button id="vaciar"></button><a class="b" id="ver" href="#resultado">Ver resultado</a></div></section>
+</div><div class="r" id="resultado">
+<section class="c" aria-label="Resultado"><div id="res" aria-live="polite"></div></section>
+<section class="c"><h2>Mensaje para tu paciente</h2><pre id="msg" tabindex="0"></pre><div class="f"><button class="b" id="copiar">Copiar mensaje</button><button id="img">Descargar la gráfica</button><span class="s" id="cop" role="status"></span></div>
+<p class="s m" style="margin:12px 0 0">Los datos no salen de tu navegador. Al cerrar la página, se borran.</p></section>
+</div></div>
+<section class="c cta"><div><h2>La gráfica se hace sola.</h2><p>En Clutch el paciente apunta su dolor desde un enlace y tú ves la evolución en su ficha, al lado de su carga. Si le sube, te avisa.</p>
+<a class="b prueba" href="https://wa.link/xaqfqd" target="_blank" rel="noopener">Pide tu prueba gratis</a>
+<p class="s" style="margin:12px 0 0">Lanzamiento esperado: 21 de enero de 2027. Te contestamos por WhatsApp.</p></div>
+<figure><img src="/app-dolor.webp" alt="Gráfica de evolución del dolor y la readiness de un atleta en Clutch" loading="lazy"><figcaption>La evolución en la ficha del atleta, con datos de ejemplo.</figcaption></figure></section></main>
+<footer><h2>Cómo leer el resultado</h2><div class="e3">
+<p class="s m"><b style="color:#fff">La comparación.</b> El cambio va de la primera semana apuntada a la última. Las semanas vacías se saltan.</p>
+<p class="s m"><b style="color:#fff">Cuándo es una mejora de verdad.</b> En 2.724 personas con dolor crónico, bajar unos 2 puntos o un 30 % fue el cambio que notaban como importante (<a href="https://pubmed.ncbi.nlm.nih.gov/11690728/" target="_blank" rel="noopener">Farrar y cols., 2001</a>). Aquí pedimos las dos cosas.</p>
+<p class="s m"><b style="color:#fff">Lo que no te dice.</b> El dolor es una parte. Alguien puede tener el mismo dolor y hacer el doble de cosas: apúntalo en las notas y cuéntaselo.</p>
+</div>
+<div class="mas"><h3>Más herramientas gratis</h3><div class="f s"><a href="/cuadrante">Cuadrante fuerza-velocidad</a><a href="/vuelta">¿Está listo para volver?</a><a href="/informe">Informe para el médico</a><a href="/sesion">Sesión lista en 2 minutos</a><a href="/papeleo">¿Cuántas horas te roba el papeleo?</a><a href="/test">Test de tu consulta</a><a href="/adherencia">Calculadora de adherencia</a><a href="/rm">Calculadora de RM y cargas</a><a href="/abandono">¿Cuánto te cuesta un paciente que abandona?</a><a href="https://calculadora-asimetria.vercel.app">Calculadora de asimetría</a></div></div></footer>
+<script src="/base.js"></script><script>{
+const W=(v,n='')=>({v,n});
+const ejemplo=()=>({quien:'',que:'Dolor al entrenar',t:[W('7'),W('6'),W('6','Vuelve a trotar'),W('7','Dos partidos en 4 días'),W('5'),W('4','Primer sprint'),W('4'),W('3')]});
+const vacio=()=>({quien:'',que:S.que,t:Array.from({length:6},()=>W(''))});
+const val=t=>{const v=num(t.v);return v!==null&&v<=10?v:null};
+function graf(P,N){const w=Math.max(290,Math.min(620,$('res').clientWidth)),h=270,x0=26,x1=w-14,y0=26,y1=h-32,X=i=>N<2?(x0+x1)/2:x0+8+(x1-x0-16)*i/(N-1),Y=v=>y1-(y1-y0)*v/10;
+ let g=`<rect width="${w}" height="${h}" fill="#1c1c1c"/>`;for(const v of[0,2,4,6,8,10])g+=`<path d="M${x0} ${Y(v)}H${x1}" stroke="#3a3a3a"/><text class="e" x="${x0-6}" y="${Y(v)+4}" text-anchor="end" style="fill:#b4b4b4;font:400 13px Inter,sans-serif">${v}</text>`;
+ const paso=Math.ceil(N/((x1-x0)/44));for(let i=0;i<N;i+=paso)g+=`<text class="e" x="${X(i)}" y="${h-10}" text-anchor="middle" style="fill:#b4b4b4;font:400 13px Inter,sans-serif">S${i+1}</text>`;
+ g+=`<path d="M${P.map(p=>X(p.i)+' '+Y(p.v)).join('L')}" fill="none" stroke="#ff6049" stroke-width="3" stroke-linejoin="round"/>`;
+ P.forEach((p,k)=>{const f=!k||k===P.length-1,n=p.n;g+=`<circle cx="${X(p.i)}" cy="${Y(p.v)}" r="${f?7:5}" fill="${n?'#fff':'#ff6049'}" stroke="#1c1c1c" stroke-width="2"/>`;if(f)g+=`<text x="${X(p.i)}" y="${Y(p.v)-14}" text-anchor="middle" style="fill:#fff;font:700 18px Inter,sans-serif">${es(p.v)}</text>`});
+ return`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${esc(S.que)} por semana: ${P.map(p=>`semana ${p.i+1}, ${es(p.v)}`).join('; ')}">${g}</svg>`}
+function out(){S.t.forEach((t,i)=>revisa($('v'+i),v=>v!==null&&v<=10));
+ const P=S.t.map((t,i)=>({i,v:val(t),n:t.n.trim()})).filter(p=>p.v!==null),b=P.length<2;$('copiar').disabled=$('img').disabled=b;
+ if(b){$('res').innerHTML='<h2>Aún no hay gráfica</h2><p class="m">Apunta el dolor de dos semanas o más, de 0 a 10.</p>';$('msg').textContent='Apunta dos semanas para ver el mensaje.';return}
+ const a=P[0],z=P[P.length-1],d=z.v-a.v,pc=a.v?Math.abs(d)/a.v*100:0,imp=d<=-2&&pc>=30;
+ const tit=imp?'Ha mejorado de verdad':d<0?'Baja, pero poco todavía':d===0?'Sigue igual':'Ha subido',k=imp?'ok':d<0?'mid':d?'no':'mid';
+ const pico=P.slice(1).map((p,i)=>({...p,s:p.v-P[i].v})).filter(p=>p.s>=1).sort((x,y)=>y.s-x.s)[0];
+ $('res').innerHTML=`<h2>${tit}</h2><div class="n big ${k}">${es(a.v)} → ${es(z.v)}</div><p>${esc(S.que)}, de la semana ${a.i+1} a la ${z.i+1}.${d&&a.v?` ${d<0?'Baja':'Sube'} ${es(Math.abs(d))} ${Math.abs(d)===1?'punto':'puntos'}, un ${es(pc,0)} %.`:''}</p><div class="gr">${graf(P,S.t.length)}</div>`+
+ (P.some(p=>p.n)?`<h3 style="margin-top:14px">Qué pasó (puntos blancos)</h3>${P.filter(p=>p.n).map(p=>`<div class="row"><div class="f"><span>Semana ${p.i+1}: ${esc(p.n)}</span><b class="n">${es(p.v)}</b></div></div>`).join('')}`:'')+
+ (pico?`<div class="al"><b>La semana ${pico.i+1} subió ${es(pico.s)} ${pico.s===1?'punto':'puntos'}</b>${pico.n?`Coincide con: ${esc(pico.n)}.`:'Pregúntale qué hizo distinto esos días.'}</div>`:'');
+ $('msg').textContent=`Hola${S.quien.trim()?', '+S.quien.trim():''}. He mirado cómo ha ido tu dolor.
+
+En la semana ${a.i+1} me decías un ${es(a.v)}. Ahora, un ${es(z.v)}.
+${imp?'Es un cambio importante, aunque de un día a otro cueste notarlo.':d<0?'Va bajando. Todavía queda, pero vamos en la buena dirección.':d===0?'El número sigue igual. Vamos a ver qué ha cambiado en lo que ya puedes hacer.':'Ha subido. Quiero ver contigo qué ha pasado y ajustar el plan.'}${pico&&d<0?`\n\nLa semana ${pico.i+1} subió un poco${pico.n?` (${pico.n[0].toLowerCase()+pico.n.slice(1)})`:''} y luego siguió su camino. Es normal que haya semanas así.`:''}
+
+¿Tú cómo lo notas?`}
+function draw(){$('quien').value=S.quien;$('que').value=S.que;$('menos').disabled=S.t.length<3;$('mas').disabled=S.t.length>=26;
+ $('sem').innerHTML=S.t.map((t,i)=>`<div class="k2" style="grid-template-columns:96px minmax(0,1fr)"><label>Semana ${i+1}<input class="num" id="v${i}" data-i="${i}" data-k="v" inputmode="decimal" placeholder="0-10" value="${esc(t.v)}"></label><label>Qué pasó<input id="n${i}" data-i="${i}" data-k="n" maxlength="50" autocomplete="off" placeholder="Opcional" value="${esc(t.n)}"></label></div>`).join('');out()}
+$('sem').oninput=e=>{const d=e.target.dataset;S.t[d.i][d.k]=e.target.value;out()};
+$('quien').oninput=e=>{S.quien=e.target.value;out()};$('que').onchange=e=>{S.que=e.target.value;out()};
+$('mas').onclick=()=>{S.t.push(W(''));draw();$('v'+(S.t.length-1)).focus()};$('menos').onclick=()=>{S.t.pop();draw()};
+// La gráfica se descarga en PNG al triple de tamaño, con el nombre de Clutch abajo.
+$('img').onclick=()=>{const s=$('res').querySelector('svg'),w=+s.getAttribute('width'),h=+s.getAttribute('height'),im=new Image();im.onload=()=>{const c=document.createElement('canvas');c.width=w*3;c.height=(h+76)*3;const x=c.getContext('2d');x.scale(3,3);x.fillStyle='#1c1c1c';x.fillRect(0,0,w,h+76);x.fillStyle='#fff';x.font='700 18px Inter,sans-serif';x.fillText(S.que,16,32);x.drawImage(im,0,44,w,h);x.fillStyle='#b4b4b4';x.font='400 12px Inter,sans-serif';x.fillText('Hecho con Clutch · 0 = sin dolor, 10 = el peor',16,h+62);const a=document.createElement('a');a.download='evolucion-dolor.png';a.href=c.toDataURL('image/png');a.click();$('cop').textContent='Descargada';setTimeout(()=>$('cop').textContent='',3000)};im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s.outerHTML)};
+copiar('copiar',()=>$('msg').textContent,'cop');ini(ejemplo,vacio,draw);
+}</script>
+</body></html>

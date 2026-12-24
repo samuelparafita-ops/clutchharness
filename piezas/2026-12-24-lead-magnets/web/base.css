@@ -25,7 +25,7 @@ label{display:block;font-size:14px;color:var(--m)}label input,label select,label
 .num{font-family:"JetBrains Mono",monospace;font-size:18px!important}
 .t{border-top:1px solid var(--l);padding:14px 0}
 .ok{color:var(--ok)}.mid{color:var(--mid)}.no{color:var(--no)}.nil{color:#8f8f8f}.ac{color:var(--a)}
-.big{font-size:clamp(52px,8vw,84px);line-height:1;letter-spacing:-.05em;margin:4px 0 8px}
+.big{font-family:Inter,sans-serif;font-weight:800;font-size:clamp(52px,8vw,84px);line-height:1;letter-spacing:-.05em;margin:4px 0 8px}
 .row{padding:12px 0;border-top:1px solid var(--l)}.row .f{justify-content:space-between;flex-wrap:nowrap}
 .bar{height:10px;border-radius:5px;background:#000;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;border-radius:5px;background:var(--a)}
 .al{background:#fff;color:#000;border-radius:12px;padding:14px 16px;margin:14px 0}.al b{display:block;font-size:18px;line-height:1.25;margin-bottom:4px}
@@ -43,4 +43,3 @@ footer{padding-block:4px 40px}footer a{color:#fff}
 .e3{display:grid;gap:20px}@media(min-width:800px){.e3{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .mas{border-top:1px solid var(--l);margin-top:24px;padding-top:20px}.mas .f a{border:1px solid var(--l);border-radius:10px;padding:10px 14px;text-decoration:none;min-height:44px}
 @media print{body>*:not(.papel){display:none!important}body{background:#fff}}
-.cta img[src*=radar]{max-width:440px;margin:auto}

@@ -1,0 +1,41 @@
+# Texto · 10 herramientas gratis
+
+- **Título y fecha:** 10 herramientas gratis · 2026-12-24
+- **Canal:** LinkedIn (perfil de Fabián, en singular); sirven también para Instagram
+- **Estado:** borrador → para revisión de Samu
+- **Todas juntas:** https://clutch-herramientas.vercel.app
+- **Créditos gastados:** 0
+
+| Herramienta | Gancho para el post | Enlace |
+|---|---|---|
+| Cuadrante fuerza-velocidad | ¿Le falta fuerza o velocidad? | https://clutch-herramientas.vercel.app/cuadrante |
+| ¿Está listo para volver? | Seis meses no es un criterio. | https://clutch-herramientas.vercel.app/vuelta |
+| Informe para el médico | El médico no lee tu Excel. | https://clutch-herramientas.vercel.app/informe |
+| Sesión lista en 2 minutos | Deja de mandar entrenos en un Excel. | https://clutch-herramientas.vercel.app/sesion |
+| Evolución del dolor | Dice que va igual. La gráfica dice otra cosa. | https://clutch-herramientas.vercel.app/dolor |
+| ¿Cuántas horas te roba el papeleo? | Trabajas gratis más horas de las que crees. | https://clutch-herramientas.vercel.app/papeleo |
+| Test de tu consulta | ¿Tu consulta aprueba? 10 preguntas. | https://clutch-herramientas.vercel.app/test |
+| Calculadora de adherencia | El ejercicio no falla. Falla que no lo hace. | https://clutch-herramientas.vercel.app/adherencia |
+| Calculadora de RM y cargas | ¿Con cuánto peso debería entrenar hoy tu paciente? | https://clutch-herramientas.vercel.app/rm |
+| Paciente que abandona | Cada paciente que abandona te cuesta más de lo que crees. | https://clutch-herramientas.vercel.app/abandono |
+
+## Mensaje privado para quien la pida
+Hola, [nombre]. Aquí tienes [la herramienta]: [enlace]
+Viene con un ejemplo; escribe encima tus datos. No se guarda nada.
+¿Cómo lo haces tú ahora?
+
+## Fuentes
+- Cuadrante: [Samozino 2008](https://pubmed.ncbi.nlm.nih.gov/18789803/) y [2012](https://pubmed.ncbi.nlm.nih.gov/21775909/) para el cálculo; [Jiménez-Reyes 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5220048) para los cortes de 90 y 110 %; límites en [fiabilidad, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7850492) y [40 deportistas de equipo](https://nih.brage.unit.no/nih-xmlui/handle/11250/2833742).
+- Vuelta al deporte: [Grindem 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4912389), [van der Horst 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4887544), [Serner 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC6990618), [PAASS 2021](https://pubmed.ncbi.nlm.nih.gov/34158354/).
+- Dolor: [Farrar 2001](https://pubmed.ncbi.nlm.nih.gov/11690728/), 2 puntos y 30 %. Es dolor crónico, no lesión deportiva.
+- RM: [Helms 2016](https://core.ac.uk/download/85256189.pdf) y [Reynolds 2006](https://www.unm.edu/~rrobergs/478RMStrengthPrediction.pdf); fórmulas de Epley y Brzycki.
+- Papeleo, abandono, adherencia, test, sesión e informe no usan estudios. Las cifras de partida son ejemplos y así lo dicen.
+
+## Para Samu
+- **El cuadrante no calcula lo mismo que la app.** La app cruza IMTP (N/kg) con velocidad máxima (m/s) y usa la mediana del equipo. La herramienta usa F0 y V0 sacados de saltos con carga, y la media del grupo. Decidir si se igualan.
+- Validar Fabián: los criterios de vuelta al deporte y las tres sesiones de ejemplo (rodilla, isquio, tobillo).
+- Decisiones de la herramienta, no de un estudio: objetivo de adherencia del 80 % (editable) y las 10 preguntas del test.
+- Prueba gratis: 30 días, por ser piezas nuevas. Se cambia en `base/base.js`, constante `DIAS_PRUEBA`.
+- El bloque final del cuadrante espera la captura real de esa pantalla. El radar se quitó a petición de Fabián.
+- La captura del informe está en tema claro y las demás en oscuro.
+- Fuera de esta tanda: semáforo del paciente y carga de la semana (falta decidir los cortes), vuelta a correr y error de medida (falta evidencia).

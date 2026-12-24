@@ -10,8 +10,9 @@ const sv = http.createServer((q, r) => { let p = path.join(web, q.url); if (fs.e
   for (const s of ['', ...S]) {
     await g.goto('http://localhost:8124/' + s);
     const h1 = await g.textContent('h1');
+    if (s === 'test') await g.evaluate(() => [2, 1, 0, 1, 2, 2, 0, 2, 1, 2].forEach((v, i) => document.getElementById(`r${i}_${v}`).click()));
     let img = '';
-    if (s) { const e = await g.$('#resultado .c, #resultado .papel'); img = `<div class="k"><img src="data:image/png;base64,${(await e.screenshot()).toString('base64')}"></div>`; }
+    if (s) { const e = await g.$('#resultado .c'); img = `<div class="k"><img src="data:image/png;base64,${(await e.screenshot()).toString('base64')}"></div>`; }
     await g.setContent(`<base href="http://localhost:8124/"><style>*{box-sizing:border-box}body{margin:0;width:1200px;height:630px;background:#000;color:#fff;font-family:Inter,sans-serif;padding:50px;display:flex;gap:40px;justify-content:space-between;overflow:hidden}
 .i{flex:1;display:flex;flex-direction:column;justify-content:space-between}h1{font-size:${s ? 64 : 88}px;line-height:1.02;letter-spacing:-.045em;font-weight:800;margin:0;text-wrap:balance}p{margin:0;font-size:32px;font-weight:600;color:#ff6049}.l{height:84px;align-self:flex-start}
 .k{width:500px;height:580px;border-radius:24px 24px 0 0;overflow:hidden;background:#1c1c1c;align-self:flex-start}.k img{width:100%;display:block}</style>

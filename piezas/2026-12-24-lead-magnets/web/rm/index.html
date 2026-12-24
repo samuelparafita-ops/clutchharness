@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Calculadora de RM y cargas · Clutch</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Pon el peso, las repeticiones y el RPE de una serie y mira con cuánto peso entrenar la próxima. Gratis y sin registro.">
+<link rel="icon" href="/icono.png"><link rel="apple-touch-icon" href="/icono.png"><link rel="canonical" href="https://clutch-herramientas.vercel.app/rm">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Clutch">
+<meta property="og:title" content="Calculadora de RM y cargas"><meta property="og:description" content="Pon el peso, las repeticiones y el RPE de una serie y mira con cuánto peso entrenar la próxima. Gratis y sin registro."><meta property="og:url" content="https://clutch-herramientas.vercel.app/rm">
+<meta property="og:image" content="https://clutch-herramientas.vercel.app/previas/rm.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,800&family=JetBrains+Mono:wght@700&display=swap">
+<link rel="stylesheet" href="/base.css"></head><body>
+<header><a href="/" aria-label="Todas las herramientas de Clutch"><img src="/logo.webp" alt="Clutch"></a>
+<h1>¿Con cuánto peso entrena la próxima vez?</h1><p class="m">Pon una serie que ya haya hecho: peso, repeticiones y RPE. Te da su RM estimado y el peso para la siguiente sesión.</p></header>
+<main><div class="g"><div>
+<section class="c" aria-label="Serie hecha">
+<h2>La serie que ya ha hecho</h2>
+<p class="s m" id="aviso">Datos de ejemplo. Escribe encima los de tu paciente.</p>
+<label style="margin-bottom:12px">Ejercicio<input id="ej" maxlength="50" autocomplete="off" placeholder="Opcional"></label>
+<div class="k3"><label>Peso (kg)<input class="num" id="p" inputmode="decimal"></label><label>Repeticiones<input class="num" id="r" inputmode="numeric"></label><label>RPE<select id="e"></select></label></div>
+<p class="s m" id="rir"></p>
+<h2 style="margin-top:26px">La próxima sesión</h2>
+<div class="k4"><label>Series<input class="num" id="s2" inputmode="numeric"></label><label>Repeticiones<input class="num" id="r2" inputmode="numeric"></label><label>RPE<select id="e2"></select></label><label>Saltos de peso<select id="red"><option value="0.5">0,5 kg</option><option value="1">1 kg</option><option value="2.5">2,5 kg</option><option value="5">5 kg</option></select></label></div>
+<div class="f" style="margin-top:14px"><button id="vaciar"></button><a class="b" id="ver" href="#resultado">Ver resultado</a></div>
+<details style="margin-top:16px"><summary>Qué significa el RPE</summary><p class="s m" style="margin-top:8px">Es el esfuerzo de la serie. RPE 10: no podía hacer ni una más. RPE 9: le quedaba 1. RPE 8: le quedaban 2. RPE 7: le quedaban 3.</p></details></section>
+</div><div class="r" id="resultado">
+<section class="c" aria-label="Resultado"><div id="res" aria-live="polite"></div><div style="margin-top:16px"><button class="b" id="copiar">Copiar la serie</button> <span class="s" id="cop" role="status"></span></div>
+<p class="s m" style="margin:12px 0 0">Los datos no salen de tu navegador. Al cerrar la página, se borran.</p></section>
+</div></div>
+<section class="c cta"><div><h2>La carga, escrita en su sesión.</h2><p>En Clutch programas series, repeticiones, carga, RPE y descanso. Tu paciente lo ve en un enlace y te devuelve cómo le fue.</p>
+<a class="b prueba" href="https://wa.link/xaqfqd" target="_blank" rel="noopener">Pide tu prueba gratis</a>
+<p class="s" style="margin:12px 0 0">Lanzamiento esperado: 21 de enero de 2027. Te contestamos por WhatsApp.</p></div>
+<figure><img src="/app-sesion.webp" alt="Bloques de una sesión en Clutch con series, repeticiones, carga, RPE y descanso" loading="lazy"><figcaption>Los bloques de una sesión en la app, con datos de ejemplo.</figcaption></figure></section></main>
+<footer><h2>Cómo leer el resultado</h2><div class="e3">
+<p class="s m"><b style="color:#fff">El cálculo.</b> A las repeticiones hechas les suma las que le quedaban según el RPE (<a href="https://core.ac.uk/download/85256189.pdf" target="_blank" rel="noopener">Helms y cols., 2016</a>). Con ese total estima el RM con la fórmula de Epley: peso × (1 + repeticiones ÷ 30). El rango compara con la de Brzycki.</p>
+<p class="s m"><b style="color:#fff">Cuándo fiarte.</b> Con series cortas y cerca del fallo. Un estudio con 70 personas recomienda no pasar de 10 repeticiones, y las de 5 fueron las que más acertaron (<a href="https://www.unm.edu/~rrobergs/478RMStrengthPrediction.pdf" target="_blank" rel="noopener">Reynolds y cols., 2006</a>).</p>
+<p class="s m"><b style="color:#fff">Lo que no te dice.</b> Quien empieza suele calcular mal lo que le queda, así que el RPE falla más. Si hay lesión, manda el dolor y no el RM. En ejercicios a una pierna, calcula cada pierna por separado.</p>
+</div>
+<div class="mas"><h3>Más herramientas gratis</h3><div class="f s"><a href="/cuadrante">Cuadrante fuerza-velocidad</a><a href="/vuelta">¿Está listo para volver?</a><a href="/informe">Informe para el médico</a><a href="/sesion">Sesión lista en 2 minutos</a><a href="/dolor">Evolución del dolor</a><a href="/papeleo">¿Cuántas horas te roba el papeleo?</a><a href="/test">Test de tu consulta</a><a href="/adherencia">Calculadora de adherencia</a><a href="/abandono">¿Cuánto te cuesta un paciente que abandona?</a><a href="https://calculadora-asimetria.vercel.app">Calculadora de asimetría</a></div></div></footer>
+<script src="/base.js"></script><script>{
+const RP=[10,9.5,9,8.5,8,7.5,7,6.5,6];for(const k of['e','e2'])$(k).innerHTML=RP.map(v=>`<option value="${v}">${es(v)}</option>`).join('');
+const ejemplo=()=>({ej:'Prensa a una pierna',p:'60',r:'8',e:'7',s2:'4',r2:'6',e2:'8',red:'2.5'}),vacio=()=>({ej:'',p:'',r:'',e:'8',s2:'3',r2:'8',e2:'8',red:'2.5'});let txt='';
+const F=n=>n<=1?1:1+n/30,B=n=>36/(37-n);
+function out(){['p','r','s2','r2'].forEach(k=>revisa($(k),v=>v>0&&(k==='p'||Number.isInteger(v))));
+ const p=num(S.p),r=num(S.r),q=10-S.e;$('rir').textContent=q?`RPE ${es(+S.e)}: le ${q===1?'quedaba 1 repetición':'quedaban unas '+es(q)+' repeticiones'} en la recámara.`:'RPE 10: no podía hacer ni una más.';$('copiar').disabled=true;
+ if(!p||!r||!Number.isInteger(r)){$('res').innerHTML='<h2>Aún no hay resultado</h2><p class="m">Pon el peso y las repeticiones enteras de una serie.</p>';return}
+ const n=r+q;if(n>20){$('res').innerHTML=`<h2>Demasiadas repeticiones</h2><p class="m">Con ${es(n)} repeticiones posibles la estimación no vale. Prueba con una serie de 10 o menos.</p>`;return}
+ const rm=p*F(n),rb=p*B(n),lo=Math.min(rm,rb),hi=Math.max(rm,rb),red=+S.red,rd=v=>Math.round(v/red+1e-9)*red,r2=num(S.r2),s2=num(S.s2),ok=r2>0&&r2<=20&&Number.isInteger(r2);
+ const pes=ok?rd(rm/F(r2+10-S.e2)):null,dif=pes-p;
+ const tab=[1,3,5,6,8,10,12].map(x=>`<tr><td class="n">${x}</td>${[7,8,9,10].map(e=>`<td class="n"${ok&&x===r2&&e===+S.e2?' style="color:var(--a)"':''}>${es(rd(rm/F(x+10-e)),2)}</td>`).join('')}</tr>`).join('');
+ const des=s2>0&&Number.isInteger(s2)?`${s2} × ${r2}`:`${r2} repeticiones`;
+ $('res').innerHTML=(ok?`<h2>Próxima sesión: ${des} a RPE ${es(+S.e2)}</h2><div class="n big ac">${es(pes,2)} kg</div><p>${Math.abs(dif)<.01?'El mismo peso que en la serie que hizo.':`${es(Math.abs(dif),2)} kg ${dif>0?'más':'menos'} que en la serie que hizo.`}${s2>3?' En las últimas series el esfuerzo sube: si pasa del RPE previsto, baja peso.':''}</p>`:'<h2>Pon las repeticiones de la próxima sesión</h2><p class="m">Un número entero, del 1 al 20.</p>')+
+ `<div class="row"><div class="f"><span>RM estimado</span><b class="n">${es(rm)} kg</b></div><p class="s m" style="margin:4px 0 0">${hi-lo<.05?'Las dos fórmulas dan lo mismo.':`Según la fórmula, entre ${es(lo)} y ${es(hi)} kg.`}</p></div>
+ ${n>10?`<div class="al"><b>Tómalo como una pista</b>La serie equivale a ${es(n)} repeticiones al fallo. Por encima de 10, la estimación se equivoca más.</div>`:''}
+ <h3 style="margin-top:14px">Peso en kg según repeticiones y RPE</h3><table><tr><th scope="col">Reps</th>${[7,8,9,10].map(e=>`<th scope="col">RPE ${e}</th>`).join('')}</tr>${tab}</table>`;
+ $('copiar').disabled=!ok;txt=`${S.ej.trim()||'Próxima sesión'}: ${des} con ${es(pes,2)} kg, a RPE ${es(+S.e2)}.\nEsfuerzo: ${+S.e2===10?'al máximo, sin guardarte ninguna.':`termina cada serie notando que podrías hacer ${10-S.e2===1?'1 más':es(10-S.e2)+' más'}.`}\nSi duele, para y escríbeme.`}
+const K=['ej','p','r','e','s2','r2','e2','red'];
+function draw(){K.forEach(k=>$(k).value=S[k]);out()}
+K.forEach(k=>$(k).oninput=e=>{S[k]=e.target.value;out()});
+copiar('copiar',()=>txt,'cop');ini(ejemplo,vacio,draw);
+}</script>
+</body></html>

@@ -25,10 +25,11 @@ def cabeza(t, desc, ruta):
 """
 
 def cta(f):
+    foto = f"""
+<figure><img src="/{f['img']}.webp" alt="{e(f['alt'])}" loading="lazy"><figcaption>{f['pie_img']}</figcaption></figure>""" if f.get("img") else ""
     return f"""<section class="c cta"><div><h2>{f['cta']}</h2><p>{f['cta_p']}</p>
 <a class="b prueba" href="{WA}" target="_blank" rel="noopener">Pide tu prueba gratis</a>
-<p class="s" style="margin:12px 0 0">Lanzamiento esperado: 21 de enero de 2027. Te contestamos por WhatsApp.</p></div>
-<figure><img src="/{f['img']}.webp" alt="{e(f['alt'])}" loading="lazy"><figcaption>{f['pie_img']}</figcaption></figure></section>"""
+<p class="s" style="margin:12px 0 0">Lanzamiento esperado: 21 de enero de 2027. Te contestamos por WhatsApp.</p></div>{foto}</section>"""
 
 web.mkdir(exist_ok=True)
 F = {}
@@ -57,7 +58,7 @@ for s, t in F.items():
 """
     (web / s).mkdir(exist_ok=True)
     (web / s / "index.html").write_text(out)
-tar = "".join(f'<a class="c tarj" href="/{s}"><h2>{e(f["nombre"])}</h2><p class="m">{e(f["desc"])}</p></a>' for s, f in fichas.items())
+tar = "".join(f'<a class="c tarj" href="/{s}"><h2>{e(f["nombre"])}</h2><p class="m">{e(f["desc"].replace(" Gratis y sin registro.", ""))}</p></a>' for s, f in fichas.items())
 tar += f'<a class="c tarj" href="{ASIM}"><h2>Calculadora de asimetría</h2><p class="m">Mete la fuerza y el CMJ de cada pierna y mira la diferencia en un radar.</p></a>'
 ini = {"cta": "Cada una hace una cosa. Clutch las junta.", "cta_p": "Los tests, el dolor, la carga y la programación de cada paciente, en su ficha y con su historial.", "img": "app-atencion", "alt": "Pantalla de avisos de Clutch: carga, adherencia, wellness, formularios y dolor", "pie_img": "Los avisos de la app, con datos de ejemplo."}
 (web / "index.html").write_text(cabeza("Herramientas gratis para fisios y preparadores", "Calculadoras y plantillas para tu consulta. Gratis y sin registro.", "") + f"""<style>.tj{{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}}.tarj.c{{margin:0;color:#fff;text-decoration:none;border:1px solid transparent}}.tarj:hover{{border-color:#6b6b6b}}.tarj p{{margin:0}}</style>
@@ -66,5 +67,4 @@ ini = {"cta": "Cada una hace una cosa. Clutch las junta.", "cta_p": "Los tests, 
 """)
 for f in (d / "base").iterdir():
     shutil.copy(f, web / f.name)
-(web / "vercel.json").write_text(json.dumps({"cleanUrls": True, "trailingSlash": False}))
 print(len(F), "herramientas montadas")

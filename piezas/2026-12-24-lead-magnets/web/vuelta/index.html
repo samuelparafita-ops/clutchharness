@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>¿Está listo para volver? · Clutch</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Elige la lesión, marca lo que cumple tu paciente y mira qué le falta para volver al deporte. Gratis y sin registro.">
+<link rel="icon" href="/icono.png"><link rel="apple-touch-icon" href="/icono.png"><link rel="canonical" href="https://clutch-herramientas.vercel.app/vuelta">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Clutch">
+<meta property="og:title" content="¿Está listo para volver?"><meta property="og:description" content="Elige la lesión, marca lo que cumple tu paciente y mira qué le falta para volver al deporte. Gratis y sin registro."><meta property="og:url" content="https://clutch-herramientas.vercel.app/vuelta">
+<meta property="og:image" content="https://clutch-herramientas.vercel.app/previas/vuelta.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,800&family=JetBrains+Mono:wght@700&display=swap">
+<link rel="stylesheet" href="/base.css"></head><body>
+<header><a href="/" aria-label="Todas las herramientas de Clutch"><img src="/logo.webp" alt="Clutch"></a>
+<h1>¿Está listo para volver?</h1><p class="m">Elige la lesión y marca cada criterio. Verás qué cumple, qué le falta y qué no has medido todavía.</p></header>
+<main><div class="g"><div>
+<section class="c" aria-label="Criterios">
+<h2>Criterios de tu paciente</h2>
+<p class="s m" id="aviso">Viene con un ejemplo de cruzado. Cámbialo por tu paciente.</p>
+<div class="f" id="les" role="group" aria-label="Lesión"></div>
+<div class="k2" style="margin-top:16px"><label>Iniciales o código<input id="quien" maxlength="30" autocomplete="off" placeholder="Opcional"></label><label id="lf">Fecha de la lesión<input id="fecha" type="date"></label></div>
+<p class="s m" id="fuente"></p>
+<div id="cri"></div>
+<div class="t"><label>Añade un criterio tuyo<input id="nuevo" maxlength="80" autocomplete="off" placeholder="Por ejemplo: confianza de 8 sobre 10"></label><button id="mas" style="margin-top:8px">Añadir criterio</button></div>
+<div class="f"><button id="vaciar"></button><a class="b" id="ver" href="#resultado">Ver resultado</a></div>
+</section>
+</div><div class="r" id="resultado">
+<section class="c" aria-label="Resultado"><div id="res" aria-live="polite"></div></section>
+<section class="c"><h2>Resumen para enviar</h2><pre id="msg" tabindex="0"></pre><button class="b" id="copiar">Copiar resumen</button> <span class="s" id="cop" role="status"></span>
+<p class="s m" style="margin:12px 0 0">Los datos no salen de tu navegador. Al cerrar la página, se borran.</p></section>
+</div></div>
+<section class="c cta"><div><h2>Los criterios de cada fase, en su ficha.</h2><p>En Clutch pones los criterios de cada fase y los vas marcando. Queda apuntado quién lo marcó y qué día, junto a sus tests, su dolor y su carga.</p>
+<a class="b prueba" href="https://wa.link/xaqfqd" target="_blank" rel="noopener">Pide tu prueba gratis</a>
+<p class="s" style="margin:12px 0 0">Lanzamiento esperado: 21 de enero de 2027. Te contestamos por WhatsApp.</p></div>
+<figure><img src="/app-criterios.webp" alt="Criterios de una fase en Clutch: LSI de Nordic marcado, sprint sin dolor pendiente y velocidad máxima marcada" loading="lazy"><figcaption>Los criterios de una fase en la app, con datos de ejemplo.</figcaption></figure></section></main>
+<footer><h2>Cómo leer el resultado</h2><div class="e3">
+<p class="s m"><b style="color:#fff">Cruzado.</b> En 100 operados, se volvió a lesionar el 38 % de los que no cumplían los criterios y el 5,6 % de los que sí. Solo 18 los cumplían y la diferencia no llegó a ser significativa. Cada mes de espera, hasta los 9, bajó el riesgo un 51 % (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4912389" target="_blank" rel="noopener">Grindem y cols., 2016</a>).</p>
+<p class="s m"><b style="color:#fff">Isquio, aductor y tobillo.</b> En isquio, los criterios son los más usados en una revisión de 25 artículos, y ninguno está validado (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4887544" target="_blank" rel="noopener">van der Horst, 2016</a>). En aductor, son los de un protocolo con 61 atletas (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6990618" target="_blank" rel="noopener">Serner, 2020</a>). En tobillo, un consenso de 155 profesionales, sin cortes numéricos (<a href="https://pubmed.ncbi.nlm.nih.gov/34158354/" target="_blank" rel="noopener">PAASS, 2021</a>).</p>
+<p class="s m"><b style="color:#fff">Lo que no te dice.</b> Esto no es un alta. Cumplirlo todo no garantiza que no se vuelva a lesionar. La lista ordena lo que ya sabes de tu paciente y la decisión es tuya, con él y con su médico.</p>
+</div>
+<div class="mas"><h3>Más herramientas gratis</h3><div class="f s"><a href="/cuadrante">Cuadrante fuerza-velocidad</a><a href="/informe">Informe para el médico</a><a href="/sesion">Sesión lista en 2 minutos</a><a href="/dolor">Evolución del dolor</a><a href="/papeleo">¿Cuántas horas te roba el papeleo?</a><a href="/test">Test de tu consulta</a><a href="/adherencia">Calculadora de adherencia</a><a href="/rm">Calculadora de RM y cargas</a><a href="/abandono">¿Cuánto te cuesta un paciente que abandona?</a><a href="https://calculadora-asimetria.vercel.app">Calculadora de asimetría</a></div></div></footer>
+<script src="/base.js"></script><script>{
+const L={Cruzado:{f:'Fecha de la operación',src:'Los siete criterios y el plazo del estudio de Grindem (2016). El corte del estudio es más del 90 %.',c:['Han pasado 9 meses o más desde la operación','Fuerza de cuádriceps: más del 90 % de la otra pierna','Salto a una pierna: más del 90 %','Salto cruzado: más del 90 %','Triple salto: más del 90 %','6 metros a una pierna: más del 90 %','Cuestionario de rodilla KOS-ADLS: más del 90 %','Valoración global de su rodilla: más del 90 %']},
+Isquio:{src:'Los criterios que más se repiten en los estudios. Confirma los cortes con tu criterio.',c:['Sin dolor al palpar','Sin dolor en contracción contra resistencia','Fuerza de isquios: menos de un 10 % de diferencia','Flexibilidad (elevación de pierna recta): menos de un 10 % de diferencia','Sprint a máxima velocidad sin dolor','Gestos de su deporte sin dolor','Varios entrenamientos completos sin molestias']},
+Aductor:{src:'Los criterios del protocolo de Serner (2020): primero, sin dolor en los tests; después, entrenamiento específico.',c:['Sin dolor al palpar los aductores','Aducción isométrica máxima con la pierna abierta, sin dolor','Estiramiento pasivo máximo sin dolor','Aducción con goma a 10RM sin dolor','10 repeticiones de Copenhagen sin dolor','10 sprints de 30 m al 100 % sin dolor','T-test al 100 % sin dolor','Test de agilidad de Illinois al 100 % sin dolor','Entrenamiento específico de su deporte sin dolor']},
+Tobillo:{src:'Los 16 puntos del consenso PAASS (2021). No fija cortes: tú decides qué es suficiente.',c:['Dolor durante el deporte','Dolor en las últimas 24 horas','Movilidad del tobillo','Fuerza del tobillo','Resistencia del tobillo','Potencia del tobillo','Confianza en el tobillo','Sensación de estabilidad','Preparación psicológica','Propiocepción','Equilibrio dinámico','Saltos a una pierna','Saltos','Agilidad','Ejercicios de su deporte','Un entrenamiento completo']}};
+// v: s = cumple, n = no cumple, '' = sin medir
+const mk=(z,v='')=>L[z].c.map((n,i)=>({n,v:v[i]==='-'?'':v[i]||''}));
+const ejemplo=()=>{const d=new Date();d.setDate(d.getDate()-203);return{z:'Cruzado',quien:'',fecha:d.toLocaleDateString('sv-SE'),t:mk('Cruzado','nnssnss-')}};
+const vacio=()=>({z:S.z,quien:'',fecha:'',t:mk(S.z)});
+const dias=()=>{if(!S.fecha)return null;const d=Math.floor((Date.now()-new Date(S.fecha+'T00:00'))/864e5);return d>=0&&d<7300?d:null};
+const tiempo=d=>d<60?`${d} ${d===1?'día':'días'}`:`${es(d/30.44)} meses`;
+function out(){const T=S.t.filter(t=>t.n.trim()),ok=T.filter(t=>t.v==='s'),no=T.filter(t=>t.v==='n'),sin=T.filter(t=>!t.v),d=dias();
+ S.t.forEach((t,i)=>['s','n',''].forEach(v=>$('b'+i+(v||'x'))?.setAttribute('aria-pressed',t.v===v)));
+ const tit=no.length?'Todavía no':sin.length?'Falta por medir':'Cumple todos los criterios',k=no.length?'no':sin.length?'mid':'ok';
+ const li=(h,A,c)=>A.length?`<h3 style="margin-top:18px" class="${c}">${h}</h3><ul style="margin:0;padding-left:20px">${A.map(t=>`<li>${esc(t.n)}</li>`).join('')}</ul>`:'';
+ $('res').innerHTML=`<h2>${tit}</h2><div class="n big ${k}">${ok.length} de ${T.length}</div><p>${ok.length===1?'criterio cumplido':'criterios cumplidos'}${d!==null?`, a ${tiempo(d)} de la ${S.z==='Cruzado'?'operación':'lesión'}`:''}.</p>
+ <div class="bar" role="img" aria-label="${ok.length} cumplidos, ${no.length} pendientes, ${sin.length} sin medir" style="display:flex;gap:3px;background:none">${[...ok,...no,...sin].map(t=>`<i style="flex:1;background:var(--${t.v==='s'?'ok':t.v==='n'?'no':'l'})"></i>`).join('')}</div>`+
+ li('Le falta',no,'no')+li('No lo has medido',sin,'mid')+li('Ya cumple',ok,'ok')+
+ (S.z==='Cruzado'&&d!==null&&d<274&&S.t[0]?.v==='s'?`<div class="al"><b>Revisa el plazo</b>Has marcado 9 meses y, por la fecha, lleva ${tiempo(d)}.</div>`:'')+
+ (!no.length&&!sin.length?'<div class="al"><b>Cumplir no es un alta</b>Habla con tu paciente de su confianza y de cómo va a volver: minutos, contacto y carga.</div>':'');
+ const b=(h,A)=>A.length?`\n${h}:\n${A.map(t=>'- '+t.n).join('\n')}\n`:'';
+ $('msg').textContent=`Criterios de vuelta al deporte${S.quien.trim()?' · '+S.quien.trim():''} · ${hoy()}
+Lesión: ${S.z.toLowerCase()}.${d!==null?` ${S.z==='Cruzado'?'Operación':'Lesión'} hace ${tiempo(d)}.`:''}
+Cumple ${ok.length} de ${T.length}.
+${b('Le falta',no)}${b('Sin medir',sin)}${b('Ya cumple',ok)}
+Es una ayuda para decidir, no un alta.
+
+Hecho con «¿Está listo para volver?», de Clutch`}
+function draw(){$('les').innerHTML=Object.keys(L).map(z=>`<button data-z="${z}" aria-pressed="${z===S.z}">${z}</button>`).join('');
+ $('lf').firstChild.textContent=L[S.z].f||'Fecha de la lesión';$('fuente').textContent=L[S.z].src;$('quien').value=S.quien;$('fecha').value=S.fecha;
+ $('cri').innerHTML=S.t.map((t,i)=>`<div class="t"><p style="margin-bottom:8px">${esc(t.n)}</p><div class="f" role="group" aria-label="${esc(t.n)}"><button id="b${i}s" data-i="${i}" data-v="s">Cumple</button><button id="b${i}n" data-i="${i}" data-v="n">No cumple</button><button id="b${i}x" data-i="${i}" data-v="">Sin medir</button>${t.p?`<button class="x" data-q="${i}">Quitar</button>`:''}</div></div>`).join('');out()}
+$('les').onclick=e=>{const z=e.target.dataset.z;if(z&&z!==S.z){S.z=z;S.t=mk(z);draw()}};
+$('cri').onclick=e=>{const d=e.target.dataset;if(d.q!==undefined){S.t.splice(+d.q,1);draw()}else if(d.i!==undefined){S.t[d.i].v=d.v;out()}};
+const mas=()=>{const n=$('nuevo').value.trim();if(!n)return $('nuevo').focus();S.t.push({n,v:'',p:1});$('nuevo').value='';draw()};$('mas').onclick=mas;$('nuevo').onkeydown=e=>{if(e.key==='Enter')mas()};
+$('quien').oninput=e=>{S.quien=e.target.value;out()};$('fecha').onchange=e=>{S.fecha=e.target.value;out()};
+copiar('copiar',()=>$('msg').textContent,'cop');
+ini(ejemplo,vacio,draw);
+}</script>
+</body></html>

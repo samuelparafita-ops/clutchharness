@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>¿Cuántas horas te roba el papeleo? · Clutch</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Pon tus pacientes y los minutos de gestión de cada semana, y mira cuántas horas al mes se te van. Gratis y sin registro.">
+<link rel="icon" href="/icono.png"><link rel="apple-touch-icon" href="/icono.png"><link rel="canonical" href="https://clutch-herramientas.vercel.app/papeleo">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Clutch">
+<meta property="og:title" content="¿Cuántas horas te roba el papeleo?"><meta property="og:description" content="Pon tus pacientes y los minutos de gestión de cada semana, y mira cuántas horas al mes se te van. Gratis y sin registro."><meta property="og:url" content="https://clutch-herramientas.vercel.app/papeleo">
+<meta property="og:image" content="https://clutch-herramientas.vercel.app/previas/papeleo.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,800&family=JetBrains+Mono:wght@700&display=swap">
+<link rel="stylesheet" href="/base.css"></head><body>
+<header><a href="/" aria-label="Todas las herramientas de Clutch"><img src="/logo.webp" alt="Clutch"></a>
+<h1>¿Cuántas horas te roba el papeleo?</h1><p class="m">Pon cuántos pacientes llevas y los minutos que dedicas a cada tarea. Verás las horas al mes y en qué se van.</p></header>
+<main><div class="g"><div>
+<section class="c" aria-label="Tu semana">
+<h2>Tu semana</h2>
+<p class="s m" id="aviso">Las cifras son un ejemplo inventado. Pon las tuyas.</p>
+<div class="k2"><label>Pacientes activos<input class="num" id="pac" inputmode="numeric"></label><label>Tu hora vale (€)<input class="num" id="eur" inputmode="decimal" placeholder="Opcional"></label></div>
+<h3 style="margin-top:20px">Minutos por paciente y semana</h3><div id="tar"></div>
+<h3 style="margin-top:20px">Horas sueltas a la semana</h3><p class="s m">Lo que no depende de cuántos pacientes llevas: facturas, agenda, redes.</p>
+<div class="k2"><label>Horas a la semana<input class="num" id="fijo" inputmode="decimal"></label></div>
+<label style="margin:8px 0 18px">¿Cuánto crees que podrías recortar? <b class="n" id="rt" style="color:#fff"></b><input type="range" id="rec" min="0" max="80" step="5"></label>
+<div class="f"><button id="vaciar"></button><a class="b" id="ver" href="#resultado">Ver resultado</a></div></section>
+</div><div class="r" id="resultado">
+<section class="c" aria-label="Resultado"><div id="res" aria-live="polite"></div><div style="margin-top:16px"><button class="b" id="copiar">Copiar resultado</button> <span class="s" id="cop" role="status"></span></div>
+<p class="s m" style="margin:12px 0 0">Los datos no salen de tu navegador. Al cerrar la página, se borran.</p></section>
+</div></div>
+<section class="c cta"><div><h2>Programa una vez. Reutiliza siempre.</h2><p>En Clutch guardas tus sesiones como plantillas, el paciente responde desde un enlace y los datos caen solos en su ficha. Sin copiar de un Excel a otro.</p>
+<a class="b prueba" href="https://wa.link/xaqfqd" target="_blank" rel="noopener">Pide tu prueba gratis</a>
+<p class="s" style="margin:12px 0 0">Lanzamiento esperado: 21 de enero de 2027. Te contestamos por WhatsApp.</p></div>
+<figure><img src="/app-semana.webp" alt="Programación de la semana en Clutch, con las sesiones de cada atleta por día" loading="lazy"><figcaption>La semana de cada atleta en la app, con datos de ejemplo.</figcaption></figure></section></main>
+<footer><h2>Cómo leer el resultado</h2><div class="e3">
+<p class="s m"><b style="color:#fff">El cálculo.</b> Pacientes × minutos de cada tarea, más tus horas sueltas. Un mes son 4,33 semanas y un año, 46 semanas de trabajo.</p>
+<p class="s m"><b style="color:#fff">El dinero.</b> Es lo que valdrían esas horas a tu precio. No es dinero perdido: solo lo ganarías si las llenas con pacientes.</p>
+<p class="s m"><b style="color:#fff">Consejo.</b> Casi nadie sabe sus minutos de memoria. Cronométrate una semana y vuelve con los datos reales.</p>
+</div>
+<div class="mas"><h3>Más herramientas gratis</h3><div class="f s"><a href="/cuadrante">Cuadrante fuerza-velocidad</a><a href="/vuelta">¿Está listo para volver?</a><a href="/informe">Informe para el médico</a><a href="/sesion">Sesión lista en 2 minutos</a><a href="/dolor">Evolución del dolor</a><a href="/test">Test de tu consulta</a><a href="/adherencia">Calculadora de adherencia</a><a href="/rm">Calculadora de RM y cargas</a><a href="/abandono">¿Cuánto te cuesta un paciente que abandona?</a><a href="https://calculadora-asimetria.vercel.app">Calculadora de asimetría</a></div></div></footer>
+<script src="/base.js"></script><script>{
+const T=['Preparar sus sesiones','Pasar datos y tests al Excel','Mensajes de seguimiento','Informes'];
+const ejemplo=()=>({pac:'25',eur:'40',m:['12','6','8','4'],fijo:'2',rec:30});
+const vacio=()=>({pac:'',eur:'',m:['','','',''],fijo:'',rec:30});let txt='';
+const h1=v=>es(v,v<10?1:0);
+function out(){for(const k of['pac','eur','fijo'])revisa($(k));S.m.forEach((_,i)=>revisa($('m'+i)));$('rt').textContent=S.rec+' %';
+ const p=num(S.pac)||0,A=T.map((n,i)=>({n,h:p*(num(S.m[i])||0)/60}));A.push({n:'Horas sueltas',h:num(S.fijo)||0});
+ const s=A.reduce((a,x)=>a+x.h,0),mes=s*4.33,ano=s*46,e=num(S.eur);$('copiar').disabled=!s;
+ if(!s){$('res').innerHTML='<h2>Aún no hay resultado</h2><p class="m">Pon tus pacientes y los minutos de al menos una tarea.</p>';return}
+ A.sort((a,b)=>b.h-a.h);const r=mes*S.rec/100;
+ $('res').innerHTML=`<h2>Se te van en gestión</h2><div class="n big ac">${h1(mes)} h</div><p>al mes. Son ${h1(s)} horas a la semana y ${es(ano/8,0)} jornadas de 8 horas al año.</p>
+ ${s>60?'<p class="s mid">Son más de 60 horas a la semana. Revisa las cifras: los minutos son por paciente.</p>':''}
+ <h3 style="margin-top:18px">En qué se van, al mes</h3>${A.filter(x=>x.h).map((x,i)=>`<div class="row"><div class="f"><span>${x.n}</span><b class="n">${h1(x.h*4.33)} h</b></div><div class="bar"><i style="width:${x.h/A[0].h*100}%;${i?'background:#8a8a8a':''}"></i></div></div>`).join('')}
+ ${S.rec?`<div class="al"><b>Si recortas un ${S.rec} %, recuperas ${h1(r)} horas al mes</b>${e?`A tu precio, son ${eur(r*e)} al mes en horas para pacientes, o para ti.`:'Para ver pacientes, o para ti.'}</div>`:''}${e?`<p class="s m">Todas esas horas, a ${es(e,2)} € cada una, valen ${eur(mes*e)} al mes.</p>`:''}`;
+ txt=`Mi papeleo: ${h1(mes)} horas al mes.\nLo que más se lleva: ${A[0].n.toLowerCase()} (${h1(A[0].h*4.33)} h).\nSon ${es(ano/8,0)} jornadas de 8 horas al año.\n\nHecho con la calculadora de papeleo de Clutch`}
+function draw(){for(const k of['pac','eur','fijo','rec'])$(k).value=S[k];
+ $('tar').innerHTML=T.map((n,i)=>`<div class="f" style="margin-bottom:10px;flex-wrap:nowrap;justify-content:space-between"><label for="m${i}" style="font-size:16px;color:#fff">${n}</label><input class="num" id="m${i}" data-i="${i}" inputmode="decimal" style="width:96px;flex:none" value="${esc(S.m[i])}"></div>`).join('');out()}
+for(const k of['pac','eur','fijo'])$(k).oninput=e=>{S[k]=e.target.value;out()};$('rec').oninput=e=>{S.rec=+e.target.value;out()};
+$('tar').oninput=e=>{S.m[e.target.dataset.i]=e.target.value;out()};
+copiar('copiar',()=>txt,'cop');ini(ejemplo,vacio,draw);
+}</script>
+</body></html>
