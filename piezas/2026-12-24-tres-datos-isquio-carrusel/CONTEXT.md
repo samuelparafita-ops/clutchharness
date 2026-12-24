@@ -23,7 +23,7 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 - Quién publica: @clutch.system, en plural. Miércoles 30 de diciembre de 2026.
 - CTA: guardar. Sin palabra clave: la plantilla ISQUIO que prometía el guion no existe.
 - Diseño: el sistema de los carruseles ya publicados (fondo #000, Inter y JetBrains Mono). 0 créditos.
-- Cuidado: los umbrales se presentan como práctica habitual, no como regla, y el ACWR como alarma, con sus críticas. Verificar las tres fuentes al escribir el texto.
+- Cuidado: los umbrales se presentan como práctica habitual, no como regla, y sin cifra de ACWR. Fuentes comprobadas en [texto.md](texto.md).
 
 ## Publicación
 - Fecha y enlace:
