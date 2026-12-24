@@ -35,7 +35,7 @@ def take(k,txt,z,p,seeds):
     return best
 
 # Uso: python generar-voz.py g1,g2 1,2,3,4 (frases y semillas). El acento y el tono salen de muestra-viva.wav y el timbre de muestra-timbre.wav (reels de chat).
-# «Lamine» se escribe «Lamín» y «Clutch» «Clach» para que los diga bien; take(nombre, texto, nº de c/z, prompt, semillas) guarda la mejor toma.
+# «Lamine» se escribe «Lamín» para que lo diga bien. «Clutch» va a la inglesa (kləCH): con «Clach» sale mal, así que «Por eso hemos creado Clutch!» se grabó suelto con language='Auto', semilla 1, y se unió a g7; take(nombre, texto, nº de c/z, prompt, semillas) guarda la mejor toma.
 if __name__=='__main__':
     import sys
     G2='Era dos de diciembre. Camp Nou. El Barsa llevaba cuatro partidos en diez días. Lamín marcó... y poco después se llevó la mano al muslo, y se sentó en el césped.'

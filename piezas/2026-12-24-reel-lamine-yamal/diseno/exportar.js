@@ -1,4 +1,4 @@
-// node exportar.js foto t1,t2…  |  node exportar.js video [procesos] [hasta segundo]  · necesita tiempos.js (audio.py), lib/ y shots/ (ver texto.md)
+// node exportar.js foto t1,t2…  |  node exportar.js video [procesos] [hasta segundo] [desde segundo]  · necesita tiempos.js (audio.py), lib/ y shots/ (ver texto.md)
 const {chromium}=require('playwright'),{spawn,execSync}=require('child_process'),http=require('http'),fs=require('fs'),path=require('path');
 const root=path.resolve(__dirname,'../../..'),mime={html:'text/html',js:'text/javascript',json:'application/json',png:'image/png',woff2:"font/woff2"};
 const srv=http.createServer((q,r)=>{const f=path.join(root,decodeURIComponent(q.url.split('?')[0]));if(!f.startsWith(root)||!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':mime[f.split('.').pop()]||'application/octet-stream'});fs.createReadStream(f).pipe(r)});
@@ -8,6 +8,6 @@ const parte=async(k,a,z)=>{const [b,p]=await abre();const ff=spawn('ffmpeg',['-y
  for(let i=a;i<z;i++){await p.evaluate(t=>seek(t),i/30);if(!ff.stdin.write(await p.screenshot({type:'jpeg',quality:94})))await new Promise(r=>ff.stdin.once('drain',r))}ff.stdin.end();await new Promise(r=>ff.on('close',r));await b.close()};
 (async()=>{await new Promise(r=>srv.listen(0,r));fs.mkdirSync('partes',{recursive:true});
 if(process.argv[2]=='foto'){const [b,p]=await abre();for(const t of process.argv[3].split(',')){await p.evaluate(t=>seek(t),+t);await p.screenshot({path:`st_${t.padStart(5,'0')}.jpg`,type:'jpeg',quality:85})}await b.close()}
-else{const n=+process.argv[3]||3;const [b,p]=await abre(),f=Math.round((+process.argv[4]||await p.evaluate(()=>D))*30);await b.close();await Promise.all([...Array(n)].map((_,k)=>parte(k,Math.round(f*k/n),Math.round(f*(k+1)/n))));
+else{const n=+process.argv[3]||3;const [b,p]=await abre(),f=Math.round((+process.argv[4]||await p.evaluate(()=>D))*30),d=Math.round((+process.argv[5]||0)*30);await b.close();await Promise.all([...Array(n)].map((_,k)=>parte(k,d+Math.round((f-d)*k/n),d+Math.round((f-d)*(k+1)/n))));
  fs.writeFileSync('partes/l.txt',[...Array(n)].map((_,k)=>`file '${k}.mp4'`).join('\n'));execSync('ffmpeg -y -loglevel error -f concat -safe 0 -i partes/l.txt -c copy mudo.mp4')}
 srv.close()})()

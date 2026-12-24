@@ -47,10 +47,11 @@ export async function jugador(movs,{dor=true}={}){
   return piel(g,m)};
  const piel=(g,m)=>{const o=new T.SkinnedMesh(g,m);o.frustumCulled=false;o.castShadow=o.receiveShadow=true;o.bind(esq,new T.Matrix4());grupo.add(o);return o};
  const fan='diffuseColor.a*=mix(1.,.0,ghost);';
- // piel
- const mp=B0.material,skin=malla(Q,()=>true,mat({map:mp.map,normalMap:mp.normalMap,normalScale:new T.Vector2(.55,.55),roughness:.52,transparent:true},{color:`float ax=abs(vR.x);
-  if(ghost<.01){float cu=length(vec2(vR.x/.084,(vR.y-1.565)/(vR.z>-.03?.088:.060)));if(vR.y>.72&&vR.y<1.475&&ax<.345&&cu>1.12)discard;if(vR.y>.90&&vR.y<1.0)discard;if(vR.y<.375)discard;}
-  diffuseColor.rgb*=pac>.5?vec3(1.18,1.12,1.1):vec3(.80,.72,.68);`,luz:'outgoingLight+=vec3(.45,.55,1.)*fr*.9*ghost;diffuseColor.a=mix(1.,.07+fr*.7,ghost);'}));skin.renderOrder=3;
+ // piel; bajo el pelo se pinta el cuero cabelludo para que no se vea calva cuando agacha la cabeza
+ const cor=Math.max(...Q.map(q=>q[1])).toFixed(4),mp=B0.material,skin=malla(Q,()=>true,mat({map:mp.map,normalMap:mp.normalMap,normalScale:new T.Vector2(.55,.55),roughness:.52,transparent:true},{color:`float ax=abs(vR.x);
+  if(ghost<.01){float cu=length(vec2(vR.x/.084,(vR.y-1.565)/(vR.z>-.03?.088:.060)));if(vR.y>.72&&vR.y<1.475&&ax<.345&&cu>1.12)discard;if(vR.y>.90&&vR.y<1.0)discard;if(vR.y<(pac>.5?.135:.375))discard;}
+  float cue=0.;{float h=vR.y-${cor}+.235,fz=vR.z+.02,l=fz<0.?.060+.052*smoothstep(-.07,0.,fz):.112+.060*smoothstep(0.,.08,fz);if(ax<.12)cue=smoothstep(-.004,.006,h-l)*(1.-ghost);diffuseColor.rgb=mix(diffuseColor.rgb,pac>.5?vec3(.060,.024,.010):vec3(.012,.008,.006),cue);}
+  diffuseColor.rgb*=pac>.5?vec3(1.18,1.12,1.1):vec3(.80,.72,.68);`,luz:'outgoingLight=mix(outgoingLight,diffuseColor.rgb*1.4,cue);outgoingLight+=vec3(.45,.55,1.)*fr*.9*ghost;diffuseColor.a=mix(1.,.07+fr*.7,ghost);'}));skin.renderOrder=3;
  // camiseta
  const tors=suaviza(Q,q=>q[1]>.80&&q[1]<1.56&&Math.abs(q[0])<.42,40);
  for(let t=0;t<26;t++){const Z=tors.slice();for(let i=0;i<tors.length;i++)if(Q[i][1]>.82&&Q[i][1]<1.32&&Math.abs(Q[i][0])<.19){const a=[0,0,0];for(const v of N[i])for(let k=0;k<3;k++)a[k]+=tors[v][k];const f=.6*(1-ss(1.18,1.32,Q[i][1]));Z[i]=a.map((v,k)=>k==1?tors[i][1]:tors[i][k]*(1-f)+f*v/N[i].size)}for(let i=0;i<Z.length;i++)tors[i]=Z[i]}
@@ -71,16 +72,16 @@ export async function jugador(movs,{dor=true}={}){
   (q,w)=>{const u=1-ss(.62,.95,q[1]),d=(q[0]*w[0]<0?.45:1);return[w[0]*(.012+.030*u)*d,0,w[2]*(.012+.034*u)]});pan.renderOrder=5;
  // medias y botas
  const cal=suaviza(Q,q=>q[1]<.47&&q[1]>.13,10);
- const med=malla(cal,q=>q[1]<.50,mat({roughness:.9,transparent:true},{h:'sin(vR.y*900.)*.00012+ns(vR*vec3(14.,30.,14.))*.004',color:`if(vR.y>.405||vR.y<.096)discard;vec3 c=vec3(.007,.012,.060);if(vR.y>.355&&vR.y<.385)c=vec3(.33,.004,.045);if(vR.y>.366&&vR.y<.374)c=vec3(.92,.55,.03);if(pac>.5)c=vec3(.75);diffuseColor.rgb=c;`,luz:'outgoingLight+=diffuseColor.rgb*fr*.9;'+fan}),(q)=>.006+.006*ss(.12,.09,q[1]));med.renderOrder=4;
+ const med=malla(cal,q=>q[1]<.50,mat({roughness:.9,transparent:true},{h:'sin(vR.y*900.)*.00012+ns(vR*vec3(14.,30.,14.))*.004',color:`if(vR.y>(pac>.5?.165:.405)||vR.y<.096)discard;vec3 c=vec3(.007,.012,.060);if(vR.y>.355&&vR.y<.385)c=vec3(.33,.004,.045);if(vR.y>.366&&vR.y<.374)c=vec3(.92,.55,.03);if(pac>.5)c=vec3(.75);diffuseColor.rgb=c;`,luz:'outgoingLight+=diffuseColor.rgb*fr*.9;'+fan}),(q)=>.006+.006*ss(.12,.09,q[1]));med.renderOrder=4;
  const pie=suaviza(Q,q=>q[1]<.12,24,.30);
- const bot=malla(pie,q=>q[1]<.17,mat({roughness:.28,metalness:.05,transparent:true,polygonOffset:true,polygonOffsetFactor:-3,polygonOffsetUnits:-300},{color:`float az=vR.z;if(vR.y>.088+.035*smoothstep(.0,-.10,az))discard;vec3 c=vec3(.88,.90,.93);if(vR.y<.012)c=vec3(.95,.16,.05);if(abs(vR.x)>.13&&abs(vR.z+.01-vR.y*.5)<.012)c=vec3(.95,.16,.05);diffuseColor.rgb=c;`,luz:fan}),(q,w)=>[w[0]*.017,Math.max(w[1],0)*.014,w[2]*.020]);bot.renderOrder=7;
+ const bot=malla(pie,q=>q[1]<.17,mat({roughness:.28,metalness:.05,transparent:true,polygonOffset:true,polygonOffsetFactor:-3,polygonOffsetUnits:-300},{color:`float az=vR.z;if(vR.y>.088+.035*smoothstep(.0,-.10,az))discard;vec3 c=vec3(.88,.90,.93);if(pac>.5)c=vec3(.02,.05,.16);if(vR.y<.014)c=pac>.5?vec3(.85):vec3(.95,.16,.05);if(abs(vR.x)>.13&&abs(vR.z+.01-vR.y*.5)<.012)c=vec3(.95,.16,.05);diffuseColor.rgb=c;`,luz:fan}),(q,w)=>[w[0]*.017,Math.max(w[1],0)*.014,w[2]*.020]);bot.renderOrder=7;
  // ojos y cejas
  for(const k of['Eyes','Eyebrows']){const o=src[k],p=saca(o),g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(p,3));g.setIndex(o.geometry.index);for(const a of['uv','skinWeight'])g.setAttribute(a,o.geometry.attributes[a]);
   const si=o.geometry.attributes.skinIndex,s2=new Uint16Array(si.count*4);for(let i=0;i<s2.length;i++)s2[i]=bi[o.skeleton.bones[si.array[i]].name];g.setAttribute('skinIndex',new T.BufferAttribute(s2,4));g.computeVertexNormals();const m=k=='Eyes'?new T.MeshStandardMaterial({map:o.material.map,roughness:.2}):new T.MeshStandardMaterial({color:'#120b08',roughness:.9});const e=piel(g,m);e.name=k}
  // pelo corto y rizado: rizos sueltos sobre el cuero cabelludo
  const NQ=normales(Q),cab=[];let top=0;Q.forEach(q=>top=Math.max(top,q[1]));
  const tri=[];for(let i=0;i<ix.length;i+=3){const t=[0,1,2].map(k=>id[ix[i+k]]);const c=[0,1,2].map(k=>(Q[t[0]][k]+Q[t[1]][k]+Q[t[2]][k])/3);if(c[1]>top-.21&&Math.abs(c[0])<.12)tri.push([t,c])}
- let sd=5;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;const pelo=(x,y,z)=>{const h=y-(top-.235),fz=z+.02;return h>.112+ss(.0,.08,fz)*.060||(fz<0&&h>.060+ss(-.07,.0,fz)*.052)};
+ let sd=5;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;const pelo=(x,y,z)=>{const h=y-(top-.235)-(rnd()-.5)*.005,fz=z+.02;return h>.112+ss(.0,.08,fz)*.060||(fz<0&&h>.060+ss(-.07,.0,fz)*.052)};
  for(const [t,c] of tri){const a=Q[t[0]],b=Q[t[1]],d=Q[t[2]],e=V(b[0]-a[0],b[1]-a[1],b[2]-a[2]),f=V(d[0]-a[0],d[1]-a[1],d[2]-a[2]),ar=e.clone().cross(f).length()/2;let m=ar*150000;while(m>rnd()){m--;let u=rnd(),v=rnd();if(u+v>1){u=1-u;v=1-v}const p=a.map((q,k)=>q+(b[k]-q)*u+(d[k]-q)*v);if(!pelo(...p))continue;const nn=NQ[t[0]];cab.push([p,nn])}}
  const rz=new T.InstancedMesh(new T.TorusGeometry(.0062,.0026,5,9),new T.MeshStandardMaterial({color:'#16100d',roughness:.75}),cab.length),MM=new T.Matrix4(),qq=new T.Quaternion(),hi=inv[bi.Head];
  cab.forEach(([p,nn],i)=>{const al=ss(top-.10,top-.03,p[1]),o=-.001+rnd()*.013*al,s=.42+al*.75+rnd()*.3;qq.setFromEuler(new T.Euler(rnd()*6,rnd()*6,rnd()*6));MM.compose(V(p[0]+nn[0]*o,p[1]+nn[1]*o,p[2]+nn[2]*o),qq,V(s,s,s)).premultiply(hi);rz.setMatrixAt(i,MM)});rz.castShadow=true;rz.frustumCulled=false;hue[bi.Head].add(rz);
@@ -94,7 +95,7 @@ export async function jugador(movs,{dor=true}={}){
  const fib='ns(vec3(vR.x*160.,vR.y*7.,vR.z*160.))*.0035';
  const legs=piel(saque(leg),mat({color:'#8c3a34',roughness:.45,transparent:true},{h:fib,color:'diffuseColor.rgb*=.75+.5*ns(vec3(vR.x*160.,vR.y*7.,vR.z*160.));',luz:'if(ghost<.01)discard;diffuseColor.a=ghost;outgoingLight*=mix(1.,.42,glow);outgoingLight+=vec3(.5,.6,1.)*fr*.18;'}));legs.renderOrder=1;legs.castShadow=false;
  const ham=piel(saque(bf),mat({color:'#ff2a18',roughness:.35,transparent:true},{h:fib,luz:'if(ghost<.01)discard;outgoingLight=outgoingLight*(.9+glow*.5)+vec3(1.,.10,.04)*glow*(.45+pulse*1.1)+vec3(1.,.6,.35)*fr*glow;diffuseColor.a=ghost;'}));ham.renderOrder=2;ham.castShadow=false;
- const over=piel(ham.geometry,mat({color:'#000',transparent:true,depthTest:false,depthWrite:false,blending:T.AdditiveBlending},{luz:'outgoingLight=vec3(1.,.13,.05)*(.30+pulse*.75+fr*.5);diffuseColor.a=glow*(1.-ghost);'}));over.renderOrder=9;over.castShadow=over.receiveShadow=false;
+ const over=piel(ham.geometry,mat({color:'#000',transparent:true,depthTest:false,depthWrite:false,blending:T.AdditiveBlending},{luz:'outgoingLight=vec3(1.,.13,.05)*(.30+pulse*.75+fr*.5);diffuseColor.a=glow*(1.-ghost)*(1.-smoothstep(.79,.885,vR.y))*smoothstep(.475,.545,vR.y);'}));over.renderOrder=9;over.castShadow=over.receiveShadow=false;
  // movimiento: cada clip se muestrea a mano para poder mezclar, repetir y ralentizar sin perder un fotograma
  const clip={};for(const k of movs){const c=(await L.loadAsync(`lib/mov/${k}.glb`)).animations[0];clip[k]={d:c.duration,t:c.tracks.map(t=>[t.name,t.createInterpolant()])}}
  const paciente=b=>{U.pac.value=b?1:0;rz.material.color.set(b?'#4a2c18':'#16100d')};

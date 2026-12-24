@@ -10,12 +10,12 @@
 |---|---|---|
 | 0-5,2 s | Así se rompió Lamine Yamal. Y esa noche, su entrenador dijo que no era una lesión. | El 10 corre en el Camp Nou; en «rompió», cámara lenta, muslo encendido y una flecha que escribe «Bíceps femoral» |
 | 5,2-15,2 s | Era dos de diciembre. Camp Nou. El Barça llevaba cuatro partidos en diez días. Lamine marcó… y poco después se llevó la mano al muslo, y se sentó en el césped. | Fecha en las vallas, 1-2-3-4, el penalti, frena, se agarra el muslo y se sienta |
-| 15,2-22,2 s | Minuto sesenta y dos. Pidió el cambio. Y al acabar, su entrenador dijo: está cansado, no es una lesión. | Tablero del cambio y la cita de Flick |
+| 15,2-22,2 s | Minuto sesenta y dos. Pidió el cambio. Y al acabar, su entrenador dijo: está cansado, no es una lesión. | Tablero del cambio, «Pide el cambio» y la cita de Flick |
 | 22,2-27,1 s | Al día siguiente llegaron las pruebas. Bíceps femoral. Fuera hasta enero. | Pierna transparente, escáner y músculo marcado |
-| 27,1-39,1 s | Ahora piensa en tu paciente. Es jueves, y entrena solo. Nota un pinchazo… y se dice lo mismo: estoy cansado. No te avisa. Y tú te enteras el lunes, cuando ya no puede ni correr. | Corre en un parque; escribe «Me ha dado un pinchazo» y lo borra; de jueves a lunes |
+| 27,1-39,1 s | Ahora piensa en tu paciente. Es jueves, y entrena solo. Nota un pinchazo… y se dice lo mismo: estoy cansado. No te avisa. Y tú te enteras el lunes, cuando ya no puede ni correr. | Corre en un parque; escribe «Me ha dado un pinchazo» y lo borra; de jueves a lunes, sentado en el césped |
 | 39,1-47,1 s | Por eso hemos creado Clutch. Después de cada sesión, tu paciente marca su dolor desde un enlace. Y si pasa de cuatro, te salta un aviso. | Logo y capturas reales: escala de dolor, ficha y aviso |
 | 47,1-51,3 s | No es magia. Pero te enteras el jueves… y no el lunes. | JUEVES / LUNES tachado |
-| 51,3-55,6 s | Escribe ACCESO, y te damos treinta días de prueba gratis. | Logo y CTA |
+| 51,3-55,6 s | Escribe ACCESO, y te damos treinta días de prueba gratis. | Foto de Lamine fundida a negro, ACCESO y un comentario que se escribe solo |
 
 ## Caption
 
@@ -40,10 +40,12 @@ Clutch no tiene relación con Lamine Yamal ni con el FC Barcelona. Anatomía 3D:
 
 ## Para Samu
 - La oferta es de 30 días por decisión de Fabián (24-12-2026): vale para esta pieza y las nuevas; las anteriores se quedan con 15.
-- El futbolista es un muñeco genérico (Quaternius, CC0) con equipación azulgrana y «LAMINE YAMAL 10», a petición de Fabián; sin escudo, patrocinadores ni parecido de cara. Usar su nombre y los colores del club para vender una app tiene riesgo de derechos: Fabián está avisado. «Se rompió» es la forma coloquial; el club habla de «pequeña lesión», y así va en el caption.
+- El futbolista es un muñeco genérico (Quaternius, CC0) con equipación azulgrana y «LAMINE YAMAL 10», a petición de Fabián; sin escudo, patrocinadores ni parecido de cara. Usar su nombre y los colores del club para vender una app tiene riesgo de derechos: Fabián está avisado.
+- La foto del cierre la eligió Fabián (24-12-2026). Es de prensa, sin licencia conocida, con su cara, el escudo y los patrocinadores: no está en el repo, y conviene comprar la licencia o cambiarla antes de promocionar el reel como anuncio.
+- «Clutch» se pronuncia a la inglesa (kləCH), dicho por Fabián: vale para cualquier locución. «Se rompió» es la forma coloquial; el club habla de «pequeña lesión», y así va en el caption.
 - El guion no dice que Clutch evite lesiones ni que el Barça lo use.
 - Fabián pidió quitar del vídeo el aviso de IA: al subirlo hay que activar la etiqueta de IA de Instagram. La línea de BodyParts3D del caption es obligatoria por la licencia; la de CMU, el crédito que piden.
 - La voz no es Charon, la voz de marca. Es la «cercana» que eligió Fabián, en castellano, con un tono algo más alegre (24-12-2026).
 
 ## Rehacer
-En `diseno/`, con las fuentes de la carpeta del proyecto: descomprimir `fuente-3d/lib-v2.tar.gz`, copiar `fuente-voz/g*` a `voz/` y `fuente-musica/*.wav` a `musica/`, y las capturas de `carruseles/2026-12-22-app-por-dentro/fuente/capturas/` como `shots/`. Después `python audio.py` (sonido y tiempos), `node exportar.js video 4` (imagen, unos 8 min) y unir `mudo.mp4` y `audio.wav` con ffmpeg. `jugador.js` es el muñeco, `estadio.js` el campo y el parque, y `reel.html` las escenas.
+En `diseno/`, con las fuentes de la carpeta del proyecto: descomprimir `fuente-3d/lib-v2.tar.gz`, copiar `fuente-voz/g*` a `voz/` y `fuente-musica/*.wav` a `musica/`, y las capturas de `carruseles/2026-12-22-app-por-dentro/fuente/capturas/` como `shots/`, más `fuente-foto/cierre.png`. Después `python audio.py` (sonido y tiempos), `node exportar.js video 4` (imagen, unos 8 min) y unir `mudo.mp4` y `audio.wav` con ffmpeg. `jugador.js` es el muñeco, `estadio.js` el campo y el parque, y `reel.html` las escenas.
