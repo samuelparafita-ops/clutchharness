@@ -19,6 +19,6 @@ const path = require('path'), url = require('url');
   const v = await nav.newPage({ viewport: { width: 1200, height: 630 } });
   await v.goto(u('previa.html'));
   await v.evaluate(() => document.fonts.ready);
-  await v.locator('section').screenshot({ path: path.join(__dirname, '../web/previa.png') });
+  await v.locator('section').screenshot({ path: path.join(__dirname, '../web/previa.jpg'), type: 'jpeg', quality: 75 });
   await nav.close();
 })();
