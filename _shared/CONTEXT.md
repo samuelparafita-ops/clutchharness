@@ -18,6 +18,7 @@ Lo que no cambia de una pieza a otra. Los contratos de `pasos/` dicen qué fiche
 | [video/heygen.md](video/heygen.md) | cuándo y cómo usar HeyGen | |
 | [video/higgsfield.md](video/higgsfield.md) | modelos, costes y cómo se produce un vídeo en Higgsfield | se afina con cada vídeo |
 | [video/estilo.md](video/estilo.md) | cómo se dibujan los vídeos (nada realista): rasgos, coletillas, personajes, qué se rechaza | Samu aprueba los cambios |
+| [video/reel-animado.md](video/reel-animado.md) | formato «Reel animado» de Fabián: estructura, estilo y fallos que revisar | Fabián; pendiente de cerrar con Samu |
 | [video/estandar.md](video/estandar.md) | lo que todo vídeo lleva (voz, subtítulos, gancho, CTA, aviso de IA), zonas seguras y revisión final | se afina con cada vídeo |
 | [video/ctas.md](video/ctas.md) | las 3 CTA (síguenos, comenta PALABRA, acceso a la app): texto, voz, mecánica | los dos, a mano |
 | [video/montaje.md](video/montaje.md) | cómo se monta un vídeo con `_tools/montar.py` | |
