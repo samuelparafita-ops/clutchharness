@@ -8,25 +8,24 @@
 
 ## Post
 
-He creado esta calculadora de asimetría.
-Metes la fuerza y el CMJ a una pierna, derecha e izquierda.
-Y te avisa cuando el número te está engañando.
+La pierna sana te está engañando.
+40 operados de cruzado llegaban al 90 % de simetría.
+24 de ellos, en realidad, no llegaban: la sana también había bajado.
 
-Porque engaña más de lo que parece.
+He creado esta calculadora de asimetría para que no te pase.
 
-En un estudio con 70 operados de cruzado, a los 6 meses 40 llegaban al 90 % de simetría en fuerza y saltos.
-Lesionada contra sana. Lo de siempre.
+El dato sale de un estudio con 70 operados, a los 6 meses.
+Primero compararon la lesionada con la sana de ese día. Lo de siempre.
+Luego, con lo que daba la sana antes de operar.
 
-Luego compararon la lesionada con otra cosa: lo que daba la pierna sana antes de operar.
-
-24 de esos 40 ya no llegaban.
+Y ahí 24 de los 40 se quedaron fuera.
 
 La pierna sana también pierde durante la baja.
 Y si las dos bajan, la simetría sale bonita.
 
 Es un estudio pequeño, y el 90 % no garantiza nada. Pero ese número, solo, se queda corto.
 
-Con la calculadora ves:
+Metes la fuerza y el CMJ a una pierna, derecha e izquierda, y ves:
 
 → Las dos piernas en un radar, con la diferencia en cada test.
 → Cuánto le falta para llegar, en newtons o en centímetros.
@@ -55,7 +54,7 @@ Viene con un ejemplo de cruzado; escribe encima los datos de tu paciente. No se 
 ¿Con qué lesiones trabajas más?
 
 ## Para Samu
-- La primera línea es de Fabián (24-12). También pidió «asimetría»: cambia el nombre de la herramienta y la palabra clave, ASIMETRIA. La carpeta conserva el nombre antiguo.
+- El gancho lo eligió Fabián (24-12), y su frase «He creado esta calculadora de asimetría» va justo después. También pidió «asimetría»: cambia el nombre de la herramienta y la palabra clave, ASIMETRIA. La carpeta conserva el nombre antiguo.
 - La imagen junta el radar de la calculadora con capturas reales de la app (readiness, dolor, carga y criterios de fase), con datos de ejemplo.
 - 24-12: Fabián pidió fuerza por pierna, CMJ a una pierna y un radar con las dos superpuestas. Como cada test tiene su unidad, en cada eje el 100 % es la pierna que mejor sale y el centro es el 50 %. Exagera la diferencia a la vista; por eso la escala va escrita debajo.
 - Cortes del semáforo: 85 y 90 %, los de la app. El usuario los puede cambiar. Confirmar entre los dos antes de publicar.
