@@ -12,3 +12,4 @@
 - [Así es Clutch por dentro](2026-12-22-app-por-dentro-carrusel/CONTEXT.md) · instagram · fabian - Carrusel de 6 vídeos cortos con la app real en movimiento (avisos, ficha, carga, sesión, biblioteca) (borrador)
 - [La máquina que hacía llorar a los niños](2026-12-22-doug-dietz-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn con la historia de Doug Dietz (resonancias de GE), guardado para otro día (borrador)
 - [Redondo, el fichaje que pidió no cobrar](2026-12-22-redondo-milan-lab-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn, de la lesión de Redondo al Milan Lab y a medir antes de la lesión (borrador)
+- [10 herramientas gratis (lead magnets)](2026-12-24-lead-magnets/CONTEXT.md) · linkedin · fabian - Diez herramientas web gratis para captar fisios y preparadores, publicadas en Vercel (borrador)

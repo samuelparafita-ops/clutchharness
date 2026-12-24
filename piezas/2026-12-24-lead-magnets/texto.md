@@ -36,6 +36,8 @@ Viene con un ejemplo; escribe encima tus datos. No se guarda nada.
 - Validar Fabián: los criterios de vuelta al deporte y las tres sesiones de ejemplo (rodilla, isquio, tobillo).
 - Decisiones de la herramienta, no de un estudio: objetivo de adherencia del 80 % (editable) y las 10 preguntas del test.
 - Prueba gratis: 30 días, por ser piezas nuevas. Se cambia en `base/base.js`, constante `DIAS_PRUEBA`.
-- El bloque final del cuadrante espera la captura real de esa pantalla. El radar se quitó a petición de Fabián.
-- La captura del informe está en tema claro y las demás en oscuro.
+- El bloque final del cuadrante enseña el cuadrante real de la app (Rendimiento), con IMTP y velocidad máxima. El radar se quitó a petición de Fabián.
+- **Fallo en la app:** en Rendimiento, el cuadrante sale por defecto con el CMJ como «Eje fuerza» y el IMTP como «Eje velocidad». Así, un atleta con poca fuerza en el IMTP aparece como «Fuerte, déficit velocidad». Hay que darles la vuelta.
+- La app también deja elegir los tests de cada eje; IMTP y velocidad máxima es la pareja de la captura.
+- Las capturas del informe y del cuadrante están en tema claro y las demás en oscuro.
 - Fuera de esta tanda: semáforo del paciente y carga de la semana (falta decidir los cortes), vuelta a correr y error de medida (falta evidencia).
