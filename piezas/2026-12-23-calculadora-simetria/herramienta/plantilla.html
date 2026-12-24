@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Calculadora de asimetría</title>
+<meta name="claude:search" content="Calculadora de asimetría entre piernas (LSI) para fisios y readaptadores, hecha por Clutch. Se meten los tests de fuerza y salto (CMJ) de cada pierna y dibuja un radar con las dos superpuestas. Da el porcentaje de cada test con un semáforo, lo que falta para llegar al corte y un resumen para copiar. Fondo negro con acentos rojo y naranja. Limb symmetry index calculator.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,800&family=JetBrains+Mono:wght@700&display=swap">
+<style>
+:root{color-scheme:dark;--p:#1c1c1c;--l:#3a3a3a;--m:#b4b4b4;--a:#ff6049;--ok:#22c55e;--mid:#f5a524;--no:#ff6b6f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#000;color:#fff;font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+header,main,footer{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+header{padding-block:20px 24px}
+header img{height:44px;display:block;margin-bottom:22px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;letter-spacing:-.03em;font-weight:800;margin:0 0 10px;text-wrap:balance}
+h2{font-size:22px;line-height:1.2;letter-spacing:-.02em;margin:0 0 12px}
+p{margin:0 0 12px;max-width:66ch}.m{color:var(--m)}small,.s{font-size:14px}
+.n{font-family:"JetBrains Mono",monospace;font-weight:700}
+.g{display:grid;gap:20px;align-items:start}
+@media(min-width:1000px){.g{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.r{position:sticky;top:16px}}
+.c{background:var(--p);border-radius:16px;padding:clamp(16px,2.4vw,26px)}
+button,input,select,.b{font:inherit;color:#fff;background:#000;border:1px solid #6b6b6b;border-radius:10px;min-height:44px;padding:8px 12px}
+input,select{width:100%}button{cursor:pointer}
+button[aria-pressed=true]{background:#fff;color:#000;border-color:#fff;font-weight:600}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+.f{display:flex;flex-wrap:wrap;gap:8px}
+label{display:block;font-size:14px;color:var(--m)}label input,label select{margin-top:4px;color:#fff;font-size:16px}
+.top{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0 4px}
+.t{border-top:1px solid var(--l);padding:16px 0}
+.th{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;margin-bottom:10px}
+.th input{border-color:transparent;background:none;font-weight:600;padding-left:0;text-overflow:ellipsis}
+.th input:hover,.th input:focus{border-color:#6b6b6b;padding-left:12px}
+.v{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:end}
+.v input{font-family:"JetBrains Mono",monospace;font-size:18px}
+.o{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.o input{width:92px}.o select{width:auto;flex:1 1 170px;max-width:230px}.o button{margin-left:auto}
+.o input,.o select,.o button{font-size:16px;color:var(--m);border-color:var(--l)}
+.d{border:0;padding:6px 0 0}.d summary{font-size:14px;font-weight:400;color:var(--m);padding-block:5px}
+#ver{display:none}@media(max-width:999px){#ver{display:inline-flex}}
+.pill{font-size:20px;white-space:nowrap}
+.ok{color:var(--ok)}.mid{color:var(--mid)}.no{color:var(--no)}.nil{color:#8f8f8f}
+.rad{margin:14px 0}.rad svg{display:block;width:100%}.rad text{font:600 13px Inter,sans-serif;fill:#fff}.rad .e2{fill:var(--m);font-weight:400}
+.leg{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px}.leg span::before{content:"";box-sizing:border-box;display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px;vertical-align:-1px;background:var(--a)}.leg span+span::before{background:none;border:3px solid #fff}
+.big{font-size:clamp(64px,9vw,96px);line-height:1;letter-spacing:-.05em}
+.ax{position:relative;height:30px;margin:4px 0 2px}
+.ax i{position:absolute;top:14px;left:0;right:0;height:2px;background:#4a4a4a}
+.ax u{position:absolute;top:4px;bottom:4px;width:2px;background:#8a8a8a}
+.ax b{position:absolute;top:7px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:currentColor}
+.ax b.h{background:var(--p);border:3px solid currentColor}
+.row{padding:12px 0;border-top:1px solid var(--l)}
+.sc{position:relative;height:20px;font-size:13px;color:var(--m)}.sc span{position:absolute;transform:translateX(-50%)}
+.al{background:#fff;color:#000;border-radius:12px;padding:14px 16px;margin:14px 0}.al b{display:block;font-size:18px;line-height:1.25;margin-bottom:4px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Inter,sans-serif;background:#000;border-radius:12px;padding:14px;margin:12px 0}
+.b{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:var(--a);border-color:var(--a);color:#000;font-weight:600;padding:10px 20px}
+details{border-top:1px solid var(--l);padding-top:12px}summary{cursor:pointer;min-height:32px;font-weight:600}
+.cta{margin:20px 0;background:linear-gradient(100deg,#ff3734,#ff8f4c);color:#000;display:grid;gap:22px;align-items:center}
+.cta h2{font-size:clamp(26px,3.6vw,38px);letter-spacing:-.03em;font-weight:800}.cta .b{background:#000;color:#fff;border-color:#000}
+.cta img{width:100%;display:block;border-radius:12px}figure{margin:0}figcaption{font-size:14px;margin-top:6px}
+@media(min-width:800px){.cta{grid-template-columns:1fr 1fr}}
+footer{padding-block:4px 40px}footer a{color:#fff}
+.e{display:grid;gap:20px}@media(min-width:800px){.e{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style></head><body>
+<header><img src="__LOGO__" alt="Clutch">
+<h1>¿Está lista esa pierna para volver?</h1>
+<p class="m">Mete los tests de fuerza y salto de cada pierna. Verás en un radar la diferencia en cada uno, qué falta y un resumen listo para enviar.</p></header>
+<main><div class="g">
+<section class="c" aria-label="Tests">
+<h2>Tests del paciente</h2>
+<div class="f" id="zonas" role="group" aria-label="Batería de tests"></div>
+<div class="top"><label>Iniciales o código<input id="quien" maxlength="30" autocomplete="off" placeholder="Opcional"></label>
+<label>Pierna lesionada<select id="lado"><option>Derecha</option><option>Izquierda</option></select></label></div>
+<p class="s m" id="ej" style="margin:10px 0 14px">Datos de ejemplo. Escribe encima los tuyos o elige otra batería. «Sana, antes» es opcional: su medida previa a la lesión o a la operación.</p>
+<div id="tests"></div>
+<div class="f" style="margin-bottom:16px"><button id="mas">Añadir test</button><button id="vaciar">Vaciar valores</button><button id="undo" hidden>Deshacer</button><a class="b" id="ver" href="#resultado">Ver resultado</a></div>
+<details><summary>Cambiar los cortes del semáforo</summary>
+<div class="top" style="margin:8px 0"><label>Rojo por debajo de (%)<input id="lo" inputmode="numeric" value="85"></label><label>Verde desde (%)<input id="hi" inputmode="numeric" value="90"></label></div>
+<p class="s m" id="cerr" role="status"></p></details>
+</section>
+<div class="r" id="resultado"><section class="c" aria-label="Resultado"><div id="res" aria-live="polite"></div></section>
+<section class="c" style="margin-top:20px"><h2>Resumen para enviar</h2>
+<div class="f" role="group" aria-label="Destinatario"><button id="para-m" aria-pressed="true">Para el médico</button><button id="para-p" aria-pressed="false">Para el paciente</button></div>
+<pre id="msg" tabindex="0"></pre><button class="b" id="copiar">Copiar resumen</button> <span class="s" id="cop" role="status"></span>
+<p class="s m" style="margin:12px 0 0">Los datos no salen de tu navegador. Al cerrar la página, se borran.</p></section></div>
+</div>
+<section class="c cta"><div><h2>Aquí se borra. En Clutch se queda.</h2>
+<p>Guardas cada test en la ficha del paciente y la simetría se calcula sola. Dentro de tres meses, cuando necesites la medida anterior, la tienes. Junto a su dolor, su carga y su programación.</p>
+<a class="b" id="cta" href="https://wa.link/xaqfqd" target="_blank" rel="noopener"></a>
+<p class="s" style="margin:12px 0 0">Lanzamiento esperado: 21 de enero de 2027. Te contestamos por WhatsApp.</p></div>
+<figure><img src="__CRIT__" alt="Criterios de una fase en Clutch: LSI de Nordic marcado, sprint sin dolor pendiente y velocidad máxima marcada"><figcaption>Los criterios de una fase en la app, con datos de ejemplo.</figcaption></figure></section>
+</main>
+<footer><h2>Cómo leer el resultado</h2><div class="e">
+<p class="s m"><b style="color:#fff">El cálculo.</b> Lesionada ÷ sana × 100. El radar compara las dos piernas de hoy. En los tests de tiempo, donde menos es mejor, se invierte. El color sale del peor de los dos porcentajes: frente a la sana de hoy y frente a su medida anterior.</p>
+<p class="s m"><b style="color:#fff">Por qué pedimos la medida anterior.</b> En un estudio con 70 pacientes operados de cruzado, 40 llegaban al 90 % comparando con la sana a los 6 meses. 24 de esos 40 no llegaban al compararlos con la sana medida antes de operar. Es un estudio pequeño y sus autores lo dan como preliminar. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5483854" target="_blank" rel="noopener">Wellsandt y cols., 2017</a></p>
+<p class="s m"><b style="color:#fff">Lo que no te dice.</b> El 90 % es un corte habitual, no una garantía, y cada test tiene su error de medida. Esto no es un alta: dolor, confianza, exposición al deporte y tiempo de recuperación los valoras tú.</p></div></footer>
+<script>{
+// ---- Ajustes fáciles de cambiar ----
+const DIAS_PRUEBA=15; // días de prueba gratis que anuncia el botón
+const $=i=>document.getElementById(i);
+// [test, unidad, menos es mejor]
+const Z={'Fuerza y CMJ':[['Fuerza de cuádriceps','N·m'],['Fuerza de isquios','N·m'],['Fuerza de aductores','N'],['Fuerza de abductores','N'],['Fuerza de gemelo','N'],['CMJ a una pierna','cm']],
+Cruzado:[['Fuerza de cuádriceps','N·m'],['Fuerza de isquios','N·m'],['Salto horizontal a una pierna','cm'],['Triple salto a una pierna','cm'],['CMJ a una pierna','cm'],['6 metros a una pierna','s',1]],
+Isquio:[['Nórdico, fuerza excéntrica','N'],['Isométrico de isquios a 90/90','N'],['Puente a una pierna','reps'],['Extensión activa de rodilla','°'],['CMJ a una pierna','cm'],['Salto horizontal a una pierna','cm']],
+'Tobillo y gemelo':[['Elevaciones de talón a una pierna','reps'],['Dorsiflexión en carga','cm'],['Equilibrio en Y, anterior','cm'],['CMJ a una pierna','cm'],['Saltos laterales, tiempo','s',1]],
+'Aductor y cadera':[['Aducción isométrica','N'],['Abducción isométrica','N'],['Flexión de cadera isométrica','N'],['Rotación interna de cadera','°'],['Salto lateral a una pierna','cm']]};
+const mk=z=>Z[z].map(([n,u,inv])=>({n,u,inv:!!inv,d:'',i:'',a:''}));
+let S={zona:'Fuerza y CMJ',quien:'',lado:'Derecha',lo:85,hi:90,para:'m',ej:true,t:mk('Fuerza y CMJ')};
+[['182','200','232'],['118','124',''],['296','310',''],['322','318',''],['905','1040',''],['15,2','17,8','']].forEach((v,k)=>[S.t[k].d,S.t[k].i,S.t[k].a]=v);
+let prev=null;
+const num=x=>{const s=String(x).trim();if(!/^\d+([.,]\d+)?$/.test(s))return null;const v=+s.replace(',','.');return v>0?v:null};
+const es=(v,d=1)=>v.toLocaleString('es-ES',{maximumFractionDigits:d});
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+// Se redondea hacia abajo: un 89,6 % no puede aparecer como 90 % en ámbar.
+const pc=v=>Math.floor(v+1e-9);
+const band=v=>v>=S.hi-1e-9?'ok':v>=S.lo-1e-9?'mid':'no';
+const PAL={ok:'En verde',mid:'En ámbar',no:'En rojo'};
+const der=()=>S.lado==='Derecha';
+function calc(t){const L=der()?t.d:t.i,O=der()?t.i:t.d,l=num(L),s=num(O),a=num(t.a);if(!l||!s)return null;
+ const q=ref=>(t.inv?ref/l:l/ref)*100,h=q(s),p=a?q(a):null,w=p===null?h:Math.min(h,p);
+ const ref=p!==null&&p<h?a:s,dec=Math.max(l<20?1:0,...[L,O,t.a].map(v=>(String(v).trim().split(/[.,]/)[1]||'').length)),k=10**dec;
+ const obj=t.inv?Math.floor(ref/(S.hi/100)*k+1e-6)/k:Math.ceil(ref*S.hi/100*k-1e-6)/k;
+ return{t,l,s,h,p,w,b:band(w),ant:p!==null&&p<h,obj,falta:Math.abs(obj-l),dec,eng:p!==null&&band(h)==='ok'&&band(p)!=='ok'}}
+const nombre=t=>t.n.trim()||'Test sin nombre';
+const x=v=>Math.max(2,Math.min(98,(v-50)/70*100));
+// Radar: en cada test, 100 % = la pierna que mejor sale. El centro es el 50 %.
+const corto=t=>{const s=nombre(t).replace(/^Fuerza de /,'').replace(/ a una pierna/,'').replace(/ isométrica$/,'').replace(/,.*$/,'');return s[0].toUpperCase()+s.slice(1)};
+const parte=s=>s.split(' ').reduce((a,w)=>{const u=a[a.length-1];if(u&&(u+' '+w).length<=11)a[a.length-1]=u+' '+w;else a.push(w);return a},[]).slice(0,3);
+function radar(V){
+ if(V.length<3)return'<p class="s m">El radar aparece con tres tests rellenos o más.</p>';
+ const W=Math.max(250,$('res').clientWidth),rr=Math.min(W/2-82,140),H=rr*2+118,cx=W/2,cy=H/2,N=V.length;
+ const pt=(i,v)=>{const a=-Math.PI/2+i*2*Math.PI/N,q=rr*Math.max(0,Math.min(1,(v-50)/50));return[cx+q*Math.cos(a),cy+q*Math.sin(a)]};
+ const pol=f=>V.map((r,i)=>pt(i,f(r)).map(c=>c.toFixed(1)).join()).join(' ');
+ const L=r=>Math.min(100,r.h),O=r=>Math.min(100,1e4/r.h),lad=['derecha','izquierda'],les=der()?0:1;
+ let g='';for(const v of[60,70,80,90,100])g+=`<polygon points="${pol(()=>v)}" fill="none" stroke="${v===100?'#777':'#3d3d3d'}"/>`;
+ V.forEach((r,i)=>{const[a,b]=pt(i,100);g+=`<path d="M${cx} ${cy}L${a} ${b}" stroke="#3d3d3d"/>`});
+ g+=`<polygon points="${pol(O)}" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-width="2.5"/><polygon points="${pol(L)}" fill="#ff6049" fill-opacity=".35" stroke="#ff6049" stroke-width="2.5"/>`;
+ const dif=r=>{const w=Math.round(100-Math.min(r.h,1e4/r.h));return w<1?'Igual':`${lad[r.h<100?les:1-les]==='derecha'?'Der.':'Izq.'} \u2212${w} %`};
+ V.forEach((r,i)=>{const[a,b]=pt(i,O(r)),[c,d]=pt(i,L(r));g+=`<circle cx="${a}" cy="${b}" r="5" fill="#1c1c1c" stroke="#fff" stroke-width="2.5"/><circle cx="${c}" cy="${d}" r="5" fill="#ff6049"/>`;
+  const t=-Math.PI/2+i*2*Math.PI/N,x0=Math.cos(t),y0=Math.sin(t),X=cx+(rr+12)*x0,ls=[...parte(corto(r.t)),dif(r)],an=Math.abs(x0)<.2?'middle':x0>0?'start':'end';
+  const h0=ls.length*16,Y=cy+(rr+12)*y0+(y0<-.9?-h0+12:y0>.9?12:-h0/2+12);
+  g+=ls.map((s,k)=>`<text x="${X}" y="${Y+k*16}" text-anchor="${an}"${k===ls.length-1?` style="fill:var(--${band(Math.min(r.h,1e4/r.h))})"`:''}>${esc(s)}</text>`).join('')});
+ return`<div class="rad"><div class="leg"><span>${lad[les][0].toUpperCase()+lad[les].slice(1)} (lesionada)</span><span>${lad[1-les][0].toUpperCase()+lad[1-les].slice(1)}</span></div><svg height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Radar por piernas. ${V.map(r=>esc(nombre(r.t))+': '+dif(r)).join('; ')}">${g}</svg><p class="s m" style="margin:0">En cada test, el borde es la pierna que mejor sale (100 %) y el centro, el 50 %. Debajo del nombre, cuánto le falta a la otra.</p></div>`}
+function out(){
+ const R=S.t.map(calc);
+ S.t.forEach((t,i)=>{const e=$('p'+i),r=R[i];if(!e)return;
+  const mal=['d','i','a'].some(k=>String(t[k]).trim()&&num(t[k])===null);
+  e.className='n pill '+(r&&!mal?r.b:'nil');e.textContent=mal?'Revisa':r?pc(r.w)+'\u202f%':'–';
+  for(const k of['d','i','a']){const c=$(k+i);c.setAttribute('aria-invalid',!!(String(t[k]).trim()&&num(t[k])===null))}});
+ const V=R.filter(Boolean).sort((a,b)=>a.w-b.w),el=$('res');
+ if(!V.length){el.innerHTML='<h2>Aún no hay resultado</h2><p class="m">Rellena las dos piernas en al menos un test.</p>';$('msg').textContent='Rellena un test para ver el resumen.';$('copiar').disabled=true;return}
+ $('copiar').disabled=false;
+ const m=V[0],n=V.length,ok=V.filter(r=>r.b==='ok').length;
+ const tit=m.b==='ok'?(n>1?`Los ${n} tests llegan a tu corte`:'El test llega a tu corte'):m.b==='mid'?'Cerca, pero aún no llega a tu corte':'Todavía hay una diferencia clara';
+ const en=V.filter(r=>r.eng);
+ el.innerHTML=`<h2>${tit}</h2><div class="n big ${m.b}">${pc(m.w)} %</div><p>El más bajo: ${esc(nombre(m.t))}${m.ant?', frente a su medida anterior':''}. ${ok} de ${n} en verde.</p>`+radar(R.filter(Boolean))+
+ en.map(r=>`<div class="al"><b>Ojo: la simetría engaña en ${esc(nombre(r.t))}</b>Llega al ${pc(r.h)} % de la sana de hoy, pero solo al ${pc(r.p)} % de lo que daba la sana antes. La sana también da menos que antes.</div>`).join('')+
+ `<div class="sc" style="margin-top:14px"><span style="left:${x(S.lo)}%;transform:translateX(-100%)">${S.lo} %</span><span style="left:${x(S.hi)}%;transform:none">${S.hi} %</span></div>`+
+ V.map(r=>`<div class="row"><div class="f" style="justify-content:space-between;flex-wrap:nowrap"><b>${esc(nombre(r.t))}</b><span class="n ${r.b}" style="white-space:nowrap">${pc(r.w)} %</span></div>
+ <div class="ax ${r.b}" role="img" aria-label="${pc(r.h)} % frente a la sana${r.p!==null?', '+pc(r.p)+' % frente a la medida anterior':''}"><i></i><u style="left:${x(S.lo)}%"></u><u style="left:${x(S.hi)}%"></u>${r.p!==null?`<b class="h" style="left:${x(r.h)}%"></b><b style="left:${x(r.p)}%"></b>`:`<b style="left:${x(r.h)}%"></b>`}</div>
+ <span class="s m">Derecha ${es(der()?r.l:r.s,2)}, izquierda ${es(der()?r.s:r.l,2)} ${esc(r.t.u)}. ${r.b==='ok'?(r.h>110?'La lesionada supera claramente a la sana: revisa la medición o la pierna sana.':PAL.ok+'.'):`${PAL[r.b]}. ${r.t.inv?'Tiene que bajar a':'Tiene que llegar a'} ${es(r.obj,r.dec)} ${esc(r.t.u)}: ${r.t.inv?'le sobran':'le faltan'} ${es(r.falta,r.dec)}.`}${r.p!==null?` Punto hueco: frente a la sana de hoy (${pc(r.h)} %). Punto lleno: frente a la anterior (${pc(r.p)} %).`:''}</span></div>`).join('');
+ $('msg').textContent=msg(V,m,ok)}
+function msg(V,m,ok){
+ const q=S.quien.trim(),L=S.lado.toLowerCase(),f=new Date().toLocaleDateString('es-ES'),n=V.length;
+ if(S.para==='m')return`Asimetría entre piernas${q?' · '+q:''} · ${f}
+Pierna lesionada: ${L}. Tests: ${S.zona==='Fuerza y CMJ'?'fuerza y CMJ':S.zona.toLowerCase()}.
+
+${V.map(r=>`- ${nombre(r.t)}: ${pc(r.h)} % de la sana (${es(r.l,2)} / ${es(r.s,2)} ${r.t.u})${r.p!==null?`; ${pc(r.p)} % de la medida anterior de la sana (${es(num(r.t.a),2)} ${r.t.u})`:''}`).join('\n')}
+
+${ok} de ${n} ${n>1?'tests llegan':'test llega'} al corte del ${S.hi} %.${m.b!=='ok'?`\nPrioridad: ${nombre(m.t)}. Objetivo: ${es(m.obj,m.dec)} ${m.t.u}.`:''}
+Es un dato más para decidir, no un alta.
+
+Hecho con la calculadora de asimetría de Clutch`;
+ const F=V.filter(r=>r.b!=='ok');
+ return`Hola. Te cuento cómo han salido los tests de hoy (${f}).
+
+${F.length?`Tu pierna ${L} ya cumple en ${ok} de ${n}. Todavía nos falta en:
+${F.map(r=>`- ${nombre(r.t)}: vas por el ${pc(r.w)} % y buscamos el ${S.hi} %.`).join('\n')}
+
+Es en lo que vamos a trabajar ahora.`:`Tu pierna ${L} llega al ${S.hi} % en ${n>1?`los ${n} tests`:'el test'} que hemos medido.`} La vuelta la decidimos juntos, mirando también cómo te encuentras.
+
+Hecho con la calculadora de asimetría de Clutch`}
+function draw(){
+ $('zonas').innerHTML=Object.keys(Z).map((z,i)=>`<button id="z${i}" data-z="${z}" aria-pressed="${z===S.zona}">${z}</button>`).join('');
+ $('tests').innerHTML=S.t.map((t,i)=>`<div class="t"><div class="th"><input id="n${i}" data-i="${i}" data-k="n" value="${esc(t.n)}" maxlength="60" aria-label="Nombre del test" placeholder="Nombre del test"><span id="p${i}"></span></div>
+ <div class="v">${[['d','Derecha'],['i','Izquierda'],['a','Sana, antes']].map(([k,e])=>`<label>${e}<input id="${k}${i}" data-i="${i}" data-k="${k}" value="${esc(t[k])}" inputmode="decimal" autocomplete="off" maxlength="8"></label>`).join('')}</div>
+ <details class="d"${t.n?'':' open'}><summary>${t.u?'En '+esc(t.u)+'. ':''}Editar test</summary><div class="o"><input id="u${i}" data-i="${i}" data-k="u" value="${esc(t.u)}" maxlength="8" aria-label="Unidad" placeholder="Unidad"><select id="dir${i}" data-i="${i}" aria-label="Sentido del test"><option value="0">Más es mejor</option><option value="1"${t.inv?' selected':''}>Menos es mejor</option></select><button data-x="${i}" aria-label="Quitar ${esc(nombre(t))}">Quitar</button></div></details></div>`).join('');
+ $('quien').value=S.quien;$('lado').value=S.lado;$('lo').value=S.lo;$('hi').value=S.hi;$('ej').hidden=!S.ej;$('undo').hidden=!prev;
+ for(const k of['m','p'])$('para-'+k).setAttribute('aria-pressed',S.para===k);out()}
+const save=()=>{prev=JSON.stringify(S)};
+$('tests').addEventListener('input',e=>{const d=e.target.dataset;if(!d.i)return;const t=S.t[d.i];if(d.k)t[d.k]=e.target.value;else t.inv=e.target.value==='1';out()});
+$('tests').addEventListener('click',e=>{const i=e.target.dataset.x;if(i===undefined)return;save();S.t.splice(+i,1);draw()});
+$('zonas').addEventListener('click',e=>{const z=e.target.dataset.z;if(!z)return;save();S.zona=z;S.t=mk(z);S.ej=false;draw()});
+$('mas').onclick=()=>{save();S.t.push({n:'',u:'',inv:false,d:'',i:'',a:''});draw();$('n'+(S.t.length-1)).focus()};
+$('vaciar').onclick=()=>{save();S.t.forEach(t=>t.d=t.i=t.a='');S.quien='';S.ej=false;draw()};
+$('undo').onclick=()=>{if(prev){S=JSON.parse(prev);prev=null;draw()}};
+$('quien').oninput=e=>{S.quien=e.target.value;out()};$('lado').onchange=e=>{S.lado=e.target.value;out()};
+const cor=()=>{const l=num($('lo').value),h=num($('hi').value),v=l&&h&&l>=50&&h<=100&&l<h;$('cerr').textContent=v?'':'El rojo tiene que ser menor que el verde, entre 50 y 100.';if(v){S.lo=l;S.hi=h;out()}};
+$('lo').oninput=$('hi').oninput=cor;
+for(const k of['m','p'])$('para-'+k).onclick=()=>{S.para=k;draw()};
+$('copiar').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').textContent);$('cop').textContent='Copiado'}catch{const r=document.createRange();r.selectNodeContents($('msg'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('cop').textContent='Texto seleccionado: cópialo'}setTimeout(()=>$('cop').textContent='',3000)};
+$('cta').textContent=`Pide tus ${DIAS_PRUEBA} días de prueba gratis`;
+const hot=window.claude?.hot;hot?.snapshot?.(()=>S);
+let ancho=0;const ro=new ResizeObserver(()=>{const w=$('res').clientWidth;if(w!==ancho){ancho=w;out()}});ro.observe($('res'));
+const start=d=>{if(d?.t?.every(t=>'d'in t))S=d;draw()};
+if(hot?.ready)hot.ready(start);else start(hot?.data);
+}</script></body></html>
