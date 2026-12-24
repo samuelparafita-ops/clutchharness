@@ -1,43 +1,43 @@
-# Texto · Calculadora de simetría
+# Texto · Calculadora de asimetría
 
-- **Título y fecha:** Calculadora de simetría · 2026-12-23
+- **Título y fecha:** Calculadora de asimetría · 2026-12-23
 - **Canal:** LinkedIn (perfil de Fabián, en singular)
 - **Estado:** borrador → para revisión de Samu
-- **Imagen:** 4:5, 2160×2700: `node diseno/exportar.js salida.png`. PNG en la carpeta del proyecto: `linkedin/2026-12-23-calculadora-simetria/clutch-linkedin-simetria.png`
+- **Imagen:** 4:5, 2160×2700: `node diseno/exportar.js salida.png`. PNG en la carpeta del proyecto: `linkedin/2026-12-23-calculadora-simetria/clutch-linkedin-asimetria.png`
 - **Créditos gastados:** 0
 
 ## Post
 
-Tu paciente llega al 90 % de simetría.
-Es el corte que usamos casi todos para la vuelta.
-Y aun así, ese número te puede estar engañando.
+He creado esta calculadora de asimetría.
+Metes la fuerza y el CMJ a una pierna, derecha e izquierda.
+Y te avisa cuando el número te está engañando.
 
-Lo vieron en un estudio con 70 operados de cruzado.
+Porque engaña más de lo que parece.
 
-A los 6 meses, 40 llegaban al 90 % en fuerza y saltos.
+En un estudio con 70 operados de cruzado, a los 6 meses 40 llegaban al 90 % de simetría en fuerza y saltos.
 Lesionada contra sana. Lo de siempre.
 
 Luego compararon la lesionada con otra cosa: lo que daba la pierna sana antes de operar.
 
 24 de esos 40 ya no llegaban.
 
-Porque la pierna sana también pierde durante la baja.
+La pierna sana también pierde durante la baja.
 Y si las dos bajan, la simetría sale bonita.
 
 Es un estudio pequeño, y el 90 % no garantiza nada. Pero ese número, solo, se queda corto.
 
-Así que he hecho una calculadora.
+Con la calculadora ves:
 
-Metes la fuerza y el CMJ a una pierna, derecha e izquierda.
-Y ves las dos piernas en un radar, con la diferencia en cada test.
-Cuánto le falta para llegar. En newtons o en centímetros, no en sensaciones.
-Y si tienes la medida anterior, te avisa cuando la simetría engaña.
+→ Las dos piernas en un radar, con la diferencia en cada test.
+→ Cuánto le falta para llegar, en newtons o en centímetros.
+→ Un aviso si la simetría engaña, cuando tienes la medida anterior.
+→ Un resumen para copiar y mandar al médico o al paciente.
 
-Al final sale un resumen para copiar y mandar al médico o al paciente.
+Es una parte de lo que estoy construyendo con Clutch: los tests, el dolor y la carga de cada paciente, en el mismo sitio.
 
-Es gratis y sin registro.
+La calculadora es gratis y sin registro.
 
-Comenta SIMETRIA y te la envío.
+Comenta ASIMETRIA y te la envío.
 
 Elite decisions. Zero noise.
 
@@ -55,6 +55,8 @@ Viene con un ejemplo de cruzado; escribe encima los datos de tu paciente. No se 
 ¿Con qué lesiones trabajas más?
 
 ## Para Samu
+- La primera línea es de Fabián (24-12). También pidió «asimetría»: cambia el nombre de la herramienta y la palabra clave, ASIMETRIA. La carpeta conserva el nombre antiguo.
+- La imagen junta el radar de la calculadora con capturas reales de la app (readiness, dolor, carga y criterios de fase), con datos de ejemplo.
 - 24-12: Fabián pidió fuerza por pierna, CMJ a una pierna y un radar con las dos superpuestas. Como cada test tiene su unidad, en cada eje el 100 % es la pierna que mejor sale y el centro es el 50 %. Exagera la diferencia a la vista; por eso la escala va escrita debajo.
 - Cortes del semáforo: 85 y 90 %, los de la app. El usuario los puede cambiar. Confirmar entre los dos antes de publicar.
 - El color sale del peor porcentaje: frente a la sana de hoy o frente a la medida anterior. Es una decisión de esta herramienta, no de la app: confirmar.

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
-<title>Calculadora de simetría</title>
-<meta name="claude:search" content="Calculadora de simetría entre piernas (LSI) para fisios y readaptadores, hecha por Clutch. Se meten los tests de fuerza y salto (CMJ) de cada pierna y dibuja un radar con las dos superpuestas. Da el porcentaje de cada test con un semáforo, lo que falta para llegar al corte y un resumen para copiar. Fondo negro con acentos rojo y naranja. Limb symmetry index calculator.">
+<title>Calculadora de asimetría</title>
+<meta name="claude:search" content="Calculadora de asimetría entre piernas (LSI) para fisios y readaptadores, hecha por Clutch. Se meten los tests de fuerza y salto (CMJ) de cada pierna y dibuja un radar con las dos superpuestas. Da el porcentaje de cada test con un semáforo, lo que falta para llegar al corte y un resumen para copiar. Fondo negro con acentos rojo y naranja. Limb symmetry index calculator.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,800&family=JetBrains+Mono:wght@700&display=swap">
 <style>
@@ -159,7 +159,7 @@ function out(){
  $('msg').textContent=msg(V,m,ok)}
 function msg(V,m,ok){
  const q=S.quien.trim(),L=S.lado.toLowerCase(),f=new Date().toLocaleDateString('es-ES'),n=V.length;
- if(S.para==='m')return`Simetría entre piernas${q?' · '+q:''} · ${f}
+ if(S.para==='m')return`Asimetría entre piernas${q?' · '+q:''} · ${f}
 Pierna lesionada: ${L}. Tests: ${S.zona==='Fuerza y CMJ'?'fuerza y CMJ':S.zona.toLowerCase()}.
 
 ${V.map(r=>`- ${nombre(r.t)}: ${pc(r.h)} % de la sana (${es(r.l,2)} / ${es(r.s,2)} ${r.t.u})${r.p!==null?`; ${pc(r.p)} % de la medida anterior de la sana (${es(num(r.t.a),2)} ${r.t.u})`:''}`).join('\n')}
@@ -167,7 +167,7 @@ ${V.map(r=>`- ${nombre(r.t)}: ${pc(r.h)} % de la sana (${es(r.l,2)} / ${es(r.s,2
 ${ok} de ${n} ${n>1?'tests llegan':'test llega'} al corte del ${S.hi} %.${m.b!=='ok'?`\nPrioridad: ${nombre(m.t)}. Objetivo: ${es(m.obj,m.dec)} ${m.t.u}.`:''}
 Es un dato más para decidir, no un alta.
 
-Hecho con la calculadora de simetría de Clutch`;
+Hecho con la calculadora de asimetría de Clutch`;
  const F=V.filter(r=>r.b!=='ok');
  return`Hola. Te cuento cómo han salido los tests de hoy (${f}).
 
@@ -176,7 +176,7 @@ ${F.map(r=>`- ${nombre(r.t)}: vas por el ${pc(r.w)} % y buscamos el ${S.hi} %.`)
 
 Es en lo que vamos a trabajar ahora.`:`Tu pierna ${L} llega al ${S.hi} % en ${n>1?`los ${n} tests`:'el test'} que hemos medido.`} La vuelta la decidimos juntos, mirando también cómo te encuentras.
 
-Hecho con la calculadora de simetría de Clutch`}
+Hecho con la calculadora de asimetría de Clutch`}
 function draw(){
  $('zonas').innerHTML=Object.keys(Z).map((z,i)=>`<button id="z${i}" data-z="${z}" aria-pressed="${z===S.zona}">${z}</button>`).join('');
  $('tests').innerHTML=S.t.map((t,i)=>`<div class="t"><div class="th"><input id="n${i}" data-i="${i}" data-k="n" value="${esc(t.n)}" maxlength="60" aria-label="Nombre del test" placeholder="Nombre del test"><span id="p${i}"></span></div>
