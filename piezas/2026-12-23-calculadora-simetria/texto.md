@@ -47,7 +47,7 @@ Elite decisions. Zero noise.
 El estudio: Wellsandt y cols., JOSPT, 2017: https://pmc.ncbi.nlm.nih.gov/articles/PMC5483854
 
 ## Mensaje privado para quien comente
-Hola, [nombre]. Aquí tienes la calculadora: [enlace]
+Hola, [nombre]. Aquí tienes la calculadora: https://calculadora-asimetria.vercel.app
 Viene con un ejemplo de cruzado; escribe encima los datos de tu paciente. No se guarda nada.
 ¿Con qué lesiones trabajas más?
 
@@ -60,4 +60,4 @@ Viene con un ejemplo de cruzado; escribe encima los datos de tu paciente. No se 
 - En el estudio, la medida «anterior» es de antes de operar, ya con la lesión. No escribir «antes de lesionarse».
 - No quitar «es un estudio pequeño» ni «el 90 % no garantiza nada».
 - La prueba dice 15 días. Los 30 días son solo desde el reel de Lamine en adelante (Fabián, 24-12). Se cambia en `herramienta/plantilla.html`, constante `DIAS_PRUEBA`, y luego `python3 herramienta/montar.py`.
-- `herramienta/index.html` es un solo archivo: se puede colgar tal cual en cualquier web de Clutch.
+- Publicada en Vercel: https://calculadora-asimetria.vercel.app (proyecto `calculadora-asimetria`, cuenta de Fabián). Es la carpeta `web/`. Los cambios no se publican solos: tras `python3 herramienta/montar.py` hay que hacer un despliegue nuevo.
