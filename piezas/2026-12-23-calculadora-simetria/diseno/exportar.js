@@ -8,8 +8,8 @@ const path = require('path'), url = require('url');
   await p.goto(u('../herramienta/index.html'));
   await p.evaluate(() => document.fonts.ready);
   await p.waitForTimeout(500);
-  // Solo titular, cifra y aviso: el resto no se lee en el móvil.
-  await p.evaluate(() => { document.querySelectorAll('#res .sc,#res .row').forEach(e => e.remove()); });
+  // Solo el radar: el resto no se lee en el móvil.
+  await p.evaluate(() => { document.querySelectorAll('#res>h2,#res>.big,#res>p,#res .rad p,#res .al,#res .sc,#res .row').forEach(e => e.remove()); });
   await p.locator('section[aria-label=Resultado]').screenshot({ path: path.join(__dirname, 'resultado.png') });
   const q = await nav.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 2 });
   await q.goto(u('imagen.html'));

@@ -28,8 +28,8 @@ Es un estudio pequeño, y el 90 % no garantiza nada. Pero ese número, solo, se 
 
 Así que he hecho una calculadora.
 
-Metes los tests de las dos piernas.
-Te dice el porcentaje de cada uno, en verde, ámbar o rojo.
+Metes la fuerza y el CMJ a una pierna, derecha e izquierda.
+Y ves las dos piernas en un radar, con la diferencia en cada test.
 Cuánto le falta para llegar. En newtons o en centímetros, no en sensaciones.
 Y si tienes la medida anterior, te avisa cuando la simetría engaña.
 
@@ -55,6 +55,7 @@ Viene con un ejemplo de cruzado; escribe encima los datos de tu paciente. No se 
 ¿Con qué lesiones trabajas más?
 
 ## Para Samu
+- 24-12: Fabián pidió fuerza por pierna, CMJ a una pierna y un radar con las dos superpuestas. Como cada test tiene su unidad, en cada eje el 100 % es la pierna que mejor sale y el centro es el 50 %. Exagera la diferencia a la vista; por eso la escala va escrita debajo.
 - Cortes del semáforo: 85 y 90 %, los de la app. El usuario los puede cambiar. Confirmar entre los dos antes de publicar.
 - El color sale del peor porcentaje: frente a la sana de hoy o frente a la medida anterior. Es una decisión de esta herramienta, no de la app: confirmar.
 - En el estudio, la medida «anterior» es de antes de operar, ya con la lesión. No escribir «antes de lesionarse».
