@@ -36,14 +36,12 @@ Es una parte de lo que estoy construyendo con Clutch: los tests, el dolor y la c
 
 La calculadora es gratis y sin registro.
 
-Comenta ASIMETRIA y te la envío.
+¿Tú guardas los datos de la pierna sana antes de la operación?
+Cuéntamelo y te la paso.
 
 Elite decisions. Zero noise.
 
 #Readaptación #Fisioterapia #PreparaciónFísica
-
-## Cierre alternativo (sin palabra clave)
-¿Tú guardas los datos de la pierna sana antes de la operación? Cuéntamelo y te paso la calculadora.
 
 ## Primer comentario
 El estudio: Wellsandt y cols., JOSPT, 2017: https://pmc.ncbi.nlm.nih.gov/articles/PMC5483854
@@ -54,7 +52,7 @@ Viene con un ejemplo de cruzado; escribe encima los datos de tu paciente. No se 
 ¿Con qué lesiones trabajas más?
 
 ## Para Samu
-- El gancho lo eligió Fabián (24-12), y su frase «He creado esta calculadora de asimetría» va justo después. También pidió «asimetría»: cambia el nombre de la herramienta y la palabra clave, ASIMETRIA. La carpeta conserva el nombre antiguo.
+- El gancho lo eligió Fabián (24-12), y su frase «He creado esta calculadora de asimetría» va justo después. También pidió «asimetría» en el nombre de la herramienta y que el post acabe con una pregunta, sin palabra clave. Hay que pasar la calculadora a mano a quien conteste. La carpeta conserva el nombre antiguo.
 - La imagen junta el radar de la calculadora con capturas reales de la app (readiness, dolor, carga y criterios de fase), con datos de ejemplo.
 - 24-12: Fabián pidió fuerza por pierna, CMJ a una pierna y un radar con las dos superpuestas. Como cada test tiene su unidad, en cada eje el 100 % es la pierna que mejor sale y el centro es el 50 %. Exagera la diferencia a la vista; por eso la escala va escrita debajo.
 - Cortes del semáforo: 85 y 90 %, los de la app. El usuario los puede cambiar. Confirmar entre los dos antes de publicar.

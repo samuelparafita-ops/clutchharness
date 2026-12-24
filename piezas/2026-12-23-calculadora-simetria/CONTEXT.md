@@ -21,7 +21,7 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 - Objetivo (alcance, leads, autoridad): leads
 - Pilar: 1 · Hilar fino
 - Quién publica: perfil de Fabián, en singular
-- CTA (síguenos · comenta PALABRA + recurso · acceso a la app): comenta ASIMETRIA y se envía la calculadora; dentro, prueba gratis por WhatsApp
+- CTA (síguenos · comenta PALABRA + recurso · acceso a la app): pregunta final; se envía la calculadora a quien conteste; dentro, prueba gratis por WhatsApp
 - Referencias: [Wellsandt 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5483854)
 
 ## Publicación
