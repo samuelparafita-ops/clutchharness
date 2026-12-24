@@ -1,0 +1,55 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:ID;src:url(../../../_shared/marca/fuentes/InterDisplay-ExtraBold.otf)}
+@font-face{font-family:IS;src:url(../../../_shared/marca/fuentes/Inter-SemiBold.otf)}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;background:#000;color:#fff;overflow:hidden;font-family:IS;position:relative}
+#glow{position:absolute;inset:0;background:radial-gradient(900px 700px at 50% 0,rgba(255,75,55,.20),transparent 70%)}
+#hook{position:absolute;left:70px;top:285px;width:940px;font:70px/1.08 ID;letter-spacing:-.03em;text-align:center}
+b{font-weight:400;color:#FF6049}
+#chat{position:absolute;left:60px;top:505px;width:960px;height:745px;overflow:hidden;border-radius:40px;background:#161616;box-shadow:0 0 0 2px #2c2c2c}
+#top{position:absolute;left:0;top:0;width:100%;height:112px;background:#202020;z-index:3;display:flex;align-items:center;gap:24px;padding:0 34px;font-size:38px}
+#top i{width:68px;height:68px;border-radius:50%;background:#444;font:30px/68px IS;text-align:center}
+#top s{margin-left:auto;text-decoration:none;color:#9a9a9a;font-size:32px}
+#ms{position:absolute;left:30px;right:30px;top:140px;display:flex;flex-direction:column;gap:18px}
+.m{max-width:80%;padding:19px 32px;border-radius:34px;font-size:46px;line-height:1.2;transform-origin:0 100%}
+.p{align-self:flex-start;background:#333;border-bottom-left-radius:8px}.f{align-self:flex-end;background:#D9402F;border-bottom-right-radius:8px;transform-origin:100% 100%}
+.a{display:flex;align-items:center;gap:20px}.a svg{height:52px}
+.t span{display:inline-block;width:15px;height:15px;border-radius:50%;background:#aaa;margin-right:10px}
+#app{position:absolute;inset:0}#app h2{position:absolute;left:60px;top:285px;width:960px;font:82px/1.05 ID;letter-spacing:-.03em;text-align:center}
+.c{position:absolute;left:60px;width:960px;border-radius:30px;overflow:hidden;background:#292929;box-shadow:0 0 0 2px #444,0 30px 90px rgba(255,80,50,.18)}
+.c img{position:absolute;transform-origin:0 0}
+#ring{position:absolute;border:6px solid #FF6049;border-radius:22px}#cur{position:absolute;width:76px;filter:drop-shadow(0 6px 8px #000)}
+#end{position:absolute;inset:0;background:#000;text-align:center}#end img{position:absolute;left:240px;top:255px;width:600px}
+#end h2{position:absolute;left:60px;width:960px;top:925px;font:86px/1.05 ID;letter-spacing:-.03em}#end p{position:absolute;left:90px;width:900px;top:1050px;font-size:42px;line-height:1.35;color:#d0d0d0}
+</style><body><div id=glow></div><div id=hook></div><div id=chat><div id=top><i>P</i>Paciente<s id=hora></s></div><div id=ms></div></div>
+<div id=app><h2 id=ah></h2><div id=cards></div><div id=ring></div><svg id=cur viewBox="0 0 24 24"><path d="M5 2l14 11-6.5.8L16 21l-3 1.3-3.4-7.3L5 19z" fill=#fff stroke=#000 /></svg></div>
+<div id=end><img src="../../../_shared/marca/logos/vertical-eslogan/clutch-vertical-eslogan-color.png"><h2>Escribe <b>ACCESO</b></h2><p>y te damos 15 días de prueba gratis.<br>Lanzamiento esperado: 21·01·2027</p></div>
+<script>
+const R=[{hook:'Pedirle a un paciente<br><b>un número del 0 al 10</b>',hora:'21:47',
+ m:[['f','Del 0 al 10, ¿cuánto te duele?',-1],['p','Bueno',1.2],['f','Un número',2.3],['p','Molesta',3.4],['f','Del 0 al 10',4.4],['p','Depende',5.6],['f','¿De qué?',6.5],['a','4:37',7.8]],
+ app:10,ah:'En Clutch abre su enlace<br>y <b>marca un número.</b>',
+ cards:[{s:'ses',x:50,y:1405,w:980,h:195,top:530,at:0},{s:'ficha',x:372,y:345,w:680,h:262,top:775,at:2.3}],
+ ring:[1.3,{l:60+(588-50)*960/980-2,t:530+(1470-1405)*960/980-2,w:74,h:76}],ring2:[2.9,{l:60+(392-372)*960/680-4,t:775+(365-345)*960/680-4,w:320*960/680+8,h:222*960/680+8}],end:15,D:18},
+{hook:'Preguntarle a un paciente<br><b>si ha hecho los ejercicios</b>',hora:'20:12',
+ m:[['f','¿Qué tal los ejercicios?',-1],['p','Genial',1.2],['f','¿Los has hecho todos?',2.2],['p','Casi todos',3.4],['f','¿Cuántos días?',4.4],['p','Uno',5.6],['f','¿Uno?',6.4],['p','Bueno, los miré',7.8]],
+ app:10,ah:'En Clutch lo ves<br><b>antes de preguntar.</b>',
+ cards:[{s:'inicio',x:1285,y:517,w:1215,h:910,top:520,at:0}],
+ ring:[1.3,{l:60+(1322-1285)*960/1215,t:520+(821-517)*960/1215,w:1142*960/1215,h:218*960/1215}],end:14.6,D:17.6}];
+let N;const q=x=>document.getElementById(x),cl=u=>Math.max(0,Math.min(1,u)),eo=u=>1-Math.pow(1-cl(u),3),bk=u=>{u=cl(u)-1;return 1+2.2*u*u*u+1.2*u*u};
+window.load=async n=>{N=R[n];window.D=N.D;q('hook').innerHTML=N.hook;q('hora').textContent=N.hora;q('ah').innerHTML=N.ah;
+ q('cards').innerHTML=N.cards.map(c=>{const k=960/c.w;return`<div class=c style="top:${c.top}px;height:${c.h*k}px"><img src="shots/${c.s}.png" style="left:${-c.x*k}px;top:${-c.y*k}px;transform:scale(${k})"></div>`}).join('');
+ await document.fonts.load('70px ID');await document.fonts.load('70px IS');await Promise.all([...document.images].map(i=>i.decode()))};
+window.seek=t=>{const A=N.app;
+ let h='';N.m.forEach(([k,x,at],i)=>{const ty=k!='f'&&t<at&&t>at-.75;if(t<at&&!ty)return;
+  if(ty){h+='<div class="m p t">'+[0,1,2].map(j=>`<span style="opacity:${.35+.65*Math.abs(Math.sin(t*6-j*.7))}"></span>`).join('')+'</div>';return}
+  const s=at<0?1:bk((t-at)/.22);const bars=[...Array(26)].map((_,j)=>{const H=10+Math.abs(Math.sin(j*1.9)*Math.cos(j*.6))*40;return`<rect x="${j*13}" y="${26-H/2}" width=7 height="${H}" rx=3 fill="${j<(t-at)*7?'#fff':'#999'}"/>`}).join('');
+  h+=`<div class="m ${k=='f'?'f':'p'} ${k=='a'?'a':''}" style="transform:scale(${s})">${k=='a'?`<svg viewBox="0 0 40 52"><path d="M4 8l34 18L4 44z" fill=#fff /></svg><svg viewBox="0 0 338 52">${bars}</svg>${x}`:x}</div>`});
+ q('ms').innerHTML=h;q('ms').style.top=140-Math.max(0,q('ms').offsetHeight-577)+'px';
+ const o=t<A;q('hook').style.display=q('chat').style.display=o?'':'none';
+ const last=N.m[7][2];const z=1+.03*eo((t-last-.3)/1.6);q('chat').style.transform=`scale(${o&&t>last?z:1})`;
+ const u=t-A;q('app').style.display=(u>=0&&t<N.end)?'':'none';
+ [...q('cards').children].forEach((c,i)=>{const e=eo((u-N.cards[i].at)/.45);c.style.opacity=e;c.style.transform=`translateY(${(1-e)*140}px)`});
+ const [ra,r]=N.ring,two=N.ring2&&u>=N.ring2[0];const rr=two?N.ring2[1]:r,r0=two?N.ring2[0]:ra;const e=eo((u-r0)/.3),g=(1-e)*30;
+ Object.assign(q('ring').style,{opacity:e,left:rr.l-g+'px',top:rr.t-g+'px',width:rr.w+2*g+'px',height:rr.h+2*g+'px'});
+ const cx=r.l+r.w/2,cy=r.t+r.h/2,m=eo((u-.35)/.85);Object.assign(q('cur').style,{left:850+(cx-850)*m+'px',top:1250+(cy-1250)*m+'px',transform:`scale(${u>1.2&&u<1.38?.82:1})`,opacity:N.ring2?(u<2.2?1:0):0});
+ const f=t-N.end;q('end').style.display=f>=0?'':'none';q('end').children[0].style.transform=`scale(${.94+.06*eo(f/.5)})`;}
+</script>
