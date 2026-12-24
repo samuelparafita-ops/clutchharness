@@ -21,7 +21,7 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 - Objetivo (alcance, leads, autoridad):
 - Pilar:
 - Quién publica: cuenta de Clutch
-- CTA (síguenos · comenta PALABRA + recurso · acceso a la app): acceso a la app (ACCESO, 15 días)
+- CTA (síguenos · comenta PALABRA + recurso · acceso a la app): acceso a la app (ACCESO, 30 días)
 - Referencias: `_shared/video/referencias.md` (@deporteepordeentro, @clinify.es)
 
 ## Publicación

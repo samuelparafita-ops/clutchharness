@@ -34,8 +34,18 @@ def take(k,txt,z,p,seeds):
     for e in ('wav','json'): shutil.copy(f'{B}n/{k}_{best[1]}.{e}',f'{B}n/{k}.{e}')
     return best
 
-# Uso: el acento y el tono salen de muestra-narrativa.wav y el timbre de muestra-timbre.wav (reels de chat).
-# «Lamine» se escribe «Lamín» y «Clutch» «Clach» para que los diga bien. take(nombre, texto, nº de c/z, prompt, semillas) guarda la mejor toma.
+# Uso: python generar-voz.py g1,g2 1,2,3,4 (frases y semillas). El acento y el tono salen de muestra-viva.wav y el timbre de muestra-timbre.wav (reels de chat).
+# «Lamine» se escribe «Lamín» y «Clutch» «Clach» para que los diga bien; take(nombre, texto, nº de c/z, prompt, semillas) guarda la mejor toma.
 if __name__=='__main__':
-    R='Aquella noche hacía frío. El chico cruzó la calle despacio, con una mano en el bolsillo, y nadie se dio cuenta de nada. Diez minutos después, sonó el teléfono. Era su padre. Y entonces... lo entendió todo.'
-    take(sys.argv[1],sys.argv[2],int(sys.argv[3]),prompt(B+'muestra-narrativa.wav',R),(1,2,3))
+    import sys
+    G2='Era dos de diciembre. Camp Nou. El Barsa llevaba cuatro partidos en diez días. Lamín marcó... y poco después se llevó la mano al muslo, y se sentó en el césped.'
+    p=prompt(B+'muestra-viva.wav',G2)
+    S={'g1':('Así se rompió Lamín Yamal. ¡Y esa noche, su entrenador dijo que no era una lesión!',0),
+    'g2':(G2,3),
+    'g3':('Minuto sesenta y dos. Pidió el cambio. Y al acabar, su entrenador dijo: ¡está cansado, no es una lesión!',0),
+    'g4':('Al día siguiente llegaron las pruebas. Bíceps femoral. ¡Fuera hasta enero!',3),
+    'g6':('Ahora piensa en tu paciente. Es jueves, y entrena solo. Nota un pinchazo... y se dice lo mismo: estoy cansado. No te avisa. Y tú te enteras el lunes, ¡cuando ya no puede ni correr!',2),
+    'g7':('Por eso hemos creado Clach. Después de cada sesión, tu paciente marca su dolor desde un enlace. ¡Y si pasa de cuatro, te salta un aviso!',2),
+    'g8':('No es magia. Pero te enteras el jueves... ¡y no el lunes!',0),
+    'g9':('Escribe acceso, ¡y te damos treinta días de prueba gratis!',1)}
+    for k in sys.argv[1].split(','): print('mejor',k,take(k,*S[k],p,tuple(map(int,sys.argv[2].split(',')))),flush=True)

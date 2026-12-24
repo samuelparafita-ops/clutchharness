@@ -15,7 +15,8 @@ def limpia(y): # voz: quita graves, algo de presencia, compresión suave y un po
     y/=np.abs(y).max()+1e-9;e=np.sqrt(sosfilt(butter(1,12,fs=SR,output='sos'),y*y).clip(1e-9));g=np.minimum(1,(.16/e.clip(1e-4))**.35);y=y*g
     n=int(.16*SR);ir=rng.normal(size=n)*np.exp(-np.arange(n)/SR*34);ir=sosfilt(butter(1,[300,5000],'bp',fs=SR,output='sos'),ir);ir/=np.sqrt((ir**2).sum());y=y+.045*fftconvolve(y,ir)[:len(y)]
     return y/np.abs(y).max()*.82
-TEMPO=1.08
+TEMPO=1.04
+MUS=.42 # volumen de la música: baja, siempre por debajo de la voz
 def ritmo(y,ts,mx=.30): # acorta los silencios de más de «mx» segundos y acelera un poco, moviendo los tiempos de las palabras
     import subprocess
     h=240;r=librosa.feature.rms(y=y,frame_length=960,hop_length=h)[0];q=r<r.max()*.045;cut=[];i=0
@@ -53,22 +54,29 @@ def main():
         from scipy.signal import butter,sosfilt
         u=np.arange(int(d*SR))/SR;x=sosfilt(butter(2,[300,3500],'bp',fs=SR,output='sos'),rng.normal(size=len(u)));return v*x*((u/d)**2.4 if sube else np.exp(-u*7)*np.minimum(u*80,1))
     A=lambda k:G[k][0]
-    # tensión en re menor hasta la app; con Clutch se abre a fa mayor
-    giro=A('g7')-.12;cor=[(73.42,146.83,174.61),(58.27,146.83,174.61),(65.41,130.81,196.0),(73.42,146.83,220.0)];x=0;i=0
-    while x<giro: [add(mus,x,nota(f,min(5.4,giro-x+1.2),.05 if j else .08)) for j,f in enumerate(cor[i%4])];x+=4.2;i+=1
-    x=giro;i=0;cor2=[(87.31,174.61,220.0,261.63),(65.41,164.81,196.0,261.63),(73.42,174.61,220.0,293.66),(58.27,174.61,233.08,293.66)]
-    while x<D: [add(mus,x,nota(f,min(4.4,D-x+.01),.045 if j else .07,at_=.35)) for j,f in enumerate(cor2[i%4])];x+=3.2;i+=1
-    mel=[293.66,349.23,440,349.23,261.63,349.23,293.66,220];x=A('g2');i=0
-    while x<giro-1: add(mus,x,piano(mel[i%8],.055));x+=1.05;i+=1
-    mel2=[349.23,440,523.25,440,392,523.25,349.23,440];x=giro;i=0
-    while x<D-1.5: add(mus,x,piano(mel2[i%8],.07));x+=.8;i+=1
-    rom=at('g1','rompió');add(fx,max(0,rom-.6),soplo(.6,.16));add(fx,rom,golpe(.75));add(fx,rom,soplo(.35,.2,False))
-    x=rom+1.0
-    while x<A('g2')-.2: add(fx,x,golpe(.2));add(fx,x+.24,golpe(.13));x+=.95
-    ma=at('g2','mano')-.35;add(fx,ma,golpe(.5));add(fx,A('g3')-.12,golpe(.35));add(fx,at('g4','Bíceps')-.1,golpe(.5));add(fx,at('g4','Fuera')-.1,golpe(.45))
-    add(fx,at('g6','jueves')-.1,golpe(.3));add(fx,at('g6','pinchazo')-.1,golpe(.5));add(fx,at('g6','lunes')-.15,golpe(.6));add(fx,max(0,giro-.7),soplo(.7,.13))
+    # música: dos pistas a 120 ppm (ver musica/). Cada momento del guion arranca en el primer tiempo de un compás, así el golpe cae con la imagen
+    from scipy.signal import butter,sosfiltfilt
+    pista={k:sf.read(f'musica/{k}.wav')[0].mean(1) for k in ('tension','clutch')}
+    for k in pista: q=pista[k];pista[k]=q/np.sqrt((q[4*SR:40*SR]**2).mean())*.1
+    def tramo(a,z,k,seg,corte=None,v=1.): # seg = segundo de la pista (compases de 2 s)
+        i0=int((seg+.0)*SR);m=int((z-a+.06)*SR);y=pista[k][i0:i0+m].copy()
+        if corte: y=sosfiltfilt(butter(2,corte,'lp',fs=SR,output='sos'),y)*1.25
+        f=int(.03*SR);y[:f]*=np.linspace(0,1,f);y[-f:]*=np.linspace(1,0,f);add(mus,a,y*v)
+    rom=at('g1','rompió');gol=at('g2','Lamine')+.42;ma=at('g2','mano')-.25;bic=at('g4','Bíceps')-.12;fue=at('g4','Fuera')-.1;jue=at('g6','jueves')-.1;pin=at('g6','pinchazo')-.1;noa=at('g6','No');lun=at('g6','lunes')-.15;giro=at('g7','Clutch')-.05
+    for a,z,k,seg,c,v in [(0,rom-.03,'tension',2,500,.8),(rom,A('g2')-.12,'tension',8,1400,.85),(A('g2')-.12,gol-.05,'tension',16,None,1),(gol,ma,'tension',32,None,1.1),(ma,A('g3')-.12,'tension',4,320,.9),(A('g3')-.12,A('g4')-.12,'tension',12,700,.8),
+        (A('g4')-.12,bic,'tension',18,420,.8),(bic,A('g6')-.12,'tension',34,None,1),(A('g6')-.12,pin,'tension',20,1500,.85),(pin,noa+.6,'tension',4,320,.85),(noa+.6,lun,'tension',22,900,.85),(lun,A('g7')-.12,'tension',40,None,1),(A('g7')-.12,giro,'clutch',2,600,.7),(giro,D,'clutch',8,None,1)]: tramo(a,z,k,seg,c,v)
+    def late(a,z,v=.22):
+        while a<z: add(fx,a,golpe(v));add(fx,a+.24,golpe(v*.6));a+=.9
+    def publico(d,v):
+        from scipy.signal import sosfilt
+        u=np.arange(int(d*SR))/SR;x=sosfilt(butter(2,[350,1900],'bp',fs=SR,output='sos'),rng.normal(size=len(u)));return v*x*np.minimum(u/.22,1)*np.exp(-np.maximum(0,u-.7)*1.7)*(1+.25*np.sin(2*np.pi*5.3*u))
+    amb=publico(D,.0);u=T;base=sosfiltfilt(butter(2,[250,1400],'bp',fs=SR,output='sos'),rng.normal(size=n));fx+=base*.045*np.where((T<A('g4')-.12),1,0)
+    add(fx,0,soplo(rom,.14));add(fx,rom,golpe(.8));add(fx,rom,soplo(.35,.22,False));add(fx,A('g2')-.12,golpe(.35));add(fx,max(0,A('g2')-.6),soplo(.5,.10))
+    c4=at('g2','4');[add(fx,c4-.05+i*.2,golpe(.28)) for i in range(4)]
+    add(fx,gol,golpe(.6));add(fx,gol+.02,soplo(.12,.3,False));add(fx,gol+.30,publico(2.0,.20));add(fx,ma,golpe(.6));late(ma+.5,A('g3')-.3)
+    add(fx,A('g3')-.12,golpe(.35));add(fx,bic,golpe(.6));add(fx,fue,golpe(.5));add(fx,jue,golpe(.3));add(fx,pin,golpe(.6));late(pin+.6,noa,.16);add(fx,lun,golpe(.6));add(fx,max(0,giro-.7),soplo(.7,.13));add(fx,giro,golpe(.35))
     m=at('g7','marca')+.35;add(fx,m,piano(1046,.09));add(fx,at('g7','pasa')+.1,piano(1318,.1));add(fx,at('g7','pasa')+.22,piano(1760,.08));add(fx,at('g8','jueves')-.1,golpe(.4))
-    env=np.convolve(np.abs(voz),np.ones(4800)/4800,'same');duck=1-.55*np.minimum(env/.05,1);duck=np.convolve(duck,np.ones(9600)/9600,'same')
-    mus*=duck*np.minimum(1,(D-T)/1.0).clip(0,1);mus*=np.where((T>rom-.05)&(T<rom+.8),.25,1)
-    sf.write('audio.wav',np.tanh((voz*1.0+mus*.75+fx*.6)*1.05)*.93,SR);sf.write('voz_sola.wav',voz,SR)
+    env=np.convolve(np.abs(voz),np.ones(4800)/4800,'same');duck=1-.35*np.minimum(env/.05,1);duck=np.convolve(duck,np.ones(9600)/9600,'same')
+    mus*=duck*np.minimum(1,(D-T)/1.0).clip(0,1)
+    sf.write('audio.wav',np.tanh((voz*1.0+mus*MUS+fx*.6)*1.05)*.93,SR);sf.write('voz_sola.wav',voz,SR);sf.write('musica_sola.wav',mus*MUS,SR)
 main()
