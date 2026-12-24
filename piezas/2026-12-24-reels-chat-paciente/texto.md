@@ -39,10 +39,10 @@ Etiqueta al compañero que oye esto cada lunes.
 Escribe ACCESO y te damos 15 días de prueba gratis.
 
 ## Para Samu
-- La versión actual lleva voz y subtítulos palabra a palabra, pedidos por Fabián (24-12-2026), y sale con «-voz» en el nombre. Dura 22,3 s y 19,4 s. Sigue sin música.
-- La voz es provisional: masculina, inventada con IA (Qwen3-TTS, licencia Apache 2.0). No es Charon, la voz de marca, porque en el entorno de Fabián no está la clave de Google. Hay que decidir cuál se queda.
+- La versión actual lleva voz y subtítulos palabra a palabra, pedidos por Fabián (24-12-2026), y sale con «-voz» en el nombre. Dura 19,6 s y 17,8 s. Sigue sin música.
+- La voz es «cercana», elegida por Fabián por el tono y rehecha en castellano de España a petición suya (la primera seseaba). Es masculina e inventada con IA (Qwen3-TTS, licencia Apache 2.0). Falta que confirme el acento. No es Charon, la voz de marca, porque en el entorno de Fabián no está la clave de Google. Hay que decidir cuál se queda.
 - En el vídeo pone «Voz creada con IA». Al subirlo, activar también la etiqueta de IA de Instagram.
 - La pantalla dice «atleta» y el rótulo «paciente», a propósito: se habla a fisios que trabajan uno a uno.
 
 ## Rehacer
-Copiar `carruseles/2026-12-22-app-por-dentro/fuente/capturas/` del proyecto como `diseno/shots/`. Las locuciones (`voz/*.wav`) están en la carpeta del proyecto, en `reels/2026-12-24-chat-paciente/fuente-voz/`. Después, en `diseno/`: `python3 audio.py 0` (tiempos y sonido), `node exportar.js 0` (imagen) y unir los dos con ffmpeg. Igual con `1`. `voz/generar-voz.py` es el guion con el que se grabaron las frases.
+Copiar `carruseles/2026-12-22-app-por-dentro/fuente/capturas/` del proyecto como `diseno/shots/`. Las locuciones (`voz/*.wav`) están en la carpeta del proyecto, en `reels/2026-12-24-chat-paciente/fuente-voz/`. Después, en `diseno/`: `python3 audio.py 0` (tiempos y sonido), `node exportar.js 0` (imagen) y unir los dos con ffmpeg. Igual con `1`. `voz/generar-voz.py` es el guion con el que se grabaron las frases; `muestra-timbre.wav` da el timbre y `muestra.wav` el acento.
