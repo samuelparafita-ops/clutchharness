@@ -22,8 +22,9 @@ Fabián pidió (2026-12-25) trabajar los posts de LinkedIn como un perfil de ref
 **Entrega:** contesta a los comentarios y pide que le escriban por privado. Ahí empieza la conversación de venta.
 
 ## Cómo lo usamos en Clutch
+- **El enlace a la herramienta va en el propio post** (Fabián, 2026-12-25): «ACCESO GRATIS 👉 enlace». La banda de la imagen lo anuncia; no se pide comentar un código.
 - Los posts de LinkedIn dan acceso a uno de nuestros [lead magnets](https://clutch-herramientas.vercel.app).
 - Recurso (conversión): plantilla de arriba. Historia (viralidad): va aparte y el acceso, si lo lleva, en una línea al final.
 - Clutch, en una frase, como la continuación natural del recurso.
 - **No copiamos:** «ÚLTIMA HORA» sin noticia, cifras sin fuente, promesas de resultados ni mayúsculas en cada línea. Chocan con [voz.md](../marca/voz.md) y nuestro público es sanitario.
-- Pendiente de medir: el 24-12 se decidió cerrar con pregunta y sin palabra clave por un estudio de MagicPost (62 % menos de alcance). El método nuevo pone el código en la imagen. Comparar los dos con métricas propias.
+- Pendiente de medir: alcance, comentarios y visitas a la herramienta con el enlace dentro del post.

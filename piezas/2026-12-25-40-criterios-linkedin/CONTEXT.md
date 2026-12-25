@@ -19,7 +19,7 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 - Recurso: https://clutch-herramientas.vercel.app/vuelta. Cruzado 8 criterios, isquio 7, aductor 9, tobillo 16: 40.
 - Público: fisios, readaptadores y preparadores que trabajan uno a uno.
 - Quién publica: perfil de Fabián, en singular.
-- CTA: comentar «40» (solo en la imagen) y envío del enlace por mensaje.
+- CTA: enlace a la herramienta en el propio post.
 
 ## Fuentes de los criterios
 Cruzado: [Grindem 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4912389). Isquio: [van der Horst 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4887544). Aductor: [Serner 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC6990618). Tobillo: [PAASS 2021](https://pubmed.ncbi.nlm.nih.gov/34158354/).

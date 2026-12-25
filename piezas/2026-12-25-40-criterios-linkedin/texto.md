@@ -56,21 +56,14 @@ Es la misma idea con la que estoy construyendo Clutch: los criterios de cada fas
 
 Sin registro y sin pagar nada
 
-ACCESO GRATIS ⬇️
+ACCESO GRATIS 👉 https://clutch-herramientas.vercel.app/vuelta
 
-## Cómo dar el acceso
-La palabra «40» va solo en la imagen, como hace el perfil de referencia.
+## Cómo se da el acceso
+El enlace va en el propio post (Fabián, 25-12). No hay que enviar nada a mano. Publicar con la imagen adjunta, para que LinkedIn no la cambie por la tarjeta del enlace.
 
-**Respuesta a cada comentario:**
-> ¡Hecho! Te la mando por privado. Si no te llega, escríbeme tú «40» y te la paso.
-
-**Mensaje privado:**
-> Aquí tienes la lista: https://clutch-herramientas.vercel.app/vuelta
-> Elige la lesión y empieza por lo que tengas sin medir.
-> ¿Con qué lesión la vas a usar primero?
-
-**Si contesta, segundo mensaje:**
-> En Clutch esos criterios se quedan en la ficha de cada paciente, con sus tests, su dolor y su carga. Abrimos el 21 de enero, si todo va según lo previsto. ¿Quieres que te guarde 30 días gratis?
+**Primer comentario:**
+> Si la usas con algún paciente, cuéntame qué criterio te faltaba por medir.
+> Y si quieres esos criterios dentro de la ficha de cada paciente, escríbeme y te guardo 30 días gratis de Clutch. Lanzamiento esperado: 21 de enero de 2027.
 
 ## Para Samu
 - «40» son los criterios que hay en la herramienta: 8 + 7 + 9 + 16. Si se añade o quita uno, cambiar post e imagen.
@@ -78,4 +71,5 @@ La palabra «40» va solo en la imagen, como hace el perfil de referencia.
 - No escribir «validados»: en isquio ninguno lo está y en tobillo son un consenso sin cortes. Por eso dice «salen de trabajos publicados».
 - No decir que cumplirlos evita recaídas.
 - En la imagen los criterios van abreviados; los completos están en la herramienta.
+- El enlace en el post sustituye al código en la imagen que usa el perfil de referencia.
 - Sin pregunta final, hashtags ni eslogan en el texto, a propósito: es el formato del método. El eslogan va en el logo.
