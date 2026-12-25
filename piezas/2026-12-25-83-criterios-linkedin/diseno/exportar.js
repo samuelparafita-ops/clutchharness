@@ -2,7 +2,7 @@
 const { chromium } = require('playwright');
 const path = require('path'), url = require('url');
 (async () => {
-  const destino = path.resolve(process.argv[2] || path.join(__dirname, '40-criterios.png'));
+  const destino = path.resolve(process.argv[2] || path.join(__dirname, '83-criterios.png'));
   const nav = await chromium.launch();
   const pag = await nav.newPage({ viewport: { width: 1200, height: 1400 }, deviceScaleFactor: 2 });
   await pag.goto(url.pathToFileURL(path.join(__dirname, process.argv[3] || 'imagen.html')).href);

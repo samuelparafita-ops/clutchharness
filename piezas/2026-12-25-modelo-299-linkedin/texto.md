@@ -50,7 +50,7 @@ Sabes hacer tu trabajo de sobra. El piloto también.
 
 Por eso he hecho esa lista para nosotros. Es gratis y sin registro.
 
-Eliges la lesión: cruzado, isquio, aductor o tobillo.
+Eliges la lesión: cruzado, isquio, tobillo, hombro… Hay ocho.
 Marcas lo que cumple tu paciente.
 Y ves qué le falta y qué no has medido todavía.
 
@@ -70,7 +70,7 @@ Elite decisions. Zero noise.
 
 ## Primer comentario
 La historia del avión, en Air & Space Forces Magazine: https://www.airandspaceforces.com/article/1004fortress/
-Los criterios de cruzado salen de Grindem y cols. (2016): https://pmc.ncbi.nlm.nih.gov/articles/PMC4912389
+Los criterios salen de estudios, guías y consensos. En la herramienta tienes la fuente de cada uno.
 Y si quieres probar Clutch, escríbeme y te doy 30 días gratis. Lanzamiento esperado: 21 de enero de 2027.
 
 ## Gancho alternativo
@@ -79,10 +79,10 @@ No falló la estructura.
 Murieron por algo que se tarda un segundo en comprobar.
 
 ## Para Samu
-- **En reserva.** El post del 25-12 es `2026-12-25-40-criterios-linkedin`, que da la misma herramienta: separar las fechas.
+- **En reserva.** El post del 25-12 es `2026-12-25-83-criterios-linkedin`, que da la misma herramienta: separar las fechas.
 - La foto de la imagen es una copia de 1.211 px; la original (1.741 px) está en Wikimedia Commons.
 - Da acceso a la herramienta «¿Está listo para volver?» con el enlace en el propio post (Fabián, 25-12: los posts de LinkedIn dan acceso a un lead magnet). Va con imagen adjunta, no con la tarjeta del enlace: [MagicPost](https://magicpost.in/studies/linkedin-link-penalty) ve un 5 % menos de alcance con imagen y enlace, un 35 % menos con la tarjeta, y ninguna mejora por ponerlo en el primer comentario.
-- Los criterios de la herramienta siguen pendientes de que Fabián los valide (PR 31).
+- Los criterios de la herramienta se revisaron con la literatura el 25-12 (PR 31). La captura del ejemplo es de ese día.
 - No escribir que cumplir la lista evita recaídas: en Grindem la diferencia no fue significativa.
 - No escribir «inventaron la lista de comprobación»: ya existían; este accidente hizo que se usaran de forma oficial.
 - Circula la cifra de «1,8 millones de millas sin accidentes». No se usa porque no apareció en las fuentes consultadas; las 9.200 horas sí tienen referencia.
