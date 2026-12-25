@@ -17,4 +17,5 @@
 - [Así se rompió Lamine Yamal](2026-12-24-reel-lamine-yamal/CONTEXT.md) · instagram · fabian - Reel narrativo en 3D, de la lesión de Lamine Yamal al aviso de dolor de Clutch (borrador)
 - [Reels de chat con el paciente](2026-12-24-reels-chat-paciente/CONTEXT.md) · instagram · fabian - Dos reels de humor de profesión que acaban en la app real (número del 0 al 10 y ejercicios) (borrador)
 - [El fisio que estaba detrás de Ronaldo](2026-12-25-reel-fisio-de-ronaldo/CONTEXT.md) · instagram · fabian - Reel animado de 40 s contado desde el fisio de Ronaldo, con una fase de la recuperación en cada planta (borrador)
+- [Eligieron más dolor](2026-12-25-reel-mas-dolor/CONTEXT.md) · instagram · fabian - Reel dibujado de 45 s sobre la memoria del dolor, que enlaza con el registro de dolor por sesión de Clutch (borrador)
 - [Así se rompió Ronaldo Nazario](2026-12-25-reel-ronaldo/CONTEXT.md) · instagram · fabian - Reel animado de 40 s, de los seis minutos de Ronaldo en 2000 a los criterios de fase de Clutch (borrador)
