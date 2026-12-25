@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Pide tus 30 días de prueba gratis · Clutch</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="La plataforma para fisios, readaptadores y preparadores físicos. Déjanos tus datos y prueba Clutch gratis 30 días.">
+<link rel="icon" href="/icono.png"><link rel="apple-touch-icon" href="/icono.png">
+<link rel="canonical" href="https://clutch-acceso.vercel.app/">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Clutch">
+<meta property="og:title" content="Pide tus 30 días de prueba gratis"><meta property="og:description" content="La plataforma para fisios, readaptadores y preparadores físicos.">
+<meta property="og:url" content="https://clutch-acceso.vercel.app/"><meta property="og:image" content="https://clutch-acceso.vercel.app/previa.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/estilo.css"></head><body>
+<div class="marco">
+<img class="logo" src="/logo.webp" width="480" height="163" alt="Clutch">
+<main class="rejilla">
+<div>
+ <h1>Prueba Clutch gratis 30 días</h1>
+ <p>La plataforma para fisios, readaptadores y preparadores físicos que quieren marcar la diferencia y ser prácticos en su trabajo.</p>
+ <p class="suave fecha">Lanzamiento previsto: <b>21·01·2027</b></p>
+</div>
+
+<div class="panel">
+<form id="formulario" novalidate>
+ <h2>Solicita tu acceso</h2>
+ <div class="campo"><label for="nombre">Nombre y apellidos</label><input type="text" id="nombre" name="nombre" autocomplete="name" maxlength="120" required aria-describedby="e-nombre"><p class="error" id="e-nombre" hidden></p></div>
+ <div class="campo"><label for="telefono">Teléfono</label><input type="tel" id="telefono" name="telefono" autocomplete="tel" maxlength="24" required aria-describedby="e-telefono"><p class="error" id="e-telefono" hidden></p></div>
+ <div class="campo"><label for="correo">Correo</label><input type="email" id="correo" name="correo" autocomplete="email" maxlength="200" required aria-describedby="e-correo"><p class="error" id="e-correo" hidden></p></div>
+ <fieldset class="campo" aria-describedby="e-dedicacion"><legend>¿A qué te dedicas?</legend><div class="opciones">
+  <label><input type="radio" name="dedicacion" value="Fisio" required><span>Fisio</span></label>
+  <label><input type="radio" name="dedicacion" value="Preparador físico"><span>Preparador físico</span></label>
+  <label><input type="radio" name="dedicacion" value="Readaptador"><span>Readaptador</span></label>
+  <label><input type="radio" name="dedicacion" value="Clínica o centro"><span>Clínica o centro</span></label>
+  <label><input type="radio" name="dedicacion" value="Otro"><span>Otro</span></label>
+ </div><p class="error" id="e-dedicacion" hidden></p></fieldset>
+ <fieldset class="campo" aria-describedby="e-atletas"><legend>¿Cuántos atletas llevas?</legend><div class="opciones pares">
+  <label><input type="radio" name="atletas" value="Menos de 10" required><span>Menos de 10</span></label>
+  <label><input type="radio" name="atletas" value="De 10 a 30"><span>De 10 a 30</span></label>
+  <label><input type="radio" name="atletas" value="De 31 a 60"><span>De 31 a 60</span></label>
+  <label><input type="radio" name="atletas" value="Más de 60"><span>Más de 60</span></label>
+ </div><p class="error" id="e-atletas" hidden></p></fieldset>
+ <div class="campo"><label for="quita_tiempo">¿Qué te quita más tiempo hoy en tu trabajo? <small>(opcional)</small></label><textarea id="quita_tiempo" name="quita_tiempo" maxlength="1000"></textarea></div>
+ <div class="trampa" aria-hidden="true"><label>No rellenes esto<input type="text" name="web" tabindex="-1" autocomplete="off"></label></div>
+ <div class="campo"><label class="acepto"><input type="checkbox" name="acepta" required aria-describedby="e-acepta"><span>Acepto que Clutch guarde estos datos para contactarme sobre la beta y el lanzamiento.</span></label>
+  <p class="enlace"><a href="/privacidad" target="_blank">Cómo tratamos tus datos</a></p><p class="error" id="e-acepta" hidden></p></div>
+ <button>Solicitar acceso</button>
+ <p class="error" id="e-envio" role="alert" hidden>No hemos podido guardar tu solicitud. Comprueba tu conexión y vuelve a darle, o <a href="https://wa.link/xaqfqd" target="_blank" rel="noopener">escríbenos por WhatsApp</a>.</p>
+ <noscript><p class="error">Para enviar el formulario necesitas activar JavaScript. También puedes <a href="https://wa.link/xaqfqd">escribirnos por WhatsApp</a>.</p></noscript>
+</form>
+<div id="hecho" tabindex="-1" hidden>
+ <h2>Te has registrado en los 30 días de prueba</h2>
+ <p>Te contactaremos con tus credenciales de acceso.</p>
+ <p class="suave fecha" style="margin:0">La app sale el <b>21·01·2027</b> (fecha prevista).</p>
+</div>
+</div>
+
+<div class="app"><img src="/app-atencion.webp" width="1208" height="978" alt="Pantalla de inicio de Clutch con los avisos del día: carga, adherencia, wellness, formularios y dolor, y los atletas de cada uno">
+<p class="suave">Abres Clutch y ves quién necesita tu atención hoy: por carga, por dolor, por wellness o porque no ha respondido.</p></div>
+</main>
+<footer class="suave"><a href="/privacidad">Privacidad</a></footer>
+</div>
+<script src="/formulario.js"></script>
+</body></html>
