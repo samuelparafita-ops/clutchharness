@@ -230,7 +230,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Tardó dieciséis meses en volver a hacer cosas de baloncesto. Y ocho años en ser campeón. | Los escalones se encienden; la cámara se aleja y la escalera es larguísima |
 | Nadie sube eso mirando arriba. Lo subes sabiendo qué escalón toca. | La cámara vuelve al escalón de ahora |
 | Imagínate que tu paciente y tú veis en qué fase está y qué le falta para la siguiente. | Captura real: fases de readaptación con sus criterios |
-| Por eso hemos creado Clutch. | Logo |
+| Tú pones el criterio. Clutch te pone los datos delante. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta con los criterios. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -265,7 +265,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Mismo deporte. Misma ola. Un detalle distinto. | Pasa por debajo de la ola y sale a la luz |
 | Eso es lo que haces tú cuando un ejercicio no le va a tu paciente. No lo quitas: lo adaptas. | Un ejercicio dibujado cambia de altura y de apoyo |
 | Imagínate tener tus ejercicios guardados y montarle una sesión a su medida en un momento. | Captura real: biblioteca y sesión |
-| Por eso hemos creado Clutch. | Logo |
+| Se llama Clutch. Y la hemos hecho para ti. | Logo |
 | Síguenos y comenta SESION. Te damos gratis la herramienta para montarla. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -300,7 +300,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | ¿Fue por los partidos? Nadie puede asegurarlo. Pero una torre así hay que mirarla. | La mano de alguien frena la siguiente ficha |
 | Tu paciente también viene de algún sitio. La semana de vacaciones, el viaje y el lunes que quiere recuperarlo todo. | Torre pequeña de fichas de gimnasio que crece en un día |
 | Imagínate ver lo que ha hecho esta semana junto a lo que venía haciendo. | Captura real: carga semanal y su relación con las anteriores |
-| Por eso hemos creado Clutch. | Logo |
+| Que no se te escape nada. Por eso existe Clutch. | Logo |
 | Síguenos y comenta ACCESO. Treinta días gratis para probarlo. | Seguir y el comentario |
 
 **Pie de foto**
@@ -370,7 +370,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Los médicos le habían aconsejado no competir. | Un papel doblado en el bolsillo |
 | ¿Se lo mandarías a tu paciente? Claro que no. Y no porque esté mal. Porque es la dosis de otro. | La misma mochila pasa de Zátopek a un hombre con traje, que se dobla |
 | Imagínate programarle a cada uno con su fuerza, su carga y su semana. | Captura real: programación |
-| Por eso hemos creado Clutch. | Logo |
+| Eso es justo lo que hace Clutch. | Logo |
 | Síguenos y comenta FUERZA. Te damos gratis la calculadora para ajustar sus kilos. | Seguir, el comentario y la calculadora |
 
 **Pie de foto**
@@ -405,7 +405,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Ocho segundos después de tres semanas. A ojo, eso es un empate. | Las dos ruedas parecen iguales; la lupa enseña la diferencia |
 | Las dos piernas de tu paciente también parecen iguales. Hasta que las mides. | Dos piernas y dos barras que dejan de coincidir |
 | Imagínate verlo en cada test, sin sacar la calculadora. | Captura real: simetría entre piernas |
-| Por eso hemos creado Clutch. | Logo |
+| Con Clutch, lo ves de un vistazo. | Logo |
 | Síguenos y comenta ASIMETRIA. Te damos gratis la calculadora. | Seguir, el comentario y la calculadora |
 
 **Pie de foto**
@@ -440,7 +440,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Volvió, con los minutos contados. Y ese abril le metió sesenta y tres puntos a Boston. | Las pastillas se convierten en balones; contador hasta 63 |
 | La respuesta buena no era sí o no. Era cuánto, y cuándo un poco más. | Un mando que gira despacio |
 | Imagínate tener escrito qué tiene que cumplir tu paciente para subir al siguiente nivel. | Captura real: fases con criterios |
-| Por eso hemos creado Clutch. | Logo |
+| Tú pones el criterio. Clutch te pone los datos delante. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta con los criterios. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -476,7 +476,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | En Helsinki, en el cincuenta y dos, ganó la plata. Compitiendo contra hombres. | Un podio con tres sombras; la de la izquierda es ella |
 | No trabajó con lo que le faltaba. Trabajó con lo que tenía. | Las partes que sí responden se encienden en naranja |
 | Imagínate empezar así con tu paciente: medir lo que hay hoy, y ver cómo crece. | Captura real: tests con sus fechas |
-| Por eso hemos creado Clutch. | Logo |
+| Nos faltaba algo así. Y creamos Clutch. | Logo |
 | Síguenos. Mañana, otra historia. | El botón de seguir y el logo |
 
 **Pie de foto**
@@ -511,7 +511,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | El coche seguía corriendo. Pero después llegó la ingle. Y el muslo. | El coche tira hacia un lado y se encienden más avisos |
 | Una pierna no te avisa de que va a medias. Tienes que preguntárselo a las dos. | Dos piernas empujan dos básculas |
 | Imagínate ver la diferencia en cada test, y ver cómo se cierra. | Captura real: simetría y su evolución |
-| Por eso hemos creado Clutch. | Logo |
+| Con Clutch, lo ves de un vistazo. | Logo |
 | Síguenos y comenta ASIMETRIA. Te damos gratis la calculadora. | Seguir, el comentario y la calculadora |
 
 **Pie de foto**
@@ -546,7 +546,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Le salió bien. ¿Y a ti? El peso en una nota del móvil. El dolor en un wasap. El test en una hoja del cajón. | La cámara se aleja: la mesa está llena de servilletas |
 | Un día necesitas una. Y no sabes en cuál estaba. | Una mano levanta servilletas sin encontrarla |
 | Imagínate todo eso en una sola ficha. | Las servilletas vuelan y se ordenan. Captura real: la ficha |
-| Por eso hemos creado Clutch. | Logo |
+| Hartos de Excel y libretas, creamos Clutch. | Logo |
 | Síguenos y comenta PAPELEO. Te decimos gratis cuántas horas se te van en esto. | Seguir, el comentario y la calculadora |
 
 **Pie de foto**
@@ -580,7 +580,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | No apunta para recordar una carrera. Apunta para poder mirar atrás. | Un corredor pequeño corre hacia atrás por las páginas |
 | Él lleva a un atleta. ¿Y tú? ¿Veinte? ¿Cuarenta? | La estantería se multiplica hasta no caber en pantalla |
 | Imagínate el cuaderno de cada paciente, ordenado solo, y encontrar el once de marzo en dos toques. | Captura real: historial con fechas |
-| Por eso hemos creado Clutch. | Logo |
+| Deja de imaginártelo. Se llama Clutch. | Logo |
 | Síguenos y comenta ACCESO. Te damos treinta días gratis. | Seguir y el comentario |
 
 **Pie de foto**
@@ -615,7 +615,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Es una historia increíble. Y un ejemplo horrible. | La nieve borra las medallas |
 | Porque «estoy bien» también lo dice el paciente que no está bien. | Varias personas saludan igual; una se toca la rodilla cuando no miran |
 | Imagínate que, después de cada sesión, te lo cuenta con un número. Y si algo va mal, te enteras ese día. | Captura real: escala de dolor y aviso |
-| Por eso hemos creado Clutch. | Logo |
+| Que no se te escape nada. Por eso existe Clutch. | Logo |
 | Síguenos y comenta DOLOR. Te damos gratis la herramienta para ver su evolución. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -650,7 +650,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | A los cuarenta y seis días, otro corredor lo mejoró. | Por la rendija pasa una segunda sombra |
 | Tu paciente tampoco tiene toda la tarde. Tiene tres cuartos de hora, y quiere que sirvan. | El reloj de estación en la consulta |
 | Imagínate abrir una sesión que ya tienes hecha y ajustarla para él en un momento. | Captura real: plantilla de sesión |
-| Por eso hemos creado Clutch. | Logo |
+| Para eso hemos creado Clutch. | Logo |
 | Síguenos y comenta SESION. Te damos gratis la herramienta para montar una sesión en dos minutos. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -685,7 +685,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | El último penalti lo tiró Cambiasso. No estaba en la lista. Lehmann miró el papel igual. Y también lo paró. | El papel, en blanco; la mano llega al balón |
 | Trece mil datos no caben en una media. Lo importante es llevar el que necesitas. | La nube entera entra en un papel |
 | Imagínate abrir la ficha de tu paciente y ver lo que toca decidir hoy. | Captura real: resumen de la ficha |
-| Por eso hemos creado Clutch. | Logo |
+| Tú pones el criterio. Clutch te pone los datos delante. | Logo |
 | Síguenos y comenta ACCESO. Te damos treinta días gratis. | Seguir y el comentario |
 
 **Pie de foto**
@@ -722,7 +722,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | ¿Perdió después en las eliminatorias? Sí. Los datos no te hacen ganar siempre. Te hacen decidir mejor. | El último cromo se tambalea y cae de pie |
 | Tú también tienes datos que no miras. Están en una libreta, en un correo y en tu cabeza. | La lupa sale del estadio y entra en un cajón de consulta |
 | Imagínate verlos juntos y comparar a tus atletas con un par de toques. | Captura real: comparación de tests |
-| Por eso hemos creado Clutch. | Logo |
+| Con Clutch, lo ves de un vistazo. | Logo |
 | Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
 
 **Pie de foto**
@@ -757,7 +757,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Y repartió casi todo el premio entre los otros corredores. | Billetes que pasan de mano en mano |
 | No ganó copiando el ritmo de nadie. Encontró el suyo. | Dos líneas: una a tirones y otra continua |
 | ¿No dormir? Ni se te ocurra mandarlo. Pero un plan hecho a la medida de tu paciente, eso sí. | Captura real: programación |
-| Por eso hemos creado Clutch. | Logo |
+| Se llama Clutch. Y la hemos hecho para ti. | Logo |
 | Síguenos y comenta SESION. Te damos gratis la herramienta para montar una sesión en dos minutos. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -791,7 +791,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Ganó. Y ocho días después estaba en el quirófano. | El trofeo se refleja en una lámpara de hospital |
 | ¿Su equipo lo sabía? Sí. ¿Y tú? ¿Sabes lo que se está callando tu paciente? | La cámara entra en la consulta; el paciente sonríe con la mano en la rodilla |
 | Imagínate que lo marca después de cada sesión, y te salta un aviso si se pasa. | Captura real: escala de dolor y aviso |
-| Por eso hemos creado Clutch. | Logo |
+| Eso es justo lo que hace Clutch. | Logo |
 | Síguenos y comenta DOLOR. Te damos gratis la herramienta para ver su evolución. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -826,7 +826,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | En tu consulta pasa igual. Miras al que se queja, porque está ahí. | Una sala de espera con sillas; unas ocupadas y otras vacías |
 | ¿Y el que dejó de venir hace tres semanas sin decir nada? | La cámara va a la silla vacía |
 | Imagínate abrir por la mañana y ver a quién le falta la semana. Antes de que se vaya del todo. | Captura real: avisos del inicio |
-| Por eso hemos creado Clutch. | Logo |
+| Que no se te escape nada. Por eso existe Clutch. | Logo |
 | Síguenos y comenta AVISO. Te damos gratis la herramienta para ver qué pacientes se te van. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -859,7 +859,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | México, mil novecientos sesenta y ocho. Oro. | Se enciende el estadio |
 | Hoy, casi todos saltan como él. | Todas las sombras se dan la vuelta |
 | No ganó por ser raro. Ganó porque iba midiendo lo que le funcionaba. | Captura real: evolución de un test |
-| Por eso hemos creado Clutch. | Logo |
+| Nos faltaba algo así. Y creamos Clutch. | Logo |
 | Síguenos, y mándaselo a un fisio que la cuente mejor. | El botón de seguir y el logo |
 
 **Pie de foto**
@@ -894,7 +894,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | En baloncesto, a eso se le llama ser clutch. Decidir bien cuando no queda tiempo. | La palabra se escribe en el parqué |
 | A ti también te pasa. Un martes, con el paciente delante y diez minutos. | El reloj de posesión, en la pared de la consulta |
 | Hoy sale una plataforma para ese momento. | Captura real: la ficha se abre |
-| Por eso hemos creado Clutch. | Logo |
+| Deja de imaginártelo. Se llama Clutch. | Logo |
 | Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
 
 **Pie de foto**
@@ -929,7 +929,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Apagar la alarma no apaga el fuego. | Un detector de humo pita; alguien le quita la pila |
 | Cuando tu paciente te dice que ya no le duele, falta la otra mitad. ¿Qué puede hacer hoy? | La pila vuelve a su sitio |
 | Imagínate ver su dolor y los criterios que cumple en la misma pantalla. | Captura real: evolución y criterios |
-| Por eso hemos creado Clutch. | Logo |
+| Con Clutch, lo ves de un vistazo. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -964,7 +964,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Cinco años más tarde, Tokio. Empatado a dos treinta y siete con Barshim, un amigo. ¿Podemos tener dos oros? Podían. | Dos sombras se abrazan sobre un listón |
 | Se había llevado aquella escayola a la pista. | La escayola en el suelo, bajo los focos |
 | Tu paciente también necesita ver el destino. Y las paradas que hay antes. | Captura real: fases |
-| Por eso hemos creado Clutch. | Logo |
+| Tú pones el criterio. Clutch te pone los datos delante. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -999,7 +999,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Y luego, dos más. En unos cuarenta y cinco minutos. | La aguja da tres cuartos de vuelta y se encienden las marcas |
 | Es una historia preciosa. ¿Sabes en cuántos pacientes sale así? Nosotros tampoco. | La escalera, vacía |
 | Por eso preguntamos antes de empezar. Cómo ha dormido, cómo está y si le duele. | Captura real: wellness |
-| Por eso hemos creado Clutch. | Logo |
+| Que no se te escape nada. Por eso existe Clutch. | Logo |
 | Síguenos y comenta DOLOR. Te damos gratis la herramienta para ver su evolución. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -1034,7 +1034,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Entonces, ¿las asimetrías dan igual? No. Depende de a quién se la mides y de cómo cambia. | El mismo rayo dentro de una rodilla vendada |
 | Un trece por ciento en Bolt es Bolt. En tu paciente, a los tres meses, es una pregunta. | Dos barras con una interrogación |
 | Imagínate tener esa cifra en cada test, con su fecha. | Captura real: simetría |
-| Por eso hemos creado Clutch. | Logo |
+| Lo buscamos y no existía. Así nació Clutch. | Logo |
 | Síguenos y comenta ASIMETRIA. Te damos gratis la calculadora de asimetría. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -1069,7 +1069,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Con Pelé y él juntos, Brasil no perdió ni un partido. | Dos sombras y cuarenta marcas en la pared |
 | Nadie le enderezó. Lo pusieron donde sus piernas eran una ventaja. | La inclinación del suelo se vuelve rampa |
 | Un libro te dice cómo es un cuerpo normal. La ficha te dice cómo es el de tu paciente. | Captura real: la ficha |
-| Por eso hemos creado Clutch. | Logo |
+| Para eso hemos creado Clutch. | Logo |
 | Síguenos, y mándaselo a un fisio que la cuente mejor. | El botón de seguir y el logo |
 
 **Pie de foto**
@@ -1104,7 +1104,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | En dos mil veintiuno volvió con el Barça, donde había empezado. Y ese verano jugó sus quintos Juegos. | Cinco puntos de luz en fila |
 | Dijo: seguí creyendo que iba a salir bien. Y salió. | La frase, escrita en la pista |
 | Creer ayuda. Ver que avanzas ayuda a creer. | Captura real: evolución |
-| Por eso hemos creado Clutch. | Logo |
+| Con Clutch, lo ves de un vistazo. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -1139,7 +1139,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | El récord duró cuarenta y tres años, aunque otros lo igualaron. | Cuarenta y tres marcas en el poste |
 | Dijeron que la bota le daba ventaja. Él contestó: prueba tú, a sesenta y tres yardas y con dos segundos. | La bota sola, bajo un foco |
 | Nadie le comparó con un pie normal. El balón entró o no entró. | Captura real: un test y su marca anterior |
-| Por eso hemos creado Clutch. | Logo |
+| Nos faltaba algo así. Y creamos Clutch. | Logo |
 | Síguenos. Contamos una historia así cada día. | El botón de seguir y el logo |
 
 **Pie de foto**
@@ -1174,7 +1174,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | ¿Por qué? Nadie lo sabe seguro. Pero todos miraban la misma rodilla. | Diez linternas apuntan a la derecha; la izquierda está a oscuras |
 | En una readaptación, la pierna sana trabaja, se cansa y también cambia. | Las linternas se reparten |
 | Imagínate medir las dos cada vez y tenerlas una al lado de la otra. | Captura real: simetría |
-| Por eso hemos creado Clutch. | Logo |
+| Eso es justo lo que hace Clutch. | Logo |
 | Síguenos y comenta ASIMETRIA. Te damos gratis la calculadora de asimetría. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -1209,7 +1209,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Londres, mil novecientos cuarenta y ocho. Oro. Helsinki, cincuenta y dos. Otra vez. | Dos dianas |
 | Tu paciente también tiene un lado bueno. Y cuando el otro está parado, ese sigue trabajando. | Dos barras; una quieta y otra que sube |
 | Imagínate ver los dos lados en cada test, y no solo el que duele. | Captura real: simetría |
-| Por eso hemos creado Clutch. | Logo |
+| Deja de imaginártelo. Se llama Clutch. | Logo |
 | Síguenos y comenta ASIMETRIA. Te damos gratis la calculadora de asimetría. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -1244,7 +1244,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Roma, mil novecientos sesenta. Tres oros. | Tres destellos en la pista |
 | Tú ves a tu paciente una hora a la semana. ¿Y las otras ciento sesenta y siete? | Un cuadrado encendido en una cuadrícula enorme |
 | Lo que hace en casa decide. Mejor si lo sabes. | Captura real: sesiones del calendario |
-| Por eso hemos creado Clutch. | Logo |
+| Que no se te escape nada. Por eso existe Clutch. | Logo |
 | Síguenos y comenta CASA. Te damos gratis la calculadora de adherencia. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -1281,7 +1281,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Nadie puede prometerte que no vuelva a pasar. Ni a ella ni a tu paciente. | El plano de una rodilla, con zonas en blanco |
 | Pero sí puedes saber qué había cumplido antes de decirle que sí. | Una lista se marca línea a línea |
 | Con fecha y con número. No solo con buenas sensaciones. | Captura real: criterios de la fase |
-| Por eso hemos creado Clutch. | Logo |
+| Tú pones el criterio. Clutch te pone los datos delante. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -1351,7 +1351,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | En agosto de dos mil veintitrés, campeona del mundo. | La maleta vuelve a rodar |
 | En diez meses pasan muchas manos por una rodilla. Médico, fisio, preparador, club y selección. | Cinco manos se pasan la misma carpeta |
 | Imagínate que todos leen lo mismo, y no la versión que recuerda cada uno. | Captura real: el informe |
-| Por eso hemos creado Clutch. | Logo |
+| Hartos de Excel y libretas, creamos Clutch. | Logo |
 | Síguenos y comenta INFORME. Te damos gratis la plantilla de informe. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -1386,7 +1386,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | La tentación es decirle a tu paciente: mira, en ocho meses y medio. | Un calendario con el dedo encima |
 | No lo hagas. Él no es Peterson, y las semanas no miden una pierna. | El calendario se dobla y sale una báscula |
 | La fuerza, sí. | Captura real: test de fuerza |
-| Por eso hemos creado Clutch. | Logo |
+| Lo buscamos y no existía. Así nació Clutch. | Logo |
 | Síguenos y comenta FUERZA. Te damos gratis la calculadora de cargas. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -1421,7 +1421,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Enero de dos mil veintidós. Vuelve. En junio, campeón. | La niebla se levanta; un aro, y el balón dentro |
 | En una baja tan larga, lo difícil es el día trescientos. Cuando no pasa nada. | El contador en 300, solo |
 | Imagínate poder enseñarle ese día que sí está pasando. | Captura real: evolución |
-| Por eso hemos creado Clutch. | Logo |
+| Tú pones el criterio. Clutch te pone los datos delante. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -1491,7 +1491,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Unos dijeron que era una locura. Otros, que era su vida y su decisión. | La montaña se parte en dos mitades de color |
 | Y tú, ¿qué habrías hecho si fuera tu paciente? | La cámara entra en la consulta, sobre dos sillas |
 | A veces no decides tú. Lo que sí depende de ti es que decida con todo delante. Y que quede escrito. | Captura real: notas de la ficha |
-| Por eso hemos creado Clutch. | Logo |
+| Se llama Clutch. Y la hemos hecho para ti. | Logo |
 | Síguenos. Contamos una historia así cada día. | El botón de seguir y el logo |
 
 **Pie de foto**
@@ -1526,7 +1526,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Buscamos el truco porque es más emocionante que la respuesta aburrida. | Frascos de colores desfilan; al fondo, una libreta |
 | La respuesta aburrida es preguntar, medir y mirar la semana entera. | La libreta se abre y se enciende |
 | Aburrido. Y mucho más barato que un vuelo a Belgrado. | Captura real: wellness |
-| Por eso hemos creado Clutch. | Logo |
+| Lo buscamos y no existía. Así nació Clutch. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -1561,7 +1561,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Durante años siguió jugando con dolor. Y la gente lo aplaudía. | Los aplausos se apagan de golpe |
 | ¿Cuánto aguanta tu paciente sin decírtelo? A lo mejor hoy es un tres. Y el mes pasado, un uno. | Una línea de puntos que sube muy despacio |
 | Un número suelto no dice nada. La línea entera, sí. | Captura real: evolución del dolor |
-| Por eso hemos creado Clutch. | Logo |
+| Que no se te escape nada. Por eso existe Clutch. | Logo |
 | Síguenos y comenta DOLOR. Te damos gratis la herramienta para ver su evolución. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -1596,7 +1596,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Se puso delante. Treinta largos. Nadie lo alcanzó. | Una estela de luz en la calle del borde |
 | Si te quedas solo con el test de ayer, ese día lo descartas. | Una hoja con un mal número va a la papelera |
 | Un mal día es un punto. Imagínate verlo junto a todos los demás. | Captura real: historial de un test |
-| Por eso hemos creado Clutch. | Logo |
+| Para eso hemos creado Clutch. | Logo |
 | Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
 
 **Pie de foto**
@@ -1666,7 +1666,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Le dijeron de todo. Días después volvió para una sola prueba y ganó un bronce. | Bocadillos de tebeo que caen al suelo |
 | En París ganó tres oros. | La figura aterriza de pie |
 | No llevaba nada roto. Nadie lo habría visto en una radiografía. Había que preguntar. | Captura real: wellness |
-| Por eso hemos creado Clutch. | Logo |
+| Lo buscamos y no existía. Así nació Clutch. | Logo |
 | Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
 
 **Pie de foto**
@@ -1701,7 +1701,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Aquel año paró seis meses. Volvió y ganó el Open de Australia, con treinta y cinco. | La raqueta se levanta |
 | Tu paciente también vive en su casa. Sube a los niños en brazos, carga la compra, duerme mal. | Las luces de la casa se encienden, cuarto a cuarto |
 | Y tú, de eso, te enteras el jueves. Si te lo cuenta. | Captura real: dolor entre sesiones |
-| Por eso hemos creado Clutch. | Logo |
+| Eso es justo lo que hace Clutch. | Logo |
 | Síguenos y comenta CASA. Te damos gratis la calculadora de adherencia. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -1736,7 +1736,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Le quedaba una. No era su distancia buena. | Una sola calle encendida |
 | Oro y récord del mundo. Tenía una hija. La había llamado Jane. | La luz del principio se vuelve a encender |
 | Hay cosas de tu paciente que no salen en ningún test. Apúntalas. Cambian cómo le hablas. | Captura real: notas de la ficha |
-| Por eso hemos creado Clutch. | Logo |
+| Nos faltaba algo así. Y creamos Clutch. | Logo |
 | Síguenos, y mándaselo a un fisio que la cuente mejor. | El botón de seguir y el logo |
 
 **Pie de foto**
@@ -1771,7 +1771,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Ojo: esa es la versión del club. No sabemos la historia completa. | El sobre, a medio camino |
 | Pero sabemos lo que pidieron. Que médicos y médicos se pasen la información siempre. Y por escrito. | Dos ventanas se encienden a la vez |
 | Tu paciente también tiene médico, fisio y preparador. ¿Se hablan? | Captura real: el informe |
-| Por eso hemos creado Clutch. | Logo |
+| Hartos de Excel y libretas, creamos Clutch. | Logo |
 | Síguenos y comenta INFORME. Te damos gratis la plantilla de informe. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -1806,7 +1806,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Dejó el club. Fue a juicio. Y el Chelsea acabó pidiendo perdón. | Un papel con una firma |
 | Hizo lo que tenía que hacer. Y tuvo que demostrarlo. | El maletín, sobre una mesa |
 | A ti también te pueden preguntar: ¿por qué lo paraste ese día? Que la respuesta esté escrita. | Captura real: notas con fecha |
-| Por eso hemos creado Clutch. | Logo |
+| Se llama Clutch. Y la hemos hecho para ti. | Logo |
 | Síguenos. Contamos una historia así cada día. | El botón de seguir y el logo |
 
 **Pie de foto**
@@ -1841,7 +1841,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | No le habló del músculo. Le enseñó que se podía salir. | La luz de la tele llena la habitación |
 | Once de julio. Minuto ciento dieciséis. Ya sabes el resto. | Un balón bota en la pantalla y se apaga |
 | Tu paciente también tiene días así. Enséñale su propia película: de dónde viene y por dónde va. | Captura real: evolución |
-| Por eso hemos creado Clutch. | Logo |
+| Tú pones el criterio. Clutch te pone los datos delante. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -1876,7 +1876,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Tyson Gay dijo que sentía haberles fallado a sus compañeros. | El tubo, solo en la pista |
 | Tu paciente también es un relevo. Del cirujano a ti. De ti al preparador. | Tres manos en fila |
 | Imagínate que en cada entrega no se cae nada. | Captura real: el informe |
-| Por eso hemos creado Clutch. | Logo |
+| Deja de imaginártelo. Se llama Clutch. | Logo |
 | Síguenos y comenta INFORME. Te damos gratis la plantilla de informe. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -1911,7 +1911,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Uruguay ganó a Inglaterra. Y Suárez dijo: si no fuera por él, hoy no estaría aquí. | Una luz recorre la banda y se para en él |
 | El público vio los goles. Él sabía quién había detrás. | Se encienden las siluetas del banquillo |
 | Tu trabajo casi nunca sale en la foto. Al menos, que quede escrito. | Captura real: historial de sesiones |
-| Por eso hemos creado Clutch. | Logo |
+| Para eso hemos creado Clutch. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -1981,7 +1981,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Fueron a Maranello. Copiaron una cosa: que una persona dirija y cada uno tenga su tarea. | Los cables se ordenan |
 | Midieron antes y después. Hubo menos errores. | Dos columnas; la segunda es más baja |
 | Pasar un paciente también se entrena. Empieza por que nada dependa de la memoria. | Captura real: el informe |
-| Por eso hemos creado Clutch. | Logo |
+| Hartos de Excel y libretas, creamos Clutch. | Logo |
 | Síguenos y comenta INFORME. Te damos gratis la plantilla de informe. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2016,7 +2016,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Su directivo salió a hablar. Dijo que tenía el alta. Que lo decidieron entre todos. Que no había un culpable. | Un micrófono y un vaso de agua |
 | Puede ser verdad. Se puede decidir bien y que salga mal. | El semáforo, entre verde y ámbar |
 | Entonces te preguntarán en qué te basaste. ¿Lo tienes? | Captura real: criterios con fecha |
-| Por eso hemos creado Clutch. | Logo |
+| Tú pones el criterio. Clutch te pone los datos delante. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2051,7 +2051,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Última carrera. Llueve muchísimo. Entra en boxes y se baja del coche. Demasiado peligro. | La puerta del box; el motor se apaga |
 | Perdió el Mundial por un punto. | Un punto rojo en el negro |
 | Volver es valiente. Saber cuándo parar, también. Con los datos de tu paciente delante, cuesta menos. | Captura real: evolución |
-| Por eso hemos creado Clutch. | Logo |
+| Lo buscamos y no existía. Así nació Clutch. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2086,7 +2086,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Acabó con tres medallas en tres distancias. | Tres puntos de luz |
 | Una caída a falta de una vuelta no te dice quién va a ganar. Una mala semana, tampoco. | Una gráfica que baja un día y sigue subiendo |
 | Imagínate verlo así con tu paciente, y no cambiarle el plan por un martes malo. | Captura real: evolución |
-| Por eso hemos creado Clutch. | Logo |
+| Eso es justo lo que hace Clutch. | Logo |
 | Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
 
 **Pie de foto**
@@ -2121,7 +2121,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Volvió en el noventa y cinco. Y ganó el primer torneo que jugó. | Se enciende un foco sobre la silla |
 | Tu paciente puede tener la rodilla perfecta y no atreverse a saltar. | Un cajón de saltos y unos pies que dudan |
 | Pregúntale también eso. Y apunta la respuesta. | Captura real: wellness y notas |
-| Por eso hemos creado Clutch. | Logo |
+| Nos faltaba algo así. Y creamos Clutch. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2156,7 +2156,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Mete los dos primeros tiros. No volvió a anotar. Solo cuatro puntos. Y ganaron la final. | Dos destellos, y luego nada |
 | Fue un momento precioso. Como plan, es malísimo. | La luz se apaga; queda la cojera |
 | Tu paciente no juega una séptima final. Juega el domingo con los amigos. Pregúntale antes de que salga del túnel. | Captura real: dolor y wellness |
-| Por eso hemos creado Clutch. | Logo |
+| Se llama Clutch. Y la hemos hecho para ti. | Logo |
 | Síguenos, y mándaselo a un fisio que la cuente mejor. | El botón de seguir y el logo |
 
 **Pie de foto**
@@ -2191,7 +2191,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Cuando se lo explicaron, se le doblaron las piernas. | La silueta, de rodillas en la arena |
 | Midieron el salto. Pero ¿de dónde salió? ¿De la carrera? ¿De la fuerza? ¿De la batida? | La huella se divide en tres colores |
 | Con tu atleta sí puedes saberlo. Qué tiene de sobra y qué le falta. | Captura real: cuadrante fuerza-velocidad |
-| Por eso hemos creado Clutch. | Logo |
+| Con Clutch, lo ves de un vistazo. | Logo |
 | Síguenos y comenta PERFIL. Te damos gratis el cuadrante de fuerza y velocidad. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2226,7 +2226,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Y años después le dieron también la medalla de Londres. A una rival la descalificaron por dopaje. | Se enciende la cuarta luz |
 | Si solo miras el día que lo dejó, la historia se acaba ahí. | La gráfica se corta; y luego sigue |
 | Con tu paciente, no te quedes con la foto de un día. Mira la línea. | Captura real: evolución |
-| Por eso hemos creado Clutch. | Logo |
+| Para eso hemos creado Clutch. | Logo |
 | Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
 
 **Pie de foto**
@@ -2263,7 +2263,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Llegó a mover unos ciento ochenta kilos. Él, que parecía el flaco del equipo. | Los discos no caben en la pantalla |
 | El tobillo se quejaba. El trabajo estaba en otro sitio. | El cristal se vuelve metal, de arriba abajo |
 | Imagínate ver subir la fuerza de tu paciente mes a mes, y no solo dónde le duele. | Captura real: test de fuerza |
-| Por eso hemos creado Clutch. | Logo |
+| Deja de imaginártelo. Se llama Clutch. | Logo |
 | Síguenos y comenta SESION. Te damos gratis la herramienta para montar una sesión en dos minutos. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2298,7 +2298,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | De noche no podía apoyar el pie. | Dos manos en el suelo del pasillo |
 | Fuera, la gente seguía preguntando cuándo iba a volver. | Voces dibujadas detrás de una puerta |
 | Tu paciente te cuenta el dolor de la consulta. ¿Y el de las tres de la mañana? | Captura real: escala de dolor y evolución |
-| Por eso hemos creado Clutch. | Logo |
+| Que no se te escape nada. Por eso existe Clutch. | Logo |
 | Síguenos y comenta DOLOR. Te damos gratis la herramienta para ver su evolución. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2368,7 +2368,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Octavos de final. Minuto noventa y cinco. Penalti. | El público desaparece; solo se oye una respiración |
 | Dentro. Y dos semanas después, campeón del mundo. | La red se mueve |
 | Llegó por poco. Y para llegar por poco hay que saber cada semana por dónde vas. | Captura real: fases |
-| Por eso hemos creado Clutch. | Logo |
+| Tú pones el criterio. Clutch te pone los datos delante. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2403,7 +2403,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Llegó. Y marcó el penalti contra Argentina. | Un balón cruza el mapa |
 | A tu paciente también le opinan el cuñado, el vestuario y un vídeo de internet. | Tres bocadillos con caras de tebeo |
 | Gana el que le enseña cómo va de verdad. | Captura real: informe |
-| Por eso hemos creado Clutch. | Logo |
+| Lo buscamos y no existía. Así nació Clutch. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2438,7 +2438,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Dos mil trece. Sexto partido de la final. Quedan cinco segundos y pierden de tres. | El reloj, en rojo |
 | Corre hacia atrás. No mira la línea. Dentro. | El mismo gesto, con todo el pabellón |
 | En el día grande sale lo que se ha hecho un martes sin público. Apúntalo. | Captura real: sesiones |
-| Por eso hemos creado Clutch. | Logo |
+| Eso es justo lo que hace Clutch. | Logo |
 | Síguenos y comenta CASA. Te damos gratis la calculadora de adherencia. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2473,7 +2473,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Cinco años después, las mujeres ya podían correr. | Una fila entera de dorsales |
 | Durante años les dijeron que su cuerpo no servía para eso. Nadie lo había medido. | Una regla sin marcas |
 | Antes de decirle a alguien que no puede, mira qué puede. | Captura real: tests |
-| Por eso hemos creado Clutch. | Logo |
+| Nos faltaba algo así. Y creamos Clutch. | Logo |
 | Síguenos. Contamos una historia así cada día. | El botón de seguir y el logo |
 
 **Pie de foto**
@@ -2508,7 +2508,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Primer partido. Treinta puntos. | La ciudad entera se ilumina |
 | Le habían puesto fecha de caducidad por la edad y por el nombre de la lesión. | Una etiqueta que se despega |
 | A tu paciente también le pasa. Enséñale sus números, y no los de la media. | Captura real: evolución de un test |
-| Por eso hemos creado Clutch. | Logo |
+| Se llama Clutch. Y la hemos hecho para ti. | Logo |
 | Síguenos y comenta FUERZA. Te damos gratis la calculadora de cargas. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2543,7 +2543,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Todo el mundo empezó a contar semanas. ¿Llega para enero? | Un calendario con mil manos encima |
 | No jugó ese año. Volvió en el siguiente, con cuarenta. | El telón se vuelve a abrir, despacio |
 | La fecha es lo que todos preguntan. Tú necesitas otra cosa: qué tiene que cumplir. | Captura real: criterios |
-| Por eso hemos creado Clutch. | Logo |
+| Para eso hemos creado Clutch. | Logo |
 | Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
 
 **Pie de foto**
@@ -2613,7 +2613,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Septiembre de dos mil dieciocho. Mundial de Innsbruck. Al esprint. | La carretera se enrosca y sube |
 | Oro. Con treinta y ocho. | La línea de meta, seca |
 | Quien solo mirara su edad se lo perdió. Tú mira cómo va. | Captura real: evolución |
-| Por eso hemos creado Clutch. | Logo |
+| Tú pones el criterio. Clutch te pone los datos delante. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2648,7 +2648,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Ganaron la liga. Y esa misma semana lo operaron. | Confeti sobre una sábana de hospital |
 | Él lo sabía. Su equipo lo sabía. Y decidieron seguir. | Varias sombras alrededor del globo |
 | ¿Tu paciente se hincha después de entrenar y te lo cuenta a la semana siguiente? | Captura real: aviso de dolor |
-| Por eso hemos creado Clutch. | Logo |
+| Que no se te escape nada. Por eso existe Clutch. | Logo |
 | Síguenos y comenta DOLOR. Te damos gratis la herramienta para ver su evolución. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2683,7 +2683,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Entra el primero. Lo reciben como a un campeón. Hasta que alguien habla. | La corona de laurel se queda en el aire |
 | Dijo que era una broma. | El público se cruza de brazos |
 | Tu paciente te dice que ha hecho los ejercicios. ¿Todos? Mejor saberlo sin tener que hacer de policía. | Captura real: sesiones registradas |
-| Por eso hemos creado Clutch. | Logo |
+| Lo buscamos y no existía. Así nació Clutch. | Logo |
 | Síguenos y comenta CASA. Te damos gratis la calculadora de adherencia. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2718,7 +2718,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Cruza la meta. Y lo descalifican por esa ayuda. | Una cinta que se rompe; un sello |
 | Al día siguiente, la reina le dio una copa. | Una copa dorada, sola |
 | Tu paciente también llega a la meta como sea. Mejor repartir bien los kilómetros antes. | Captura real: carga por semanas |
-| Por eso hemos creado Clutch. | Logo |
+| Eso es justo lo que hace Clutch. | Logo |
 | Síguenos y comenta CASA. Te damos gratis la calculadora de adherencia. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2753,7 +2753,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Junio. Primer título en la historia del equipo. | La pieza llega al otro lado del tablero |
 | ¿Fue por descansar? No se puede saber. Pero estaba planeado. | Una línea une las casillas apagadas |
 | Descansar porque ya no puede más no es lo mismo que haberlo previsto. | Captura real: carga por semanas |
-| Por eso hemos creado Clutch. | Logo |
+| Nos faltaba algo así. Y creamos Clutch. | Logo |
 | Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
 
 **Pie de foto**
@@ -2788,7 +2788,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Dos años después, Duncan ganó su quinto anillo. Con treinta y ocho. | El sillón se convierte en trono |
 | Descansar a alguien que está bien es lo más difícil de explicar. | Una balanza vacía |
 | Menos, si puedes enseñar por qué. | Captura real: wellness y carga |
-| Por eso hemos creado Clutch. | Logo |
+| Se llama Clutch. Y la hemos hecho para ti. | Logo |
 | Síguenos y comenta SESION. Te damos gratis la herramienta para montar una sesión en dos minutos. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2823,7 +2823,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Salió a la banda. Gritaba, empujaba, animaba a Éder. Y Éder marcó el gol. | La sombra corre por la banda; una red se mueve |
 | Lesionado, y dentro del equipo. | Dos sombras se abrazan |
 | El que peor lo pasa con una lesión es el que se queda fuera. Que tu paciente no desaparezca de tu vista. | Captura real: avisos del inicio |
-| Por eso hemos creado Clutch. | Logo |
+| Que no se te escape nada. Por eso existe Clutch. | Logo |
 | Síguenos y comenta AVISO. Te damos gratis la herramienta para ver qué pacientes se te van. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2858,7 +2858,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Mil novecientos sesenta y siete. Lo invitan a terminar. Y cruza la meta. | Un abuelo con abrigo rompe una cinta |
 | Por el camino, dijo, me he casado, he tenido seis hijos y diez nietos. | Una fila de siluetas detrás de él |
 | Tu paciente también se va un día sin decir nada. Mejor enterarte esa semana. | Captura real: aviso de semana sin preparar |
-| Por eso hemos creado Clutch. | Logo |
+| Para eso hemos creado Clutch. | Logo |
 | Síguenos y comenta AVISO. Te damos gratis la herramienta para ver qué pacientes se te van. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2928,7 +2928,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Entonces hace lo mismo que entrenando. Cuenta las brazadas. | Números que salen del agua, uno a uno |
 | Toca. Mira el marcador. Un minuto, cincuenta y dos segundos. Récord. | La niebla se aclara de golpe |
 | Cuando algo falla, sale lo que tienes repetido. Eso se prepara antes. | Captura real: programación |
-| Por eso hemos creado Clutch. | Logo |
+| Lo buscamos y no existía. Así nació Clutch. | Logo |
 | Síguenos y comenta SESION. Te damos gratis la herramienta para montar una sesión en dos minutos. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2963,7 +2963,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Tu paciente va a ver esto y te va a decir: ¿y yo por qué no? | Un móvil encima de la camilla |
 | Porque ni su menisco, ni su semana, ni su equipo son los de Djokovic. | Dos rodillas, una al lado de la otra |
 | Enséñale en qué punto está él. Y qué le falta para el siguiente. | Captura real: fases |
-| Por eso hemos creado Clutch. | Logo |
+| Tú pones el criterio. Clutch te pone los datos delante. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -2998,7 +2998,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Dos años después, oro olímpico. Y cuarenta y un puntos en un partido de las estrellas. | Cuarenta y un puntos de tiza |
 | La segunda parte no la grabó nadie. Los martes de escaleras. La primera vez que apoyó el pie. | Rayas pequeñas en una esquina de la pizarra |
 | Eso es lo que ves tú. Guárdalo. Un día se lo vas a enseñar. | Captura real: evolución |
-| Por eso hemos creado Clutch. | Logo |
+| Eso es justo lo que hace Clutch. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -3033,7 +3033,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Jugó más de doce años así. Hasta el último partido. | El casco pasa de un estadio a otro |
 | Hay cosas que se curan y siguen contando. | Una cicatriz se enciende bajo el casco |
 | Imagínate que tu paciente no tiene que repetir su historia cada vez que cambia algo. | Captura real: antecedentes en la ficha |
-| Por eso hemos creado Clutch. | Logo |
+| Deja de imaginártelo. Se llama Clutch. | Logo |
 | Síguenos, y mándaselo a un fisio que la cuente mejor. | El botón de seguir y el logo |
 
 **Pie de foto**
@@ -3068,7 +3068,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Tres semanas remontando. Terminó tercero, a tres minutos y medio. | Una línea que sube y se queda corta |
 | Tenía las piernas. Le falló la agenda. | La rampa, otra vez vacía |
 | ¿Cuánto tiempo se te va a ti buscando un papel, un mensaje, un Excel? | Captura real: calendario |
-| Por eso hemos creado Clutch. | Logo |
+| Hartos de Excel y libretas, creamos Clutch. | Logo |
 | Síguenos y comenta PAPELEO. Te damos gratis la calculadora de horas de papeleo. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -3103,7 +3103,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Y se había roto el cuello. | Dos piezas apiladas; una se mueve |
 | Aquel día sabía que no era el más rápido. Así que se quedó detrás, a esperar el lío. | La silueta mira y no se mete |
 | Tuvo suerte. Y llevaba ocho años yendo a los Juegos. Que tu paciente siga viniendo también es un dato. | Captura real: sesiones hechas |
-| Por eso hemos creado Clutch. | Logo |
+| Nos faltaba algo así. Y creamos Clutch. | Logo |
 | Síguenos y comenta CASA. Te damos gratis la calculadora de adherencia. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -3138,7 +3138,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Adiós al Mundial. | Una maleta que se queda en el pasillo |
 | Años de entrenamiento. Y se decide en un cuarto de baño. | El precinto se mueve con el aire |
 | Con tu paciente, pregunta también por lo tonto. La escalera, la mudanza, el perro. Y apúntalo. | Captura real: notas de la ficha |
-| Por eso hemos creado Clutch. | Logo |
+| Se llama Clutch. Y la hemos hecho para ti. | Logo |
 | Síguenos, y mándaselo a un fisio que la cuente mejor. | El botón de seguir y el logo |
 
 **Pie de foto**
@@ -3173,7 +3173,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Entonces, ¿los tests no sirven? Sí. Para lo que miden. | Una regla intenta medir un pensamiento |
 | Te dicen si es lento. No te dicen si es bueno. | La regla se dobla |
 | Mide a tu atleta para saber qué entrenar. No para ponerle techo. | Captura real: perfil del atleta |
-| Por eso hemos creado Clutch. | Logo |
+| Con Clutch, lo ves de un vistazo. | Logo |
 | Síguenos y comenta PERFIL. Te damos gratis el cuadrante de fuerza y velocidad. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -3208,7 +3208,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Un año y medio después volvió a lanzar. | El hilo se tensa |
 | Ganó ciento sesenta y cuatro partidos más. Hoy la operación lleva su nombre. | Las cien bolas se encienden |
 | Alguien tuvo que ser el primero. Y alguien tuvo que apuntar cómo iba. | Captura real: evolución |
-| Por eso hemos creado Clutch. | Logo |
+| Tú pones el criterio. Clutch te pone los datos delante. | Logo |
 | Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
@@ -3243,7 +3243,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Cuarenta y dos puntos. Quince rebotes. Siete asistencias. Campeones. | La ficha recorre la pista y deja una estela |
 | Le salió porque conocía el juego de los demás. | Líneas que unen los cinco puestos |
 | Si mañana faltas tú, ¿alguien sabe por dónde va tu paciente? | Captura real: la ficha |
-| Por eso hemos creado Clutch. | Logo |
+| Para eso hemos creado Clutch. | Logo |
 | Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
 
 **Pie de foto**
@@ -3278,7 +3278,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Siguió jugando con ella siete años. Y se retiró con treinta y cinco. | Siete vallas; la silueta camina cada vez más doblada |
 | A tu paciente le has medido la carga del gimnasio. ¿Y la del sábado en el jardín? | Una carretilla llena de discos de pesas |
 | El dolor te lo dice, si le preguntas al día siguiente. | Captura real: reporte de dolor |
-| Por eso hemos creado Clutch. | Logo |
+| Que no se te escape nada. Por eso existe Clutch. | Logo |
 | Síguenos y comenta DOLOR. Te damos gratis la herramienta para ver su evolución. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**

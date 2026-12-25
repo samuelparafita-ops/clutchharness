@@ -49,7 +49,11 @@ if __name__=='__main__':
     for f in GU['frases']:
         k=f['k']
         if k not in q: continue
-        if f['voz']=='CLUTCH': [shutil.copy(f'/mnt/project-files/reels/_metodo/voz-referencia/por-eso-hemos-creado-clutch.{e}',f'voz/{k}.{e}') for e in ('wav','json')];continue
+        if f['voz'].startswith('CLUTCH'): # frase de Clutch ya grabada: CLUTCH (la original) o CLUTCH:n, de frases-clutch.json
+            i=(f['voz'].split(':')+['0'])[1];o='/mnt/project-files/reels/_metodo/voz-referencia/'+('por-eso-hemos-creado-clutch' if i=='0' else 'clutch-'+i)
+            assert os.path.exists(o+'.wav'),f'falta grabar la frase {i} de frases-clutch.json en {o}.wav'
+            for e in ('wav','json'): shutil.copy(f'{o}.{e}',f'voz/{k}.{e}')
+            continue
         ya=[d for d in sorted(glob.glob('../*/')) if os.path.exists(d+'voz/hecho')]
         ya=[(d,x['k']) for d in ya for x in json.load(open(d+'guion.json'))['frases'] if x['voz']==f['voz']] # misma frase ya grabada en otro reel (el cierre): se reaprovecha
         if ya and len(sys.argv)<4:

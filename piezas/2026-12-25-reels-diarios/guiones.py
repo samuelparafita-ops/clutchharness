@@ -237,3 +237,6 @@ def _lee(ruta):
         G[fecha]=g(titulo,mundo,voz,'\n\n'.join(l[2:] for l in lineas if l.startswith('> ')),' '.join(l[2:] for l in lineas if l.startswith('! ')),app)
 for _r in sorted(glob('guiones/*.txt')):
     if not _r.endswith('tanda.txt'): _lee(_r) # tanda.txt tiene otro formato: es el texto de producción (motor/nueva.py)
+import json
+_f=json.load(open('frases-clutch.json',encoding='utf-8')) # la frase de Clutch cambia de un reel a otro
+for _d,_n in _f['dias'].items(): G[_d]['voz']=[(_f['frases'][_n]['voz'],b) if a==CLUTCH else (a,b) for a,b in G[_d]['voz']]

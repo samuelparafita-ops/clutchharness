@@ -53,7 +53,7 @@
   },
   {
    "k": "r7",
-   "voz": "CLUTCH",
+   "voz": "CLUTCH:0",
    "sub": "Por eso hemos|creado *Clutch*.",
    "pausa": 0.42
   },
