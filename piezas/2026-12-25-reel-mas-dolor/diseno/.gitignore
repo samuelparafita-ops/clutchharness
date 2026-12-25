@@ -1,0 +1,7 @@
+lib/
+shots/
+partes/
+*.jpg
+*.mp4
+*.wav
+tiempos.js
