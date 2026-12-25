@@ -22,7 +22,7 @@ Fabián pidió (2026-12-25) trabajar los posts de LinkedIn como un perfil de ref
 **Entrega:** contesta a los comentarios y pide que le escriban por privado. Ahí empieza la conversación de venta.
 
 ## Cómo lo usamos en Clutch
-- **El enlace a la herramienta va en el propio post** (Fabián, 2026-12-25): «ACCESO GRATIS 👉 enlace». La banda de la imagen lo anuncia; no se pide comentar un código. En la versión viral que pidió después se prueba el código solo en la imagen y la entrega por privado (`2026-12-25-83-criterios-linkedin/texto-comenta-83.md`); falta que elija cuál queda como norma.
+- **El enlace a la herramienta va en el propio post** (Fabián, 2026-12-25): «ACCESO GRATIS 👉 enlace». La banda de la imagen lo anuncia; no se pide comentar un código. En la versión viral que pidió después Fabián quiere la palabra en la imagen y también al final del texto («Comenta «83» y te la envío por privado 👇»), con entrega por privado (`2026-12-25-83-criterios-linkedin/texto-comenta-83.md`); falta que elija cuál queda como norma.
 - Los posts de LinkedIn dan acceso a uno de nuestros [lead magnets](https://clutch-herramientas.vercel.app).
 - Recurso (conversión): plantilla de arriba. Historia (viralidad): va aparte y el acceso, si lo lleva, en una línea al final.
 - Clutch, en una frase, como la continuación natural del recurso.

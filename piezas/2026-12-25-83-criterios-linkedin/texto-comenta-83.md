@@ -54,7 +54,9 @@ Es la misma idea con la que estoy construyendo Clutch: los criterios de cada pac
 
 8 lesiones. 83 criterios. 1 decisión.
 
-ACCESO GRATIS ⬇️
+¿La quieres GRATIS?
+
+Comenta «83» y te la envío por privado 👇
 
 ## Cómo se entrega (a mano)
 
@@ -70,8 +72,8 @@ ACCESO GRATIS ⬇️
 > Estoy construyendo Clutch para tener esos criterios en la ficha de cada paciente, con sus tests, su dolor y su carga. Si quieres probarla, te guardo 30 días gratis. Lanzamiento esperado: 21 de enero de 2027.
 
 ## Para Samu
-- La palabra «83» va solo en la imagen, no en el texto: así lo hace el perfil de referencia.
-- Si se prefiere el enlace en el post, cambiar la última línea por «ACCESO GRATIS 👉 https://clutch-herramientas.vercel.app/vuelta» y usar la imagen de la primera versión.
+- La palabra «83» va en la imagen y también al final del texto: lo pidió Fabián (2026-12-25).
+- Si se prefiere el enlace en el post, cambiar las dos últimas líneas por «ACCESO GRATIS 👉 https://clutch-herramientas.vercel.app/vuelta» y usar la imagen de la primera versión.
 - Valen los avisos de `texto.md`: no escribir que los criterios están validados ni que cumplirlos evita recaídas; mantener «he encontrado».
 - La imagen enseña una muestra de cada lista y dice cuántos quedan dentro. Si cambian los criterios de la herramienta, cambiar post e imagen.
 - Cuerpo de la imagen: react-native-body-highlighter, © 2022 ELABBASSI Hicham, licencia MIT.
