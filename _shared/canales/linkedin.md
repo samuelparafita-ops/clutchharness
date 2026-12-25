@@ -9,3 +9,4 @@ Un buen post:
 - Cierre con pregunta a la comunidad o CTA de `../marca/pilares.md`; máximo 3 hashtags.
 - Carrusel: máximo 10 slides, 25 palabras por slide, texto slide a slide.
 - Vídeo para LinkedIn: 1:1 o 16:9.
+- Manera de trabajar que pidió Fabián (recursos, imagen y entrega): [linkedin-metodo.md](linkedin-metodo.md).
