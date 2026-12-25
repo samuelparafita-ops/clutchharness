@@ -30,8 +30,8 @@ h2{position:absolute;left:77px;right:60px;top:126px;font:400 96px/1.02 ID;letter
 <p class="p" style="top:346px;right:60px">Un estudio los relacionó con <b>volver a lesionarse.</b></p>
 <img src="img/musculo.png" style="position:absolute;left:580px;top:330px;width:660px;-webkit-mask-image:linear-gradient(transparent 11%,#000 22%,#000 52%,transparent 62%)">
 <div class="card" style="left:80px;top:446px;width:580px;height:460px"><h3>Cuádriceps, comparado con la otra pierna</h3>
-<div class="l">Menos del 90 %: 15 de 45</div><div class="bar"><i style="width:300px;background:linear-gradient(90deg,#FF3734,#FF8F4C)"></i>33 %</div>
-<div class="l">Más del 90 %: 3 de 24</div><div class="bar"><i style="width:112px;background:#5b5f69"></i>12,5 %</div></div>
+<div class="l">Menos del 90 %: 15 de 45 recayeron</div><div class="bar"><i style="width:300px;background:linear-gradient(90deg,#FF3734,#FF8F4C)"></i>33 %</div>
+<div class="l">Más del 90 %: 3 de 24 recayeron</div><div class="bar"><i style="width:112px;background:#5b5f69"></i>12,5 %</div></div>
 <div class="card" style="left:80px;top:936px;width:920px;height:242px;display:flex;align-items:center;gap:40px;background:#141414f2"><div class="a" style="font:140px/1 ID;letter-spacing:-.05em;flex:none">−51 %</div><div><h3>Esperar a los 9 meses</h3><p style="font-size:32px;line-height:1.3;color:#d6d6d6;margin-top:10px">Es lo que bajó el riesgo con cada mes de espera, hasta el noveno.</p></div></div>
 <div class="n">Cruzado. Grindem et al., 2016.<br>Es una asociación, no una garantía.</div><img class="lg" src="../../../_shared/marca/logos/letras/clutch-letras-color.png"></section>
 
@@ -45,7 +45,7 @@ h2{position:absolute;left:77px;right:60px;top:126px;font:400 96px/1.02 ID;letter
 <h2>Y en Clutch,<br><span class="a">en su ficha.</span></h2>
 <p class="p" style="top:346px">Pones los criterios de cada fase y los vas marcando. Queda <b>quién lo marcó y qué día</b>, junto a su dolor y su carga.</p>
 <div class="cap" id="k1" style="top:522px;height:412px"></div>
-<div class="cap" id="k2" style="top:962px;width:448px;height:224px"></div><div class="cap" id="k3" style="top:962px;left:552px;width:448px;height:224px"></div>
+<div class="cap" id="k2" style="top:964px;width:448px;height:206px"></div><div class="cap" id="k3" style="top:964px;left:552px;width:448px;height:206px"></div>
 <div class="n">Pantallas reales de la app,<br>con datos de ejemplo.</div><img class="lg" src="../../../_shared/marca/logos/letras/clutch-letras-color.png"></section>
 
 <section class="s"><img src="img/fisio-y-paciente.jpg" style="position:absolute;left:0;top:-190px;width:1080px"><div style="position:absolute;inset:0;background:linear-gradient(#000 8%,rgba(0,0,0,.35) 13%,transparent 20%,transparent 30%,rgba(0,0,0,.88) 50%,#000 60%)"></div>
@@ -58,7 +58,7 @@ h2{position:absolute;left:77px;right:60px;top:126px;font:400 96px/1.02 ID;letter
 <script>
 // recortes de la ficha real (img/app-datos.png, 2544 px de ancho): x, y, ancho y zona tapada
 const recorta=(id,x,y,w,tapa)=>{const e=document.getElementById(id),k=parseFloat(getComputedStyle(e).width)/w;e.innerHTML='<img src="img/app-datos.png" style="position:absolute;width:'+2544*k+'px;left:'+-x*k+'px;top:'+-y*k+'px">'+(tapa?'<div style="position:absolute;left:'+(tapa[0]-x)*k+'px;top:'+(tapa[1]-y)*k+'px;width:'+tapa[2]*k+'px;height:'+tapa[3]*k+'px;background:#292929"></div>':'')};
-recorta('k1',46,374,900,[508,462,230,40]);
-recorta('k2',46,850,1190);
-recorta('k3',46,1460,1190);
+recorta('k1',50,380,892,[508,462,230,40]);
+recorta('k2',52,852,1178);
+recorta('k3',52,1470,1178);
 </script></body></html>
