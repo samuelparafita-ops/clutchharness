@@ -23,7 +23,9 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 
 ## Cómo funciona
 - `web/` es la página. Al enviar, `formulario.js` añade una fila a la tabla `solicitudes` del proyecto de Supabase `clutch-solicitudes` (`base-de-datos.sql`).
-- La página solo puede añadir filas. Se leen, se marcan como contactadas y se exportan desde el panel de Supabase, con la cuenta de Fabián.
+- La landing solo puede añadir filas. Se ven en `/panel` (`web/panel/`): tabla, casilla de contactado y descarga para Excel. Se entra con correo y contraseña.
+- Entra quien tenga usuario en Supabase (Authentication, Users) **y** su correo en la tabla `privado.administradores`. Ahora, solo el correo de Clutch.
+- Para borrar los datos de alguien que lo pida: tabla `solicitudes` en Supabase.
 - `api/latido.js` toca la base una vez al día para que el plan gratuito no la pause.
 
 ## Cómo se cambia
@@ -31,7 +33,7 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 2. Despliegue nuevo del proyecto `clutch-acceso` de Vercel (equipo BUILT FROM HEALTH) con `vercel.json`, `package.json`, `build.sh`, `api/latido.js` y un `ref.txt` con el commit. No se publica solo.
 
 ## Para Samu
-- Falta el responsable de los datos en `web/privacidad/index.html` (marcado como pendiente). Hasta que esté, no se difunde el enlace.
+- El aviso de privacidad (`web/privacidad/index.html`) solo dice «Clutch» y el correo: Fabián decidió el 2026-12-25 no poner nombre o empresa, NIF ni dirección. El RGPD pide identificar al responsable, así que está incompleto.
 
 ## Publicación
 - Fecha y enlace: https://clutch-acceso.vercel.app
