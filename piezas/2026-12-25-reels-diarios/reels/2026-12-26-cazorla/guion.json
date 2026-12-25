@@ -1,0 +1,463 @@
+{
+ "nombres": "Santi Cazorla. Villarreal. Aquiles.",
+ "palabra": "VUELTA",
+ "anchoHerramienta": 850,
+ "silencio": "r6",
+ "capturas": {
+  "evolucion": "evolucion.png",
+  "dat": "dat.png",
+  "tool": "vuelta.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, curious plucked synth and muted piano ostinato, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 100,
+  "tono": "A minor",
+  "segundos": 46
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "A este futbolista le pusieron un trozo de su brazo... ¡en el tobillo!",
+   "sub": "A este futbolista|le pusieron un trozo|de *su brazo*|en *el tobillo*.",
+   "pausa": 0.3
+  },
+  {
+   "k": "r2",
+   "voz": "Era Santi Cazorla. Una infección se le había comido ocho centímetros del tendón de Aquiles.",
+   "sub": "Era *Santi Cazorla*.|Una infección|se le había comido|*ocho centímetros*|del tendón de Aquiles.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r3",
+   "voz": "Los médicos le dijeron: si vuelves a pasear con tu hijo por el jardín, date por satisfecho.",
+   "sub": "Los médicos le dijeron:|si vuelves a *pasear*|con tu hijo|por el jardín,|*date por satisfecho*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Estuvo más de seiscientos días sin jugar. ¡Y volvió! Con el Villarreal.",
+   "sub": "Estuvo más de|*600 días* sin jugar.|*Y volvió*.|Con el Villarreal.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "¿Sabes qué es lo más difícil de seiscientos días? Que un martes cualquiera, parece que no avanzas.",
+   "sub": "¿Sabes qué es|lo más difícil|de *600 días*?|Que un *martes cualquiera*|parece que *no avanzas*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Imagínate enseñarle a tu paciente dónde estaba hace dos meses, y dónde está hoy. ¡En la misma pantalla!",
+   "sub": "*Imagínate* enseñarle|a tu paciente|dónde estaba|*hace dos meses*|y dónde está *hoy*.|En la *misma pantalla*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "CLUTCH",
+   "sub": "Por eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "¿Eres fisio o entrenador? Síguenos y comenta vuelta. ¡Te damos gratis la herramienta para saber si está listo para volver!",
+   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y|comenta *VUELTA*.|Te damos gratis|la herramienta|para saber si está|*listo para volver*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.1,
+   [
+    0.5
+   ]
+  ],
+  [
+   "soplo",
+   "r1",
+   "trozo",
+   -0.25,
+   [
+    0.9,
+    0.16
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "trozo",
+   -0.05,
+   [
+    300,
+    0.14
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "tobillo",
+   -0.02,
+   [
+    0.6
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "tobillo",
+   0,
+   [
+    420,
+    0.14
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.15,
+   [
+    0.45
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "infección",
+   -0.35,
+   [
+    0.6,
+    0.12
+   ]
+  ],
+  [
+   "tic",
+   "r2",
+   "8",
+   -0.12,
+   [
+    0.14
+   ],
+   8,
+   0.085
+  ],
+  [
+   "golpe",
+   "r2",
+   "8",
+   -0.05,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "tendón",
+   0,
+   [
+    0.35
+   ]
+  ],
+  [
+   "piano",
+   "r3",
+   "",
+   -0.1,
+   [
+    523,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r3",
+   "pasear",
+   -0.1,
+   [
+    659,
+    0.07
+   ]
+  ],
+  [
+   "piano",
+   "r3",
+   "jardín",
+   -0.05,
+   [
+    784,
+    0.06
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "date",
+   0,
+   [
+    0.6
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "date",
+   0.05,
+   [
+    260,
+    0.16
+   ]
+  ],
+  [
+   "tic",
+   "r4",
+   "",
+   0,
+   [
+    0.12
+   ],
+   14,
+   0.12
+  ],
+  [
+   "soplo",
+   "r4",
+   "volvió",
+   -0.75,
+   [
+    0.6,
+    0.18
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "volvió",
+   -0.18,
+   [
+    0.75
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "volvió",
+   -0.18,
+   [
+    2.0,
+    0.12,
+    false
+   ]
+  ],
+  [
+   "piano",
+   "r4",
+   "volvió",
+   -0.1,
+   [
+    1046,
+    0.09
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "tic",
+   "r5",
+   "",
+   0,
+   [
+    0.07
+   ],
+   12,
+   0.09
+  ],
+  [
+   "soplo",
+   "r5",
+   "martes",
+   -0.6,
+   [
+    0.5,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "martes",
+   -0.05,
+   [
+    0.55
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "avanzas",
+   -0.1,
+   [
+    0.6,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r6",
+   "",
+   -0.1,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "estaba",
+   -0.1,
+   [
+    520,
+    0.14
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "hoy",
+   -0.05,
+   [
+    700,
+    0.16
+   ]
+  ],
+  [
+   "piano",
+   "r6",
+   "hoy",
+   -0.05,
+   [
+    1046,
+    0.09
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "misma",
+   -0.35,
+   [
+    0.35,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "misma",
+   -0.05,
+   [
+    0.4
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.6
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "",
+   0,
+   [
+    523,
+    0.05
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "",
+   0.09,
+   [
+    784,
+    0.05
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "",
+   0.18,
+   [
+    1046,
+    0.05
+   ]
+  ],
+  [
+   "pop",
+   "r8",
+   "Síguenos",
+   -0.1,
+   [
+    440,
+    0.14
+   ]
+  ],
+  [
+   "tic",
+   "r8",
+   "Síguenos",
+   0.32,
+   [
+    0.2
+   ]
+  ],
+  [
+   "tic",
+   "r8",
+   "vuelta",
+   -0.05,
+   [
+    0.12
+   ],
+   6,
+   0.07
+  ],
+  [
+   "piano",
+   "r8",
+   "vuelta",
+   0.45,
+   [
+    1318,
+    0.09
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "Te",
+   -0.05,
+   [
+    0.4,
+    0.1
+   ]
+  ]
+ ]
+}
