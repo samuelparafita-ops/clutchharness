@@ -57,3 +57,13 @@ Revisado el 2026-12-17 (Samu) con los 6 últimos reels públicos de cada cuenta 
 
 ## Cómo se pide en Higgsfield
 Con [estilo.md](estilo.md): cómic deportivo 2D para las escenas (de @deporteepordeentro) y anatomía dibujada para explicar (de @clinify.es). Los rótulos, el reloj, el marcador y el logo **no se generan**: se ponen en el montaje, con nuestras fuentes.
+
+## Vídeos que venden una app (Fabián, 2026-12-24)
+Cifras leídas con Sort Feed el 24-12-2026.
+
+| Vídeo | Resultado | Qué hace |
+|---|---|---|
+| [Hevy, 6 s](https://www.instagram.com/hevyapp/reel/DW6w2pICL6L/) | 230.304 visualizaciones, 15 veces su mediana | frase que todos han oído y corte a la app |
+| [physio_tip, 14 s](https://www.instagram.com/physio_tip/reel/DdtlbYgNJ9-/) | 10.336 comentarios | móvil grabando la pantalla y palabra clave |
+| [factos.fisio, 62 s](https://www.instagram.com/factos.fisio/reel/DgnQ-heoFW5/) | 1.378 comentarios | «Dos fisios han creado su propio PubMed», demo y palabra clave |
+| [funcionymovimiento_, 90 s](https://www.instagram.com/funcionymovimiento_/reel/DaRFIYrRUgf/) | 14.065 me gusta | «4 aplicaciones que todo fisioterapeuta debería tener» |
