@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Test de tu consulta · Clutch</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="10 preguntas sobre cómo sigues a tus pacientes. Sale tu nota y lo primero que te conviene mejorar. Gratis y sin registro.">
+<link rel="icon" href="/icono.png"><link rel="apple-touch-icon" href="/icono.png"><link rel="canonical" href="https://clutch-herramientas.vercel.app/test">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Clutch">
+<meta property="og:title" content="Test de tu consulta"><meta property="og:description" content="10 preguntas sobre cómo sigues a tus pacientes. Sale tu nota y lo primero que te conviene mejorar. Gratis y sin registro."><meta property="og:url" content="https://clutch-herramientas.vercel.app/test">
+<meta property="og:image" content="https://clutch-herramientas.vercel.app/previas/test.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,800&family=JetBrains+Mono:wght@700&display=swap">
+<link rel="stylesheet" href="/base.css"></head><body>
+<header><a href="/" aria-label="Todas las herramientas de Clutch"><img src="/logo.webp" alt="Clutch"></a>
+<h1>¿Tu consulta aprueba?</h1><p class="m">10 preguntas sobre cómo sigues a tus pacientes. Al final tienes tu nota y las tres cosas que más te conviene mejorar.</p></header>
+<main><div class="g"><div>
+<section class="c" aria-label="Preguntas"><h2>Responde sin pensarlo mucho</h2><p class="s m">Piensa en tus últimos diez pacientes, no en el mejor.</p><div id="q"></div>
+<div class="f" style="margin-top:8px"><button id="otra">Empezar de nuevo</button><a class="b" id="ver" href="#resultado">Ver resultado</a></div></section>
+</div><div class="r" id="resultado">
+<section class="c" aria-label="Resultado"><div id="res" aria-live="polite"></div><div style="margin-top:16px"><button class="b" id="copiar">Copiar mi resultado</button> <span class="s" id="cop" role="status"></span></div>
+<p class="s m" style="margin:12px 0 0">Las respuestas no salen de tu navegador.</p></section>
+</div></div>
+<section class="c cta"><div><h2>Lo que más cuesta es tenerlo todo junto.</h2><p>Clutch reúne los tests, el dolor, la carga y la programación de cada paciente, y te avisa cuando algo se tuerce.</p>
+<a class="b prueba" href="https://wa.link/xaqfqd" target="_blank" rel="noopener">Pide tu prueba gratis</a>
+<p class="s" style="margin:12px 0 0">Lanzamiento esperado: 21 de enero de 2027. Te contestamos por WhatsApp.</p></div>
+<figure><img src="/app-atencion.webp" alt="Avisos de Clutch: carga, adherencia, wellness, formularios y dolor" loading="lazy"><figcaption>Los avisos de la app, con datos de ejemplo.</figcaption></figure></section></main>
+<footer><h2>Cómo leer el resultado</h2><div class="e3">
+<p class="s m"><b style="color:#fff">La nota.</b> Cada «Siempre» vale un punto, «A veces» vale medio y «No», cero. Las diez preguntas pesan igual.</p>
+<p class="s m"><b style="color:#fff">De dónde salen las preguntas.</b> De nuestra experiencia con pacientes uno a uno. No es un cuestionario validado ni compara tu consulta con otras.</p>
+<p class="s m"><b style="color:#fff">El orden.</b> Primero van tus «No» y luego tus «A veces». Dentro de cada grupo, lo que antes afecta al paciente.</p>
+</div>
+<div class="mas"><a class="b" href="/">Ver otras herramientas</a></div></footer>
+<script src="/base.js"></script><script>{
+// [pregunta, qué hacer si falla]. Van de lo que antes afecta al paciente a lo que menos.
+const Q=[['¿Sabes hoy qué pacientes tienen más dolor que la semana pasada?','Pide un número de 0 a 10 cada semana, siempre el mismo día.'],
+['¿Te enteras si un paciente no hace sus ejercicios antes de volver a verlo?','Pídele que conteste «hecho» o «no hecho» al terminar cada sesión.'],
+['¿Usas criterios medidos, y no solo semanas, para pasar de fase?','Escribe tres criterios por fase en tu lesión más frecuente y úsalos con el próximo paciente.'],
+['¿Repites los mismos tests, en las mismas condiciones, durante el proceso?','Elige dos tests por lesión y pon fecha al siguiente el mismo día que haces el primero.'],
+['¿Guardas los datos de la pierna o el lado sano desde el principio?','Mide el lado sano el primer día. Después también pierde.'],
+['¿Tu paciente sabe qué le falta para volver?','Enséñale la lista de criterios y marca con él los que ya cumple.'],
+['¿Encuentras en un minuto todos los datos de un paciente?','Junta en un solo sitio lo que hoy tienes entre WhatsApp, Excel y papel.'],
+['¿Tu paciente recibe su programación escrita, con series, repeticiones y esfuerzo?','Manda cada sesión por escrito, con el esfuerzo que buscas del 1 al 10.'],
+['¿Reutilizas sesiones guardadas en vez de escribirlas de cero?','Guarda como plantilla tus cinco sesiones más repetidas.'],
+['¿Puedes mandar un informe con datos al médico en menos de cinco minutos?','Prepara un informe de una página con tests, dolor y fase, y rellénalo siempre igual.']];
+let R=Array(10).fill(null),txt='';
+function out(){R.forEach((r,i)=>[2,1,0].forEach(v=>$(`r${i}_${v}`).setAttribute('aria-pressed',r===v)));
+ const n=R.filter(r=>r!==null).length;$('copiar').disabled=n<10;
+ if(n<10){$('res').innerHTML=`<h2>${n?'Te '+(n===9?'queda 1 pregunta':`quedan ${10-n} preguntas`):'Aquí saldrá tu nota'}</h2><div class="n big ${n?'ac':'nil'}">${n}/10</div><div class="bar"><i style="width:${n*10}%"></i></div>`;return}
+ const s=R.reduce((a,b)=>a+b,0)/2,k=s>=8?'ok':s>=5?'mid':'no',tit=s>=9?'Sobresaliente':s>=7?'Notable':s>=5?'Aprobado, con margen':'Suspenso, y tiene arreglo';
+ const M=R.map((r,i)=>({r,i})).filter(x=>x.r<2).sort((a,b)=>a.r-b.r||a.i-b.i).slice(0,3);
+ $('res').innerHTML=`<h2>${tit}</h2><div class="n big ${k}">${es(s)}</div><p>sobre 10. ${R.filter(r=>r===2).length} «Siempre», ${R.filter(r=>r===1).length} «A veces» y ${R.filter(r=>r===0).length} «No».</p>`+(M.length?`<h3 style="margin-top:18px">Empieza por aquí</h3>${M.map((m,j)=>`<div class="row"><b>${j+1}. ${Q[m.i][1]}</b><p class="s m" style="margin:4px 0 0">Has contestado «${m.r?'A veces':'No'}» a: ${Q[m.i][0]}</p></div>`).join('')}`:'<p>Lo haces todo siempre. Repite el test dentro de seis meses, con más pacientes.</p>');
+ txt=`Mi consulta saca un ${es(s)} sobre 10.${M.length?`\n\nVoy a empezar por:\n${M.map(m=>'- '+Q[m.i][1]).join('\n')}`:''}\n\nHecho con el test de tu consulta, de Clutch`}
+$('q').innerHTML=Q.map(([q],i)=>`<div class="t"><p style="margin-bottom:8px">${i+1}. ${q}</p><div class="f" role="group" aria-label="Pregunta ${i+1}">${[[2,'Siempre'],[1,'A veces'],[0,'No']].map(([v,t])=>`<button id="r${i}_${v}" data-i="${i}" data-v="${v}">${t}</button>`).join('')}</div></div>`).join('');
+$('q').onclick=e=>{const d=e.target.dataset;if(d.i){R[d.i]=+d.v;out()}};$('otra').onclick=()=>{R.fill(null);out();scrollTo({top:0})};
+copiar('copiar',()=>txt,'cop');out();
+}</script>
+</body></html>

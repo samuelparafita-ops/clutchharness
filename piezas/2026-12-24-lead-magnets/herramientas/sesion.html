@@ -1,0 +1,52 @@
+<!--{"nombre":"Sesión lista en 2 minutos",
+"desc":"Monta la sesión de tu paciente con bloques, series y RPE, y envíala por WhatsApp. Gratis y sin registro.",
+"h1":"Deja de mandar entrenos en un Excel",
+"intro":"Elige una base, cambia lo que quieras y envía la sesión por WhatsApp, clara y sin adjuntos.",
+"cta":"Guárdala una vez y úsala con todos.",
+"cta_p":"En Clutch montas la sesión con tu biblioteca de ejercicios y la guardas como plantilla. Tu paciente la abre desde un enlace y te contesta cómo le ha ido.",
+"img":"app-sesion","alt":"Bloques de una sesión en Clutch con series, repeticiones, carga, RPE y descanso","pie_img":"Los bloques de una sesión en la app, con datos de ejemplo."}-->
+<section class="c" aria-label="Sesión">
+<h2>Monta la sesión</h2>
+<p class="s m">Las bases son ejemplos para no empezar de cero. Adáptalas a tu paciente.</p>
+<div class="f" id="bases" role="group" aria-label="Base de la sesión"></div>
+<div class="k2" style="margin-top:16px"><label>Título<input id="tit" maxlength="60" autocomplete="off"></label><label>Día<input id="dia" type="date"></label></div>
+<div class="k2"><label>Objetivo<input id="obj" maxlength="100" autocomplete="off"></label><label>RPE objetivo de la sesión<select id="rpe"></select></label></div>
+<div id="blo"></div>
+<div class="f" style="margin-top:8px"><button id="masb">Añadir bloque</button><button id="undo" hidden>Deshacer</button><a class="b" id="ver" href="#resultado">Ver mensaje</a></div>
+<div style="margin-top:16px"><label>Nota para tu paciente<textarea id="nota" maxlength="300"></textarea></label></div></section>
+<!--RESULTADO-->
+<section class="c" aria-label="Mensaje"><h2>Así le llega</h2><p class="s m" id="tot"></p>
+<pre id="msg" tabindex="0" style="max-height:none"></pre><div class="f"><a class="b" id="wa" target="_blank" rel="noopener">Enviar por WhatsApp</a><button id="copiar">Copiar</button><span class="s" id="cop" role="status"></span></div>
+<p class="s m" style="margin:12px 0 0">Al enviar se abre tu WhatsApp y eliges a quién. Nosotros no guardamos nada.</p></section>
+<!--PIE-->
+<p class="s m"><b style="color:#fff">RPE.</b> Es el esfuerzo del 1 al 10. En una serie, RPE 8 quiere decir que podría hacer unas 2 repeticiones más.</p>
+<p class="s m"><b style="color:#fff">Las bases.</b> Son sesiones de ejemplo, no un protocolo. Ejercicios, series y esfuerzo los decides tú para cada paciente y cada fase.</p>
+<p class="s m"><b style="color:#fff">Consejo.</b> Pídele que conteste con tres datos al acabar: esfuerzo, minutos y dolor. Con eso ya puedes ajustar la siguiente.</p>
+<script>
+const E=(n='',s='',r='',c='',e='')=>({n,s,r,c,e}),B=(n,...x)=>({n,x});
+const BASES={'Fuerza de rodilla':()=>({tit:'Fuerza de rodilla',obj:'Ganar fuerza de cuádriceps sin irritar la rodilla',rpe:'7',nota:'Si el dolor pasa de 3 sobre 10, baja el peso y escríbeme.',b:[B('Calentamiento',E('Bici suave','1','8 min','','3'),E('Puente de glúteo','2','12','','5')),B('Principal',E('Prensa a una pierna','4','8','40 kg','8'),E('Sentadilla al cajón','3','8','20 kg','7'),E('Extensión de rodilla isométrica a 60°','4','30 s','','8')),B('Para acabar',E('Elevación de talón a una pierna','3','12','','7'))]}),
+'Isquio':()=>({tit:'Fuerza de isquios',obj:'Trabajar el isquio en largo y en excéntrico',rpe:'7',nota:'Sin prisa en la bajada. Si notas un pinchazo, para.',b:[B('Calentamiento',E('Carrera suave','1','6 min','','3'),E('Buenos días sin peso','2','10','','4')),B('Principal',E('Peso muerto rumano','4','6','50 kg','8'),E('Nórdico','3','4','','8'),E('Puente a una pierna, talón en banco','3','10','','7')),B('Carrera',E('Progresivos de 40 m al 80 %','5','1','','6'))]}),
+'Tobillo':()=>({tit:'Tobillo: fuerza y equilibrio',obj:'Recuperar fuerza de gemelo y control',rpe:'6',nota:'Hazlo descalzo si puedes. Algo de cansancio es normal, dolor que sube no.',b:[B('Calentamiento',E('Movilidad de tobillo en la pared','2','12','','3')),B('Principal',E('Elevación de talón a una pierna','4','10','','8'),E('Eversión con goma','3','15','Goma media','7'),E('Equilibrio a una pierna','3','40 s','','6')),B('Saltos',E('Saltos laterales suaves','3','10','','6'))]}),
+'En blanco':()=>({tit:'',obj:'',rpe:'7',nota:'',b:[B('Bloque 1',E())]})};
+const RP=[3,4,5,6,7,8,9,10];$('rpe').innerHTML='<option value="">Sin indicar</option>'+RP.map(v=>`<option>${v}</option>`).join('');
+let base='Fuerza de rodilla',prev=null;S={...BASES[base](),dia:''};
+const guarda=()=>{prev=JSON.stringify({S,base})};
+function out(){const ln=x=>{const n=x.n.trim();if(!n)return'';const sr=x.s.trim()&&x.r.trim()?(x.s.trim()==='1'?x.r.trim():`${x.s.trim()} × ${x.r.trim()}`):x.s.trim()?`${x.s.trim()} series`:x.r.trim();return`• ${n}${sr?': '+sr:''}${x.c.trim()?' · '+x.c.trim():''}${x.e.trim()?' · RPE '+x.e.trim():''}`};
+ const bl=S.b.map(b=>({n:b.n.trim(),l:b.x.map(ln).filter(Boolean)})).filter(b=>b.l.length),f=S.dia?new Date(S.dia+'T12:00').toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'}):'';
+ const nE=bl.reduce((s,b)=>s+b.l.length,0),nS=S.b.flatMap(b=>b.x).filter(x=>x.n.trim()).reduce((s,x)=>s+(num(x.s)||0),0);
+ const m=nE?[`*${S.tit.trim()||'Tu sesión'}*${f?`\n${f[0].toUpperCase()+f.slice(1)}`:''}`,[S.obj.trim()?`Objetivo: ${S.obj.trim()}`:'',S.rpe?`Esfuerzo de la sesión: ${S.rpe} sobre 10`:''].filter(Boolean).join('\n'),...bl.map(b=>`${b.n?`*${b.n}*\n`:''}${b.l.join('\n')}`),S.nota.trim(),'Al acabar, contéstame con tres números: esfuerzo (0-10), minutos y dolor (0-10).'].filter(Boolean).join('\n\n'):'';
+ $('msg').textContent=m||'Escribe al menos un ejercicio para ver el mensaje.';$('tot').textContent=nE?`${nE} ${nE===1?'ejercicio':'ejercicios'} y ${es(nS,0)} ${nS===1?'serie':'series'}. Los asteriscos se ven en negrita en WhatsApp.`:'';
+ $('copiar').disabled=!m;$('wa').hidden=!m;$('wa').href='https://wa.me/?text='+encodeURIComponent(m);
+ $('undo').hidden=!prev}
+function draw(){$('bases').innerHTML=Object.keys(BASES).map(k=>`<button data-b="${k}" aria-pressed="${k===base}">${k}</button>`).join('');
+ for(const k of['tit','dia','obj','rpe','nota'])$(k).value=S[k];
+ $('blo').innerHTML=S.b.map((b,i)=>`<div class="t"><div class="f" style="flex-wrap:nowrap;margin-bottom:10px"><input aria-label="Nombre del bloque ${i+1}" data-i="${i}" data-k="bn" maxlength="40" value="${esc(b.n)}" style="font-weight:600"><button class="x" data-qb="${i}" style="flex:none">Quitar bloque</button></div>`+
+ b.x.map((x,j)=>`<div style="background:#000;border-radius:12px;padding:12px;margin-bottom:10px"><div class="f" style="flex-wrap:nowrap;align-items:end;margin-bottom:10px"><label style="flex:1">Ejercicio<input id="x${i}_${j}" data-i="${i}" data-j="${j}" data-k="n" maxlength="60" autocomplete="off" value="${esc(x.n)}"></label><button class="x" data-qi="${i}" data-qj="${j}" aria-label="Quitar ${esc(x.n||'ejercicio')}" style="flex:none">✕</button></div><div class="k4" style="margin:0">${[['s','Series','3'],['r','Reps o tiempo','10'],['c','Carga','20 kg'],['e','RPE','7']].map(([k,t,p])=>`<label>${t}<input data-i="${i}" data-j="${j}" data-k="${k}" maxlength="12" autocomplete="off" placeholder="${p}" value="${esc(x[k])}"></label>`).join('')}</div></div>`).join('')+`<button data-mx="${i}">Añadir ejercicio</button></div>`).join('');out()}
+$('bases').onclick=e=>{const k=e.target.dataset.b;if(!k)return;guarda();base=k;S={...BASES[k](),dia:S.dia};draw()};
+$('blo').oninput=e=>{const d=e.target.dataset;if(d.k==='bn')S.b[d.i].n=e.target.value;else S.b[d.i].x[d.j][d.k]=e.target.value;out()};
+$('blo').onclick=e=>{const d=e.target.dataset;if(d.mx!==undefined){const b=S.b[d.mx];b.x.push(E());draw();$(`x${d.mx}_${b.x.length-1}`).focus()}else if(d.qb!==undefined){guarda();S.b.splice(+d.qb,1);draw()}else if(d.qj!==undefined){guarda();S.b[d.qi].x.splice(+d.qj,1);draw()}};
+$('masb').onclick=()=>{S.b.push(B('Bloque '+(S.b.length+1),E()));draw();$(`x${S.b.length-1}_0`).focus()};
+$('undo').onclick=()=>{const p=JSON.parse(prev);prev=null;S=p.S;base=p.base;draw()};
+for(const k of['tit','dia','obj','rpe','nota'])$(k).oninput=e=>{S[k]=e.target.value;out()};
+copiar('copiar',()=>$('msg').textContent,'cop');draw();
+</script>
