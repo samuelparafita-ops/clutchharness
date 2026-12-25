@@ -14,3 +14,6 @@
 - [Redondo, el fichaje que pidió no cobrar](2026-12-22-redondo-milan-lab-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn, de la lesión de Redondo al Milan Lab y a medir antes de la lesión (borrador)
 - [Lo que hacían los cuatro equipos con menos bajas de isquio](2026-12-23-ekstrand-comunicacion-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn sobre el estudio de Ekstrand (UEFA, 2025) que asocia comunicación del staff y menos baja por isquio (borrador)
 - [21 años perdiendo contra la misma lesión](2026-12-23-isquio-21-anos-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn sobre la lesión de isquio, sus recaídas y los criterios antes del alta (borrador)
+- [Así se rompió Lamine Yamal](2026-12-24-reel-lamine-yamal/CONTEXT.md) · instagram · fabian - Reel narrativo en 3D, de la lesión de Lamine Yamal al aviso de dolor de Clutch (borrador)
+- [Reels de chat con el paciente](2026-12-24-reels-chat-paciente/CONTEXT.md) · instagram · fabian - Dos reels de humor de profesión que acaban en la app real (número del 0 al 10 y ejercicios) (borrador)
+- [Así se rompió Ronaldo Nazario](2026-12-25-reel-ronaldo/CONTEXT.md) · instagram · fabian - Reel animado de 40 s, de los seis minutos de Ronaldo en 2000 a los criterios de fase de Clutch (borrador)
