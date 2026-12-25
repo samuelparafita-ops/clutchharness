@@ -39,7 +39,7 @@ table{border-collapse:collapse;width:100%}th,td{padding:8px 6px;text-align:right
 .cta h2{font-size:clamp(26px,3.6vw,38px);letter-spacing:-.03em;font-weight:800}.cta .b{background:#000;color:#fff;border-color:#000}
 .cta img{width:100%;display:block;border-radius:12px}figure{margin:0}figcaption{font-size:14px;margin-top:6px}
 @media(min-width:800px){.cta{grid-template-columns:1fr 1fr}}
-footer{padding-block:4px 40px}footer a{color:#fff}
+footer{padding-block:4px 40px}footer a,#fuente a{color:#fff}
 .e3{display:grid;gap:20px}@media(min-width:800px){.e3{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .mas{border-top:1px solid var(--l);margin-top:24px;padding-top:20px}.mas .b{color:#000}
 @media print{body>*:not(.papel){display:none!important}body{background:#fff}}
