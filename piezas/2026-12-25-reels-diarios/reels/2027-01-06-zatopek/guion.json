@@ -1,0 +1,357 @@
+{
+ "nombres": "Emil Zátopek. Helsinki.",
+ "palabra": "FUERZA",
+ "anchoHerramienta": 850,
+ "silencio": "r6",
+ "capturas": {
+  "tool": "t-rm.png",
+  "app-sesion": "app-sesion.png",
+  "app-semana": "app-semana.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, vintage accordion drone, military snare and pizzicato strings, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 120,
+  "tono": "C minor",
+  "segundos": 54
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Cuentan que este hombre entrenaba... ¡con su mujer subida a la espalda!",
+   "sub": "Cuentan que este|hombre entrenaba|con *su mujer* subida|a *la espalda*.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Emil Zátopek. Corría con botas del ejército. Y llegó a hacer cien series de cuatrocientos en un día.",
+   "sub": "*Emil Zátopek*.|Corría con|*botas del ejército*.|Y llegó a hacer|*cien series*|de cuatrocientos|en un día.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Helsinki, cincuenta y dos. Gana el cinco mil. Gana el diez mil. ¡Y gana el maratón! El primero de su vida.",
+   "sub": "Helsinki,|*cincuenta y dos*.|Gana el *cinco mil*.|Gana el *diez mil*.|Y gana *el maratón*.|El *primero*|de su vida.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Los médicos le habían aconsejado... no competir.",
+   "sub": "Los médicos|le habían aconsejado|*no competir*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "¿Se lo mandarías a tu paciente? Claro que no. Porque esa es la dosis... de otro.",
+   "sub": "¿Se lo mandarías|a *tu paciente*?|*Claro que no*.|Porque esa|es la dosis *de otro*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Imagínate programarle a cada uno lo suyo: sus ejercicios, su carga, y su semana.",
+   "sub": "*Imagínate*|programarle|a *cada uno* lo suyo:|*sus ejercicios*,|su carga,|y *su semana*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "CLUTCH",
+   "sub": "Por eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "¿Eres fisio o entrenador? Síguenos y comenta fuerza. ¡Te damos gratis la calculadora para ajustar sus kilos!",
+   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*FUERZA*.|Te damos *gratis*|la calculadora|para ajustar sus|kilos.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Emil",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "botas",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "cien",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "cincuenta",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "cinco",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "diez",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "primero",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "Claro",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r6",
+   "Imagínate",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r6",
+   "cada",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r6",
+   "sus",
+   -0.05,
+   [
+    880,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r8",
+   "fisio",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "entrenador",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r8",
+   "FUERZA",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

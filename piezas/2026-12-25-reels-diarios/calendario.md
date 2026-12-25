@@ -5,12 +5,12 @@ Generado por `montar.py`: no editar a mano. Las historias están en `historias.p
 | Fecha | Día | Protagonista | Gancho | Cómo lleva a Clutch | Palabra | Datos comprobados | Hueco | Estado |
 |---|---|---|---|---|---|---|---|---|
 | 26/12 | sábado | Santi Cazorla | A este futbolista le pusieron un trozo de brazo en el tobillo. | El paciente al que le dijeron que no volvería necesita ver que avanza: evolución en su ficha | VUELTA | Sí | Extra | Vídeo hecho |
-| 27/12 | domingo | Eric Moussambani | Tardó más del doble que los demás. Y toda la piscina se puso de pie. | Comparar cada test con el suyo anterior, no con el de otro | ACCESO | Sí | Extra | Guion escrito |
+| 27/12 | domingo | Eric Moussambani | Tardó más del doble que los demás. Y lo aplaudieron como a un campeón. | Comparar cada test con el suyo anterior, no con el de otro | ACCESO | Sí | Extra | Vídeo hecho |
 | 28/12 | lunes |  | El martes, otra vez en la camilla (isquio) |  | SIGUENOS | Sí | Viral de Samu | De Samu |
-| 29/12 | martes |  | Chat: un número del 0 al 10 |  | ACCESO | Sí | Viral de Samu | Hecho |
-| 30/12 | miércoles | Kerri Strug | Saltó con el tobillo lesionado para ganar el oro. Y no hacía falta. | El dato existía y nadie lo tenía delante: todo en una ficha | ACCESO | Sí | Extra | Guion escrito |
-| 31/12 | jueves | Derek Redmond | En los resultados pone que no terminó. Todo el estadio se puso de pie. | Ocho operaciones: alguien tiene que tener la historia entera | INFORME | Sí | Extra | Guion escrito |
-| 01/01 | viernes |  | Chat: ¿has hecho los ejercicios? |  | ACCESO | Sí | Viral de Samu | Hecho |
+| 29/12 | martes | Manteo Mitchell | Escuchó cómo se le rompía la pierna. Y le quedaban doscientos metros. | El golpe que nadie te cuenta: que lo marque ese día y te salte el aviso | DOLOR | Sí | Viral de Samu | Vídeo hecho |
+| 30/12 | miércoles | Kerri Strug | Saltó con el tobillo lesionado para ganar el oro. Y no hacía falta. | El dato existía y nadie lo tenía delante: todo en una ficha | ACCESO | Sí | Extra | Vídeo hecho |
+| 31/12 | jueves | Derek Redmond | En los resultados pone que no terminó. Todo el estadio se puso de pie. | Ocho operaciones: alguien tiene que tener la historia entera | INFORME | Sí | Extra | Vídeo hecho |
+| 01/01 | viernes | Florence Chadwick | Se rindió a un paso de la orilla. Porque no la veía. | Que tu paciente vea de dónde salió, dónde está y qué le falta | ACCESO | Sí | Viral de Samu | Vídeo hecho |
 | 02/01 | sábado | Shaun Livingston | Los médicos temieron tener que amputarle la pierna. Ganó tres anillos. | Fases con criterios: qué toca ahora y qué falta | VUELTA | Sí | Extra | Guion escrito |
 | 03/01 | domingo | Bethany Hamilton | Un tiburón le arrancó el brazo. Volvió al agua en 26 días. | El mismo ejercicio, adaptado: biblioteca y sesión | SESION | Sí | Extra | Guion escrito |
 | 04/01 | lunes | Pedri | Con 18 años jugó 73 partidos en una temporada. | Carga de la semana frente a lo que venía haciendo | ACCESO | Sí | Viral de Samu | Guion escrito |

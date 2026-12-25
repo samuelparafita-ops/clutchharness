@@ -1,0 +1,352 @@
+{
+ "nombres": "Michael Owen. Leeds. Argentina. Isquio.",
+ "palabra": "ASIMETRIA",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "tool": "t-simetria.png",
+  "criterios": "criterios.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, nineties breakbeat, rubber synth bass and engine-like pulses, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 126,
+  "tono": "A minor",
+  "segundos": 58
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Tenía diecinueve años. Y él mismo dice que... nunca volvió a ser el mismo.",
+   "sub": "Tenía|*diecinueve años*.|Y él mismo dice|que *nunca* volvió|a ser *el mismo*.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Michael Owen. Con dieciocho, había dejado sentada a media Argentina en un Mundial.",
+   "sub": "*Michael Owen*.|Con *dieciocho*,|había dejado sentada|a *media Argentina*|en un Mundial.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Abril del noventa y nueve. Esprinta en Leeds... y se rompe el isquio.",
+   "sub": "Abril|del *noventa y nueve*.|Esprinta en Leeds|y se rompe|*el isquio*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Él cuenta que no se rehabilitó bien. Y que se quedó con la mitad de fuerza en una pierna.",
+   "sub": "Él cuenta que|*no se rehabilitó bien*.|Y que se quedó|con *la mitad*|de fuerza|en una pierna.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "El coche seguía corriendo. Pero después llegó la ingle. Y después, el muslo.",
+   "sub": "El coche|*seguía corriendo*.|Pero después llegó|*la ingle*.|Y después,|*el muslo*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Una pierna no te avisa de que va a medias. Hay que preguntárselo a las dos.",
+   "sub": "Una pierna|*no te avisa*|de que va a medias.|Hay|que preguntárselo|*a las dos*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Imagínate ver la diferencia en cada test. Y ver cómo se cierra.",
+   "sub": "*Imagínate* ver|*la diferencia*|en cada test.|Y ver cómo|*se cierra*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH",
+   "sub": "Por eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "¿Eres fisio o entrenador? Síguenos y comenta asimetria. ¡Te damos gratis la calculadora!",
+   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*ASIMETRIA*.|Te damos *gratis*|la calculadora.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "diecinueve",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "nunca",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Michael",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "dieciocho",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "media",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "noventa",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "seguía",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "Imagínate",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "fisio",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "entrenador",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "ASIMETRIA",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

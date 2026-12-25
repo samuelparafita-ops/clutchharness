@@ -31,6 +31,7 @@ def take(k,txt,z,p,seeds):
         print(k,s,'r%.2f z%d/%d sd%.1f hz%d %.1fs sc%.2f'%(r,nz,z,sd,np.median(p1),d,sc),' '.join(x[0] for x in ws),'|',f,flush=True)
         sf.write(f'{B}n/{k}_{s}.wav',w[0],sr);json.dump(ws,open(f'{B}n/{k}_{s}.json','w'),ensure_ascii=False)
         if best is None or sc>best[0]: best=(sc,s)
+        if r>.97 and c==1 and sd>=4.3: break # toma buena: no hace falta otra semilla
     import shutil
     for e in ('wav','json'): shutil.copy(f'{B}n/{k}_{best[1]}.{e}',f'{B}n/{k}.{e}')
     return best
@@ -42,12 +43,16 @@ def n(s): # números en letra, para comparar lo dicho con lo escrito
     s=re.sub(r'(\d)\.(\d{3})',r'\1\2',s);return n0(re.sub(r'\d+',lambda q:num2words(int(q[0]),lang='es'),s))
 N.clear();N.update({'clutch':'clach','clash':'clach'})
 if __name__=='__main__':
-    import os,shutil
+    import os,shutil,glob
     GU=json.load(open('guion.json'));os.makedirs('voz',exist_ok=True);p=prompt(B+'muestra-viva.wav','Era dos de diciembre. Camp Nou. El Barsa llevaba cuatro partidos en diez días. Lamín marcó... y poco después se llevó la mano al muslo, y se sentó en el césped.')
     q=sys.argv[1].split(',') if len(sys.argv)>1 and sys.argv[1]!='todas' else [f['k'] for f in GU['frases']];S=tuple(map(int,(sys.argv[2] if len(sys.argv)>2 else '1,2').split(',')))
     for f in GU['frases']:
         k=f['k']
         if k not in q: continue
         if f['voz']=='CLUTCH': [shutil.copy(f'/mnt/project-files/reels/_metodo/voz-referencia/por-eso-hemos-creado-clutch.{e}',f'voz/{k}.{e}') for e in ('wav','json')];continue
+        ya=[d for d in sorted(glob.glob('../*/')) if os.path.exists(d+'voz/hecho')]
+        ya=[(d,x['k']) for d in ya for x in json.load(open(d+'guion.json'))['frases'] if x['voz']==f['voz']] # misma frase ya grabada en otro reel (el cierre): se reaprovecha
+        if ya and len(sys.argv)<4:
+            d,kk=ya[-1];o=f'{d}voz/{kk}.oido';shutil.copy(f'{d}voz/{kk}.wav',f'voz/{k}.wav');shutil.copy(o if os.path.exists(o) else f'{d}voz/{kk}.json',f'voz/{k}.json');print('copiada',k,'de',d,flush=True);continue
         z=len(re.findall(r'z|c(?=[eiéí])',f['voz'].lower()));print('mejor',k,take(k,f['voz'],z,p,S),flush=True)
         for e in ('wav','json'): shutil.copy(f'{B}n/{k}.{e}',f'voz/{k}.{e}')

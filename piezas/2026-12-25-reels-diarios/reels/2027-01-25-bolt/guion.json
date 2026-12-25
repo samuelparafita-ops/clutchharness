@@ -1,0 +1,391 @@
+{
+ "nombres": "Usain Bolt.",
+ "palabra": "ASIMETRIA",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "tool": "t-simetria.png",
+  "criterios": "criterios.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, electric dancehall bass, laser synth plucks and tight snare, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 124,
+  "tono": "A minor",
+  "segundos": 54
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "El hombre más rápido del mundo... corre torcido.",
+   "sub": "El hombre *más rápido*|del mundo corre|*torcido*.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Unos investigadores miraron una carrera de Usain Bolt... paso a paso.",
+   "sub": "Unos investigadores|miraron una carrera|de *Usain Bolt*|*paso a paso*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Y encontraron que su pierna derecha golpea el suelo con un trece por ciento más de fuerza.",
+   "sub": "Y encontraron|que su pierna|*derecha* golpea|el suelo con|*un trece por ciento*|más de fuerza.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "¿Y si lo enderezan? Dijeron que no iría más rápido por eso.",
+   "sub": "¿Y si *lo enderezan*?|Dijeron que|*no iría más rápido*|por eso.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Entonces, ¿las asimetrías dan igual? No. Depende de quién es. Y de cómo cambia.",
+   "sub": "Entonces,|¿las asimetrías|*dan igual*?|*No*. Depende de *quién*|es. Y|de *cómo cambia*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Un trece por ciento en Bolt... es Bolt. En tu paciente, a los tres meses... es una pregunta.",
+   "sub": "Un trece por ciento|en Bolt *es Bolt*.|En *tu paciente*,|a los tres meses|es *una pregunta*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Imagínate tener esa cifra en cada test. Y con su fecha.",
+   "sub": "*Imagínate* tener|*esa cifra* en cada|test. Y|*con su fecha*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH",
+   "sub": "Por eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "¿Eres fisio o entrenador? Síguenos y comenta asimetria. ¡Te damos gratis la calculadora!",
+   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*ASIMETRIA*.|Te damos *gratis*|la calculadora.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "más",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "torcido",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Usain",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "paso",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "derecha",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "dan",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "quién",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "cómo",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "una",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "Imagínate",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "esa",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "con",
+   -0.05,
+   [
+    880,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "fisio",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "entrenador",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "ASIMETRIA",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "nombres": "Kobe Bryant. Los Lakers. Aquiles.",
+ "palabra": "ACCESO",
+ "anchoHerramienta": 850,
+ "silencio": "r6",
+ "capturas": {
+  "carga": "carga.png",
+  "acwr": "acwr.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, lonely upright bass, brushed drums and dark rhodes, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 84,
+  "tono": "D minor",
+  "segundos": 49
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Se rompió el Aquiles. Y se fue andando a tirar... dos tiros libres.",
+   "sub": "Se rompió|*el Aquiles*.|Y se fue andando|a tirar|*dos tiros libres*.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Metió los dos.",
+   "sub": "Metió *los dos*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Kobe Bryant tenía treinta y cuatro años. Y llevaba siete partidos jugando casi sin descanso: cuarenta y seis minutos, de cuarenta y ocho.",
+   "sub": "*Kobe Bryant* tenía|*treinta y cuatro*|años. Y llevaba|*siete partidos*|jugando casi|sin descanso:|*cuarenta y seis*|minutos,|de cuarenta y ocho.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Sus compañeros estaban preocupados. Uno llegó a decir: tenemos que protegerlo.",
+   "sub": "Sus compañeros|estaban *preocupados*.|Uno llegó a decir:|tenemos|que *protegerlo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Todos lo veían. Pero verlo... no es tenerlo delante cuando toca decidir.",
+   "sub": "*Todos* lo veían.|Pero verlo|no es tenerlo|delante cuando toca|*decidir*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Imagínate esa carga, la de tu paciente, delante de ti. Antes de añadirle otra sesión.",
+   "sub": "*Imagínate* esa carga,|la de *tu paciente*,|delante de ti.|*Antes* de añadirle|otra sesión.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "CLUTCH",
+   "sub": "Por eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "¿Eres fisio o entrenador? Síguenos y comenta acceso. ¡Te damos treinta días gratis para probarlo!",
+   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*ACCESO*.|Te damos|*treinta días gratis*|para probarlo.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "dos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "los",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "Kobe",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "siete",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "cuarenta",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "preocupados",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "protegerlo",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "Todos",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "decidir",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r6",
+   "Imagínate",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r6",
+   "Antes",
+   -0.05,
+   [
+    880,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r8",
+   "fisio",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "entrenador",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r8",
+   "ACCESO",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

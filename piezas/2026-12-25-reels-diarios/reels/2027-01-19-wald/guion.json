@@ -1,0 +1,392 @@
+{
+ "nombres": "Abraham Wald.",
+ "palabra": "AVISO",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "tool": "t-abandono.png",
+  "inicio": "inicio.png",
+  "app-atencion": "app-atencion.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, analog radar blips, military brush snare and mysterious clarinet, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 106,
+  "tono": "D minor",
+  "segundos": 50
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Estos aviones volvían de la guerra... llenos de agujeros. ¿Dónde pondrías el blindaje?",
+   "sub": "Estos aviones|volvían de *la guerra*|llenos de *agujeros*.|¿Dónde pondrías|*el blindaje*?",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Donde hay más agujeros, ¿no? Pues... no.",
+   "sub": "Donde hay|*más agujeros*,|¿no? Pues *no*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Abraham Wald, matemático, se fijó en otra cosa: esos aviones... habían vuelto.",
+   "sub": "Abraham Wald,|*matemático*,|se fijó en otra|cosa: esos aviones|*habían vuelto*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "La respuesta la tenían los que faltaban.",
+   "sub": "La respuesta|la tenían|los que *faltaban*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "En tu consulta pasa igual. Miras al que se queja, porque está ahí.",
+   "sub": "En tu consulta pasa|*igual*.|Miras|al que *se queja*,|porque *está ahí*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "¿Y el que dejó de venir hace tres semanas... sin decir nada?",
+   "sub": "¿Y el que dejó|de venir hace|*tres semanas*|*sin decir nada*?",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Imagínate abrir por la mañana, y ver quién se está yendo. Antes de que se vaya.",
+   "sub": "*Imagínate* abrir|por la mañana,|y ver|*quién se está yendo*.|*Antes*|de que se vaya.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH",
+   "sub": "Por eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "¿Eres fisio o entrenador? Síguenos y comenta aviso. ¡Te damos gratis la herramienta!",
+   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*AVISO*.|Te damos *gratis*|la herramienta.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "agujeros",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "más",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "matemático",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "habían",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "faltaban",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "igual",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "está",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "tres",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "sin",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "Imagínate",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "quién",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "Antes",
+   -0.05,
+   [
+    880,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "fisio",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "entrenador",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "AVISO",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

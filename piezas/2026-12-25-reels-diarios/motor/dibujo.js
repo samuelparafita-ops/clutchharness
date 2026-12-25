@@ -4,7 +4,7 @@ const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),mix=(a,b,u)=>a+(b-a)*u,ss=u=>{u=
 const ru=(t,a,d)=>ss((t-a)/d),rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
 const ruido=(t,s=0)=>Math.sin(t*1.3+s)*.5+Math.sin(t*2.17+s*1.7)*.3+Math.sin(t*3.71+s*2.3)*.2;
 let g; // contexto actual
-const hex=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16)),rgba=(c,a)=>`rgba(${hex(c)},${a})`,mc=(a,b,u)=>{const A=hex(a),B=hex(b);return '#'+A.map((x,i)=>Math.round(mix(x,B[i],cl(u))).toString(16).padStart(2,'0')).join('')};
+const hex=c=>(c.length==4?c="#"+c[1]+c[1]+c[2]+c[2]+c[3]+c[3]:0,[1,3,5]).map(i=>parseInt(c.slice(i,i+2),16)),rgba=(c,a)=>`rgba(${hex(c)},${a})`,mc=(a,b,u)=>{const A=hex(a),B=hex(b);return '#'+A.map((x,i)=>Math.round(mix(x,B[i],cl(u))).toString(16).padStart(2,'0')).join('')};
 const lin=(x0,y0,x1,y1,...s)=>{const q=g.createLinearGradient(x0,y0,x1,y1);s.forEach(([o,c])=>q.addColorStop(o,c));return q},rad=(x,y,r,...s)=>{const q=g.createRadialGradient(x,y,0,x,y,r);s.forEach(([o,c])=>q.addColorStop(o,c));return q};
 const luz=(x,y,r,c,a=1,ey=1)=>{if(a<=0)return;g.save();g.globalCompositeOperation='lighter';g.translate(x,y);g.scale(1,ey);g.fillStyle=rad(0,0,r,[0,rgba(c,a)],[.35,rgba(c,a*.42)],[.7,rgba(c,a*.1)],[1,rgba(c,0)]);g.fillRect(-r,-r,2*r,2*r);g.restore()};
 const cam=(x,y,z,rot=0,p=1)=>{g.setTransform(1,0,0,1,0,0);g.translate(540,1010);g.rotate(rot*p);const k=1+(z-1)*p;g.scale(k,k);g.translate(-540-(x-540)*p,-1010-(y-1010)*p)};
@@ -63,7 +63,7 @@ const tanque=(x,y,w,h,t,dentro,o={})=>{const ey=w*.085,ny=y+h*.17,L=x-w/2,R=x+w/
 
 // cabeza de perfil mirando a la derecha, alto ~100, centro (0,0)
 const PERFIL=[[-8,-52],[18,-50],[34,-36],[38,-18],[37,-9],[41,0],[50,12],[47,17],[40,19],[42,26],[40,31],[41,36],[37,46],[26,51],[10,46],[-2,38],[-6,60],[-40,60],[-38,28],[-47,8],[-49,-18],[-38,-41]];
-const cabeza=(x,y,e,o={})=>{const piel=o.piel||'#B9795A',pelo=o.pelo||'#1B1512';g.save();g.translate(x,y);g.rotate(o.rot||0);g.scale(e,e);const G={g:.55,tinta:3};forma(curva(PERFIL,true,1),piel,G);
+const cabeza=(x,y,e,o={})=>{const piel=o.piel||'#B9795A',pelo=o.pelo||'#1B1512';g.save();g.translate(x,y);g.rotate(o.rot||0);g.scale(e,e);const G={g:.55,tinta:3};if(o.melena)forma(curva([[-6,-58],[-50,-50],[-70,-8],[-80,50],[-86,104],[-48,122],[-22,96],[-14,40],[-6,-10]],true,.9),pelo,{...G,tinta:4,b:mc(pelo,'#cfd8e2',.5)});if(o.mono)forma(curva([[-40,-26],[-70,-34],[-94,-8],[-84,24],[-54,30],[-38,8]],true,1),pelo,{...G,tinta:4,b:mc(pelo,'#cfd8e2',.5)});forma(curva(PERFIL,true,1),piel,G);
  if(o.barba)forma(curva([[-6,18],[4,24],[20,24],[33,23],[43,24],[43,36],[40,50],[27,57],[8,52],[-8,38]],true,1),pelo,{...G,b:mc(pelo,'#aab4bf',.45),tinta:0});
  const R=o.rizos?[[-10,-60],[8,-64],[26,-58],[38,-46],[36,-34],[22,-38],[8,-34],[-4,-28],[-8,-12],[-14,-4],[-22,2],[-34,8],[-48,10],[-56,-6],[-58,-24],[-50,-42],[-34,-56]]:[[-12,-60],[14,-61],[34,-51],[41,-38],[30,-37],[12,-36],[-2,-30],[-7,-16],[-9,2],[-16,6],[-20,16],[-36,26],[-48,16],[-53,-8],[-50,-32],[-36,-50]];
  forma(curva(R,true,1),pelo,{...G,b:mc(pelo,'#cfd8e2',.62)});if(o.rizos)for(let i=0;i<9;i++)linea([[-44+i*9,-30-10*Math.sin(i)],[-39+i*9,-38-10*Math.sin(i)],[-34+i*9,-31-10*Math.sin(i)]],'#4a3b33',2.4,.7);
@@ -73,7 +73,7 @@ const cabeza=(x,y,e,o={})=>{const piel=o.piel||'#B9795A',pelo=o.pelo||'#1B1512';
 // persona de lado mirando a la derecha. Puntos en su sistema: cadera, pecho, cuello, cabeza, brazos y piernas [hombro/cadera, codo/rodilla, muñeca/tobillo]
 const persona=(x,y,e,p)=>{const r=p.r,piel=p.piel||'#B9795A',G={tinta:5};g.save();g.translate(x,y);g.scale(e*(p.esp?-1:1),e);const L0=LUZ;if(p.esp)LUZ=[-LUZ[0],LUZ[1]];
  const osc=c=>mc(c,'#05070b',.4),pierna=(q,dn)=>{const c=dn?osc(r.pan):r.pan,cp=dn?osc(piel):piel,[a,k,t]=q;if(r.corto){forma(miembro([k,[mix(k[0],t[0],.35)-5,mix(k[1],t[1],.35)],t],[29,30,17]),cp,G);forma(miembro([a,[mix(a[0],k[0],.5),mix(a[1],k[1],.5)-3],[mix(a[0],k[0],.92),mix(a[1],k[1],.92)]],[50,46,38]),c,G)}else{forma(miembro([a,k,[mix(k[0],t[0],.5)-4,mix(k[1],t[1],.5)],t],[50,37,31,23]),c,G)}
-  const f=q[3]||0;g.save();g.translate(...t);g.rotate(f);forma(curva([[-24,-14],[14,-16],[34,4],[66,14],[72,30],[-26,30],[-30,8]],true,1),dn?osc(r.zap):r.zap,G);g.fillStyle=dn?'#8b9299':'#E8ECF0';g.fill(caja(-29,26,102,9,4));g.restore()};
+  const f=q[3]||0;g.save();g.translate(...t);g.rotate(f);forma(curva([[-24,-14],[14,-16],[34,4],[66,14],[72,30],[-26,30],[-30,8]],true,1),dn?osc(r.zap):r.zap,G);if(!r.descalzo){g.fillStyle=dn?'#8b9299':'#E8ECF0';g.fill(caja(-29,26,102,9,4));}g.restore()};
  const brazo=(q,dn)=>{const c=dn?osc(r.top):r.top,cp=dn?osc(piel):piel,[a,k,t]=q;if(!q.sin)mano2(t,k,cp,q.puno);if(r.larga)forma(miembro([a,k,[mix(k[0],t[0],.94),mix(k[1],t[1],.94)]],[33,26,19]),c,G);else{forma(miembro([[mix(a[0],k[0],.35),mix(a[1],k[1],.35)],k,t],[24,21,14]),cp,G);forma(miembro([a,[mix(a[0],k[0],.62),mix(a[1],k[1],.62)]],[35,31]),c,G)}};
  const mano2=(t,k,c,pu)=>{const a=Math.atan2(t[1]-k[1],t[0]-k[0]);g.save();g.translate(...t);g.rotate(a);forma(miembro([[0,0],[22,0]],[14,19]),c,G);if(!pu){forma(miembro([[28,-4],[56,2]],[13,8]),c,{tinta:4});forma(miembro([[12,-12],[36,-22]],[9,6]),c,{tinta:4})}g.restore()};
  if(p.solo){brazo(p.bF);LUZ=L0;g.restore();return}

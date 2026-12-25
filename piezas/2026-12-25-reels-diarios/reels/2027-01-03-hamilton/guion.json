@@ -1,0 +1,342 @@
+{
+ "nombres": "Bethany Hamilton. Surf.",
+ "palabra": "SESION",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "tool": "t-sesion.png",
+  "ej1": "ej1.png",
+  "app-sesion": "app-sesion.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, warm ukulele plucks, hand percussion and airy surf guitar swells, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 96,
+  "tono": "G major",
+  "segundos": 54
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Un tiburón le arrancó el brazo. Veintiséis días después... ¡estaba otra vez en el agua!",
+   "sub": "Un tiburón|le arrancó *el brazo*.|Veintiséis días|después estaba|*otra vez* en el agua.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Bethany Hamilton tenía trece años. Perdió más de la mitad de la sangre.",
+   "sub": "*Bethany Hamilton*|tenía *trece años*.|Perdió más|de *la mitad*|de la sangre.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Con un solo brazo, no podía pasar la ola como los demás.",
+   "sub": "Con *un solo brazo*,|no podía pasar|*la ola* como|los demás.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Así que cambiaron la tabla. ¡Le pusieron un asa!",
+   "sub": "Así que cambiaron|*la tabla*.|Le pusieron *un asa*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Mismo deporte. Misma ola. Un detalle distinto.",
+   "sub": "Mismo deporte.|*Misma ola*.|Un detalle *distinto*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Es lo que haces tú cuando un ejercicio no le va a tu paciente. No lo quitas: lo adaptas.",
+   "sub": "Es lo que haces tú|cuando un ejercicio|*no le va*|a tu paciente.|No lo quitas:|*lo adaptas*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Imagínate tener tus ejercicios guardados, y montarle una sesión a su medida en un momento.",
+   "sub": "*Imagínate* tener tus|ejercicios|*guardados*,|y montarle|una sesión|*a su medida*|en un momento.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH",
+   "sub": "Por eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "¿Eres fisio o entrenador? Síguenos y comenta sesion. ¡Te damos gratis la herramienta para montarla!",
+   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*SESION*.|Te damos *gratis*|la herramienta|para montarla.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "otra",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Bethany",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "trece",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "Misma",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "distinto",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "Imagínate",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "guardados",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "fisio",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "entrenador",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "SESION",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

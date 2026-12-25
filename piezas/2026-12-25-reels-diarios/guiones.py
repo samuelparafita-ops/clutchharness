@@ -14,7 +14,7 @@ G={
 'A Santi Cazorla le dijeron que se diera por satisfecho si volvía a pasear con su hijo por el jardín.\n\nHabía perdido ocho centímetros del tendón de Aquiles. Le reconstruyeron el tobillo con piel de su propio brazo, tatuaje incluido.\n\nMás de 600 días después volvió a jugar.\n\nEn un proceso así, lo que falta casi siempre es ver que se avanza.',
 'Las fuentes no coinciden en el número de operaciones (ocho o diez): no se dice. Tampoco se atribuye su vuelta a ningún método.','evolución de los tests en la ficha del atleta'),
 '2026-12-27':g('El nadador más lento','Una piscina vacía vista desde arriba. Azul, silencio y luego grada.',[
-('Tardó más del doble que los demás. Y toda la piscina se puso de pie.','Una sola calle con un nadador en una piscina gigantesca'),
+('Tardó más del doble que los demás. Y lo aplaudieron como a un campeón.','Una sola calle con un nadador en una piscina gigantesca'),
 ('Sídney, dos mil. Eric Moussambani, de Guinea Ecuatorial, había entrenado en la piscina de un hotel. Nunca había visto una de cincuenta metros.','La piscina del hotel cabe dentro de una esquina de la olímpica'),
 ('Los otros dos de su serie hicieron salida nula. Le tocó nadar solo.','Dos siluetas caen al agua y se apagan'),
 ('Un minuto, cincuenta y dos segundos. Los mejores bajaban de cincuenta segundos.','Dos barras de tiempo, una el doble que la otra'),
@@ -23,8 +23,32 @@ G={
 ('Con tu paciente pasa igual. La marca que importa es la suya de hace un mes.','Captura real: un test con sus fechas anteriores'),
 (CLUTCH,'Logo'),
 ('Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo.','Seguir y el comentario')],
-'1:52,72 en los 100 libres. Más del doble que los mejores del mundo.\n\nEric Moussambani había entrenado en la piscina de un hotel y nunca había visto una olímpica. Nadó solo, con la grada de pie.\n\nAños después bajó a 57 segundos.\n\nComparado con otros, el último. Comparado con él, un salto enorme. Por eso cada test de tu paciente se mira contra el suyo anterior.',
+'1:52,72 en los 100 libres. Más del doble que los mejores del mundo.\n\nEric Moussambani había entrenado en la piscina de un hotel y nunca había visto una olímpica. Nadó solo, y la grada lo empujó hasta la pared.\n\nAños después bajó a 57 segundos.\n\nComparado con otros, el último. Comparado con él, un salto enorme. Por eso cada test de tu paciente se mira contra el suyo anterior.',
 'No se dice cuántos meses entrenó, porque las fuentes no coinciden.','historial de un test'),
+'2026-12-29':g('Le quedaban doscientos metros','Estadio de noche, la recta y una radiografía.',[
+('Escuchó cómo se le rompía la pierna. Y le quedaban doscientos metros.','Un corredor en la recta y una grieta que se enciende'),
+('Londres, dos mil doce. Manteo Mitchell corre el relevo de Estados Unidos. A mitad de su vuelta, se le parte el peroné.','La pista desde arriba y el peroné'),
+('Si se para, su equipo está fuera. Así que aprieta los dientes y acaba la vuelta.','Sigue corriendo hasta entregar el testigo'),
+('Se clasifican. Y al día siguiente, el equipo gana la plata.','Medallas de plata'),
+('Pero hay algo de antes. Unos días antes, se había resbalado en unas escaleras. Y no le dio importancia.','Unas escaleras y un resbalón'),
+('Tu paciente también se calla esas cosas. No es nada, un golpe. Y tú te enteras tarde.','Un paciente en la camilla'),
+('Imagínate que te lo marca ese mismo día, y que a ti te salta el aviso.','Captura real: escala de dolor y aviso'),
+(CLUTCH,'Logo'),
+('Síguenos y comenta DOLOR. Te damos gratis la herramienta para ver su evolución.','Seguir, el comentario y la herramienta')],
+'Manteo Mitchell escuchó cómo se le rompía el peroné a mitad de su vuelta, en el relevo de Londres 2012. Le quedaban doscientos metros. Los corrió.\n\nSu equipo se clasificó, y al día siguiente ganó la plata.\n\nUnos días antes se había resbalado en unas escaleras y no le dio importancia.',
+'Sustituye al reel de chat, publicado el 25-12. No se dice que el resbalón causara la fractura.','escala de dolor y aviso dentro de la app'),
+'2027-01-01':g('La orilla que no veía','Mar gris y niebla; la costa solo aparece al final.',[
+('Se rindió a un paso de la orilla. Porque no la veía.','Una nadadora desde arriba y la costa tapada por la niebla'),
+('California, mil novecientos cincuenta y dos. Florence Chadwick lleva casi dieciséis horas nadando.','El mapa y las horas que suben'),
+('Hay niebla. Hay frío. Hay tiburones. Y delante, nada. Pide que la saquen.','La nadadora de espaldas y las aletas'),
+('Ya en la barca, se entera: le faltaba una milla, como mucho.','La niebla se abre y aparece la costa'),
+('Lo dijo ella: si hubiera visto tierra, quizá lo habría conseguido. Dos meses después, volvió. Y llegó.','La misma travesía, hasta la arena'),
+('Tu paciente también nada con niebla. Semana diez, le sigue molestando, y no sabe cuánto le queda.','Un paciente anda por la niebla'),
+('Imagínate enseñarle la orilla: de dónde salió, dónde está hoy, y qué le falta.','Capturas reales: evolución y criterios'),
+(CLUTCH,'Logo'),
+('Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo.','Seguir y el comentario')],
+'Florence Chadwick llevaba casi 16 horas nadando frente a California. Era 1952 y la niebla no le dejaba ver nada.\n\nPidió que la sacaran. Le faltaba una milla, como mucho. Si hubiera visto tierra, dijo, quizá lo habría conseguido.\n\nDos meses después volvió, y llegó.',
+'Sustituye al reel de chat, publicado el 25-12. Fuentes leídas: Wikipedia y Mental Floss.','evolución y criterios en la ficha'),
 '2027-01-02':g('De «quizá la pierna» a tres anillos','Una escalera que sube desde una cama de hospital hasta un pabellón.',[
 ('A este jugador le dijeron que quizá había que amputarle la pierna. Después ganó tres anillos.','Tres anillos caen sobre una radiografía'),
 ('Shaun Livingston. Dos mil siete. Una caída después de una bandeja y la rodilla se rompe casi entera.','Silueta que cae, en negro; no se ve la lesión'),
@@ -145,27 +169,27 @@ G={
 'Lunes, día fijo de Samu (tema: los datos en cinco sitios). No reproducir la servilleta real ni la firma.','ficha única del atleta'),
 '2027-01-12':g('Dieciocho cuadernos','Páginas de cuaderno que pasan; los kilómetros se corren por las líneas.',[
 ('El mejor maratoniano de su época lo apunta todo a mano.','Un bolígrafo escribe; la línea se convierte en carretera'),
-('Eliud Kipchoge. Lo hace desde dos mil tres. Tiene dieciocho cuadernos en casa.','Los cuadernos caen y forman una estantería'),
+('Eliud Kipchoge. Lo hace desde dos mil tres. Llegó a juntar dieciocho cuadernos.','Los cuadernos caen y forman una estantería'),
 ('El tiempo y los kilómetros, claro. Pero también los masajes, los ejercicios y las zapatillas.','Cada palabra se dibuja en el margen'),
 ('No apunta para recordar una carrera. Apunta para poder mirar atrás.','Un corredor pequeño corre hacia atrás por las páginas'),
 ('Él lleva a un atleta. ¿Y tú? ¿Veinte? ¿Cuarenta?','La estantería se multiplica hasta no caber en pantalla'),
 ('Imagínate el cuaderno de cada paciente, ordenado solo, y encontrar el once de marzo en dos toques.','Captura real: historial con fechas'),
 (CLUTCH,'Logo'),
 ('Síguenos y comenta ACCESO. Te damos treinta días gratis.','Seguir y el comentario')],
-'Eliud Kipchoge apunta sus entrenamientos a mano desde 2003. Guarda 18 cuadernos en casa.\n\nTiempos y kilómetros, pero también masajes, ejercicios y zapatillas.\n\nÉl lleva a un atleta. Tú, a veinte o a cuarenta. El cuaderno es una gran costumbre, hasta que tienes que encontrar algo.',
-'Martes, día fijo de Samu. El número de cuadernos es el del artículo: confirmar la fecha al montar y decir «tenía» si es antiguo.','historial del atleta'),
+'Eliud Kipchoge apunta sus entrenamientos a mano desde 2003. Llegó a juntar 18 cuadernos.\n\nTiempos y kilómetros, pero también masajes, ejercicios y zapatillas.\n\nÉl lleva a un atleta. Tú, a veinte o a cuarenta. El cuaderno es una gran costumbre, hasta que tienes que encontrar algo.',
+'Martes, día fijo de Samu. El número de cuadernos es el del artículo: se dice en pasado porque el dato es de entonces.','historial del atleta'),
 '2027-01-13':g('Estoy bien','Montaña nevada, blanco casi total y una sola mancha roja.',[
 ('Salió volando a más de cien por hora. A los tres días era campeón olímpico.','Un punto rojo despega de una ladera blanca y no baja'),
-('Nagano, mil novecientos noventa y ocho. Hermann Maier atraviesa dos vallas y desaparece en la nieve.','Dos vallas se doblan; silencio'),
-('Se levanta. Y saluda.','El punto rojo se pone de pie y levanta la mano'),
+('Nagano, mil novecientos noventa y ocho. Hermann Maier acaba detrás de las redes, en la nieve.','Las redes se doblan; silencio'),
+('Se levanta. Y dice que está bien.','El punto rojo se pone de pie'),
 ('Un hombro y una rodilla golpeados. Tres días después, oro. Y a los seis, otro.','Dos medallas caen en la nieve'),
 ('Es una historia increíble. Y un ejemplo horrible.','La nieve borra las medallas'),
 ('Porque «estoy bien» también lo dice el paciente que no está bien.','Varias personas saludan igual; una se toca la rodilla cuando no miran'),
 ('Imagínate que, después de cada sesión, te lo cuenta con un número. Y si algo va mal, te enteras ese día.','Captura real: escala de dolor y aviso'),
 (CLUTCH,'Logo'),
 ('Síguenos y comenta DOLOR. Te damos gratis la herramienta para ver su evolución.','Seguir, el comentario y la herramienta')],
-'Hermann Maier se cayó a más de 100 km/h en Nagano 1998. Se levantó y saludó. A los tres días era campeón olímpico, y a los seis, otra vez.\n\nEs una historia increíble y un ejemplo horrible.\n\n«Estoy bien» también lo dice el paciente que no lo está. Por eso le pedimos un número después de cada sesión.',
-'El número de vallas y el saludo no están comprobados: buscarlos al montar y, si no aparecen, decir «atraviesa las vallas» y quitar el saludo. El aviso salta dentro de la app, no por WhatsApp ni correo.','reporte de dolor tras la sesión y aviso'),
+'Hermann Maier se cayó a más de 100 km/h en Nagano 1998. Se levantó y dijo que estaba bien. A los tres días era campeón olímpico, y a los seis, otra vez.\n\nEs una historia increíble y un ejemplo horrible.\n\n«Estoy bien» también lo dice el paciente que no lo está. Por eso le pedimos un número después de cada sesión.',
+'Comprobado en olympics.com: acabó detrás de las redes y dijo que estaba bien; no se cuentan vallas ni saludo. El aviso salta dentro de la app, no por WhatsApp ni correo.','reporte de dolor tras la sesión y aviso'),
 '2026-12-31':g('No terminó','La pista desde el aire, como una línea de tiempo.',[
 ('En los resultados pone que no terminó. Y todo el estadio se puso de pie.','Una tabla de resultados con las letras DNF; empiezan a temblar por los aplausos'),
 ('Barcelona noventa y dos, semifinal de cuatrocientos. A Derek Redmond se le rompe el isquio.','Un corredor se para en la contrarrecta'),
@@ -211,4 +235,5 @@ def _lee(ruta):
         assert all(len(v)==2 for v in voz),(fecha,voz)
         assert fecha not in G,fecha
         G[fecha]=g(titulo,mundo,voz,'\n\n'.join(l[2:] for l in lineas if l.startswith('> ')),' '.join(l[2:] for l in lineas if l.startswith('! ')),app)
-for _r in sorted(glob('guiones/*.txt')): _lee(_r)
+for _r in sorted(glob('guiones/*.txt')):
+    if not _r.endswith('tanda.txt'): _lee(_r) # tanda.txt tiene otro formato: es el texto de producción (motor/nueva.py)

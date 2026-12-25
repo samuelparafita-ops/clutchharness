@@ -1,0 +1,374 @@
+{
+ "nombres": "Roger Bannister. Oxford.",
+ "palabra": "SESION",
+ "anchoHerramienta": 850,
+ "silencio": "r6",
+ "capturas": {
+  "tool": "t-sesion.png",
+  "app-sesion": "app-sesion.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, vintage upright piano, clockwork woodblocks and brass swells, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 116,
+  "tono": "D minor",
+  "segundos": 51
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Entrenaba... una hora al día. ¡E hizo lo que nadie había hecho en la historia!",
+   "sub": "Entrenaba *una hora*|al día.|E hizo lo que *nadie*|había hecho|en la historia.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Roger Bannister estudiaba Medicina. No tenía más tiempo.",
+   "sub": "*Roger Bannister*|estudiaba *Medicina*.|*No tenía* más tiempo.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "La milla en menos de cuatro minutos. El muro que nadie había pasado.",
+   "sub": "La milla en menos|de *cuatro minutos*.|El muro que *nadie*|había pasado.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Oxford, mayo del cincuenta y cuatro. Tres minutos, cincuenta y nueve... ¡y cuatro décimas!",
+   "sub": "Oxford,|mayo del|*cincuenta y cuatro*.|*Tres minutos*,|cincuenta y nueve|*y cuatro* décimas.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Tu paciente tampoco tiene toda la tarde. Tiene tres cuartos de hora. Y quiere que sirvan.",
+   "sub": "Tu paciente *tampoco*|tiene toda la tarde.|Tiene|*tres cuartos de hora*.|Y quiere que *sirvan*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Imagínate abrir una sesión que ya tienes hecha. Y ajustarla para él, en un momento.",
+   "sub": "*Imagínate* abrir|una sesión|que *ya tienes hecha*.|Y ajustarla *para él*,|en un momento.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "CLUTCH",
+   "sub": "Por eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "¿Eres fisio o entrenador? Síguenos y comenta sesion. ¡Te damos gratis la herramienta para montarla!",
+   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*SESION*.|Te damos *gratis*|la herramienta|para montarla.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "una",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "nadie",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Roger",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "Medicina",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "cuatro",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "nadie",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "cincuenta",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "Tres",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "tampoco",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "tres",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "sirvan",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r6",
+   "Imagínate",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r6",
+   "para",
+   -0.05,
+   [
+    880,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r8",
+   "fisio",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "entrenador",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r8",
+   "SESION",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

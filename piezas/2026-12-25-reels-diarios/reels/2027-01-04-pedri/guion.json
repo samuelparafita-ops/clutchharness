@@ -1,0 +1,419 @@
+{
+ "nombres": "Pedri. Barcelona. Isquio.",
+ "palabra": "ACCESO",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "carga": "carga.png",
+  "acwr": "acwr.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, tight electronic plucks and stacking percussive clicks, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 110,
+  "tono": "A minor",
+  "segundos": 52
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Con dieciocho años, jugó... ¡setenta y tres partidos en una temporada!",
+   "sub": "Con *dieciocho años*,|jugó *setenta y tres*|partidos|en una temporada.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Pedri. Barcelona, selección, Eurocopa y Juegos Olímpicos. En el mismo verano.",
+   "sub": "*Pedri*.|Barcelona,|*selección*,|Eurocopa|y *Juegos Olímpicos*.|En el mismo verano.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Más de cuatro mil minutos.",
+   "sub": "Más de *cuatro mil*|minutos.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "En septiembre, el isquio. Vuelve. Y a los tres días... otra vez.",
+   "sub": "En septiembre,|*el isquio*.|Vuelve.|Y a los *tres días*|*otra vez*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "¿Fue por los partidos? Nadie puede asegurarlo. Pero una torre así... hay que mirarla.",
+   "sub": "¿Fue|por *los partidos*?|Nadie puede|asegurarlo.|Pero una torre así|*hay que mirarla*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Tu paciente también viene de algún sitio. Las vacaciones, el viaje, y el lunes que quiere recuperarlo todo.",
+   "sub": "Tu paciente también|viene de algún|sitio.|*Las vacaciones*,|el viaje,|y el lunes|que quiere|*recuperarlo todo*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Imagínate ver lo que ha hecho esta semana, junto a lo que venía haciendo.",
+   "sub": "*Imagínate* ver|lo que ha hecho|*esta semana*,|junto a lo|que *venía haciendo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH",
+   "sub": "Por eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "¿Eres fisio o entrenador? Síguenos y comenta acceso. ¡Te damos treinta días gratis para probarlo!",
+   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*ACCESO*.|Te damos|*treinta días gratis*|para probarlo.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "dieciocho",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "setenta",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Pedri",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "selección",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Juegos",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "cuatro",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "tres",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "otra",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "los",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "hay",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "Las",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "recuperarlo",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "Imagínate",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "esta",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "venía",
+   -0.05,
+   [
+    880,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "fisio",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "entrenador",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "ACCESO",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

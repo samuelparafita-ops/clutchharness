@@ -1,0 +1,353 @@
+{
+ "nombres": "Jens Lehmann. Cambiasso. Alemania. Argentina.",
+ "palabra": "ACCESO",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "ficha": "ficha.png",
+  "criterios": "criterios.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, tense low strings, heartbeat kick and stadium stomps, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 104,
+  "tono": "E minor",
+  "segundos": 57
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Este papel arrugado costó... ¡un millón de euros!",
+   "sub": "Este papel *arrugado*|costó *un millón*|de euros.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Mundial de dos mil seis. Alemania y Argentina, a penaltis. Y antes de cada tiro, Jens Lehmann saca algo de la media.",
+   "sub": "Mundial|de *dos mil seis*.|Alemania|y Argentina,|*a penaltis*.|Y antes de cada|tiro, *Jens Lehmann*|saca algo|de *la media*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Eran siete nombres, y hacia dónde solían tirar. Salía de una base con... ¡trece mil penaltis!",
+   "sub": "Eran *siete nombres*,|y hacia dónde solían|tirar.|Salía de una base|con *trece mil*|penaltis.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "El último lo tira Cambiasso. Y no estaba en la lista.",
+   "sub": "El último lo tira|*Cambiasso*.|Y *no estaba*|en la lista.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Lehmann mira el papel igual. Mueve la cabeza... ¡y lo para!",
+   "sub": "Lehmann mira|el papel *igual*.|Mueve *la cabeza*|y *lo para*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Trece mil datos no caben en una media. Lo importante es llevar el que necesitas.",
+   "sub": "Trece mil datos|*no caben*|en una media.|Lo importante|es llevar|*el que necesitas*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Imagínate abrir la ficha de tu paciente. Y ver justo lo que toca decidir.",
+   "sub": "*Imagínate* abrir|la ficha|de *tu paciente*.|Y ver justo|*lo que toca decidir*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH",
+   "sub": "Por eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "¿Eres fisio o entrenador? Síguenos y comenta acceso. ¡Te damos treinta días gratis para probarlo!",
+   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*ACCESO*.|Te damos|*treinta días gratis*|para probarlo.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "arrugado",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "dos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Jens",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "siete",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "trece",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "Cambiasso",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "igual",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "Imagínate",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "fisio",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "entrenador",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "ACCESO",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

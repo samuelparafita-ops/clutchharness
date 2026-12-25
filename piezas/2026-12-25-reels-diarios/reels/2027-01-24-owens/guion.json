@@ -1,0 +1,429 @@
+{
+ "nombres": "Jesse Owens.",
+ "palabra": "DOLOR",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "tool": "t-dolor.png",
+  "wellness": "wellness.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, swing era drums, plucked double bass and muted brass, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 120,
+  "tono": "G minor",
+  "segundos": 53
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Cinco días antes de hacer historia... se cayó por las escaleras.",
+   "sub": "Cinco días antes|de *hacer historia*|se cayó|por *las escaleras*.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Jesse Owens, mil novecientos treinta y cinco. Le duele la espalda. Y no sabe si competir.",
+   "sub": "*Jesse Owens*,|mil novecientos|*treinta y cinco*.|Le duele *la espalda*.|Y no sabe|*si competir*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Sale a la primera carrera. ¡Iguala el récord del mundo!",
+   "sub": "Sale a la primera|carrera.|*Iguala* el récord|del mundo.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Diez minutos después, salta una sola vez. ¡Récord del mundo!",
+   "sub": "Diez minutos|después,|salta *una sola vez*.|*Récord* del mundo.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Y luego, dos más. Todo... en unos cuarenta y cinco minutos.",
+   "sub": "Y luego,|*dos más*.|Todo en unos|*cuarenta y*|*cinco minutos*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Es una historia preciosa. ¿Sabes en cuántos pacientes sale así? Nosotros tampoco.",
+   "sub": "Es una historia|*preciosa*.|¿Sabes en cuántos|pacientes sale *así*?|*Nosotros tampoco*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Imagínate saberlo antes de empezar: cómo ha dormido, cómo está, y si le duele.",
+   "sub": "*Imagínate* saberlo|*antes de empezar*:|cómo *ha dormido*,|cómo *está*,|y si *le duele*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH",
+   "sub": "Por eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "¿Eres fisio o entrenador? Síguenos y comenta dolor. ¡Te damos gratis la herramienta para ver su evolución!",
+   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*DOLOR*.|Te damos *gratis*|la herramienta|para ver|su evolución.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "hacer",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "las",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Jesse",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "Iguala",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "una",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "Récord",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "dos",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "cuarenta",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "cinco",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "preciosa",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "así",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "Nosotros",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "Imagínate",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "antes",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "está",
+   -0.05,
+   [
+    1046,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "fisio",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "entrenador",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "DOLOR",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,342 @@
+{
+ "nombres": "Rafa Nadal. Roland Garros. París.",
+ "palabra": "VUELTA",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "tool": "t-vuelta.png",
+  "evolucion": "evolucion.png",
+  "criterios": "criterios.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, flamenco nylon guitar, palmas and deep cinematic drums, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 110,
+  "tono": "E minor",
+  "segundos": 50
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Ganó Roland Garros... ¡sin sentir un pie!",
+   "sub": "Ganó *Roland Garros*|*sin sentir* un pie.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "París, dos mil veintidós. A Rafa Nadal le duermen el pie, para que no duela.",
+   "sub": "París,|*dos mil veintidós*.|A *Rafa Nadal*|le duermen *el pie*,|para que *no duela*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Y gana la final. Su título número catorce allí.",
+   "sub": "Y gana *la final*.|Su título número|*catorce* allí.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Pero ese mismo día lo dijo: así no podía seguir.",
+   "sub": "Pero ese mismo día|lo dijo:|así *no podía seguir*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Porque apagar la alarma... no apaga el fuego.",
+   "sub": "Porque apagar|*la alarma* no apaga|*el fuego*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Tu paciente te dice que ya no le duele. Bien. Falta la otra mitad: ¿qué puede hacer hoy?",
+   "sub": "Tu paciente te dice|que ya *no le duele*.|Bien. Falta|*la otra mitad*:|¿qué puede *hacer*|hoy?",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Imagínate ver su dolor... y lo que ya cumple, juntos.",
+   "sub": "*Imagínate* ver|*su dolor*|y *lo que ya cumple*,|juntos.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH",
+   "sub": "Por eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "¿Eres fisio o entrenador? Síguenos y comenta vuelta. ¡Te damos gratis la herramienta con los criterios!",
+   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*VUELTA*.|Te damos *gratis*|la herramienta|con los criterios.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "Roland",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "sin",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "dos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "Rafa",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "catorce",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "hacer",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "Imagínate",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "fisio",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "entrenador",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "VUELTA",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

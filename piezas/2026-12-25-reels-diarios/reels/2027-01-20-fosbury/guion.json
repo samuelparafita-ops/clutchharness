@@ -1,0 +1,390 @@
+{
+ "nombres": "Dick Fosbury. México.",
+ "palabra": "SIGUENOS",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "evolucion": "evolucion.png",
+  "dat": "dat.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, groovy sixties fuzz bass, tambourine and vibraphone, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 114,
+  "tono": "A minor",
+  "segundos": 53
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Todos saltaban de cara. Él... ¡de espaldas! Y se rieron de él.",
+   "sub": "Todos saltaban|*de cara*.|Él *de espaldas.*|Y *se rieron* de él.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Un periódico escribió que parecía... un pez, dando saltos en una barca.",
+   "sub": "Un periódico|escribió que parecía|*un pez*,|dando saltos|en *una barca*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "A Dick Fosbury, el salto normal no le salía. Así que fue probando. Centímetro a centímetro.",
+   "sub": "A *Dick Fosbury*,|el salto normal|*no le salía*.|Así que fue|*probando*.|*Centímetro*|a centímetro.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Su entrenador tampoco lo veía. Hasta que batió el récord de la universidad.",
+   "sub": "Su entrenador|*tampoco* lo veía.|Hasta que batió|*el récord*|de la universidad.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "México, sesenta y ocho. ¡Oro! Y hoy, casi todos saltan como él.",
+   "sub": "México,|*sesenta y ocho*.|*Oro*.|Y hoy,|*casi todos* saltan|como él.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "No ganó por ser raro. Ganó porque iba midiendo lo que le funcionaba.",
+   "sub": "No ganó|por *ser raro*.|Ganó porque iba|*midiendo*|lo que le funcionaba.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Imagínate ver eso con tu paciente: qué le funciona, y desde cuándo.",
+   "sub": "*Imagínate* ver eso|con *tu paciente*:|qué *le funciona*,|y desde *cuándo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH",
+   "sub": "Por eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "¿Eres fisio o entrenador? Síguenos. ¡Cada día, una historia como esta!",
+   "sub": "¿Eres *fisio*|o *entrenador*?|*Síguenos*.|Cada día,|*una historia* como|esta.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "una",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "Dick",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "probando",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "Centímetro",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "tampoco",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "sesenta",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "Oro",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "casi",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "ser",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "midiendo",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "Imagínate",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "cuándo",
+   -0.05,
+   [
+    1046,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "fisio",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "entrenador",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "Síguenos",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "una",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

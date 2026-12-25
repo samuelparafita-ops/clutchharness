@@ -1,0 +1,74 @@
+{
+ "nombres": "Shaun Livingston.",
+ "palabra": "VUELTA",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "tool": "vuelta.png",
+  "ficha": "ficha.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, muted electric guitar plucks and vinyl hip hop percussion, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 90,
+  "tono": "C minor",
+  "segundos": 54
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "A este jugador le dijeron que quizá había que amputarle la pierna. Después... ¡ganó tres anillos!",
+   "sub": "A este jugador|le dijeron que quizá|había que *amputarle*|*la pierna*.|Después ganó|*tres anillos*.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Shaun Livingston, dos mil siete. Cae mal después de una bandeja, y la rodilla se rompe casi entera.",
+   "sub": "*Shaun Livingston*,|dos mil siete.|Cae mal después|de *una bandeja*,|y la rodilla|se rompe|*casi entera*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Cruzado anterior, cruzado posterior, menisco, y ligamento interno. ¡Todo en una jugada!",
+   "sub": "*Cruzado anterior*,|*cruzado posterior*,|*menisco*,|y *ligamento interno*.|Todo en *una jugada*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Tuvo que volver a aprender a andar.",
+   "sub": "Tuvo que volver|a *aprender a andar*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r5",
+   "voz": "Dieciséis meses para volver a hacer cosas de baloncesto. Y ocho años para ser campeón.",
+   "sub": "*Dieciséis meses*|para volver a|hacer cosas|de baloncesto.|Y *ocho años*|para ser *campeón*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Nadie sube eso mirando arriba. Se sube sabiendo qué escalón toca hoy.",
+   "sub": "Nadie sube eso|*mirando arriba*.|Se sube sabiendo|*qué escalón*|toca *hoy*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Imagínate que tu paciente y tú veis en qué fase está, y qué le falta para la siguiente.",
+   "sub": "*Imagínate* que|tu paciente y tú|veis *en qué fase* está,|y *qué le falta*|para la siguiente.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH",
+   "sub": "Por eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "¿Eres fisio o entrenador? Síguenos y comenta vuelta. ¡Te damos gratis la herramienta con los criterios!",
+   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y|comenta *VUELTA*.|Te damos *gratis*|la herramienta|con los criterios.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": []
+}
