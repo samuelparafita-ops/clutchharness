@@ -9,49 +9,47 @@
 ## Post
 
 Entrena como si ya estuvieras lesionado.
+50 equipos de fútbol profesional tenían a mano un ejercicio que casi ninguno completaba.
+Y creo que sé por qué.
 
-Piensa en lo que pasa cuando alguien se rompe.
+No era caro.
+No era un secreto.
+No hacía falta ni una máquina.
 
-Le medimos la fuerza de cada pierna.
-Trabaja a una pierna.
-Controlamos la carga semana a semana.
-Le preguntamos por el dolor cada día.
-Y no se salta ni el ejercicio más aburrido.
+Te arrodillas, te sujetan los tobillos y te dejas caer hacia delante, frenando todo lo que puedas.
 
-¿Y un mes antes?
+El nórdico.
 
-Casi nada de eso.
+Los programas que lo incluyen reducen las lesiones de isquios hasta un 51 %.
 
-Hay gente que entrena mejor que nunca justo cuando ya está rota.
+Un estudio preguntó a 50 equipos, de la Champions y de la liga noruega, por sus temporadas de 2012 a 2014.
+150 en total.
 
-Y no es por falta de información.
+¿En cuántas hicieron el programa completo?
 
-Los programas que incluyen el nórdico reducen las lesiones de isquios hasta un 51 %.
-Preguntaron a 50 equipos de la Champions y de la liga noruega por tres temporadas.
-De 150 temporadas, lo hicieron completo en 16.
+En 16.
 
-Lo sabemos. Pero sin dolor no hay prisa.
+¿Por qué?
 
-Entrenar como si ya estuvieras lesionado no es entrenar con miedo. Ni entrenar menos.
+Creo que porque no dolía nada.
 
-Es hacer hoy lo que harías mañana:
+Y cuando no duele nada, ese ejercicio es el que se deja para el final.
+Y luego, para otro día.
 
-→ Medir cada pierna por separado
-→ Trabajar a una pierna, aunque no haya nada que recuperar
-→ Subir la carga con criterio
-→ Apuntar una molestia antes de que sea una baja
+Pero rómpete el isquio.
 
-Y si un día se lesiona, ya sabes a qué número tiene que volver.
+Al día siguiente quieres hacerlo todo.
+Las series. Las repeticiones. El descanso. Lo que te digan.
 
-Si trabajas con deportistas, empieza por lo primero.
+El mismo ejercicio.
+La misma persona.
+Lo único que ha cambiado es que ahora duele.
 
-He creado una calculadora de asimetría. Metes la fuerza y el salto de cada pierna y ves la diferencia en cada test.
+La disciplina que tienes lesionado es la que te hacía falta sano.
 
-Es gratis y sin registro 👉 https://calculadora-asimetria.vercel.app
+Por eso en Clutch la ficha de una persona no empieza el día que se lesiona.
 
-En Clutch, lo que estoy construyendo, esa medida se queda en la ficha de cada persona, junto a su dolor y su carga. Para tenerla el día que haga falta.
-
-¿A cuántos de los que entrenas les has medido las dos piernas estando sanos?
+Empieza el día que está bien.
 
 ## Primer comentario
 Los dos estudios:
@@ -59,11 +57,9 @@ Nórdico y lesiones de isquios (van Dyk, 2019): https://bjsm.bmj.com/content/ear
 Cuántos equipos lo hacían (Bahr, 2015): https://nih.brage.unit.no/nih-xmlui/handle/11250/2390432
 
 ## Para Samu
+- Fabián (25-12) no quiere que se pida comentar nada: ni palabra clave ni pregunta final. Tampoco lleva enlace a una herramienta.
 - El título es de Fabián y va tal cual en la primera línea.
-- Publicar con la imagen adjunta, para que LinkedIn no la cambie por la tarjeta del enlace.
-- El 51 % es de programas que incluyen el nórdico, no de Clutch ni de la calculadora. Mantener «hasta» y «programas que incluyen».
-- Los datos de los 50 equipos son de 2012 a 2014. No escribir «hoy solo el 10 % lo hace».
-- La calculadora está pensada para alguien ya lesionado: pide «Pierna lesionada» y pregunta si está lista para volver. Con una persona sana los números valen igual, pero convendría añadir la opción «Ninguna».
-- La calculadora ofrece 15 días de prueba; el post no habla de la prueba para no contradecir los 30 días de las piezas nuevas.
-- Comparte herramienta con el post de la calculadora de asimetría (PR 29): separar las fechas.
+- El 51 % es de programas que incluyen el nórdico, no de Clutch. Mantener «hasta» y «programas que incluyen».
+- El 134 de la imagen: 150 temporadas menos las 16 completas. En 9 lo hicieron en parte; por eso pone «sin hacerlo completo».
+- El porqué es una opinión, no un resultado del estudio. No quitar «creo que sé por qué».
 - Cuerpo de la imagen: react-native-body-highlighter, © 2022 ELABBASSI Hicham, licencia MIT.
