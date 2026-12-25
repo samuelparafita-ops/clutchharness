@@ -45,7 +45,7 @@ nos descubre      nos guarda       nos escribe
 5. *Riesgo cero y CTA:* prueba gratis 15 días (desde el lanzamiento), escribir CLUTCH.
 
 ## Una serie = un tema contado tres veces
-Los tres vídeos de una serie comparten tema (p. ej. el alta de isquio), protagonistas y estética. Se publican en orden, con 3 días entre uno y otro, y cada uno hace guiño al anterior («el otro día te contamos…» en el caption, nunca en el gancho).
+Los tres vídeos de una serie comparten tema (p. ej. el alta de isquio), protagonistas y estética. Se publican en orden, en los días que tocan a su tipo ([calendario](../calendario/CONTEXT.md)), y cada uno hace guiño al anterior («el otro día te contamos…» en el caption, nunca en el gancho).
 
 Protagonistas recurrentes, **dibujados** (su descripción exacta para prompts está en [video/estilo.md](video/estilo.md); se guardan como Elements en Higgsfield):
 - **El readaptador:** 30-35 años, barba, chaqueta técnica gris oscuro, reloj, tablet. Serio, cercano, competente.

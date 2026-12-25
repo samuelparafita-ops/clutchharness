@@ -1,25 +1,27 @@
 {
-  "animatic": true,
   "medios": ".",
   "aviso_ia": "Ilustraciones y voz creadas con IA",
   "musica": {
-    "archivo": ""
+    "archivo": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261222_173204_074d4577-7a9c-48dd-8f89-a9b369aecc5c.mp3"
   },
   "planos": [
     {
-      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261217_214953_c5c7dbdf-a785-4cac-869e-ad1eed8b0663.png",
+      "clip": "/mnt/project-files/videos/isquio-1/clips/1.mp4",
       "voz": "voz/01.mp3",
       "rotulo": "Volvió *el domingo.*",
-      "subtitulo": "Volvió a jugar el *domingo.*"
+      "subtitulo": "Volvió a jugar el *domingo.*",
+      "desde": 0.8,
+      "duracion": 3.0
     },
     {
-      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261217_214953_cbc083fa-a172-41cf-89d8-274f3b979117.png",
+      "clip": "/mnt/project-files/videos/isquio-1/clips/2.mp4",
       "voz": "voz/02.mp3",
       "rotulo": "El martes, *otra vez aquí.*",
-      "subtitulo": "El martes estaba otra vez en la *camilla.*"
+      "subtitulo": "El martes estaba otra vez en la *camilla.*",
+      "rotulo_y": 290
     },
     {
-      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261217_214955_41cbc135-4ccc-41b5-86e1-8cfcf0c5c71e.png",
+      "clip": "/mnt/project-files/videos/isquio-1/clips/3.mp4",
       "voz": "voz/03.mp3",
       "rotulo": "¿Qué *falló?*",
       "subtitulo": "¿Qué *falló?*",
@@ -27,18 +29,18 @@
       "locucion": "¿Qué falló?"
     },
     {
-      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261217_214953_9a8b1d0e-c4e9-4a1b-8166-82258d99409d.png",
+      "clip": "/mnt/project-files/videos/isquio-1/clips/4.mp4",
       "voz": "voz/04.mp3",
       "rotulo": "Excel · GPS · papel · *WhatsApp*",
       "subtitulo": "Los datos estaban. Pero cada uno *en un sitio.*"
     },
     {
-      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261217_214954_64ecab7a-7e53-4fb2-9b80-a5b82b6e2382.png",
+      "clip": "/mnt/project-files/videos/isquio-1/clips/5.mp4",
       "voz": "voz/05.mp3",
       "subtitulo": "La fuerza, en un *Excel.* El dolor, en un audio de *WhatsApp.*"
     },
     {
-      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261217_214954_d12922f1-3d42-462b-b56a-886a9d22fb36.png",
+      "clip": "/mnt/project-files/videos/isquio-1/clips/6.mp4",
       "voz": "voz/06.mp3",
       "rotulo": "04:59",
       "mono": true,
@@ -46,9 +48,8 @@
       "locucion": "Y el alta se decidió como se decide casi siempre. [pause] A ojo."
     },
     {
-      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3NZdpfuPFGgkyln7pv7pYUyUJ1u/hf_20261217_214954_af9ceac2-f1b3-4934-a653-c9f1f050e051.png",
+      "clip": "/mnt/project-files/videos/isquio-1/clips/7.mp4",
       "voz": "voz/07.mp3",
-      "rotulo": "También se gana *con datos.*",
       "subtitulo": "Los últimos cinco minutos de una readaptación también se ganan con *datos.*"
     }
   ],

@@ -16,7 +16,7 @@ Para piezas del pilar 3, carga también [producto.md](producto.md).
 | Canal | Qué publicamos | Público | Frecuencia |
 |---|---|---|---|
 | LinkedIn | posts con gancho en la primera línea, párrafos cortos y cierre con pregunta; voz del equipo y de la marca | clínicas y profesionales | sin fijar |
-| Instagram | reels 9:16 de 30 a 60 s y carruseles técnicos | profesionales jóvenes y estudiantes | un reel cada 3 días aprox. |
+| Instagram | reels 9:16 de 30 a 60 s y carruseles técnicos | profesionales jóvenes y estudiantes | una pieza al día: 3 vídeos y 2 carruseles fijos, más 2 de conversión ([estructura](../../calendario/CONTEXT.md)) |
 | TikTok | los mismos reels adaptados, más directos y con más humor de profesión | profesionales jóvenes y estudiantes | con los reels |
 
 ## Llamadas a la acción
