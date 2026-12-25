@@ -12,4 +12,6 @@
 - [Así es Clutch por dentro](2026-12-22-app-por-dentro-carrusel/CONTEXT.md) · instagram · fabian - Carrusel de 6 vídeos cortos con la app real en movimiento (avisos, ficha, carga, sesión, biblioteca) (borrador)
 - [La máquina que hacía llorar a los niños](2026-12-22-doug-dietz-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn con la historia de Doug Dietz (resonancias de GE), guardado para otro día (borrador)
 - [Redondo, el fichaje que pidió no cobrar](2026-12-22-redondo-milan-lab-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn, de la lesión de Redondo al Milan Lab y a medir antes de la lesión (borrador)
+- [Lo que hacían los cuatro equipos con menos bajas de isquio](2026-12-23-ekstrand-comunicacion-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn sobre el estudio de Ekstrand (UEFA, 2025) que asocia comunicación del staff y menos baja por isquio (borrador)
+- [21 años perdiendo contra la misma lesión](2026-12-23-isquio-21-anos-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn sobre la lesión de isquio, sus recaídas y los criterios antes del alta (borrador)
 - [10 herramientas gratis (lead magnets)](2026-12-24-lead-magnets/CONTEXT.md) · linkedin · fabian - Diez herramientas web gratis para captar fisios y preparadores, publicadas en Vercel (borrador)

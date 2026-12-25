@@ -39,6 +39,7 @@ La voz elegida se apunta en `../memoria/decisiones.md` con su `voice_id` y `voic
 
 ## Escribir para que la IA lo diga bien
 - Números y siglas **en letra** en el texto de locución: «noventa por ciento», «a ce doble uve erre», «cero coma ocho». En pantalla, en cifra.
+- «Clutch» se pronuncia a la inglesa, **kləCH** («clatch»), en cualquier locución (Fabián, 2026-12-24).
 - Un punto = una pausa. Frases de 4-12 palabras.
 - Nada de paréntesis, barras ni emojis en el texto de voz.
 - Se genera **por frases o bloques de 1-3 frases**, no el guion entero de golpe: así se puede repetir una frase sin rehacer todo y el montaje cuadra con los planos.

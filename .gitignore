@@ -17,3 +17,6 @@ render/
 
 # Locuciones generadas con _tools/voz.py: pesan poco y hacen el montaje reproducible
 !piezas/*/voz/*.mp3
+
+# Fotos de terceros: no van al repo público
+piezas/*/diseno/fotos/
