@@ -14,4 +14,4 @@
 - [Redondo, el fichaje que pidió no cobrar](2026-12-22-redondo-milan-lab-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn, de la lesión de Redondo al Milan Lab y a medir antes de la lesión (borrador)
 - [Lo que hacían los cuatro equipos con menos bajas de isquio](2026-12-23-ekstrand-comunicacion-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn sobre el estudio de Ekstrand (UEFA, 2025) que asocia comunicación del staff y menos baja por isquio (borrador)
 - [21 años perdiendo contra la misma lesión](2026-12-23-isquio-21-anos-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn sobre la lesión de isquio, sus recaídas y los criterios antes del alta (borrador)
-- [Entrena como si ya estuvieras lesionado](2026-12-25-entrena-como-lesionado-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn para viralizar; el ejercicio que casi nadie completaba hasta que se lesionaba (borrador)
+- [Entrena como si ya estuvieras lesionado](2026-12-25-entrena-como-lesionado-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn para viralizar; el ejercicio está sobrevalorado frente a medir, ajustar y ser constante (borrador)

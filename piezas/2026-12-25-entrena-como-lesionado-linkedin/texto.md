@@ -9,57 +9,58 @@
 ## Post
 
 Entrena como si ya estuvieras lesionado.
-50 equipos de fútbol profesional tenían a mano un ejercicio que casi ninguno completaba.
-Y creo que sé por qué.
+El ejercicio está sobrevalorado.
+Y lo dice alguien que se dedica a mandarlos.
 
-No era caro.
-No era un secreto.
-No hacía falta ni una máquina.
+Siempre me preguntan lo mismo:
 
-Te arrodillas, te sujetan los tobillos y te dejas caer hacia delante, frenando todo lo que puedas.
+«¿Qué ejercicio hago para la rodilla?»
+«¿Y para el isquio?»
 
-El nórdico.
+Casi nadie pregunta cuánto.
+Ni cada cuánto.
+Ni desde dónde parte.
 
-Los programas que lo incluyen reducen las lesiones de isquios hasta un 51 %.
+Guardamos vídeos. Buscamos el ejercicio nuevo, el raro, el que hace aquel jugador.
 
-Un estudio preguntó a 50 equipos, de la Champions y de la liga noruega, por sus temporadas de 2012 a 2014.
-150 en total.
+Y luego alguien se lesiona.
 
-¿En cuántas hicieron el programa completo?
+¿Sabes qué hace muchas veces en la readaptación?
 
-En 16.
+Una sentadilla.
+Un puente.
+Un peso muerto a una pierna.
 
-¿Por qué?
+Lo mismo que ya hacía antes.
 
-Creo que porque no dolía nada.
+Lo que cambia es todo lo demás:
 
-Y cuando no duele nada, ese ejercicio es el que se deja para el final.
-Y luego, para otro día.
+→ Le miden, y sabe de dónde parte
+→ Sabe cuánto toca hoy, y por qué
+→ Alguien le pregunta cómo le ha sentado
+→ Si duele, se ajusta
+→ Y mañana vuelve, aunque no le apetezca
 
-Pero rómpete el isquio.
+Llevaba años haciendo sentadillas.
+Así, nunca.
 
-Al día siguiente quieres hacerlo todo.
-Las series. Las repeticiones. El descanso. Lo que te digan.
+No digo que dé igual lo que hagas. Hay ejercicios con muy buenos estudios detrás.
 
-El mismo ejercicio.
-La misma persona.
-Lo único que ha cambiado es que ahora duele.
+Digo que el mejor ejercicio del mundo, sin medir, sin ajustar y sin constancia, es un vídeo guardado.
 
-La disciplina que tienes lesionado es la que te hacía falta sano.
+Y que uno normal, bien llevado durante meses, te cambia.
 
-Por eso en Clutch la ficha de una persona no empieza el día que se lesiona.
+Por eso, entrena como si ya estuvieras lesionado.
 
-Empieza el día que está bien.
+No por miedo.
+Por todo el cuidado que solo te permites cuando ya estás roto.
 
-## Primer comentario
-Los dos estudios:
-Nórdico y lesiones de isquios (van Dyk, 2019): https://bjsm.bmj.com/content/early/2019/02/26/bjsports-2018-100045.long
-Cuántos equipos lo hacían (Bahr, 2015): https://nih.brage.unit.no/nih-xmlui/handle/11250/2390432
+De eso va Clutch, lo que estoy construyendo: de todo lo que rodea al ejercicio.
 
 ## Para Samu
-- Fabián (25-12) no quiere que se pida comentar nada: ni palabra clave ni pregunta final. Tampoco lleva enlace a una herramienta.
+- La tesis es de Fabián (25-12): no hablar de un ejercicio concreto, sino de lo sobrevalorado que puede estar el ejercicio.
+- No quiere que se pida comentar nada: ni palabra clave ni pregunta final. Tampoco lleva enlace a una herramienta.
 - El título es de Fabián y va tal cual en la primera línea.
-- El 51 % es de programas que incluyen el nórdico, no de Clutch. Mantener «hasta» y «programas que incluyen».
-- El 134 de la imagen: 150 temporadas menos las 16 completas. En 9 lo hicieron en parte; por eso pone «sin hacerlo completo».
-- El porqué es una opinión, no un resultado del estudio. No quitar «creo que sé por qué».
-- Cuerpo de la imagen: react-native-body-highlighter, © 2022 ELABBASSI Hicham, licencia MIT.
+- Es una opinión y no cita cifras. No quitar «Hay ejercicios con muy buenos estudios detrás»: sin esa línea parece que el ejercicio no sirve, y sí sirve.
+- No escribir que entrenar así evita lesiones.
+- Versiones anteriores (calculadora y nórdico) en la carpeta del proyecto, `versiones-anteriores/`.
