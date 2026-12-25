@@ -1,0 +1,74 @@
+<!doctype html><meta charset=utf-8><title>Portada en vídeo · ¿Le dejas volver a jugar?</title><style>
+@font-face{font-family:ID;src:url(../../../_shared/marca/fuentes/InterDisplay-ExtraBold.otf)}
+@font-face{font-family:IS;src:url(../../../_shared/marca/fuentes/Inter-SemiBold.otf)}
+@font-face{font-family:MK;src:url(lib/marker.woff2)}
+@font-face{font-family:JB;src:url(../../../_shared/marca/fuentes/JetBrainsMono-Bold.ttf)}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1350px;background:#000;color:#fff;overflow:hidden;position:relative}
+canvas{position:absolute;inset:0;width:1080px;height:1350px}
+#som{position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.80),rgba(0,0,0,.50) 24%,transparent 34%,transparent 64%,rgba(0,0,0,.80) 84%,rgba(0,0,0,.94))}
+.top{position:absolute;left:80px;right:80px;top:70px;display:flex;justify-content:space-between;font:26px/1 JB;letter-spacing:.05em;color:#e2e2e2}.top b{color:#FF6049;font-weight:400}
+h1{position:absolute;left:76px;top:128px;font:400 122px/1.0 ID;letter-spacing:-.035em}h1 span{background:linear-gradient(90deg,#FF3734,#FF8F4C);-webkit-background-clip:text;color:transparent;padding-right:.05em}
+#li{position:absolute;left:80px;top:1010px;font:70px/92px MK;text-shadow:0 3px 14px #000}#li div{display:flex;align-items:center;gap:26px;transform-origin:0 50%}
+#li svg{width:66px;height:66px;overflow:visible;filter:drop-shadow(0 3px 8px #000)}
+#sw{position:absolute;right:76px;top:975px;text-align:right;font:72px/78px MK;color:#fff;text-shadow:0 3px 14px #000;transform:rotate(-3deg)}
+#lg{position:absolute;right:80px;bottom:64px;height:46px}
+</style><body><canvas id=gl width=1080 height=1350></canvas><div id=som></div>
+<div class=top><span><b>CRUZADO</b> · 6,7 MESES DESDE LA OPERACIÓN</span><span>1/6</span></div><h1>¿Le dejas<br><span>volver a jugar?</span></h1>
+<img id=lg src="../../../_shared/marca/logos/letras/clutch-letras-color.png"><div id=li></div><div id=sw></div>
+<script type="importmap">{"imports":{"three":"./lib/three/build/three.module.js","three/addons/":"./lib/three/examples/jsm/"}}</script><script type=module>
+import {jugador,T} from './jugador.js';import {cuerpo,V,cl,io,eo,mix,bk} from './cuerpo.js';import {sala} from './sala.js';
+for(const f of ['70px ID','70px IS','70px JB','70px MK'])await document.fonts.load(f);
+const q=x=>document.getElementById(x);
+const r=new T.WebGLRenderer({canvas:gl,antialias:true,preserveDrawingBuffer:true});r.setPixelRatio(1);r.setSize(1080,1350,false);r.toneMapping=T.ACESFilmicToneMapping;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;
+const s=new T.Scene();s.background=new T.Color('#07080b');s.fog=new T.Fog('#07080b',10,26);const S=sala();s.add(S);
+const hem=new T.HemisphereLight('#c9d6ff','#4a3a36',1.25),key=new T.DirectionalLight('#fff2e6',3.0),rim=new T.DirectionalLight('#ff6a45',3.2),rim2=new T.DirectionalLight('#8fb2ff',1.6);
+key.castShadow=true;key.shadow.mapSize.set(2048,2048);key.shadow.bias=-.0006;key.shadow.normalBias=.015;key.shadow.radius=5;Object.assign(key.shadow.camera,{left:-3.2,right:3.2,top:3.2,bottom:-3.2,near:1,far:20});s.add(hem,key,key.target,rim,rim.target,rim2,rim2.target);
+const cam=new T.PerspectiveCamera(28,1080/1350,.1,80);
+const A=await jugador(['09_01','22_14','140_08','77_02','18_08']),F=await jugador(['111_28','77_02'],{fisio:true,pelo:'#2b2624'});s.add(A,F);const C=cuerpo(A),c=cuerpo(F);
+// zancada en bucle: el tramo del clip que mejor cierra, y su velocidad real según el pie de apoyo
+const DQ=(a,b)=>{let d=0;for(const k in a)if(a[k].length==4&&/thigh|calf|upper|lower|spine/.test(k)&&b[k])d+=1-Math.abs(a[k].reduce((x,y,i)=>x+y*b[k][i],0));return d};
+let b=[9];for(let a=.16;a<.7;a+=1/40)for(let P=.5;P<.95&&a+P<1.2;P+=1/60){const d=DQ(A.pose('09_01',a),A.pose('09_01',a+P));if(d<b[0])b=[d,a,P]}const [,a0,PE]=b;
+const paso=x=>{const u=x-Math.floor(x/PE)*PE,p=A.pose('09_01',a0+u),z=a0+u-PE>=0?A.pose('09_01',a0+u-PE):p;return A.mezcla(p,z,io((u-PE+.16)/.16))};
+let vel=0,nv=0;for(let i=0;i<40;i++){const h=PE/40,f=t=>{C.pon(paso(t),0,0,0,0,Math.PI/2,'09_01');return[C.wp('ball_l'),C.wp('ball_r')]};const p=f(i*h),n=f((i+1)*h),k=p[0].y<p[1].y?0:1;if(p[k].y<.06&&n[k].x<p[k].x){vel+=(p[k].x-n[k].x)/h;nv++}}vel=nv?vel/nv:3;
+// profundidad de la sentadilla en el clip, para sacar de ella un salto con contramovimiento
+let abajo=[9,0];for(let t=0;t<3.2;t+=.05){C.pon('22_14',t,0,0,0,0);const y=C.wp('pelvis').y;if(y<abajo[0])abajo=[y,t]}
+const DUR=9.4,T2=2.3,T3=4.75,T4=6.95;window.D=DUR;window.info={vel,PE,abajo};window.dbg={A,F,C,c,V};
+const TK=[.95,T2+1.15,T3+.95];
+const caja=(txt,t,a)=>{const u=cl((t-a)/.28),g=t>a?1+.10*Math.sin(Math.PI*cl((t-a)/.3)):1;return`<div style="transform:scale(${g});opacity:${t>a?1:.72}"><svg viewBox="0 0 66 66"><path d="M6 8 L59 5 L61 58 L5 61 Z" fill="${t>a?'#0b2a17cc':'#0008'}" stroke="#fff" stroke-width=5 stroke-linejoin=round /><path d="M14 34 L29 50 L66 -4" pathLength=100 stroke-dasharray=100 stroke-dashoffset="${100-100*io(u)}" opacity="${u>0?1:0}" fill=none stroke="#2ee06f" stroke-width=11 stroke-linecap=round stroke-linejoin=round /></svg><span>${txt}</span></div>`};
+window.seek=t=>{let P,L,fov=28,foco=0;S.camilla.visible=S.balon.visible=false;S.conos.visible=t<T2;F.visible=false;A.U.glow.value=0;
+ if(t<T2){ // corre
+  const x=-6+t*vel;C.pon(paso(t+.1),0,x,0,-.2,Math.PI/2,'09_01');C.mira(V(x+6,1.5,0),.5);const u=t/T2;foco=x;
+  P=[x+mix(3.2,1.9,u),mix(1.0,1.15,u),mix(4.3,4.9,u)];L=[x+.05,1.27,-.2];fov=33}
+ else if(t<T3){ // salta: baja, sube, vuela a cámara lenta y amortigua
+  const k=t-T2,ti=[0,.50,.78,1.62,1.95,2.5],B=abajo[1];let y=0,p,aire=0;const de=A.pose('22_14',.3),ab=A.pose('22_14',B);
+  if(k<ti[1])p=A.mezcla(de,ab,io(k/ti[1])*.62);else if(k<ti[2])p=A.mezcla(de,ab,.62*(1-Math.pow((k-ti[1])/(ti[2]-ti[1]),1.6)));
+  else if(k<ti[3]){const u=(k-ti[2])/(ti[3]-ti[2]);y=.46*4*u*(1-u);aire=Math.min(1,u*7,(1-u)*6);p=A.mezcla(de,ab,.10*Math.sin(Math.PI*u))}
+  else p=A.mezcla(de,ab,k<ti[4]?.45*io((k-ti[3])/(ti[4]-ti[3])):.45*(1-io((k-ti[4])/(ti[5]-ti[4]))));
+  C.pon(p,0,.35,0,-.2,.42,'22_14');{const ap=aire>0?1-aire:1,lx=V(Math.cos(.42),0,-Math.sin(.42)),fr=V(Math.sin(.42),0,Math.cos(.42)),pv=C.wp('pelvis');if(ap>0)for(const [l,m] of[['l',1],['r',-1]]){const o=C.wp('foot_'+l),q0=pv.clone().setY(.10).addScaledVector(lx,m*.135).addScaledVector(fr,.02);C.pie(l,o.lerp(q0,ap),fr.clone().addScaledVector(lx,m*.25),fr.clone().addScaledVector(lx,m*.22).add(V(0,-.42,0)))}}const suelo=Math.min(C.wp('ball_l').y,C.wp('ball_r').y);
+  if(aire>0)for(const l of['l','r']){const f=C.wp('foot_'+l),d=C.wp('ball_'+l).sub(f).normalize();C.gira('foot_'+l,new T.Quaternion().slerp(new T.Quaternion().setFromUnitVectors(d,V(d.x*.5,-1,d.z*.5).normalize()),aire*.62))}
+  A.position.y=y+ (aire>0?0:.0);A.updateMatrixWorld(true);
+  // los brazos van atrás al bajar y arriba al saltar
+  const br=k<ti[1]?-io(k/ti[1]):k<ti[2]?mix(-1,1,io((k-ti[1])/(ti[2]-ti[1]))):k<ti[3]?1-.35*io((k-ti[2]-.45)/.4):mix(.65,0,io((k-ti[3])/.5));
+  for(const [l,m] of[['l',1],['r',-1]]){const a=C.wp('upperarm_'+l),lx=C.wp('upperarm_l').sub(C.wp('upperarm_r')).setY(0).normalize(),f=V(-lx.z,0,lx.x),an=br<0?mix(0,-.95,-br):mix(0,2.35,br);C.mano(l,a.clone().addScaledVector(lx,m*(.12+.06*Math.abs(br))).addScaledVector(f,.50*Math.sin(an)).add(V(0,-.50*Math.cos(an),0)),f.clone().multiplyScalar(-1).addScaledVector(lx,m*.6),V(0,-Math.cos(an),0).addScaledVector(f,Math.sin(an)),lx.clone().multiplyScalar(-m))}
+  C.mira(V(.35+2.5,1.6+y,5),.6);const u=k/(T3-T2);foco=.35;P=[.35+mix(.7,-.45,u),.62,5.6];L=[.35,1.52+y*.25,-.2];fov=34}
+ else if(t<T4){ // en la camilla: el fisio le dobla la rodilla y no le duele
+  S.camilla.visible=true;S.conos.visible=false;const X=-12,Z=-.4;S.camilla.position.set(X,0,Z);foco=X;const k=t-T3,y=.75;
+  C.pon('140_08',0,0,0,0,0,null);const h=C.wp('Head').sub(C.wp('pelvis'));C.pon('140_08',0,X-.02,y,Z,Math.atan2(h.z,-h.x),null);A.position.y+=y+.115-Math.min(C.wp('spine_02').y,C.wp('pelvis').y);A.updateMatrixWorld(true);
+  const hp=C.wp('thigh_r'),hl=C.wp('thigh_l');C.pie('l',V(hl.x+.86,y+.09,hl.z),V(0,1,0),V(.3,1,0));const w=.5-.5*Math.cos(k*2.9),d=mix(.80,.42,w);C.pie('r',V(hp.x+d,y+.10+.06*Math.sin(w*3.14),hp.z+.02),V(0,1,.12),V(.75,.65,.05));
+  C.eje('neck_01',0,0,1,-.25);const pz=C.wp('pelvis');C.mano('r',V(pz.x-.05,y+.06,pz.z+.27),V(0,.2,1),V(1,-.1,0),V(0,-1,0));C.mano('l',V(pz.x-.05,y+.06,pz.z-.27),V(0,.2,-1),V(1,-.1,0),V(0,-1,0));
+  F.visible=true;const kn=C.wp('calf_r'),f=C.wp('foot_r');c.pon('111_28',5+.3*Math.sin(t),mix(kn.x,f.x,.5)+.02,0,Z-.64,0);c.eje('spine_01',1,0,0,.42);c.eje('spine_03',1,0,0,.16);const k2=C.wp('calf_r'),f2=C.wp('foot_r');
+  c.mano('r',k2.clone().add(V(-.03,.085,-.05)),V(-1,.2,-.3),V(.25,-.25,1),V(0,-1,0));c.mano('l',f2.clone().add(V(.02,.075,-.06)),V(1,.2,-.3),V(-.2,-.25,1),V(0,-1,0));c.mira(k>.9?C.wp('Head'):k2,.85);C.mira(c.wp('Head'),.7);
+  const u=k/(T4-T3);P=[X+mix(1.7,.8,u),mix(1.75,1.65,u),mix(4.4,4.1,u)];L=[X+.16,1.24,Z-.1];fov=33}
+ else{ // los dos: él con el balón, mirando a su fisio; el fisio, de brazos cruzados
+  const X=2,k=t-T4,u=k/(DUR-T4);foco=X;S.conos.visible=false;S.balon.visible=true;F.visible=true;
+  C.pon('77_02',2+k*.4,X-.46,0,-.35,.42);c.pon('77_02',4.5+k*.4,X+.48,0,-.45,-.42);c.cruza();
+  const hi=C.wp('thigh_r'),lx=C.wp('upperarm_l').sub(C.wp('upperarm_r')).setY(0).normalize(),fr=V(-lx.z,0,lx.x);const bl=hi.clone().addScaledVector(lx,-.20).addScaledVector(fr,.05).add(V(0,.13,0));S.balon.position.copy(bl);S.balon.rotation.set(.5,.4,.2);
+  C.mano('r',bl.clone().addScaledVector(lx,-.115).add(V(0,-.02,-.01)),V(0,-.2,0).addScaledVector(lx,-1).addScaledVector(fr,-.6),fr.clone().add(V(0,-.55,0)),lx.clone());
+  C.mira(c.wp('Head'),.75);const cara=V(X+.1,1.55,6);const hd=C.wp('Head');c.mira(hd.lerp(cara,io((k-.9)/.5)),.85);
+  P=[X+mix(-.25,.12,u),1.35,mix(5.7,5.0,eo(u))];L=[X+.02,1.36,-.4];fov=31}
+ key.position.set(foco+2.6,5.2,4.6);key.target.position.set(foco,.9,-.3);rim.position.set(foco-3.4,2.6,-3.4);rim.target.position.set(foco,1.1,0);rim2.position.set(foco+3.6,2.8,-3);rim2.target.position.set(foco,1.1,0);
+ cam.fov=fov;cam.updateProjectionMatrix();cam.position.set(...P);cam.lookAt(...L);r.toneMappingExposure=1.3;A.fantasma();F.fantasma();r.render(s,cam);
+ q('li').innerHTML=['Corre','Salta','No le duele'].map((x,i)=>caja(x,t,TK[i])).join('');
+ const e=eo((t-T4-.35)/.3);q('sw').innerHTML='Decide antes<br>de deslizar <svg viewBox="0 0 90 50" width=96 style="overflow:visible"><path d="M4 28 C30 20 55 22 84 25 M62 6 L86 25 L64 46" fill=none stroke="#FF6049" stroke-width=9 stroke-linecap=round stroke-linejoin=round /></svg>';q('sw').style.opacity=e;q('sw').querySelector('svg').style.transform=`translateX(${8*Math.sin((t-T4)*6)}px)`;
+};window.ok=1;
+</script>
