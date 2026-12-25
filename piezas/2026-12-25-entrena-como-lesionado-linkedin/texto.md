@@ -58,11 +58,15 @@ Por todo el cuidado que solo te permites cuando ya estás roto.
 
 De eso va Clutch, lo que estoy construyendo: de todo lo que rodea al ejercicio.
 
-Con la herramienta del vídeo marcas las sesiones de tu paciente y ves cuánto cumple y qué día falla. Es gratis y sin registro 👉 https://clutch-herramientas.vercel.app/adherencia
+La herramienta del vídeo es gratis y sin registro 👉 https://clutch-herramientas.vercel.app/adherencia
+
+¿Quieres probar Clutch con tus pacientes?
+Escribe ACCESO y te doy 30 días de prueba gratis.
 
 ## Para Samu
 - La tesis es de Fabián (25-12): no hablar de un ejercicio concreto, sino de lo sobrevalorado que puede estar el ejercicio.
-- No quiere que se pida comentar nada: ni palabra clave ni pregunta final. El enlace a la calculadora va en la última línea porque sale en el vídeo; si se publica con la imagen fija, quitar esa línea.
+- CTA final (Fabián, 25-12): «Escribe ACCESO», con 30 días de prueba. Sustituye a su indicación anterior de no pedir comentarios. Hay que contestar a mano a quien escriba ACCESO. El post sigue sin pregunta para debatir.
+- El enlace a la calculadora va en el post porque sale en el vídeo; si se publica con la imagen fija, quitar esa línea.
 - El título es de Fabián y va tal cual en la primera línea.
 - Es una opinión y no cita cifras. No quitar «Hay ejercicios con muy buenos estudios detrás»: sin esa línea parece que el ejercicio no sirve, y sí sirve.
 - El 66 % y «Falla los viernes» del vídeo son el ejemplo que trae la herramienta, y así lo pone en pantalla. No contarlo como un caso real.
