@@ -58,15 +58,23 @@ Por todo el cuidado que solo te permites cuando ya estás roto.
 
 De eso va Clutch, lo que estoy construyendo: de todo lo que rodea al ejercicio.
 
-La herramienta del vídeo es gratis y sin registro 👉 https://clutch-herramientas.vercel.app/adherencia
+¿Quieres la herramienta del vídeo? Es gratis.
+Escribe ACCESO en comentarios y te la envío 👇
 
-¿Quieres probar Clutch con tus pacientes?
-Escribe ACCESO y te doy 30 días de prueba gratis.
+## Cómo se entrega (a mano)
+**Respuesta a cada comentario** (variar un poco la frase):
+> ¡Hecho! Te la mando por privado. Si no te llega, escríbeme tú.
+
+**Mensaje privado:**
+> Aquí la tienes: https://clutch-herramientas.vercel.app/adherencia
+> Es gratis y sin registro. Marcas las sesiones de tu paciente y ves cuánto cumple y qué día falla.
+> ¿Con cuántos pacientes trabajas ahora?
 
 ## Para Samu
 - La tesis es de Fabián (25-12): no hablar de un ejercicio concreto, sino de lo sobrevalorado que puede estar el ejercicio.
-- CTA final (Fabián, 25-12): «Escribe ACCESO», con 30 días de prueba. Sustituye a su indicación anterior de no pedir comentarios. Hay que contestar a mano a quien escriba ACCESO. El post sigue sin pregunta para debatir.
-- El enlace a la calculadora va en el post porque sale en el vídeo; si se publica con la imagen fija, quitar esa línea.
+- CTA final (Fabián, 25-12): «Escribe ACCESO en comentarios» para recibir la herramienta de adherencia, no la prueba de Clutch. Sustituye a su indicación anterior de no pedir comentarios. El enlace no va en el texto: se manda a mano por privado.
+- En otras piezas ACCESO da la prueba de Clutch. Aquí se envía la herramienta.
+- Con la imagen fija, cambiar «la herramienta del vídeo» por «una calculadora de adherencia».
 - El título es de Fabián y va tal cual en la primera línea.
 - Es una opinión y no cita cifras. No quitar «Hay ejercicios con muy buenos estudios detrás»: sin esa línea parece que el ejercicio no sirve, y sí sirve.
 - El 66 % y «Falla los viernes» del vídeo son el ejemplo que trae la herramienta, y así lo pone en pantalla. No contarlo como un caso real.

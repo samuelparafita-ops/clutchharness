@@ -21,7 +21,7 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 - Vídeo (Fabián, 2026-12-25): imagen en movimiento con una herramienta que siga el hilo del post. Calculadora de adherencia, https://clutch-herramientas.vercel.app/adherencia
 - Público: fisios, readaptadores y preparadores que trabajan uno a uno.
 - Quién publica: perfil de Fabián, en singular.
-- CTA (Fabián, 2026-12-25): «Escribe ACCESO y te doy 30 días de prueba gratis». Antes, enlace a la calculadora.
+- CTA (Fabián, 2026-12-25): «Escribe ACCESO en comentarios» y se envía la calculadora de adherencia por privado.
 
 ## Fuentes
 Ninguna: es una opinión y no lleva cifras.
