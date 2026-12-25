@@ -20,7 +20,7 @@ Siempre me preguntan lo mismo:
 
 Casi nadie pregunta cuánto.
 Ni cada cuánto.
-Ni si lo está haciendo de verdad.
+Ni desde dónde parte.
 
 Guardamos vídeos. Buscamos el ejercicio nuevo, el raro, el que hace aquel jugador.
 
@@ -58,7 +58,7 @@ Por todo el cuidado que solo te permites cuando ya estás roto.
 
 De eso va Clutch, lo que estoy construyendo: de todo lo que rodea al ejercicio.
 
-La herramienta del vídeo te dice cuánto hace de verdad y qué día falla. Es gratis y sin registro 👉 https://clutch-herramientas.vercel.app/adherencia
+Con la herramienta del vídeo marcas las sesiones de tu paciente y ves cuánto cumple y qué día falla. Es gratis y sin registro 👉 https://clutch-herramientas.vercel.app/adherencia
 
 ## Para Samu
 - La tesis es de Fabián (25-12): no hablar de un ejercicio concreto, sino de lo sobrevalorado que puede estar el ejercicio.
