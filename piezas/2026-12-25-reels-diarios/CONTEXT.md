@@ -20,9 +20,15 @@ lleva_video: sí
 - CTA: síguenos, síguenos y comenta una palabra, o ACCESO (30 días gratis).
 - Referencia: el reel del dolor (PR 30). Marca la animación, la música, los efectos, la voz y el texto.
 
+- Enfoque desde el 26-12 (Fabián): no viralizar por viralizar. Tienen que llegar a fisios, preparadores y readaptadores que quieran comprar la app. Eso no es empezar todos igual: ganchos, palabras, entrada a Clutch y cierre cambian de un día al siguiente.
+- «Su fisio» o «su cirujano», nunca con el nombre.
+- Voz aprobada: la del Cazorla del 26-12, grabada seguida (`motor/voz.py relato`).
+
 ## Qué hay aquí
 - `calendario.md` y `guiones.md`: para leer. Los genera `montar.py`.
 - `historias.py`, `guiones.py` y `guiones/*.txt`: donde se edita. 93 guiones; los otros 3 días ya tenían pieza.
+- `guiones/variado-*.txt`: los textos vigentes desde el 26-12; `motor/pro.py` los pasa a cada vídeo.
+- `motor/serie.sh`: la cola que graba voz y música y exporta, de uno en uno.
 - `motor/`: dibujo, voz, música, sonido y exportación. `reels/`: el código de cada vídeo hecho.
 - `hechos.txt`: qué vídeos están terminados.
 
