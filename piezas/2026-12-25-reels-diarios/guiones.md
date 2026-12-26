@@ -100,7 +100,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Pero lo que más impresiona no es el tenis. Es que contó que le dolía hasta ponerse los calcetines. | Sentado en la cama, el calcetín no llega al pie |
 | Dos semanas después se opera. Le ponen una pieza de metal, y en marzo ya cuenta que la cadera no le duele. | La cabeza del fémur recibe una pieza de metal y se apaga el rojo |
 | Y en octubre levanta la copa en Amberes, y se echa a llorar. | La copa, el confeti y una lágrima |
-| Tus pacientes hablan igual. No te dicen que les duele un seis. Te dicen que no pueden coger a su hijo, o atarse las zapatillas. | Un paciente en consulta: se tacha el 6 y salen un niño y una zapatilla |
+| Tus pacientes hablan igual. No te dicen que les duele un seis. Te dicen que no pueden coger a su hijo, o atarse los cordones. | Un paciente en consulta: se tacha el 6 y salen un niño y una zapatilla |
 | Lo suyo sería apuntar esa frase el primer día, y volver a leérsela cuando el dolor haya bajado. | Capturas reales: la ficha, con la pestaña Anamnesis, y la evolución del dolor |
 | Nos faltaba algo así. Y creamos Clutch. | Logo |
 | ¿Tú también lo apuntas todo? Síguenos, y comenta informe: te damos gratis la plantilla de informe. | Seguir, el comentario y la herramienta |

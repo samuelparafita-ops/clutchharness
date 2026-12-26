@@ -48,8 +48,8 @@
   },
   {
    "k": "r6",
-   "voz": "Tus pacientes hablan igual. No te dicen que les duele un seis. Te dicen que no pueden coger a su hijo, o atarse las zapatillas.",
-   "sub": "Tus pacientes hablan|*igual*.|No te dicen que les|duele *un seis*.|Te dicen que no|pueden *coger a su*|*hijo*, o *atarse las*|*zapatillas*.",
+   "voz": "Tus pacientes hablan igual. No te dicen que les duele un seis. Te dicen que no pueden coger a su hijo, o atarse los cordones.",
+   "sub": "Tus pacientes hablan|*igual*.|No te dicen que les|duele *un seis*.|Te dicen que no|pueden *coger a su*|*hijo*, o *atarse los*|*cordones*.",
    "pausa": 0.5
   },
   {
