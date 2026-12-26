@@ -8,25 +8,20 @@
 
 ## Post
 
-Tu paciente te avisó el martes.
-Tú te enteraste el viernes.
-Y el viernes ya era tarde.
+Te queda un regalo por abrir.
+No estaba debajo del árbol.
+Y es para tu trabajo.
 
-No te lo dijo con palabras.
-Te lo dijo con un 6 de dolor, una mala noche y una semana con demasiada carga.
+Te regalo 30 días de Clutch.
 
-Estaba todo apuntado.
-Pero cada cosa en un sitio:
+Es la plataforma que estoy construyendo para que fisios, readaptadores y preparadores físicos dejemos de trabajar así:
 
 ❌ La sesión en un Excel
 ❌ El dolor en un WhatsApp
 ❌ Los tests en otra hoja
+❌ Y tú juntándolo todo de memoria
 
-Para que lo veas el martes, te regalo 30 días de Clutch.
-
-Es la plataforma que estoy construyendo para fisios, readaptadores y preparadores físicos.
-
-Todo en un solo sitio:
+Dentro del regalo hay:
 
 → Avisos: quién necesita que le mires primero
 → Carga: cuánto ha hecho y si se ha pasado
@@ -39,7 +34,7 @@ Y al acabar decides si te quedas.
 
 El lanzamiento está previsto para el 21 de enero de 2027.
 
-¿Quieres tus 30 días GRATIS?
+¿Quieres abrirlo?
 
 Comenta «ACCESO» y te envío el formulario por privado 👇
 
@@ -51,3 +46,6 @@ Comenta «ACCESO» y te envío el formulario por privado 👇
 **Mensaje privado:**
 > Aquí tienes el formulario para tus 30 días gratis de Clutch: https://clutch-acceso.vercel.app
 > Rellénalo y te escribo con tu acceso. El lanzamiento está previsto para el 21 de enero de 2027.
+
+## Para Samu
+- El gancho lo eligió Fabián (2026-12-26). Es de Navidad: solo sirve hasta Reyes. Descartó «Tu paciente te avisó el martes»; quería uno sobre recibir un regalo.
