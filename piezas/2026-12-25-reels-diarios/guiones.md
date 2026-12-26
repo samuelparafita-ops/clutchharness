@@ -54,7 +54,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Voz | Qué se ve |
 |---|---|
 | Tardó más del doble que los mejores. Y el público lo aplaudió como a un campeón. | Una sola calle con un nadador en una piscina gigantesca |
-| En Sídney, en el año dos mil, Eric Moussambani llegó a los Juegos entrenando en la pizina de un hotel. Nunca había visto una de cincuenta metros. | La piscina del hotel cabe dentro de una esquina de la olímpica |
+| En Sídney, en el año dos mil, Eric Moussambani llegó a los Juegos entrenando en la piscina de un hotel. Nunca había visto una de cincuenta metros. | La piscina del hotel cabe dentro de una esquina de la olímpica |
 | Los otros dos de su serie hicieron salida nula, así que le tocó nadar solo. | Dos siluetas caen al agua y se apagan |
 | Acabó en un minuto y cincuenta y dos segundos, cuando los mejores bajaban de cincuenta. | Dos barras de tiempo, una el doble que la otra |
 | Pero años después hizo cincuenta y siete. Casi la mitad. | La barra larga se encoge hasta la mitad |
@@ -1386,7 +1386,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | El récord de patada más larga lo tenía un hombre que nació sin dedos en el pie. Y chutaba con ese. | Una bota cuadrada delante de un balón |
 | Tom Dempsey, en mil novecientos setenta. Quedan dos segundos, y su equipo pierde. | El reloj, en dos |
 | La portería está a casi cincuenta y ocho metros. Nadie había metido una así. | La cámara recorre todo el campo |
-| ... ¡Dentro! | El balón pasa rozando |
+| Dentro. | El balón pasa rozando |
 | Nadie lo superó en cuarenta y tres años. | Cuarenta y tres marcas en el poste |
 | Dijeron que su bota le daba ventaja. Y él contestó: prueba tú. Con dos segundos. | La bota sola, bajo un foco |
 | Nadie lo comparó con un pie normal. Imagínate medir así a tu paciente: contra sí mismo. | Captura real: un test y su marca anterior |

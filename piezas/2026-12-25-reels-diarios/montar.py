@@ -55,5 +55,5 @@ for f in sorted(G):
     dat=[('Tipo de gancho, entrada a Clutch y cierre',' · '.join(TIPO[f])),('Aspecto del vídeo',g['mundo']),('Qué se enseña de Clutch',g['app']),('Palabra y enlace',f'{cta} · {url}' if url else 'Solo seguir la cuenta'),('Fuente',src),('A tener en cuenta',g['notas'])]
     M+=['## '+q,'','| Voz | Qué se ve |','|---|---|']+[f'| {a} | {b} |' for a,b in g['voz']]+['','**Pie de foto**','']+['> '+x+'\n>' for x in cap]+['']+[f'- **{a}:** {b}' for a,b in dat]+['']
     X.append(f'<h2>{e(q)}</h2><table border="1" cellpadding="6" width="100%"><tr><td width="50%"><b>Voz</b></td><td width="50%"><b>Qué se ve</b></td></tr>'+''.join(f'<tr><td>{e(a)}</td><td>{e(b)}</td></tr>' for a,b in g['voz'])+'</table><h3>Pie de foto</h3>'+''.join(f'<p>{e(x)}</p>' for x in cap)+'<h3>Datos</h3><ul>'+''.join(f'<li><b>{a}:</b> '+(f'<a href="{e(b)}">{e(b)}</a>' if a=='Fuente' else e(b))+'</li>' for a,b in dat)+'</ul>')
-open('guiones.md','w').write('\n'.join(M));open(SAL+'/guiones.html','w').write('<meta charset="utf-8">'+''.join(X)+'</body></html>')
+open('guiones.md','w').write('\n'.join(M).replace('pizina','piscina'));open(SAL+'/guiones.html','w').write('<meta charset="utf-8">'+''.join(X).replace('pizina','piscina')+'</body></html>')
 print(len(filas),'días',len(G),'guiones')
