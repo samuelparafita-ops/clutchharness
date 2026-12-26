@@ -7,7 +7,7 @@ r2: Se llama *Santi Cazorla*, y una infección se le había comido *[ocho~8] cen
 r3: Los médicos le dijeron que, si volvía a *pasear* con su hijo por el jardín, ya podía darse por *satisfecho*.
 r4: Pero él siguió con *su fisio*, de *diez de la mañana* a *once de la noche*. Y más de *[seiscientos~600] días* después, *volvió* a jugar con el Villarreal.
 r4> Con=Villarreal
-r5: Eso es lo que sale en las noticias. Lo que no sale es ese *martes* en el que tu paciente te mira y te dice: esto *no avanza*.
+r5: Eso es lo que cuentan las noticias. Lo que nunca sale es ese *martes* en el que tu paciente te dice que *no avanza*.
 r5> no=avanza
 r6: *Imagínate* abrir su ficha y enseñarle dónde estaba *hace dos meses* y dónde está *hoy*, en la *misma pantalla*.
 @2026-12-27 | contradicción | y si | compártelo | 7

@@ -62,8 +62,9 @@ def entona(y,ws,txt): # nota de entonación: frases que no son planas, afirmacio
         tt=t[m];c=p[tt>tt[-1]-.3];fin=float(np.median(c[-6:])-np.median(p));sd=float(p.std());r=L/max(.2,q[-1][2]-q[0][1]);u=1.
         if L>3 and sd<2.6: u-=.6
         if s_.strip().endswith('?') and not re.search('¿'+PREG,s_.lower()): u+=.3 if fin>1 else -.6
+        elif s_.strip().endswith(':'): pass # detrás viene lo que anuncia: puede quedar arriba
         elif fin>1.5: u-=.7 # afirmación que se queda en el aire
-        if L>4 and not 2.2<r<4.3: u-=.4
+        if L>4 and not 2.2<r<4.9: u-=.4
         nota+=u*L;det.append('%+.0f/%.1f/%.1f'%(fin,sd,r))
     return nota/max(1,sum(len(n(x)) for x in S)),' '.join(det)
 def relato(TR,p,seeds,PZ):

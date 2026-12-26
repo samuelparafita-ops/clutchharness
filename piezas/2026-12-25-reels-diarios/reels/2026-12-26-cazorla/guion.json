@@ -42,8 +42,8 @@
   },
   {
    "k": "r5",
-   "voz": "Eso es lo que sale en las noticias. Lo que no sale es ese martes en el que tu paciente te mira y te dice: esto no avanza.",
-   "sub": "Eso es lo que sale en|las noticias.|Lo que no sale es ese|*martes* en el que tu|paciente te mira y te|dice: esto *no avanza*.",
+   "voz": "Eso es lo que cuentan las noticias. Lo que nunca sale es ese martes en el que tu paciente te dice que no avanza.",
+   "sub": "Eso es lo que cuentan|las noticias.|Lo que nunca sale es|ese *martes* en el que|tu paciente te dice|que *no avanza*.",
    "pausa": 0.45
   },
   {
