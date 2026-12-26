@@ -1,4 +1,5 @@
 # Enfoque del 26-12 (Fabián): cada reel le habla a fisios, preparadores y readaptadores. Estas frases sustituyen a las de febrero.txt y marzo.txt (número de frase: texto nuevo); el dibujo de cada una sigue siendo el de allí.
+# REGLA (Fabián, 26-12): se habla de «su fisio», «su preparador», «su cirujano», pero nunca con su nombre: ni en la voz, ni en pantalla, ni en la portada, ni en el pie.
 @2027-02-01
 1: Si readaptas cruzados, no le prometas esto a nadie. Su rival subió al podio olímpico con un pin de España en la mano.
 5: Tú no puedes prometer que no vuelva a pasar. Ni a ella, ni a tu paciente.

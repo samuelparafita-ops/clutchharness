@@ -11,8 +11,8 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Fisio, te llega este paciente. Tiene un trozo de su brazo... ¡en el tobillo! | Un brazo con un tatuaje; la cámara baja y el mismo tatuaje, partido, aparece en el tobillo |
 | Es Santi Cazorla. Una infección se le ha comido ocho centímetros del tendón de Aquiles. | Una cinta métrica se estira junto al tendón hasta el 8 |
 | Los médicos le han dicho que, si vuelve a pasear con su hijo por el jardín, se dé por satisfecho. | Un padre y un niño andando por el jardín, de espaldas |
-| Su fisio trabaja con él desde las diez de la mañana, hasta las once de la noche. Más de seiscientos días después... ¡volvió a jugar! Con el Villarreal. | El jardín se vuelve césped de estadio y se encienden los focos |
-| Pero tú sabes lo que pasa en medio. Un martes cualquiera, te dice: no avanzo. | Un calendario enorme; un martes gris en medio |
+| Trabaja con su fisio desde las diez de la mañana, hasta las once de la noche. Más de seiscientos días después... ¡volvió a jugar! Con el Villarreal. | El jardín se vuelve césped de estadio y se encienden los focos |
+| Pero tú sabes lo que pasa en medio. Un martes cualquiera, te dice que no avanza. | Un calendario enorme; un martes gris en medio |
 | Imagínate abrir su ficha y enseñarle dónde estaba hace dos meses, y dónde está hoy. ¡En la misma pantalla! | Captura real: evolución de los tests en la ficha |
 | Por eso hemos creado Clutch. | Logo |
 | Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
@@ -23,7 +23,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > Había perdido ocho centímetros del tendón de Aquiles. Le reconstruyeron el tobillo con piel de su propio brazo, tatuaje incluido.
 >
-> Su fisio, Juan Carlos Herranz, trabajó con él en Salamanca. Había días que empezaban a las diez de la mañana y acababan a las once de la noche.
+> Su fisio trabajó con él en Salamanca. Había días que empezaban a las diez de la mañana y acababan a las once de la noche.
 >
 > Más de 600 días después volvió a jugar.
 >
@@ -1796,12 +1796,12 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 - **Fuente:** https://www.psg.fr/content/le-paris-saint-germain-appelle-a-la-mise-en-place-dun-nouveau-protocole-de-coordination-medico-sportive-entre-clubs-et-selection-nationale?mm-view=app
 - **A tener en cuenta:** Lunes, día fijo de Samu. Decir siempre «según el club». Tema delicado: Samu tiene que dar el ok al texto.
 
-## Martes 16/02 · Eva Carneiro: Entró a ayudar
+## Martes 16/02 · La doctora del Chelsea: Entró a ayudar
 
 | Voz | Qué se ve |
 |---|---|
 | Esto le puede pasar a cualquier sanitario. Entró al campo a atender a un jugador, y le costó el puesto. | Un maletín se abre, visto desde dentro |
-| Eva Carneiro era la doctora del Chelsea. Ocho de agosto de dos mil quince. | Unas zapatillas cruzan la línea de cal |
+| Era la doctora del Chelsea. Ocho de agosto de dos mil quince. | Unas zapatillas cruzan la línea de cal |
 | El árbitro la llama. Ella entra. | Una mano que hace señas |
 | Su entrenador se enfada: el equipo se queda con uno menos. | Una silla de la banda se queda vacía |
 | Dejó el club. Fue a juicio. Y el Chelsea acabó pidiendo perdón. | Un papel con una firma |
@@ -1812,7 +1812,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 **Pie de foto**
 
-> Eva Carneiro entró al campo porque el árbitro la llamó para atender a un jugador. Le costó su sitio en el Chelsea.
+> La doctora del Chelsea entró al campo porque el árbitro la llamó para atender a un jugador. Le costó su sitio en el Chelsea.
 >
 > Meses después, el club le pidió disculpas sin reservas.
 >
@@ -1822,7 +1822,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > ¿Eres fisio o entrenador? Síguenos: contamos una historia así cada día.
 >
-> Clutch no tiene relación con Eva Carneiro.
+> Clutch no tiene relación con La doctora del Chelsea.
 >
 
 - **Aspecto del vídeo:** Un campo visto desde el maletín de una doctora.
@@ -1838,7 +1838,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Detrás del gol del Mundial hay un fisio. Y un DVD. | Una tele vieja; una pierna se apaga en la pantalla |
 | Andrés Iniesta, abril de dos mil diez. Más de doscientos cuarenta días de baja en año y medio. Y se rompe otra vez. | Doscientas cuarenta rayas en la pared del salón |
 | La peor. No quería saber nada. | La tele se queda en nieve |
-| Su fisio, Emili Ricart, le puso un DVD. Alonso, Federer. Gente que se había caído y había vuelto. | Un disco entra; la nieve se aclara |
+| Su fisio le puso un DVD. Alonso, Federer. Gente que se había caído y había vuelto. | Un disco entra; la nieve se aclara |
 | No le habló del músculo. Le enseñó que se podía salir. | La luz de la tele llena la habitación |
 | Once de julio. Minuto ciento dieciséis. Ya sabes el resto. | Un balón bota en la pantalla y se apaga |
 | Tu paciente también tiene días así. Imagínate enseñarle su propia película: de dónde viene, y por dónde va. | Captura real: evolución |
@@ -1849,7 +1849,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 > Tres meses antes del gol de Sudáfrica, Andrés Iniesta se volvió a romper. Llevaba más de 240 días de baja en año y medio.
 >
-> Su fisio, Emili Ricart, le puso un vídeo con historias de deportistas que se habían levantado.
+> Su fisio le puso un vídeo con historias de deportistas que se habían levantado.
 >
 > A un paciente hundido no siempre le hace falta otro ejercicio. A veces necesita ver que avanza.
 >
@@ -1907,7 +1907,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 |---|---|
 | Este vídeo es para el que nunca sale en la foto. Marcó dos goles, y se fue corriendo a abrazar a su fisio. | Una silueta cruza el campo en dirección contraria a la fiesta |
 | Luis Suárez, Mundial de dos mil catorce. Lo habían operado de la rodilla menos de un mes antes. | Una rodilla con una marca pequeña y reciente |
-| Walter Ferreira había trabajado con él día y noche. Y estaba en tratamiento por un cáncer. | Dos sombras en una camilla; el reloj da vueltas |
+| Su fisio había trabajado con él día y noche. Y estaba en tratamiento por un cáncer. | Dos sombras en una camilla; el reloj da vueltas |
 | Había acabado la quimio unos días antes de viajar. | Una maleta pequeña junto a una silla |
 | Uruguay ganó a Inglaterra. Y Suárez dijo: si no fuera por él, hoy no estaría aquí. | Una luz recorre la banda y se para en él |
 | El público vio los goles. Tú habrías mirado al hombre del chándal. | Se encienden las siluetas del banquillo |
@@ -1917,9 +1917,9 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 **Pie de foto**
 
-> Menos de un mes después de operarse la rodilla, Luis Suárez le marcó dos goles a Inglaterra. Y corrió a abrazar a su fisio, Walter Ferreira.
+> Menos de un mes después de operarse la rodilla, Luis Suárez le marcó dos goles a Inglaterra. Y corrió a abrazar a su fisio.
 >
-> Ferreira acababa de terminar la quimioterapia.
+> Su fisio acababa de terminar la quimioterapia.
 >
 > Para todos los fisios que no salen en la foto. Etiqueta a uno.
 >
@@ -1934,7 +1934,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 - **Qué se enseña de Clutch:** ficha única con lo que ha hecho cada uno
 - **Palabra y enlace:** VUELTA · https://clutch-herramientas.vercel.app/vuelta
 - **Fuente:** https://www.nbcsports.com/soccer/news/physio-who-treated-suarez-after-knee-surgery-is-a-recent-cancer-survivor
-- **A tener en cuenta:** Viernes, día fijo de Samu. Ferreira falleció en 2016: tratarlo con cariño. Un mes de vuelta no es un ejemplo a copiar.
+- **A tener en cuenta:** Viernes, día fijo de Samu. El fisio falleció en 2016: tratarlo con cariño. Un mes de vuelta no es un ejemplo a copiar.
 
 ## Sábado 20/02 · All Blacks: La escoba
 
@@ -2784,7 +2784,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 |---|---|
 | Preparador, ¿cómo explicas que descansa el que está bien? En el acta del partido, su entrenador escribió: viejo. | Una máquina de escribir; una palabra y un golpe |
 | Tim Duncan. Casi treinta y seis años. No estaba lesionado. | Un sillón de abuelo en medio de una pista |
-| Su entrenador, Gregg Popovich, lo dejó descansar. Y lo escribió así. Sin más. | El papel sale de la máquina |
+| Su entrenador lo dejó descansar. Y lo escribió así. Sin más. | El papel sale de la máquina |
 | Todos se rieron. Pero detrás del chiste había un plan. | Una libreta debajo del papel |
 | Dos años después, Duncan ganó su quinto anillo. Con treinta y ocho. | El sillón se convierte en trono |
 | Descansar al que está bien es lo más difícil de explicar. Lo has vivido. | Una balanza vacía |
@@ -3205,7 +3205,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | ¿Qué haces cuando no hay protocolo? A este, su médico le dio una posibilidad entre cien. | Cien bolas; noventa y nueve se apagan |
 | Tommy John, mil novecientos setenta y cuatro. Lanzador de béisbol. El ligamento del codo, roto. | Un hilo se rompe dentro de un codo |
 | Hasta entonces, eso era el final. | Una puerta con el cartel de cerrado |
-| El doctor Frank Jobe prueba algo que no se había hecho en un lanzador: coger un tendón y ponerlo en el codo. | Una aguja y un hilo nuevo cruzan el hueso |
+| Su cirujano prueba algo que no se había hecho en un lanzador: coger un tendón y ponerlo en el codo. | Una aguja y un hilo nuevo cruzan el hueso |
 | Un año y medio después volvió a lanzar. | El hilo se tensa |
 | Ganó ciento sesenta y cuatro partidos más. Hoy la operación lleva su nombre. | Las cien bolas se encienden |
 | Alguien tuvo que ser el primero. Y alguien tuvo que apuntar cómo iba. Imagínate que, en tu caso, se apunta solo. | Captura real: evolución |

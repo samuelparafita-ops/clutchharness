@@ -180,13 +180,13 @@ Tu paciente también tiene médico, fisio y preparador. ¿Se hablan? :: Captura 
 ! Lunes, día fijo de Samu. Decir siempre «según el club». Tema delicado: Samu tiene que dar el ok al texto.
 @2027-02-16 | Entró a ayudar | Un campo visto desde el maletín de una doctora. | registro de lo que se hizo y por qué
 Entró al campo a atender a un jugador. Le costó el puesto. :: Un maletín se abre, visto desde dentro
-Eva Carneiro era la doctora del Chelsea. Ocho de agosto de dos mil quince. :: Unas zapatillas cruzan la línea de cal
+Era la doctora del Chelsea. Ocho de agosto de dos mil quince. :: Unas zapatillas cruzan la línea de cal
 El árbitro la llama. Ella entra. :: Una mano que hace señas
 Su entrenador se enfada: el equipo se queda con uno menos. :: Una silla de la banda se queda vacía
 Dejó el club. Fue a juicio. Y el Chelsea acabó pidiendo perdón. :: Un papel con una firma
 Hizo lo que tenía que hacer. Y tuvo que demostrarlo. :: El maletín, sobre una mesa
 A ti también te pueden preguntar: ¿por qué lo paraste ese día? Que la respuesta esté escrita. :: Captura real: notas con fecha
-> Eva Carneiro entró al campo porque el árbitro la llamó para atender a un jugador. Le costó su sitio en el Chelsea.
+> La doctora del Chelsea entró al campo porque el árbitro la llamó para atender a un jugador. Le costó su sitio en el Chelsea.
 > Meses después, el club le pidió disculpas sin reservas.
 > Cuando paras a un paciente que quiere seguir, apunta el motivo ese mismo día. No te hace falta tener razón a gritos si la tienes por escrito.
 ! Citar solo hechos de la fuente. No poner el nombre del entrenador. No dar cifras del acuerdo.
@@ -194,12 +194,12 @@ A ti también te pueden preguntar: ¿por qué lo paraste ese día? Que la respue
 Tres meses antes de marcar el gol del Mundial, se rompió otra vez. :: Una tele vieja; una pierna se apaga en la pantalla
 Andrés Iniesta, abril de dos mil diez. Había estado más de doscientos cuarenta días de baja en año y medio. :: Doscientas cuarenta rayas en la pared del salón
 Otra rotura. La peor. No quería saber nada. :: La tele se queda en nieve
-Su fisio, Emili Ricart, le puso un DVD. Alonso, Federer. Gente que se había caído y había vuelto. :: Un disco entra; la nieve se aclara
+Su fisio le puso un DVD. Alonso, Federer. Gente que se había caído y había vuelto. :: Un disco entra; la nieve se aclara
 No le habló del músculo. Le enseñó que se podía salir. :: La luz de la tele llena la habitación
 Once de julio. Minuto ciento dieciséis. Ya sabes el resto. :: Un balón bota en la pantalla y se apaga
 Tu paciente también tiene días así. Enséñale su propia película: de dónde viene y por dónde va. :: Captura real: evolución
 > Tres meses antes del gol de Sudáfrica, Andrés Iniesta se volvió a romper. Llevaba más de 240 días de baja en año y medio.
-> Su fisio, Emili Ricart, le puso un vídeo con historias de deportistas que se habían levantado.
+> Su fisio le puso un vídeo con historias de deportistas que se habían levantado.
 > A un paciente hundido no siempre le hace falta otro ejercicio. A veces necesita ver que avanza.
 ! Iniesta lo llamó su «ángel de la guarda». No decir que tenía depresión en este reel. No usar imágenes del gol ni la narración.
 @2027-02-18 | El testigo | Ocho calles y un palo metálico que rueda, a cámara lenta. | informe y ficha compartida
@@ -217,15 +217,15 @@ Imagínate que en cada entrega no se cae nada. :: Captura real: el informe
 @2027-02-19 | El hombre del chándal | Una grada llena y una silueta en la banda. | ficha única con lo que ha hecho cada uno
 Marcó dos goles y se fue corriendo a abrazar a su fisio. :: Una silueta cruza el campo en dirección contraria a la fiesta
 Luis Suárez, Mundial de dos mil catorce. Lo habían operado de la rodilla menos de un mes antes. :: Una rodilla con una marca pequeña y reciente
-Walter Ferreira había trabajado con él día y noche. Y estaba en tratamiento por un cáncer. :: Dos sombras en una camilla; el reloj da vueltas
+Su fisio había trabajado con él día y noche. Y estaba en tratamiento por un cáncer. :: Dos sombras en una camilla; el reloj da vueltas
 Había acabado la quimio unos días antes de viajar. :: Una maleta pequeña junto a una silla
 Uruguay ganó a Inglaterra. Y Suárez dijo: si no fuera por él, hoy no estaría aquí. :: Una luz recorre la banda y se para en él
 El público vio los goles. Él sabía quién había detrás. :: Se encienden las siluetas del banquillo
 Tu trabajo casi nunca sale en la foto. Al menos, que quede escrito. :: Captura real: historial de sesiones
-> Menos de un mes después de operarse la rodilla, Luis Suárez le marcó dos goles a Inglaterra. Y corrió a abrazar a su fisio, Walter Ferreira.
-> Ferreira acababa de terminar la quimioterapia.
+> Menos de un mes después de operarse la rodilla, Luis Suárez le marcó dos goles a Inglaterra. Y corrió a abrazar a su fisio.
+> Su fisio acababa de terminar la quimioterapia.
 > Para todos los fisios que no salen en la foto. Etiqueta a uno.
-! Viernes, día fijo de Samu. Ferreira falleció en 2016: tratarlo con cariño. Un mes de vuelta no es un ejemplo a copiar.
+! Viernes, día fijo de Samu. El fisio falleció en 2016: tratarlo con cariño. Un mes de vuelta no es un ejemplo a copiar.
 @2027-02-20 | La escoba | Un vestuario con barro y una escoba que baila. | plantillas de sesión y calendario
 Los mejores del mundo barren su propio vestuario. :: Una escoba cruza un suelo lleno de barro
 Los All Blacks. Después de cada partido, se quedan dos jugadores con la escoba. Y no son los nuevos. :: Dos siluetas enormes con una escoba diminuta

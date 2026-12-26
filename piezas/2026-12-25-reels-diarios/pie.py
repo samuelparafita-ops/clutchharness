@@ -39,7 +39,7 @@ ENLACE={
 '01-29':'En Clutch tienes las dos piernas una al lado de la otra.',
 '01-30':'En Clutch ves los dos lados en cada test.',
 '01-31':'En Clutch ves lo que tenía programado y lo que te cuenta de cada sesión.'}
-REL={'Abraham Wald':'','Michael Jordan':'Michael Jordan ni con los Chicago Bulls','Billy Beane':'Billy Beane ni con los Oakland Athletics'}
+REL={'La doctora del Chelsea':'el Chelsea','Abraham Wald':'','Michael Jordan':'Michael Jordan ni con los Chicago Bulls','Billy Beane':'Billy Beane ni con los Oakland Athletics'}
 TEMA={'VUELTA':'#vueltaalacompeticion','DOLOR':'#dolor','ACCESO':'#fisioterapeutas','SESION':'#entrenamientodefuerza','ASIMETRIA':'#valoracionfuncional','FUERZA':'#entrenamientodefuerza','PAPELEO':'#clinicadefisioterapia','INFORME':'#clinicadefisioterapia','CASA':'#ejercicioterapeutico','AVISO':'#clinicadefisioterapia','PERFIL':'#entrenamientodefuerza','SIGUENOS':'#fisioterapeutas'}
 OFERTA={'VUELTA':'los criterios para decidir cuándo vuelve, por lesión','DOLOR':'la herramienta para seguir el dolor de tus pacientes','ASIMETRIA':'la calculadora de asimetría','SESION':'la herramienta para montar sesiones'}
 def pie(f):

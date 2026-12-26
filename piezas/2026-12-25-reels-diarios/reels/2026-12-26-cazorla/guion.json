@@ -36,14 +36,14 @@
   },
   {
    "k": "r4",
-   "voz": "Su fisio trabaja con él desde las diez de la mañana, hasta las once de la noche. Más de seiscientos días después... ¡volvió a jugar! Con el Villarreal.",
-   "sub": "Su fisio trabaja con|él desde *las diez* de|la mañana,|hasta *las once* de la|noche. Más de *600*|*días* después *volvió* a|jugar. Con el|Villarreal.",
+   "voz": "Trabaja con su fisio desde las diez de la mañana, hasta las once de la noche. Más de seiscientos días después... ¡volvió a jugar! Con el Villarreal.",
+   "sub": "Trabaja con *su fisio*|desde *las diez* de la|mañana, hasta *las*|*once* de la noche.|Más de *600 días*|después *volvió* a|jugar. Con el|Villarreal.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "Pero tú sabes lo que pasa en medio. Un martes cualquiera, te dice: no avanzo.",
-   "sub": "Pero tú sabes lo que|pasa en medio.|Un *martes cualquiera*,|te dice:|*no avanzo*.",
+   "voz": "Pero tú sabes lo que pasa en medio. Un martes cualquiera, te dice que no avanza.",
+   "sub": "Pero tú sabes lo que|pasa en medio.|Un *martes cualquiera*,|te dice que *no*|*avanza*.",
    "pausa": 0.45
   },
   {
@@ -304,7 +304,7 @@
   [
    "soplo",
    "r5",
-   "avanzo",
+   "avanza",
    -0.1,
    [
     0.6,

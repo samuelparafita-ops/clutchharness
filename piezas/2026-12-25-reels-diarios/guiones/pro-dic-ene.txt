@@ -1,13 +1,14 @@
 # Enfoque del 26-12 (Fabián): cada reel le habla a fisios, preparadores y readaptadores desde la primera frase. Aquí van las frases que cambian en los reels ya dibujados.
+# REGLA (Fabián, 26-12): se habla de «su fisio», «su preparador», «su cirujano», pero nunca con su nombre: ni en la voz, ni en pantalla, ni en la portada, ni en el pie.
 # @fecha · k: frase. *clave* va en caja; [lo que se oye~lo que se ve]; línea «k> a=b» cambia la palabra que mueve el dibujo.
 @2026-12-26
 r1: Fisio, te llega *este paciente*. Tiene un trozo de *su brazo*... ¡en *el tobillo*!
 r2: Es *Santi Cazorla*. Una infección se le ha comido *[ocho~8] centímetros* del tendón de Aquiles.
 r3: Los médicos le han dicho que, si vuelve a *pasear* con su hijo por el jardín, se dé por *satisfecho*.
 r3> date=satisfecho
-r4: Su fisio trabaja con él desde *las diez* de la mañana, hasta *las once* de la noche. Más de *[seiscientos~600] días* después... ¡*volvió* a jugar! Con el Villarreal.
-r5: Pero tú sabes lo que pasa en medio. Un *martes cualquiera*, te dice: *no avanzo*.
-r5> avanzas=avanzo
+r4: Trabaja con *su fisio* desde *las diez* de la mañana, hasta *las once* de la noche. Más de *[seiscientos~600] días* después... ¡*volvió* a jugar! Con el Villarreal.
+r5: Pero tú sabes lo que pasa en medio. Un *martes cualquiera*, te dice que *no avanza*.
+r5> avanzo=avanza
 r6: *Imagínate* abrir su ficha y enseñarle dónde estaba *hace dos meses*, y dónde está *hoy*. ¡En la *misma pantalla*!
 @2026-12-27
 r1: ¿Comparas a tu paciente *con los demás*? Mira esto. Tardó más del *doble*... ¡y lo *aplaudieron* como a un *campeón*!
