@@ -8,38 +8,40 @@
 
 ## Post
 
-Regalo 30 días de Clutch.
+Tu paciente te avisó el martes.
+Tú te enteraste el viernes.
+Y el viernes ya era tarde.
 
-Si eres fisio, readaptador o preparador físico, son para ti.
+No te lo dijo con palabras.
+Te lo dijo con un 6 de dolor, una mala noche y una semana con demasiada carga.
 
-Clutch es la plataforma que estoy construyendo para dejar de trabajar así:
+Estaba todo apuntado.
+Pero cada cosa en un sitio:
 
 ❌ La sesión en un Excel
 ❌ El dolor en un WhatsApp
 ❌ Los tests en otra hoja
-❌ Y tú juntándolo todo de memoria
 
-Durante 30 días lo tienes en un solo sitio:
+Para que lo veas el martes, te regalo 30 días de Clutch.
 
-→ Sesiones: la semana de cada atleta, preparada
+Es la plataforma que estoy construyendo para fisios, readaptadores y preparadores físicos.
+
+Todo en un solo sitio:
+
+→ Avisos: quién necesita que le mires primero
 → Carga: cuánto ha hecho y si se ha pasado
 → Perfil físico: cómo empezó y cómo está hoy
-→ Avisos: quién necesita que le mires primero
+→ Sesiones: la semana de cada atleta, preparada
 → Ejercicios: tu biblioteca, lista para montar la sesión
 
 La pruebas con tus propios atletas.
 Y al acabar decides si te quedas.
 
-Cómo conseguirlos:
-
-1. Comentas «ACCESO» en este post
-2. Te mando el formulario por privado
-3. Lo rellenas y te guardo tus 30 días
-
 El lanzamiento está previsto para el 21 de enero de 2027.
+
 ¿Quieres tus 30 días GRATIS?
 
-Comenta «ACCESO» y te lo envío por privado 👇
+Comenta «ACCESO» y te envío el formulario por privado 👇
 
 ## Cómo se entrega (a mano)
 
