@@ -23,9 +23,9 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 
 ## Cómo funciona
 - `web/` es la página. Al enviar, `formulario.js` añade una fila a la tabla `solicitudes` del proyecto de Supabase `clutch-solicitudes` (`base-de-datos.sql`).
-- La landing solo puede añadir filas. Se ven en `/panel` (`web/panel/`): tabla, casilla de contactado y descarga para Excel. Se entra con correo y contraseña.
+- La landing solo puede añadir filas. Se ven en `/panel` (`web/panel/`): tabla, casilla de contactado, botón de eliminar y descarga para Excel. Se entra con correo y contraseña.
 - Entra quien tenga usuario en Supabase (Authentication, Users) **y** su correo en la tabla `privado.administradores`. Ahora, solo el correo de Clutch.
-- Para borrar los datos de alguien que lo pida: tabla `solicitudes` en Supabase.
+- Eliminar en el panel borra la fila de la base de datos y no se puede deshacer.
 - `api/latido.js` toca la base una vez al día para que el plan gratuito no la pause.
 
 ## Cómo se cambia

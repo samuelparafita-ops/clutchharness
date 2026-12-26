@@ -36,7 +36,8 @@ revoke all on function privado.es_admin() from public;
 grant usage on schema privado to authenticated;
 grant execute on function privado.es_admin() to authenticated;
 
-grant select, update (contactada) on public.solicitudes to authenticated;
+grant select, delete, update (contactada) on public.solicitudes to authenticated;
 create policy "El panel lee" on public.solicitudes for select to authenticated using ((select privado.es_admin()));
 create policy "El panel marca contactadas" on public.solicitudes for update to authenticated
   using ((select privado.es_admin())) with check ((select privado.es_admin()));
+create policy "El panel elimina" on public.solicitudes for delete to authenticated using ((select privado.es_admin()));

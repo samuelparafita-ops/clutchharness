@@ -38,8 +38,18 @@ function pinta(){
     td.append(c)}
    else td.textContent=v(f)||'—';
   });
+  const b=document.createElement('button');b.className='eliminar';b.textContent='Eliminar';b.setAttribute('aria-label',`Eliminar la solicitud de ${f.nombre}`);b.onclick=()=>preguntaBorrar(f);tr.insertCell().append(b);
   return tr}));
 }
+let porBorrar=null;
+function preguntaBorrar(f){porBorrar=f;$('b-quien').textContent=`${f.nombre} · ${f.correo}`;avisa('e-borrar','');$('borrar').showModal()}
+$('b-no').onclick=()=>$('borrar').close();
+$('b-si').onclick=async()=>{
+ const f=porBorrar;$('b-si').disabled=$('b-no').disabled=true;avisa('e-borrar','');
+ try{await pedir(`solicitudes?id=eq.${f.id}`,{method:'DELETE',headers:{Prefer:'return=minimal'}});filas=filas.filter(x=>x!==f);pinta();$('borrar').close()}
+ catch{avisa('e-borrar','No se ha podido eliminar. Comprueba tu conexión y vuelve a intentarlo.')}
+ $('b-si').disabled=$('b-no').disabled=false;
+};
 async function carga(){
  avisa('e-panel','');
  try{

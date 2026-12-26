@@ -14,5 +14,9 @@
  <div class="barra"><h1 id="total">Solicitudes</h1><div class="acciones"><button id="csv">Descargar para Excel</button><button id="recargar">Actualizar</button><button id="salir">Salir</button></div></div>
  <p class="error" id="e-panel" role="alert" hidden></p>
  <p id="vacio" class="suave" hidden>Todavía no hay solicitudes.</p>
- <table hidden><thead><tr><th>Fecha</th><th>Nombre y apellidos</th><th>Teléfono</th><th>Correo</th><th>Se dedica a</th><th>Atletas</th><th>Qué le quita más tiempo</th><th>Acepta contacto</th><th>Contactado</th></tr></thead><tbody></tbody></table>
-</main></div><script src="/panel/panel.js"></script></body></html>
+ <table hidden><thead><tr><th>Fecha</th><th>Nombre y apellidos</th><th>Teléfono</th><th>Correo</th><th>Se dedica a</th><th>Atletas</th><th>Qué le quita más tiempo</th><th>Acepta contacto</th><th>Contactado</th><th></th></tr></thead><tbody></tbody></table>
+</main></div>
+<dialog id="borrar" aria-labelledby="b-titulo"><h2 id="b-titulo">¿Eliminar esta solicitud?</h2>
+ <p><b id="b-quien"></b></p><p class="suave">Se borran todos sus datos y no se puede deshacer.</p>
+ <p class="error" id="e-borrar" role="alert" hidden></p>
+ <div class="acciones"><button id="b-no" autofocus>Cancelar</button><button id="b-si">Eliminar</button></div></dialog><script src="/panel/panel.js"></script></body></html>
