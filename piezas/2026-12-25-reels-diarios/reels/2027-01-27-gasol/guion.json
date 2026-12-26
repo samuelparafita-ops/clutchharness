@@ -17,44 +17,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Readaptador, te llega con cuarenta años y el pie roto. Y los médicos... no le dan muchas esperanzas.",
-   "sub": "Readaptador,|te llega *con cuarenta*|*años* y el pie roto.|Y los médicos *no le*|*dan* muchas|esperanzas.",
+   "voz": "Tiene cuarenta años, el pie roto, y los médicos no le dan muchas esperanzas. Quedan unos Juegos, y quiere ir.",
+   "sub": "Tiene *cuarenta años*,|el pie roto,|y los médicos *no le*|*dan* muchas|esperanzas.|Quedan unos Juegos,|y *quiere ir*.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Pau Gasol. Una fractura por estrés, en el pie izquierdo. Quirófano.",
-   "sub": "*Pau Gasol*.|*Una fractura*|por estrés,|en el pie izquierdo.|*Quirófano*.",
+   "voz": "Es Pau Gasol. Una fractura por estrés en el pie izquierdo, y quirófano.",
+   "sub": "Es *Pau Gasol*.|*Una fractura* por|estrés en el pie|izquierdo,|y *quirófano*.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Desde dos mil diecinueve... sin jugar un partido.",
-   "sub": "Desde|*dos mil diecinueve*|sin jugar|*un partido*.",
+   "voz": "Llevaba desde dos mil diecinueve sin jugar un partido.",
+   "sub": "Llevaba desde *dos mil*|*diecinueve* sin jugar|*un partido*.",
    "pausa": 0.4
   },
   {
    "k": "r4",
    "voz": "Hubo médicos que no lo veían claro. Él siguió.",
-   "sub": "Hubo médicos|que *no lo veían*|claro.|Él *siguió*.",
+   "sub": "Hubo médicos que *no*|*lo veían* claro.|Él *siguió*.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "Y en dos mil veintiuno, volvió con el Barça. ¡Y ese verano jugó sus quintos Juegos!",
-   "sub": "Y|en *dos mil veintiuno*,|volvió con *el Barça*.|Y ese verano jugó|sus *quintos Juegos*.",
+   "voz": "En dos mil veintiuno volvió con el Barça, y ese verano jugó sus quintos Juegos.",
+   "sub": "En *dos mil veintiuno*|volvió con *el Barça*,|y ese verano jugó sus|*quintos Juegos*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Dijo: seguí creyendo que iba a salir bien.",
-   "sub": "Dijo: *seguí creyendo*|que iba|a *salir bien*.",
+   "voz": "Lo contó él: seguí creyendo que iba a salir bien.",
+   "sub": "Lo contó él:|*seguí creyendo* que|iba a *salir bien*.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Creer ayuda. Pero imagínate que tu paciente, además, lo ve. Semana a semana.",
-   "sub": "Creer *ayuda*.|Pero *imagínate*|que tu paciente,|además,|*lo ve*.|*Semana* a semana.",
+   "voz": "Creer ayuda. ¿Pero y si tu paciente, además, lo viera? Semana a semana.",
+   "sub": "Creer *ayuda*.|¿Pero y si tu|paciente,|además, *lo viera*?|*Semana* a semana.",
    "pausa": 0.42
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: ¡te damos gratis los criterios para decidir cuándo vuelve!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
+   "voz": "Síguenos, que mañana hay otra historia como esta. Y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve.",
+   "sub": "*Síguenos*,|que mañana hay otra|historia como esta.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
    "pausa": 0.9
   }
  ],
@@ -313,7 +313,7 @@
   [
    "piano",
    "r7",
-   "imagínate",
+   "viera",
    -0.05,
    [
     784,
@@ -371,7 +371,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -381,7 +381,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -406,5 +406,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "cuenta atrás",
+ "entrada": "y si",
+ "cierre": "mañana"
 }

@@ -18,14 +18,14 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Fisio, que no duela no es estar listo. Este hombre ganó Roland Garros... ¡sin sentir un pie!",
-   "sub": "Fisio, que no duela|*no es estar listo*.|Este hombre ganó|*Roland Garros* *sin*|*sentir* un pie.",
+   "voz": "Ganó Roland Garros sin sentir un pie. Y ese mismo día dijo que así no.",
+   "sub": "Ganó *Roland Garros*|*sin sentir* un pie.|Y ese mismo día dijo|que *así no*.",
    "pausa": 0.35
   },
   {
    "k": "r2",
    "voz": "París, dos mil veintidós. A Rafa Nadal le duermen el pie, para que no duela.",
-   "sub": "París,|*dos mil veintidós*.|A *Rafa Nadal*|le duermen *el pie*,|para que *no duela*.",
+   "sub": "París, *dos mil*|*veintidós*.|A *Rafa Nadal* le|duermen *el pie*,|para que *no duela*.",
    "pausa": 0.4
   },
   {
@@ -36,26 +36,26 @@
   },
   {
    "k": "r4",
-   "voz": "Pero ese mismo día lo dijo: así no podía seguir.",
-   "sub": "Pero ese mismo día|lo dijo:|así *no podía seguir*.",
+   "voz": "Pero lo dijo al terminar: así no podía seguir.",
+   "sub": "Pero lo dijo al|terminar:|así *no podía seguir*.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "Porque apagar la alarma... no apaga el fuego.",
-   "sub": "Porque apagar|*la alarma* no apaga|*el fuego*.",
+   "voz": "Porque apagar la alarma no apaga el fuego.",
+   "sub": "Porque apagar *la*|*alarma* no apaga *el*|*fuego*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Tu paciente te dice que ya no le duele. Bien. Falta la otra mitad: ¿qué puede hacer hoy?",
-   "sub": "Tu paciente te dice|que ya *no le duele*.|Bien. Falta|*la otra mitad*:|¿qué puede *hacer*|hoy?",
+   "voz": "Cuando alguien te dice que ya no le duele, bien. Falta la otra mitad: ¿qué puede hacer hoy?",
+   "sub": "Cuando alguien te|dice que ya *no le*|*duele*, bien.|Falta *la otra mitad*:|¿qué puede *hacer* hoy?",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate ver su dolor... y lo que ya cumple, juntos.",
-   "sub": "*Imagínate* ver|*su dolor*|y *lo que ya cumple*,|juntos.",
+   "voz": "¿Y si vieras su dolor y lo que ya cumple, juntos?",
+   "sub": "¿Y si vieras *su dolor*|y *lo que ya cumple*,|juntos?",
    "pausa": 0.42
   },
   {
@@ -66,8 +66,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: ¡te damos gratis los criterios para decidir cuándo vuelve!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
+   "voz": "Síguenos si das altas, y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve.",
+   "sub": "*Síguenos* si das|altas, y comenta|*VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
    "pausa": 0.9
   }
  ],
@@ -255,7 +255,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -303,7 +303,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -313,7 +313,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -338,5 +338,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "dato imposible",
+ "entrada": "y si",
+ "cierre": "alarma"
 }

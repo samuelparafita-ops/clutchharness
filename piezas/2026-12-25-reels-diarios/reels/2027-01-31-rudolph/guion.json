@@ -18,44 +18,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "¿Qué hace tu paciente cuando no estás? Ella llevó un aparato en la pierna hasta los doce años. Con veinte, era la mujer más rápida del mundo.",
-   "sub": "¿*Qué hace tu paciente*|cuando no estás?|Ella llevó *un aparato*|en la pierna hasta|los *doce años*.|Con veinte,|era la mujer *más*|*rápida* del mundo.",
+   "voz": "Llevó un aparato en la pierna hasta los doce años. Con veinte, era la mujer más rápida del mundo.",
+   "sub": "Llevó *un aparato* en|la pierna hasta los|*doce años*.|Con *veinte*,|era la mujer *más*|*rápida* del mundo.",
    "pausa": 0.35
   },
   {
    "k": "r2",
    "voz": "Wilma Rudolph había tenido la polio de niña.",
-   "sub": "*Wilma Rudolph* había|tenido *la polio*|de niña.",
+   "sub": "*Wilma Rudolph* había|tenido *la polio* de|niña.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Cada semana, su madre la llevaba en autobús al hospital. ¡Durante dos años!",
-   "sub": "*Cada semana*,|su madre la llevaba|*en autobús*|al hospital.|Durante *dos años*.",
+   "voz": "Cada semana, su madre la llevaba en autobús al hospital. Así durante dos años.",
+   "sub": "*Cada semana*,|su madre la llevaba|*en autobús* al|hospital.|Así durante *dos años*.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Pero había más. En casa, su familia le daba masajes en la pierna. ¡Cuatro veces al día!",
-   "sub": "Pero había más.|*En casa*,|su familia le daba|masajes|en la pierna.|*Cuatro veces* al día.",
+   "voz": "Pero había más. En casa, su familia le daba masajes en la pierna cuatro veces al día.",
+   "sub": "Pero había más.|*En casa*,|su familia le daba|masajes en la pierna|*cuatro veces* al día.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "Roma, mil novecientos sesenta. ¡Tres oros!",
-   "sub": "*Roma*,|mil novecientos|*sesenta*.|*Tres oros*.",
+   "voz": "Roma, mil novecientos sesenta: tres oros.",
+   "sub": "*Roma*, mil novecientos|*sesenta*:|*tres oros*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Tú ves a tu paciente una hora a la semana. ¿Y las otras... ciento sesenta y siete?",
-   "sub": "Tú ves a tu paciente|*una hora*|a la semana.|¿Y las otras|*ciento sesenta*|*y siete*?",
+   "voz": "Tú ves a tu paciente una hora a la semana. ¿Y las otras ciento sesenta y siete?",
+   "sub": "Tú ves a tu paciente|*una hora* a la semana.|¿Y las otras *ciento*|*sesenta y siete*?",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate saber qué hace, y qué no, cuando no está contigo.",
-   "sub": "*Imagínate* saber|*qué hace*,|y *qué no*,|cuando|*no está contigo*.",
+   "voz": "Ojalá supieras qué hace, y qué no, cuando no está contigo.",
+   "sub": "Ojalá supieras *qué*|*hace*, y *qué no*,|cuando *no está*|*contigo*.",
    "pausa": 0.42
   },
   {
@@ -66,8 +66,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta casa: ¡te damos gratis la calculadora de adherencia!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *CASA*:|te damos gratis la|calculadora de|*adherencia*.",
+   "voz": "Síguenos si mandas ejercicios para casa. Y comenta casa: te damos gratis la calculadora de adherencia.",
+   "sub": "*Síguenos* si mandas|ejercicios para casa.|Y comenta *CASA*:|te damos gratis la|calculadora de|*adherencia*.",
    "pausa": 0.9
   }
  ],
@@ -294,7 +294,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -352,7 +352,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -362,7 +362,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -387,5 +387,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "contradicción",
+ "entrada": "ojalá",
+ "cierre": "casa"
 }

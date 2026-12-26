@@ -8,10 +8,11 @@ def limpia(y): # voz: quita graves, algo de presencia, compresión suave y un po
     y/=np.abs(y).max()+1e-9;e=np.sqrt(sosfilt(butter(1,12,fs=SR,output='sos'),y*y).clip(1e-9));g=np.minimum(1,(.16/e.clip(1e-4))**.35);y=y*g
     n=int(.16*SR);ir=rng.normal(size=n)*np.exp(-np.arange(n)/SR*34);ir=sosfilt(butter(1,[300,5000],'bp',fs=SR,output='sos'),ir);ir/=np.sqrt((ir**2).sum());y=y+.045*fftconvolve(y,ir)[:len(y)]
     return y/np.abs(y).max()*.82
-TEMPO=1.10
+TEMPO=1.05 # 26-12: antes 1.10; con pausas naturales no hace falta correr
+PA=json.load(open('voz/pausas.json')) if os.path.exists('voz/pausas.json') else {} # silencio que deja la voz detrás de cada frase, medido en la toma seguida
 PAUSA={}
 MUS=GU.get('volumen_musica',.17) # volumen de la música: baja, siempre por debajo de la voz
-def ritmo(y,ts,mx=.22): # acorta los silencios de más de «mx» segundos y acelera un poco, moviendo los tiempos de las palabras
+def ritmo(y,ts,mx=.42): # acorta los silencios de más de «mx» segundos y acelera un poco, moviendo los tiempos de las palabras
     import subprocess
     h=240;r=librosa.feature.rms(y=y,frame_length=960,hop_length=h)[0];q=r<r.max()*.045;cut=[];i=0
     while i<len(q):
@@ -28,6 +29,7 @@ def ritmo(y,ts,mx=.22): # acorta los silencios de más de «mx» segundos y acel
 def main():
     t=.12;V=[];W=[];G={}
     for k,x,gap in TXT:
+        gap=PA.get(k,gap)
         w=x.split()
         if os.path.exists(f'voz/{k}.json'): w=[z[0] for z in json.load(open(f'voz/{k}.json'))]
         if os.path.exists(f'voz/{k}.wav'):
@@ -39,7 +41,7 @@ def main():
             f=int(.02*SR);y[:f]*=np.linspace(0,1,f);y[-f:]*=np.linspace(1,0,f);V.append((t,limpia(y)))
         else: ts=[i*.36 for i in range(len(w))];y=np.zeros(int(len(w)*.36*SR))
         d=len(y)/SR;G[k]=[round(t,3),round(d,3)];W+=[[q.strip('.,:¿?¡!'),round(t+s,3)] for q,s in zip(w,ts)];W.append(['',round(t+d+.12,3)]);t+=d+gap
-    D=round(t,2);open('tiempos.js','w').write('window.TI='+json.dumps(dict(g=G,w=W,D=D),ensure_ascii=False)+';window.GUION='+json.dumps(dict(cap={f['k']:f['sub'] for f in GU['frases']},palabra=GU['palabra'],ultima=GU['frases'][-1]['k'],primera=GU['frases'][0]['k'],capturas=GU['capturas'],anchoHerramienta=GU.get('anchoHerramienta',476)),ensure_ascii=False));print(D,G)
+    D=round(t,2);open('tiempos.js','w').write('window.TI='+json.dumps(dict(g=G,w=W,D=D),ensure_ascii=False)+';window.GUION='+json.dumps(dict(cap={f['k']:f['sub'] for f in GU['frases']},palabra=GU['palabra'],ultima=GU['frases'][-1]['k'],primera=GU['frases'][0]['k'],rotulo=GU.get('rotulo',False),capturas=GU['capturas'],anchoHerramienta=GU.get('anchoHerramienta',476)),ensure_ascii=False));print(D,G)
     n=int(D*SR);T=np.arange(n)/SR;voz=np.zeros(n);mus=np.zeros(n);fx=np.zeros(n)
     def add(b,t,x): i=max(0,int(t*SR));x=x[:len(b)-i];b[i:i+len(x)]+=x
     for a,y in V: add(voz,a,y)

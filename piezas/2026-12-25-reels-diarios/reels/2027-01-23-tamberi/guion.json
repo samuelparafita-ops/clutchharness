@@ -17,44 +17,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Readaptador, ¿tu paciente sabe a dónde va? Este se rompió el tobillo. Y en la escayola escribió... su próximo destino.",
-   "sub": "Readaptador,|¿tu paciente *sabe a*|*dónde va*?|Este se rompió *el*|*tobillo*.|Y en la escayola|escribió *su próximo*|*destino*.",
+   "voz": "Se rompió el tobillo. Y en la escayola escribió su próximo destino.",
+   "sub": "Se rompió *el tobillo*.|Y en la escayola|escribió *su próximo*|*destino*.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Gianmarco Tamberi. Era favorito. Y faltaban tres semanas para los Juegos de Río.",
-   "sub": "*Gianmarco Tamberi*.|Era *favorito*.|Y faltaban|*tres semanas*|para los Juegos|de *Río*.",
+   "voz": "Gianmarco Tamberi era favorito, y faltaban tres semanas para los Juegos de Río.",
+   "sub": "*Gianmarco Tamberi* era|*favorito*,|y faltaban *tres*|*semanas* para los|Juegos de *Río*.",
    "pausa": 0.4
   },
   {
    "k": "r3",
    "voz": "Le dijeron que quizá no volvería a competir.",
-   "sub": "Le dijeron que *quizá*|no volvería|a *competir*.",
+   "sub": "Le dijeron que *quizá*|no volvería a|*competir*.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Y él escribió: camino a Tokio. ¡Faltaban cuatro años!",
-   "sub": "Y él escribió:|*camino a Tokio*.|Faltaban|*cuatro años*.",
+   "voz": "Y él escribió: camino a Tokio. Faltaban cuatro años.",
+   "sub": "Y él escribió:|*camino a Tokio*.|Faltaban *cuatro años*.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "Tokio. Empata con Barshim, su amigo. ¿Podemos tener dos oros? ... ¡Podían!",
-   "sub": "*Tokio*.|Empata con *Barshim*,|su amigo.|¿Podemos tener|*dos oros*?|*Podían*.",
+   "voz": "Tokio. Empata con Barshim, su amigo. ¿Podemos tener dos oros? Podían.",
+   "sub": "*Tokio*.|Empata con *Barshim*,|su amigo.|¿Podemos tener *dos*|*oros*? *Podían*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Y allí, en la pista, estaba... la escayola.",
-   "sub": "Y allí,|en la pista,|estaba *la escayola*.",
+   "voz": "Y allí, en la pista, estaba la escayola.",
+   "sub": "Y allí, en la pista,|estaba *la escayola*.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate que tu paciente también ve el destino. Y las paradas que hay antes.",
-   "sub": "*Imagínate*|que *tu paciente*|también ve|*el destino*.|Y *las paradas*|que hay antes.",
+   "voz": "¿Te imaginas que tu paciente también viera el destino, y las paradas que hay antes?",
+   "sub": "¿Te imaginas que *tu*|*paciente* también|viera *el destino*,|y *las paradas* que hay|antes?",
    "pausa": 0.42
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: ¡te damos gratis los criterios para decidir cuándo vuelve!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
+   "voz": "Si acompañas a alguien en su recuperación, síguenos. Y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve.",
+   "sub": "Si acompañas a|alguien en su|recuperación,|*síguenos*.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
    "pausa": 0.9
   }
  ],
@@ -311,7 +311,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -369,7 +369,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -379,7 +379,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -404,5 +404,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "objeto",
+ "entrada": "te imaginas",
+ "cierre": "orilla"
 }

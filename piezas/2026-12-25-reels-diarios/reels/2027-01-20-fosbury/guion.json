@@ -17,44 +17,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Preparador, ¿le corregirías? Todos saltaban de cara. Él... ¡de espaldas! Y se rieron de él.",
-   "sub": "Preparador,|¿*le corregirías*?|Todos saltaban de|cara. Él *de espaldas*.|Y *se rieron* de él.",
+   "voz": "Todos saltaban de cara, y él de espaldas. Se rieron de él... hasta que ganó.",
+   "sub": "Todos saltaban de|cara, y él *de*|*espaldas*.|*Se rieron* de él hasta|que ganó.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Un periódico escribió que parecía... un pez, dando saltos en una barca.",
-   "sub": "Un periódico|escribió que parecía|*un pez*,|dando saltos|en *una barca*.",
+   "voz": "Un periódico escribió que parecía un pez, dando saltos en una barca.",
+   "sub": "Un periódico escribió|que parecía *un pez*,|dando saltos en *una*|*barca*.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "A Dick Fosbury, el salto normal no le salía. Así que fue probando. Centímetro a centímetro.",
-   "sub": "A *Dick Fosbury*,|el salto normal|*no le salía*.|Así que fue|*probando*.|*Centímetro*|a centímetro.",
+   "voz": "A Dick Fosbury, el salto normal no le salía. Así que fue probando, centímetro a centímetro.",
+   "sub": "A *Dick Fosbury*,|el salto normal *no le*|*salía*. Así que fue|*probando*,|*centímetro* a|centímetro.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Su entrenador tampoco lo veía. Hasta que batió el récord de la universidad.",
-   "sub": "Su entrenador|*tampoco* lo veía.|Hasta que batió|*el récord*|de la universidad.",
+   "voz": "Su entrenador tampoco lo veía, hasta que batió el récord de la universidad.",
+   "sub": "Su entrenador *tampoco*|lo veía,|hasta que batió *el*|*récord* de la|universidad.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "México, sesenta y ocho. ¡Oro! Y hoy, casi todos saltan como él.",
-   "sub": "México,|*sesenta y ocho*.|*Oro*.|Y hoy,|*casi todos* saltan|como él.",
+   "voz": "México, sesenta y ocho: oro. Y hoy, casi todos saltan como él.",
+   "sub": "México, *sesenta y*|*ocho*: *oro*.|Y hoy, *casi todos*|saltan como él.",
    "pausa": 0.45
   },
   {
    "k": "r6",
    "voz": "No ganó por ser raro. Ganó porque iba midiendo lo que le funcionaba.",
-   "sub": "No ganó|por *ser raro*.|Ganó porque iba|*midiendo*|lo que le funcionaba.",
+   "sub": "No ganó por *ser raro*.|Ganó porque iba|*midiendo* lo que le|funcionaba.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate ver eso con tu paciente: qué le funciona, y desde cuándo.",
-   "sub": "*Imagínate* ver eso|con *tu paciente*:|qué *le funciona*,|y desde *cuándo*.",
+   "voz": "Y tú, con cada paciente, ¿podrías decir ahora mismo qué le funciona, y desde cuándo?",
+   "sub": "Y tú, con cada|paciente,|¿podrías decir ahora|mismo qué *le*|*funciona*,|y desde *cuándo*?",
    "pausa": 0.42
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas.",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Cada día,|*una historia* para los|que trabajamos con|deportistas.",
+   "voz": "Síguenos. Cada día, una historia para los que trabajamos con deportistas.",
+   "sub": "*Síguenos*.|Cada día,|*una historia* para los|que trabajamos con|deportistas.",
    "pausa": 0.9
   }
  ],
@@ -293,7 +293,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -351,7 +351,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -361,7 +361,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -386,5 +386,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "burla",
+ "entrada": "cuándo fue",
+ "cierre": "historia"
 }

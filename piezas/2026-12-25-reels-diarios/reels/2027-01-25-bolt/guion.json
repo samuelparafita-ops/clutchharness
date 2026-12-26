@@ -17,44 +17,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "¿Buscas la simetría perfecta? Pues mira. El hombre más rápido del mundo... corre torcido.",
-   "sub": "¿Buscas la *simetría*|*perfecta*?|Pues mira.|El hombre *más rápido*|del mundo corre|*torcido*.",
+   "voz": "El hombre más rápido del mundo corre torcido. Y si lo arreglas, no corre más.",
+   "sub": "El hombre *más rápido*|del mundo corre|*torcido*.|Y si lo arreglas,|*no* corre más.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Unos investigadores miraron una carrera de Usain Bolt... paso a paso.",
-   "sub": "Unos investigadores|miraron una carrera|de *Usain Bolt*|*paso a paso*.",
+   "voz": "Unos investigadores miraron una carrera de Usain Bolt paso a paso.",
+   "sub": "Unos investigadores|miraron una carrera|de *Usain Bolt* *paso a*|*paso*.",
    "pausa": 0.4
   },
   {
    "k": "r3",
    "voz": "Y encontraron que su pierna derecha golpea el suelo con un trece por ciento más de fuerza.",
-   "sub": "Y encontraron|que su pierna|*derecha* golpea|el suelo con|*un trece por ciento*|más de fuerza.",
+   "sub": "Y encontraron que su|pierna *derecha* golpea|el suelo con *un trece*|*por ciento* más de|fuerza.",
    "pausa": 0.4
   },
   {
    "k": "r4",
    "voz": "¿Y si lo enderezan? Dijeron que no iría más rápido por eso.",
-   "sub": "¿Y si *lo enderezan*?|Dijeron que|*no iría más rápido*|por eso.",
+   "sub": "¿Y si *lo enderezan*?|Dijeron que *no iría*|*más rápido* por eso.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "Entonces, ¿las asimetrías dan igual? No. Depende de quién es. Y de cómo cambia.",
-   "sub": "Entonces,|¿las asimetrías|*dan igual*?|*No*. Depende de *quién*|es. Y|de *cómo cambia*.",
+   "voz": "Entonces, ¿las asimetrías dan igual? No. Depende de quién es, y de cómo cambia.",
+   "sub": "Entonces,|¿las asimetrías *dan*|*igual*? *No*.|Depende de *quién* es,|y de *cómo cambia*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Un trece por ciento en Bolt... es Bolt. En tu paciente, a los tres meses... es una pregunta.",
-   "sub": "Un trece por ciento|en Bolt *es Bolt*.|En *tu paciente*,|a los tres meses|es *una pregunta*.",
+   "voz": "Un trece por ciento en Bolt es Bolt. En tu paciente, a los tres meses, es una pregunta.",
+   "sub": "Un trece por ciento|en Bolt *es Bolt*.|En *tu paciente*,|a los tres meses,|es *una pregunta*.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate tener esa cifra en cada test. Y con su fecha.",
-   "sub": "*Imagínate* tener|*esa cifra* en cada|test. Y|*con su fecha*.",
+   "voz": "Imagínate tener esa cifra en cada test, y con su fecha.",
+   "sub": "*Imagínate* tener *esa*|*cifra* en cada test,|y *con su fecha*.",
    "pausa": 0.42
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta asimetria: ¡te damos gratis la calculadora de asimetría!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ASIMETRIA*:|te damos gratis la|calculadora de|*asimetría*.",
+   "voz": "Si eres de los que miden, síguenos. Y comenta asimetria: te damos gratis la calculadora de asimetría.",
+   "sub": "Si eres de los que|miden, *síguenos*.|Y comenta *ASIMETRIA*:|te damos gratis la|calculadora de|*asimetría*.",
    "pausa": 0.9
   }
  ],
@@ -352,7 +352,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -362,7 +362,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -387,5 +387,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "contradicción",
+ "entrada": "imagínate",
+ "cierre": "prueba"
 }

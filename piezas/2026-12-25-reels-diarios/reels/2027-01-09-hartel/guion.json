@@ -17,38 +17,38 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Cuando valoras, ¿apuntas lo que falta, o lo que hay? Ella no podía mover las piernas de rodilla para abajo. ¡Y ganó una medalla olímpica... a caballo!",
-   "sub": "Cuando valoras,|¿apuntas *lo que*|*falta*, o *lo que hay*?|Ella no podía mover|*las piernas* de|rodilla para abajo.|Y ganó una *medalla*|*olímpica* a caballo.",
+   "voz": "No podía mover las piernas de rodilla para abajo. Y ganó una medalla olímpica a caballo.",
+   "sub": "No podía mover *las*|*piernas* de rodilla|para abajo.|Y ganó una *medalla*|*olímpica* a caballo.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Lis Hartel tuvo la polio con veintitrés años. Estaba embarazada.",
-   "sub": "*Lis Hartel* tuvo|*la polio*|con veintitrés años.|Estaba *embarazada*.",
+   "voz": "Lis Hartel tuvo la polio con veintitrés años, y estando embarazada.",
+   "sub": "*Lis Hartel* tuvo *la*|*polio* con veintitrés|años, y estando|*embarazada*.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Tres años después, ya competía. La tenían que ayudar a subir al caballo.",
-   "sub": "Tres años después,|ya *competía*.|La tenían que ayudar|a *subir* al caballo.",
+   "voz": "Tres años después ya competía, aunque la tenían que ayudar a subir al caballo.",
+   "sub": "Tres años después ya|*competía*,|aunque la tenían que|ayudar a *subir* al|caballo.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Y en Helsinki, en el cincuenta y dos, ganó la plata. ¡Compitiendo contra hombres!",
-   "sub": "Y en Helsinki,|en|el *cincuenta y dos*,|ganó *la plata*.|Compitiendo|*contra hombres*.",
+   "voz": "Y en Helsinki, en el cincuenta y dos, ganó la plata compitiendo contra hombres.",
+   "sub": "Y en Helsinki,|en el *cincuenta y*|*dos*, ganó *la plata*|compitiendo *contra*|*hombres*.",
    "pausa": 0.42
   },
   {
    "k": "r5",
    "voz": "No trabajó con lo que le faltaba. Trabajó con lo que tenía.",
-   "sub": "No trabajó|con|lo que *le faltaba*.|Trabajó|con lo que *tenía*.",
+   "sub": "No trabajó con lo que|*le faltaba*.|Trabajó con lo que|*tenía*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Imagínate empezar así con tu paciente: medir lo que hay hoy, y ver cómo crece.",
-   "sub": "*Imagínate* empezar|así con *tu paciente*:|medir lo que hay|*hoy*,|y ver *cómo crece*.",
+   "voz": "Imagínate empezar así una valoración: medir lo que hay hoy, y ver cómo crece.",
+   "sub": "*Imagínate* empezar así|una valoración:|medir lo que hay *hoy*,|y ver *cómo crece*.",
    "pausa": 0.42
   },
   {
@@ -59,8 +59,8 @@
   },
   {
    "k": "r8",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas.",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Cada día,|*una historia* para los|que trabajamos con|deportistas.",
+   "voz": "¿Te ha gustado? Síguenos. Cada día contamos una distinta.",
+   "sub": "¿Te ha gustado?|*Síguenos*.|Cada día contamos *una*|*distinta*.",
    "pausa": 0.9
   }
  ],
@@ -318,7 +318,7 @@
   [
    "pop",
    "r8",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     420,
@@ -328,7 +328,7 @@
   [
    "golpe",
    "r8",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -353,5 +353,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "contradicción",
+ "entrada": "imagínate",
+ "cierre": "historia"
 }

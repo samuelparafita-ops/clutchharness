@@ -17,44 +17,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Preparador, así se usa un dato. Este papel arrugado costó... ¡un millón de euros!",
-   "sub": "Preparador,|así *se usa un dato*.|Este papel *arrugado*|costó *un millón* de|euros.",
+   "voz": "Este papel arrugado se vendió por un millón de euros. Salió de la media de un portero.",
+   "sub": "Este papel *arrugado*|se vendió por *un*|*millón* de euros.|Salió de *la media* de|un portero.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Mundial de dos mil seis. Alemania y Argentina, a penaltis. Y antes de cada tiro, Jens Lehmann saca algo de la media.",
-   "sub": "Mundial|de *dos mil seis*.|Alemania|y Argentina,|*a penaltis*.|Y antes de cada|tiro, *Jens Lehmann*|saca algo|de *la media*.",
+   "voz": "Mundial de dos mil seis. Alemania y Argentina se la juegan a penaltis, y antes de cada tiro, Jens Lehmann saca algo de la media.",
+   "sub": "Mundial de *dos mil*|*seis*. Alemania y|Argentina se la|juegan *a penaltis*,|y antes de cada tiro,|*Jens Lehmann* saca|algo de *la media*.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Eran siete nombres, y hacia dónde solían tirar. Salía de una base con... ¡trece mil penaltis!",
-   "sub": "Eran *siete nombres*,|y hacia dónde solían|tirar.|Salía de una base|con *trece mil*|penaltis.",
+   "voz": "Eran siete nombres, y hacia dónde solían tirar. Salía de una base con trece mil penaltis.",
+   "sub": "Eran *siete nombres*,|y hacia dónde solían|tirar. Salía de una|base con *trece mil*|penaltis.",
    "pausa": 0.4
   },
   {
    "k": "r4",
    "voz": "El último lo tira Cambiasso. Y no estaba en la lista.",
-   "sub": "El último lo tira|*Cambiasso*.|Y *no estaba*|en la lista.",
+   "sub": "El último lo tira|*Cambiasso*.|Y *no estaba* en la|lista.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "Lehmann mira el papel igual. Mueve la cabeza... ¡y lo para!",
-   "sub": "Lehmann mira|el papel *igual*.|Mueve *la cabeza*|y *lo para*.",
+   "voz": "Lehmann mira el papel igual, mueve la cabeza y lo para.",
+   "sub": "Lehmann mira el papel|*igual*,|mueve *la cabeza* y *lo*|*para*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Tú también tienes datos de sobra. Lo importante no es tenerlos. Es llevar el que necesitas.",
-   "sub": "Tú también tienes|datos *de sobra*.|Lo importante no es|tenerlos.|Es llevar el que|*necesitas*.",
+   "voz": "Datos tiene todo el mundo. Lo importante no es tenerlos, es llevar encima el que necesitas.",
+   "sub": "Datos tiene todo el|mundo. Lo importante|no es tenerlos,|es llevar encima el|que *necesitas*.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate abrir la ficha de tu paciente. Y ver justo lo que toca decidir.",
-   "sub": "*Imagínate* abrir|la ficha|de *tu paciente*.|Y ver justo|*lo que toca decidir*.",
+   "voz": "¿Te gustaría abrir la ficha de tu paciente y ver justo lo que toca decidir?",
+   "sub": "¿Te gustaría abrir la|ficha de *tu paciente*|y ver justo *lo que*|*toca decidir*?",
    "pausa": 0.42
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
+   "voz": "¿Fisio, preparador, readaptador? Síguenos, y comenta acceso: te damos treinta días gratis, para probarlo con tus pacientes.",
+   "sub": "¿Fisio, preparador,|readaptador?|*Síguenos*,|y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
    "pausa": 0.9
   }
  ],
@@ -266,7 +266,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -349,5 +349,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "objeto",
+ "entrada": "te gustaría",
+ "cierre": "elige"
 }

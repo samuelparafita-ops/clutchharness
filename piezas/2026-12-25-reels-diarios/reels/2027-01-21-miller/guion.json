@@ -17,44 +17,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Si decides con el reloj encima, esto es para ti. Ocho puntos... ¡en nueve segundos!",
-   "sub": "Si decides *con el*|*reloj encima*,|esto es para ti.|*Ocho puntos* en *nueve*|*segundos*.",
+   "voz": "Ocho puntos en nueve segundos. Pierdes de seis, y ganas.",
+   "sub": "*Ocho puntos* en *nueve*|*segundos*.|Pierdes de seis,|y *ganas*.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Madison Square Garden, noventa y cinco. Indiana pierde de seis. Y ya no queda nada.",
-   "sub": "Madison Square|Garden,|*noventa y cinco*.|Indiana pierde|*de seis*.|Y ya *no queda nada*.",
+   "voz": "Madison Square Garden, noventa y cinco. Indiana pierde de seis, y ya no queda nada.",
+   "sub": "Madison Square|Garden, *noventa y*|*cinco*. Indiana pierde|*de seis*,|y ya *no queda nada*.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Reggie Miller mete un triple. Roba el balón... ¡y mete otro! Empate.",
-   "sub": "*Reggie Miller* mete|*un triple*.|*Roba* el balón y mete|*otro*.|*Empate*.",
+   "voz": "Reggie Miller mete un triple. Roba el balón y mete otro. Empate.",
+   "sub": "*Reggie Miller* mete *un*|*triple*.|*Roba* el balón y mete|*otro*. *Empate*.",
    "pausa": 0.4
   },
   {
    "k": "r4",
    "voz": "A siete segundos del final, dos tiros libres. Dentro.",
-   "sub": "A *siete segundos*|del final,|*dos tiros libres*.|*Dentro*.",
+   "sub": "A *siete segundos* del|final, *dos tiros*|*libres*.|*Dentro*.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "En baloncesto, a eso se le llama ser... clutch! Decidir bien, cuando no queda tiempo.",
-   "sub": "En baloncesto,|a eso se le llama|ser *clutch*.|*Decidir bien*,|cuando|*no queda tiempo*.",
+   "voz": "En baloncesto, a eso se le llama ser clutch: decidir bien cuando no queda tiempo.",
+   "sub": "En baloncesto,|a eso se le llama ser|*clutch*:|*decidir bien* cuando|*no queda tiempo*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "A ti también te pasa. Un martes, con el paciente delante... y diez minutos.",
-   "sub": "A ti *también* te|pasa. *Un martes*,|con el paciente|delante|y *diez minutos*.",
+   "voz": "Y ese momento también existe en tu trabajo. Un martes, con el paciente delante y diez minutos.",
+   "sub": "Y ese momento también|existe en tu trabajo.|*Un martes*,|con el paciente|delante y *diez*|*minutos*.",
    "pausa": 0.5
   },
   {
    "k": "r7",
    "voz": "Hoy sale una plataforma para ese momento. Imagínate tenerlo todo delante, en una ficha.",
-   "sub": "Hoy sale|una plataforma|*para ese momento*.|*Imagínate* tenerlo|*todo* delante,|*en una ficha*.",
+   "sub": "Hoy sale una|plataforma *para ese*|*momento*.|*Imagínate* tenerlo|*todo* delante,|*en una ficha*.",
    "pausa": 0.42
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
+   "voz": "¿Llevas a alguien así? Síguenos, y comenta acceso: te damos treinta días gratis, para probarlo con tus pacientes.",
+   "sub": "¿Llevas a alguien|así? *Síguenos*,|y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
    "pausa": 0.9
   }
  ],
@@ -401,7 +401,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -411,7 +411,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -436,5 +436,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "cifra",
+ "entrada": "imagínate",
+ "cierre": "ficha"
 }

@@ -18,44 +18,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "¿Cuántos pacientes te han dicho: estoy bien? Este salió volando a más de cien por hora. ¡Y a los tres días... era campeón olímpico!",
-   "sub": "¿Cuántos pacientes te|han dicho:|*estoy bien*?|Este salió volando a|*más de cien* por hora.|Y a los *tres días* era|*campeón olímpico*.",
+   "voz": "Salió volando a más de cien por hora. Y tres días después, era campeón olímpico.",
+   "sub": "Salió volando a *más*|*de cien* por hora.|Y *tres días* después,|era *campeón olímpico*.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Nagano, noventa y ocho. Hermann Maier sale despedido. Y cae detrás de las redes, en la nieve.",
-   "sub": "Nagano,|*noventa y ocho*.|Hermann Maier sale|despedido.|Y cae|*detrás de las redes*,|en la nieve.",
+   "voz": "Nagano, noventa y ocho. Hermann Maier sale despedido, y cae detrás de las redes, en la nieve.",
+   "sub": "Nagano, *noventa y*|*ocho*. Hermann Maier|sale despedido,|y cae *detrás de las*|*redes*, en la nieve.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Se levanta. Y mueve el dedo, como diciendo: estoy bien.",
-   "sub": "Se levanta.|Y mueve *el dedo*,|como diciendo:|*estoy bien*.",
+   "voz": "Se levanta y mueve el dedo, como diciendo: estoy bien.",
+   "sub": "Se levanta y mueve *el*|*dedo*, como diciendo:|*estoy bien*.",
    "pausa": 0.4
   },
   {
    "k": "r4",
    "voz": "Tenía golpeados un hombro y una rodilla. A los tres días, oro. A los seis, otro.",
-   "sub": "Tenía golpeados|*un hombro*|y *una rodilla*.|A los tres días,|*oro*.|A los seis,|*otro*.",
+   "sub": "Tenía golpeados *un*|*hombro* y *una rodilla*.|A los tres días,|*oro*. A los seis,|*otro*.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "Es una historia increíble. Y un ejemplo... horrible.",
+   "voz": "Es una historia increíble. Y un ejemplo horrible.",
    "sub": "Es una historia|*increíble*.|Y un ejemplo|*horrible*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Porque estoy bien también lo dice el paciente que no lo está.",
-   "sub": "Porque *estoy bien*|también lo dice|el paciente|que *no lo está*.",
+   "voz": "Porque la mentira que más se oye en una consulta es esa: estoy bien, dicha por alguien que no lo está.",
+   "sub": "Porque la mentira que|más se oye en una|consulta es esa:|*estoy bien*,|dicha por alguien que|*no lo está*.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate que, después de cada sesión, te lo cuente con un número. Y si va mal, te enteras ese día.",
-   "sub": "*Imagínate* que,|después de cada|sesión,|te lo cuente|*con un número*.|Y si va mal,|te enteras *ese día*.",
+   "voz": "¿Y si te lo contara con un número después de cada sesión? Si va mal, te enteras ese día.",
+   "sub": "¿Y si te lo contara|*con un número* después|de cada sesión?|Si va mal,|te enteras *ese día*.",
    "pausa": 0.42
   },
   {
@@ -66,8 +66,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta dolor: ¡te damos gratis la herramienta para seguir el dolor de tus pacientes!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *DOLOR*:|te damos gratis la|herramienta para|*seguir el dolor* de|tus pacientes.",
+   "voz": "Si oyes ese estoy bien cada semana, síguenos. Y comenta dolor: te damos gratis la herramienta para seguir el dolor de tus pacientes.",
+   "sub": "Si oyes ese estoy|bien cada semana,|*síguenos*.|Y comenta *DOLOR*:|te damos gratis la|herramienta para|*seguir el dolor* de|tus pacientes.",
    "pausa": 0.9
   }
  ],
@@ -302,7 +302,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -370,7 +370,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -380,7 +380,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -405,5 +405,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "en plena acción",
+ "entrada": "y si",
+ "cierre": "mentira"
 }

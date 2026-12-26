@@ -17,44 +17,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Fisio, ¿qué haces con el lado sano? Una granada le destrozó la mano con la que disparaba. ¡Y ganó el oro... con la otra!",
-   "sub": "Fisio, ¿qué haces con|*el lado sano*?|Una granada le|destrozó *la mano* con|la que disparaba.|Y ganó *el oro* con *la*|*otra*.",
+   "voz": "Una granada le destrozó la mano con la que disparaba. Así que ganó el oro con la otra.",
+   "sub": "Una granada le|destrozó *la mano* con|la que disparaba.|Así que ganó *el oro*|con *la otra*.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Károly Takács, mil novecientos treinta y ocho. Era tirador del ejército húngaro.",
-   "sub": "*Károly Takács*,|mil novecientos|*treinta y ocho*.|Era tirador|del *ejército húngaro*.",
+   "voz": "Era Károly Takács, en mil novecientos treinta y ocho, tirador del ejército húngaro.",
+   "sub": "Era *Károly Takács*,|en mil novecientos|*treinta y ocho*,|tirador del *ejército*|*húngaro*.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Nadie supo que estaba entrenando... la izquierda.",
-   "sub": "*Nadie supo*|que estaba|entrenando|*la izquierda*.",
+   "voz": "Nadie supo que estaba entrenando la izquierda.",
+   "sub": "*Nadie supo* que estaba|entrenando *la*|*izquierda*.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Un año después, apareció en el campeonato de Hungría. ¡Y lo ganó!",
-   "sub": "*Un año* después,|apareció|en el campeonato|de Hungría.|Y *lo ganó*.",
+   "voz": "Un año después apareció en el campeonato de Hungría, y lo ganó.",
+   "sub": "*Un año* después|apareció en el|campeonato de|Hungría,|y *lo ganó*.",
    "pausa": 0.42
   },
   {
    "k": "r5",
    "voz": "Londres, cuarenta y ocho: oro. Helsinki, cincuenta y dos: otra vez.",
-   "sub": "Londres,|*cuarenta y ocho*:|*oro*.|Helsinki,|*cincuenta y dos*:|*otra vez*.",
+   "sub": "Londres,|*cuarenta y ocho*:|*oro*. Helsinki,|*cincuenta y dos*:|*otra vez*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Tu paciente también tiene un lado bueno. Y cuando el otro se para, ese... sigue trabajando.",
-   "sub": "Tu paciente también|tiene *un lado bueno*.|Y cuando el otro|*se para*,|ese|*sigue trabajando*.",
+   "voz": "Todo lesionado tiene un lado bueno. Y cuando el otro se para, ese sigue trabajando.",
+   "sub": "Todo lesionado tiene|*un lado bueno*.|Y cuando el otro *se*|*para*, ese *sigue*|*trabajando*.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate ver los dos lados en cada test. Y no solo el que duele.",
-   "sub": "*Imagínate* ver|*los dos lados*|en cada test.|Y no solo|*el que duele*.",
+   "voz": "Imagínate ver los dos lados en cada test, y no solo el que duele.",
+   "sub": "*Imagínate* ver *los dos*|*lados* en cada test,|y no solo *el que*|*duele*.",
    "pausa": 0.42
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta asimetria: ¡te damos gratis la calculadora de asimetría!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ASIMETRIA*:|te damos gratis la|calculadora de|*asimetría*.",
+   "voz": "Síguenos, y no lo guardes en secreto. Y comenta asimetria: te damos gratis la calculadora de asimetría.",
+   "sub": "*Síguenos*,|y no lo guardes en|secreto.|Y comenta *ASIMETRIA*:|te damos gratis la|calculadora de|*asimetría*.",
    "pausa": 0.9
   }
  ],
@@ -351,7 +351,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -361,7 +361,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -386,5 +386,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "titular extremo",
+ "entrada": "imagínate",
+ "cierre": "secreto"
 }

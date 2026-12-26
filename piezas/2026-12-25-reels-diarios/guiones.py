@@ -165,7 +165,7 @@ G={
 ('Imagínate todo eso en una sola ficha.','Las servilletas vuelan y se ordenan. Captura real: la ficha'),
 (CLUTCH,'Logo'),
 ('Síguenos y comenta PAPELEO. Te decimos gratis cuántas horas se te van en esto.','Seguir, el comentario y la calculadora')],
-'El primer compromiso del Barça con Leo Messi se escribió en una servilleta. Se subastó en 2024 por casi un millón de dólares.\n\nA Rexach le salió bien.\n\nTú también tienes servilletas: el peso en una nota del móvil, el dolor en un mensaje, el test en una hoja del cajón. El problema llega el día que necesitas una.',
+'El primer compromiso del Barça con Leo Messi se escribió en una servilleta. Se subastó en 2024 por casi un millón de dólares.\n\nAl Barça le salió bien.\n\nTú también tienes servilletas: el peso en una nota del móvil, el dolor en un mensaje, el test en una hoja del cajón. El problema llega el día que necesitas una.',
 'Lunes, día fijo de Samu (tema: los datos en cinco sitios). No reproducir la servilleta real ni la firma.','ficha única del atleta'),
 '2027-01-12':g('Dieciocho cuadernos','Páginas de cuaderno que pasan; los kilómetros se corren por las líneas.',[
 ('El mejor maratoniano de su época lo apunta todo a mano.','Un bolígrafo escribe; la línea se convierte en carretera'),
@@ -236,19 +236,21 @@ def _lee(ruta):
         assert fecha not in G,fecha
         G[fecha]=g(titulo,mundo,voz,'\n\n'.join(l[2:] for l in lineas if l.startswith('> ')),' '.join(l[2:] for l in lineas if l.startswith('! ')),app)
 for _r in sorted(glob('guiones/*.txt')):
-    if not _r.endswith(('tanda.txt','pro-dic-ene.txt','pro-feb-mar.txt')): _lee(_r) # tanda.txt tiene otro formato: es el texto de producción (motor/nueva.py)
+    if not _r.endswith(('tanda.txt','variado-dic-ene.txt','variado-feb-mar.txt')): _lee(_r) # tanda.txt tiene otro formato: es el texto de producción (motor/nueva.py)
 import json
 _f=json.load(open('frases-clutch.json',encoding='utf-8')) # la frase de Clutch cambia de un reel a otro
 for _d,_n in _f['dias'].items(): G[_d]['voz']=[(_f['frases'][_n]['voz'],b) if a==CLUTCH else (a,b) for a,b in G[_d]['voz']]
 
-# Desde el 26-12 cada guion le habla a fisios, preparadores y readaptadores (pro-dic-ene.txt y pro-feb-mar.txt), y cierra con la llamada de motor/pro.py
+# Desde el 26-12 (9:04): ganchos, entradas a Clutch y cierres distintos de un día al siguiente (variado-dic-ene.txt y variado-feb-mar.txt); el cierre lo escribe motor/pro.py. TIPO[fecha]=(gancho, entrada, cierre), para comparar resultados
 import sys as _s,os as _o;_s.path.insert(0,_o.path.join(_o.path.dirname(_o.path.abspath(__file__)),'motor'))
 from pro import cta as _cta,voz as _voz
-_k=None
-for _l in open('guiones/pro-feb-mar.txt',encoding='utf-8'):
-    if _l[0]=='@': _k=_l[1:].strip()
-    elif _l[0].isdigit(): _n,_t=_l.strip().split(': ',1);G[_k]['voz'][int(_n)-1]=(_t,G[_k]['voz'][int(_n)-1][1])
-for _d in G: G[_d]['voz'][-1]=(_voz(_cta(_palabra[_d])),G[_d]['voz'][-1][1])
+_k=None;TIPO={}
+for _r in ('dic-ene','feb-mar'):
+    for _l in open(f'guiones/variado-{_r}.txt',encoding='utf-8'):
+        if _l[0]=='@': _p=[x.strip() for x in _l[1:].split('|')];_k=_p[0];TIPO[_k]=tuple(_p[1:4])
+        elif _l[0].isdigit(): _n,_t=_l.strip().split(': ',1);G[_k]['voz'][int(_n)-1]=(_t,G[_k]['voz'][int(_n)-1][1])
+for _d in G:
+    if _d in TIPO: G[_d]['voz'][-1]=(_voz(_cta(_palabra[_d],TIPO[_d][2],_d)),G[_d]['voz'][-1][1])
 def _ve(t,V): # qué se ve: lo de la frase del guion largo que más se parece
     import difflib;return max(V,key=lambda v:difflib.SequenceMatcher(None,v[0].lower(),t.lower()).ratio())[1]
 for _r in sorted(glob('reels/*/guion.json')): # los ya dibujados mandan: es lo que de verdad se oye

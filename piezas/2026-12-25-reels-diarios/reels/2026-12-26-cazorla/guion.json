@@ -18,50 +18,50 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Fisio, te llega este paciente. Tiene un trozo de su brazo... ¡en el tobillo!",
-   "sub": "Fisio, te llega *este*|*paciente*.|Tiene un trozo de *su*|*brazo* en *el tobillo*.",
+   "voz": "Este futbolista jugó con un trozo de su brazo en el tobillo. Y es literal.",
+   "sub": "Este futbolista jugó|con un trozo de *su*|*brazo* en *el tobillo*.|Y es *literal*.",
    "pausa": 0.3
   },
   {
    "k": "r2",
-   "voz": "Es Santi Cazorla. Una infección se le ha comido ocho centímetros del tendón de Aquiles.",
-   "sub": "Es *Santi Cazorla*.|Una infección se le|ha comido *8*|*centímetros* del|tendón de Aquiles.",
+   "voz": "Se llama Santi Cazorla, y una infección se le había comido ocho centímetros del tendón de Aquiles.",
+   "sub": "Se llama *Santi*|*Cazorla*,|y una infección se le|había comido *8*|*centímetros* del|tendón de Aquiles.",
    "pausa": 0.35
   },
   {
    "k": "r3",
-   "voz": "Los médicos le han dicho que, si vuelve a pasear con su hijo por el jardín, se dé por satisfecho.",
-   "sub": "Los médicos le han|dicho que,|si vuelve a *pasear*|con su hijo por el|jardín, se dé por|*satisfecho*.",
+   "voz": "Los médicos le dijeron que, si volvía a pasear con su hijo por el jardín, ya podía darse por satisfecho.",
+   "sub": "Los médicos le|dijeron que,|si volvía a *pasear*|con su hijo por el|jardín, ya podía|darse por *satisfecho*.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Trabaja con su fisio desde las diez de la mañana, hasta las once de la noche. Más de seiscientos días después... ¡volvió a jugar! Con el Villarreal.",
-   "sub": "Trabaja con *su fisio*|desde *las diez* de la|mañana, hasta *las*|*once* de la noche.|Más de *600 días*|después *volvió* a|jugar. Con el|Villarreal.",
+   "voz": "Pero él siguió con su fisio, de diez de la mañana a once de la noche. Y más de seiscientos días después, volvió a jugar con el Villarreal.",
+   "sub": "Pero él siguió con *su*|*fisio*, de *diez de la*|*mañana* a *once de la*|*noche*. Y más de *600*|*días* después,|*volvió* a jugar con el|Villarreal.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "Pero tú sabes lo que pasa en medio. Un martes cualquiera, te dice que no avanza.",
-   "sub": "Pero tú sabes lo que|pasa en medio.|Un *martes cualquiera*,|te dice que *no*|*avanza*.",
+   "voz": "Eso es lo que sale en las noticias. Lo que no sale es ese martes en el que tu paciente te mira y te dice: esto no avanza.",
+   "sub": "Eso es lo que sale en|las noticias.|Lo que no sale es ese|*martes* en el que tu|paciente te mira y te|dice: esto *no avanza*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Imagínate abrir su ficha y enseñarle dónde estaba hace dos meses, y dónde está hoy. ¡En la misma pantalla!",
-   "sub": "*Imagínate* abrir su|ficha y enseñarle|dónde estaba *hace dos*|*meses*, y dónde está|*hoy*. En la *misma*|*pantalla*.",
+   "voz": "Imagínate abrir su ficha y enseñarle dónde estaba hace dos meses y dónde está hoy, en la misma pantalla.",
+   "sub": "*Imagínate* abrir su|ficha y enseñarle|dónde estaba *hace dos*|*meses* y dónde está|*hoy*, en la *misma*|*pantalla*.",
    "pausa": 0.42
   },
   {
    "k": "r7",
-   "voz": "CLUTCH",
-   "sub": "Por eso hemos|creado *Clutch*.",
+   "voz": "CLUTCH:1",
+   "sub": "*Deja* de imaginártelo.|Se llama *Clutch*.",
    "pausa": 0.42
   },
   {
    "k": "r8",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: ¡te damos gratis los criterios para decidir cuándo vuelve!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
+   "voz": "Síguenos, que mañana hay otra historia como esta. Y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve.",
+   "sub": "*Síguenos*,|que mañana hay otra|historia como esta.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
    "pausa": 0.9
   }
  ],
@@ -459,5 +459,8 @@
     0.1
    ]
   ]
- ]
+ ],
+ "gancho": "dato imposible",
+ "entrada": "imagínate",
+ "cierre": "mañana"
 }

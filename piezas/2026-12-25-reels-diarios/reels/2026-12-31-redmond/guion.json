@@ -18,56 +18,56 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Fisio, esta historia te va a sonar. En los resultados pone que no terminó. ¡Y todo el estadio se puso de pie!",
-   "sub": "Fisio, esta historia|*te va a sonar*.|En los resultados|pone que *no terminó*.|Y todo el estadio *se*|*puso de pie*.",
+   "voz": "En los resultados pone que no terminó. Y fue la carrera que puso a todo el estadio de pie.",
+   "sub": "En los resultados|pone que *no terminó*.|Y fue la carrera que|puso a *todo* el|estadio *de pie*.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Barcelona, noventa y dos. Semifinal de cuatrocientos metros. A Derek Redmond se le rompe el isquio.",
-   "sub": "Barcelona,|*noventa y dos*.|Semifinal de|cuatrocientos metros.|A *Derek Redmond*|se le rompe|*el isquio*.",
+   "voz": "En Barcelona, en el noventa y dos, en la semifinal de cuatrocientos metros, a Derek Redmond se le rompe el isquio.",
+   "sub": "En Barcelona,|en el *noventa y dos*,|en la semifinal de|cuatrocientos metros,|a *Derek Redmond* se le|rompe *el isquio*.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Se levanta. A la pata coja. Y un hombre salta de la grada... y aparta a los jueces.",
-   "sub": "Se levanta.|A la *pata coja*.|Y *un hombre*|salta de la grada|y aparta|a los jueces.",
+   "voz": "Se levanta y sigue, a la pata coja. Y entonces un hombre salta de la grada y aparta a los jueces.",
+   "sub": "Se levanta y sigue,|a la *pata coja*.|Y entonces *un hombre*|salta de la grada y|aparta a los jueces.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "¡Era su padre! Llegaron juntos.",
+   "voz": "Era su padre. Llegaron juntos.",
    "sub": "Era *su padre*.|Llegaron *juntos*.",
    "pausa": 0.5
   },
   {
    "k": "r5",
-   "voz": "Lo que casi nadie cuenta es lo de antes: ocho operaciones. Y unos Juegos perdidos, minuto y medio antes de salir.",
-   "sub": "Lo que casi nadie|cuenta|es *lo de antes*:|*ocho operaciones*.|Y unos Juegos|perdidos,|*minuto y medio*|antes de salir.",
+   "voz": "Pero había mucho antes de esa carrera: ocho operaciones, y unos Juegos perdidos minuto y medio antes de salir.",
+   "sub": "Pero había mucho|antes de esa carrera:|*ocho operaciones*,|y unos Juegos|perdidos *minuto y*|*medio* antes de salir.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Tu paciente también llega con todo eso detrás. Y muchas veces, te lo cuenta en un minuto, mientras preparas la camilla.",
-   "sub": "Tu paciente también|llega con *todo eso*|detrás. Y muchas|veces, te lo cuenta|en *un minuto*,|mientras preparas la|camilla.",
+   "voz": "Todo eso también lo trae quien entra en tu consulta. Y muchas veces te lo cuenta en un minuto, mientras preparas la camilla.",
+   "sub": "*Todo eso* también lo|trae quien entra en|tu consulta.|Y muchas veces te lo|cuenta en *un minuto*,|mientras preparas la|camilla.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate tener su historia entera en la ficha. Y mandarla ordenada a quien la necesite: el médico, el club, o el siguiente fisio.",
-   "sub": "*Imagínate* tener *su*|*historia entera* en la|ficha. Y mandarla|*ordenada* a quien la|necesite:|el médico,|el club,|o el siguiente fisio.",
+   "voz": "¿Te gustaría tener su historia entera en la ficha? Y poder mandarla ordenada a quien la necesite: el médico, el club, o el siguiente compañero.",
+   "sub": "¿Te gustaría tener *su*|*historia entera* en la|ficha? Y poder|mandarla *ordenada* a|quien la necesite:|el médico,|el club,|o el siguiente|compañero.",
    "pausa": 0.42
   },
   {
    "k": "r8",
-   "voz": "CLUTCH",
-   "sub": "Por eso hemos|creado *Clutch*.",
+   "voz": "CLUTCH:9",
+   "sub": "Hartos de *Excel*|y *libretas*,|creamos *Clutch*.",
    "pausa": 0.42
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta informe: ¡te damos gratis la plantilla de informe!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *INFORME*:|te damos gratis la|*plantilla de informe*.",
+   "voz": "Síguenos si trabajas con deportistas. Y comenta informe: te damos gratis la plantilla de informe.",
+   "sub": "*Síguenos* si trabajas|con deportistas.|Y comenta *INFORME*:|te damos gratis la|*plantilla de informe*.",
    "pausa": 0.9
   }
  ],
@@ -273,7 +273,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -341,7 +341,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -351,7 +351,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -376,5 +376,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "contradicción",
+ "entrada": "te gustaría",
+ "cierre": "equipo"
 }

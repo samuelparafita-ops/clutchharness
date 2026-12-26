@@ -17,44 +17,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Si readaptas cruzados, esta es tu pesadilla. En enero, la rodilla derecha. Y en septiembre... la izquierda.",
-   "sub": "Si readaptas|*cruzados*,|esta es *tu pesadilla*.|En enero,|la rodilla *derecha*.|Y en septiembre *la*|*izquierda*.",
+   "voz": "En enero se rompe la rodilla derecha. Se recupera, vuelve, y en septiembre, la izquierda.",
+   "sub": "En enero se rompe la|rodilla *derecha*.|Se recupera,|vuelve, y en|septiembre,|*la izquierda*.",
    "pausa": 0.35
   },
   {
    "k": "r2",
    "voz": "Nicolò Zaniolo tenía veinte años cuando se rompió el cruzado, contra la Juventus.",
-   "sub": "*Nicolò Zaniolo* tenía|*veinte años* cuando|se rompió|*el cruzado*,|contra la Juventus.",
+   "sub": "*Nicolò Zaniolo* tenía|*veinte años* cuando se|rompió *el cruzado*,|contra la Juventus.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Seis meses después... ya estaba jugando.",
-   "sub": "*Seis meses* después|ya estaba *jugando*.",
+   "voz": "Seis meses después ya estaba jugando.",
+   "sub": "*Seis meses* después ya|estaba *jugando*.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Dos meses más. Partido con Italia. Y... la otra.",
-   "sub": "Dos meses más.|Partido con *Italia*.|Y *la otra*.",
+   "voz": "Dos meses más, partido con Italia, y la otra.",
+   "sub": "Dos meses más,|partido con *Italia*,|y *la otra*.",
    "pausa": 0.42
   },
   {
    "k": "r5",
    "voz": "¿Por qué? Nadie lo sabe seguro. Pero la pregunta es buena: ¿quién miraba la sana?",
-   "sub": "¿Por qué?|*Nadie* lo sabe|seguro.|Pero la pregunta|es buena:|¿quién miraba|*la sana*?",
+   "sub": "¿Por qué?|*Nadie* lo sabe seguro.|Pero la pregunta es|buena: ¿quién miraba|*la sana*?",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "En una readaptación, la pierna sana trabaja, se cansa... y también cambia.",
-   "sub": "En una readaptación,|la pierna sana|*trabaja*,|*se cansa*|y *también cambia*.",
+   "voz": "En una readaptación, la pierna sana trabaja, se cansa y también cambia.",
+   "sub": "En una readaptación,|la pierna sana|*trabaja*,|*se cansa* y *también*|*cambia*.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate medir las dos, cada vez. Y tenerlas... una al lado de la otra.",
-   "sub": "*Imagínate* medir|*las dos*,|cada vez.|Y tenerlas|*una al lado*|de la otra.",
+   "voz": "¿Te gustaría medir las dos cada vez, y tenerlas una al lado de la otra?",
+   "sub": "¿Te gustaría medir|*las dos* cada vez,|y tenerlas *una al*|*lado* de la otra?",
    "pausa": 0.42
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta asimetria: ¡te damos gratis la calculadora de asimetría!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ASIMETRIA*:|te damos gratis la|calculadora de|*asimetría*.",
+   "voz": "Si eres de los que miden, síguenos. Y comenta asimetria: te damos gratis la calculadora de asimetría.",
+   "sub": "Si eres de los que|miden, *síguenos*.|Y comenta *ASIMETRIA*:|te damos gratis la|calculadora de|*asimetría*.",
    "pausa": 0.9
   }
  ],
@@ -285,7 +285,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -353,7 +353,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -363,7 +363,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -388,5 +388,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "cuenta atrás",
+ "entrada": "te gustaría",
+ "cierre": "prueba"
 }

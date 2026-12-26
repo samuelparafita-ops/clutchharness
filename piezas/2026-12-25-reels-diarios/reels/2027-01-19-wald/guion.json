@@ -18,44 +18,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Fisio, este error está en tu consulta. Estos aviones volvían de la guerra... llenos de agujeros. ¿Dónde pondrías el blindaje?",
-   "sub": "Fisio, este error|está *en tu consulta*.|Estos aviones volvían|de la guerra *llenos*|*de agujeros*.|¿Dónde pondrías *el*|*blindaje*?",
+   "voz": "Estos aviones volvían de la guerra llenos de agujeros. ¿Dónde pondrías el blindaje?",
+   "sub": "Estos aviones volvían|de la guerra *llenos*|*de agujeros*.|¿Dónde pondrías *el*|*blindaje*?",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Donde hay más agujeros, ¿no? Pues... no.",
-   "sub": "Donde hay|*más agujeros*,|¿no? Pues *no*.",
+   "voz": "Donde hay más agujeros, ¿no? Pues no.",
+   "sub": "Donde hay *más*|*agujeros*,|¿no? Pues *no*.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Abraham Wald, matemático, se fijó en otra cosa: esos aviones... habían vuelto.",
-   "sub": "Abraham Wald,|*matemático*,|se fijó en otra|cosa: esos aviones|*habían vuelto*.",
+   "voz": "Abraham Wald, un matemático, se fijó en otra cosa: esos aviones habían vuelto.",
+   "sub": "Abraham Wald,|un *matemático*,|se fijó en otra cosa:|esos aviones *habían*|*vuelto*.",
    "pausa": 0.4
   },
   {
    "k": "r4",
    "voz": "La respuesta la tenían los que faltaban.",
-   "sub": "La respuesta|la tenían|los que *faltaban*.",
+   "sub": "La respuesta la|tenían los que|*faltaban*.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "En tu consulta pasa igual. Miras al que se queja, porque está ahí.",
-   "sub": "En tu consulta pasa|*igual*.|Miras|al que *se queja*,|porque *está ahí*.",
+   "voz": "En una consulta pasa igual. Miras al que se queja, porque está ahí.",
+   "sub": "En una consulta pasa|*igual*.|Miras al que *se*|*queja*, porque *está*|*ahí*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "¿Y el que dejó de venir hace tres semanas... sin decir nada?",
-   "sub": "¿Y el que dejó|de venir hace|*tres semanas*|*sin decir nada*?",
+   "voz": "¿Y el que dejó de venir hace tres semanas sin decir nada?",
+   "sub": "¿Y el que dejó de|venir hace *tres*|*semanas* *sin decir*|*nada*?",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate abrir por la mañana, y ver quién se está yendo. Antes de que se vaya.",
-   "sub": "*Imagínate* abrir|por la mañana,|y ver|*quién se está yendo*.|*Antes*|de que se vaya.",
+   "voz": "Imagínate que existe algo que te enseña por la mañana quién se está yendo. Antes de que se vaya.",
+   "sub": "*Imagínate* que existe|algo que te enseña|por la mañana *quién*|*se está yendo*.|*Antes* de que se vaya.",
    "pausa": 0.42
   },
   {
@@ -66,8 +66,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta aviso: ¡te damos gratis la herramienta para ver qué pacientes se te van!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *AVISO*:|te damos gratis la|herramienta para ver|*qué pacientes se te*|*van*.",
+   "voz": "Si tienes consulta, síguenos. Y comenta aviso: te damos gratis la herramienta para ver qué pacientes se te van.",
+   "sub": "Si tienes consulta,|*síguenos*.|Y comenta *AVISO*:|te damos gratis la|herramienta para ver|*qué pacientes se te*|*van*.",
    "pausa": 0.9
   }
  ],
@@ -353,7 +353,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -363,7 +363,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -388,5 +388,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "reto",
+ "entrada": "imagínate",
+ "cierre": "sillas"
 }

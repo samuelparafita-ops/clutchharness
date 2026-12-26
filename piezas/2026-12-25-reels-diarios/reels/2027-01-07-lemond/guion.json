@@ -17,44 +17,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Fisio, hay diferencias que no se ven a ojo. Este hombre ganó el Tour... ¡con treinta perdigones en el cuerpo!",
-   "sub": "Fisio, hay|diferencias que *no se*|*ven a ojo*.|Este hombre ganó el|Tour con *treinta*|*perdigones* en el|cuerpo.",
+   "voz": "Ganó el Tour de Francia con treinta perdigones dentro del cuerpo.",
+   "sub": "Ganó el Tour de|Francia con *treinta*|*perdigones* dentro del|cuerpo.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "A Greg LeMond le dispararon por accidente, en una cacería. Dos se quedaron junto al corazón.",
-   "sub": "A *Greg LeMond*|le dispararon|*por accidente*,|en una cacería.|Dos se quedaron|junto *al corazón*.",
+   "voz": "A Greg LeMond le habían disparado por accidente, en una cacería. Dos se quedaron junto al corazón.",
+   "sub": "A *Greg LeMond* le|habían disparado *por*|*accidente*,|en una cacería.|Dos se quedaron junto|*al corazón*.",
    "pausa": 0.4
   },
   {
    "k": "r3",
    "voz": "Dos años después, llega a la última etapa. Va segundo, a cincuenta segundos.",
-   "sub": "Dos años después,|llega|a la *última etapa*.|Va *segundo*,|a|*cincuenta segundos*.",
+   "sub": "Dos años después,|llega a la *última*|*etapa*. Va *segundo*,|a *cincuenta segundos*.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Pide que no le canten los tiempos. ¡Y gana el Tour... por ocho segundos!",
-   "sub": "Pide|que *no le canten*|los tiempos.|Y gana el Tour|por *ocho segundos*.",
+   "voz": "Pide que no le canten los tiempos. Y gana el Tour por ocho segundos.",
+   "sub": "Pide que *no le canten*|los tiempos.|Y gana el Tour por|*ocho segundos*.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "Ocho segundos, después de tres semanas. A ojo, eso es... un empate.",
-   "sub": "Ocho segundos,|después|de *tres semanas*.|A ojo,|eso es *un empate*.",
+   "voz": "Ocho segundos, después de tres semanas. A ojo, eso es un empate.",
+   "sub": "Ocho segundos,|después de *tres*|*semanas*.|A ojo, eso es *un*|*empate*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Las dos piernas de tu paciente también parecen iguales. Hasta que las mides.",
-   "sub": "Las *dos piernas*|de tu paciente|también|*parecen iguales*.|Hasta que *las mides*.",
+   "voz": "Con dos piernas pasa igual: a simple vista son idénticas, hasta que las mides.",
+   "sub": "Con dos piernas pasa|igual: *a simple vista*|son idénticas,|hasta que *las mides*.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate verlo en cada test, sin sacar la calculadora.",
-   "sub": "*Imagínate* verlo|*en cada test*,|sin sacar|*la calculadora*.",
+   "voz": "¿Te imaginas ver esa diferencia en cada test, sin sacar la calculadora?",
+   "sub": "¿Te imaginas ver esa|diferencia *en cada*|*test*, sin sacar *la*|*calculadora*?",
    "pausa": 0.42
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta asimetria: ¡te damos gratis la calculadora de asimetría!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ASIMETRIA*:|te damos gratis la|calculadora de|*asimetría*.",
+   "voz": "Si eres de los que miden, síguenos. Y comenta asimetria: te damos gratis la calculadora de asimetría.",
+   "sub": "Si eres de los que|miden, *síguenos*.|Y comenta *ASIMETRIA*:|te damos gratis la|calculadora de|*asimetría*.",
    "pausa": 0.9
   }
  ],
@@ -262,15 +262,6 @@
    ]
   ],
   [
-   "golpe",
-   "r6",
-   "parecen",
-   -0.03,
-   [
-    0.45
-   ]
-  ],
-  [
    "pop",
    "r6",
    "las",
@@ -302,7 +293,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -350,7 +341,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -360,7 +351,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -385,5 +376,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "dato imposible",
+ "entrada": "te imaginas",
+ "cierre": "prueba"
 }

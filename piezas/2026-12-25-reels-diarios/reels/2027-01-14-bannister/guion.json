@@ -17,38 +17,38 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "¿Tu atleta dice que no tiene tiempo? Este entrenaba... una hora al día. ¡E hizo lo que nadie había hecho en la historia!",
-   "sub": "¿Tu atleta dice que|*no tiene tiempo*?|Este entrenaba *una*|*hora* al día.|E hizo lo que *nadie*|había hecho en la|historia.",
+   "voz": "¿Qué se puede hacer con una hora al día? Él hizo lo que nadie había hecho en la historia.",
+   "sub": "¿Qué se puede hacer|con *una hora* al día?|Él hizo lo que *nadie*|había hecho en la|historia.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Roger Bannister estudiaba Medicina. No tenía más tiempo.",
-   "sub": "*Roger Bannister*|estudiaba *Medicina*.|*No tenía* más tiempo.",
+   "voz": "Roger Bannister estudiaba Medicina, y no tenía más tiempo.",
+   "sub": "*Roger Bannister*|estudiaba *Medicina*,|y *no tenía* más|tiempo.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "La milla en menos de cuatro minutos. El muro que nadie había pasado.",
-   "sub": "La milla en menos|de *cuatro minutos*.|El muro que *nadie*|había pasado.",
+   "voz": "Quería correr la milla en menos de cuatro minutos. Un muro que nadie había pasado.",
+   "sub": "Quería correr la|milla en menos de|*cuatro minutos*.|Un muro que *nadie*|había pasado.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Oxford, mayo del cincuenta y cuatro. Tres minutos, cincuenta y nueve... ¡y cuatro décimas!",
-   "sub": "Oxford,|mayo del|*cincuenta y cuatro*.|*Tres minutos*,|cincuenta y nueve|*y cuatro* décimas.",
+   "voz": "Oxford, mayo del cincuenta y cuatro. Tres minutos, cincuenta y nueve y cuatro décimas.",
+   "sub": "Oxford, mayo del|*cincuenta y cuatro*.|*Tres minutos*,|cincuenta y nueve *y*|*cuatro* décimas.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "Tu paciente tampoco tiene toda la tarde. Tiene tres cuartos de hora. Y quiere que sirvan.",
-   "sub": "Tu paciente *tampoco*|tiene toda la tarde.|Tiene|*tres cuartos de hora*.|Y quiere que *sirvan*.",
+   "voz": "Tú tampoco tienes toda la tarde. Tienes tres cuartos de hora con cada persona, y tienen que servir.",
+   "sub": "Tú tampoco tienes|toda la tarde.|Tienes *tres cuartos*|*de hora* con cada|persona,|y tienen que *servir*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Imagínate abrir una sesión que ya tienes hecha. Y ajustarla para él, en un momento.",
-   "sub": "*Imagínate* abrir|una sesión|que *ya tienes hecha*.|Y ajustarla *para él*,|en un momento.",
+   "voz": "No los gastes montando la sesión desde cero. Abre una que ya tienes hecha, y ajústala para él en un momento.",
+   "sub": "No los gastes|montando la sesión|desde cero.|Abre una que *ya*|*tienes hecha*,|y ajústala *para él* en|un momento.",
    "pausa": 0.42
   },
   {
@@ -59,8 +59,8 @@
   },
   {
    "k": "r8",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta sesion: ¡te damos gratis la herramienta para montar sesiones!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *SESION*:|te damos gratis la|herramienta para|*montar sesiones*.",
+   "voz": "Si a ti también se pasa volando la hora, síguenos. Y comenta sesion: te damos gratis la herramienta para montar sesiones.",
+   "sub": "Si a ti también se|pasa volando la hora,|*síguenos*.|Y comenta *SESION*:|te damos gratis la|herramienta para|*montar sesiones*.",
    "pausa": 0.9
   }
  ],
@@ -248,7 +248,7 @@
   [
    "pop",
    "r5",
-   "sirvan",
+   "servir",
    -0.04,
    [
     360,
@@ -277,7 +277,7 @@
   [
    "piano",
    "r6",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -335,7 +335,7 @@
   [
    "pop",
    "r8",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     420,
@@ -345,7 +345,7 @@
   [
    "golpe",
    "r8",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -370,5 +370,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "reto",
+ "entrada": "directa",
+ "cierre": "tiempo"
 }

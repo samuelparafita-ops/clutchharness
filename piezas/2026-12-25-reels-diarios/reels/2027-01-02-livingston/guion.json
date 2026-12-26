@@ -17,44 +17,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Readaptador, ¿por dónde empiezas con esto? Le dijeron que quizá había que amputarle la pierna. Después... ¡ganó tres anillos!",
-   "sub": "Readaptador,|¿*por dónde empiezas*|con esto?|Le dijeron que quizá|había que *amputarle*|*la pierna*.|Después ganó *tres*|*anillos*.",
+   "voz": "Le dijeron que quizá había que amputarle la pierna. Después de eso, ganó tres anillos de la NBA.",
+   "sub": "Le dijeron que quizá|había que *amputarle*|*la pierna*.|Después de eso,|ganó *tres anillos* de|la NBA.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Shaun Livingston, dos mil siete. Cae mal después de una bandeja, y la rodilla se rompe casi entera.",
-   "sub": "*Shaun Livingston*,|dos mil siete.|Cae mal después|de *una bandeja*,|y la rodilla|se rompe|*casi entera*.",
+   "voz": "Shaun Livingston, en dos mil siete, cae mal después de una bandeja, y la rodilla se le rompe casi entera.",
+   "sub": "*Shaun Livingston*,|en dos mil siete,|cae mal después de|*una bandeja*,|y la rodilla se le|rompe *casi entera*.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Cruzado anterior, cruzado posterior, menisco, y ligamento interno. ¡Todo en una jugada!",
-   "sub": "*Cruzado anterior*,|*cruzado posterior*,|*menisco*,|y *ligamento interno*.|Todo en *una jugada*.",
+   "voz": "Cruzado anterior, cruzado posterior, menisco y ligamento interno. Todo en una jugada.",
+   "sub": "*Cruzado anterior*,|*cruzado posterior*,|*menisco* y *ligamento*|*interno*.|Todo en *una jugada*.",
    "pausa": 0.4
   },
   {
    "k": "r4",
    "voz": "Tuvo que volver a aprender a andar.",
-   "sub": "Tuvo que volver|a *aprender a andar*.",
+   "sub": "Tuvo que volver a|*aprender a andar*.",
    "pausa": 0.4
   },
   {
    "k": "r5",
-   "voz": "Dieciséis meses para volver a hacer cosas de baloncesto. Y ocho años para ser campeón.",
-   "sub": "*Dieciséis meses*|para volver a|hacer cosas|de baloncesto.|Y *ocho años*|para ser *campeón*.",
+   "voz": "Tardó dieciséis meses en volver a hacer cosas de baloncesto. Y ocho años en ser campeón.",
+   "sub": "Tardó *dieciséis meses*|en volver a hacer|cosas de baloncesto.|Y *ocho años* en ser|*campeón*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Tú lo sabes: nadie sube eso mirando arriba. Se sube sabiendo qué escalón toca hoy.",
-   "sub": "Tú lo sabes:|*nadie sube eso*|mirando arriba.|Se sube sabiendo *qué*|*escalón* toca hoy.",
+   "voz": "Una lesión así no se sube mirando arriba. Se sube sabiendo qué escalón toca hoy.",
+   "sub": "Una lesión así *no se*|*sube* mirando arriba.|Se sube sabiendo *qué*|*escalón* toca hoy.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate que tu paciente y tú veis en qué fase está, y qué le falta para la siguiente.",
-   "sub": "*Imagínate* que|tu paciente y tú|veis *en qué fase* está,|y *qué le falta*|para la siguiente.",
+   "voz": "Lo suyo sería que los dos vierais en qué fase está, y qué le falta para la siguiente.",
+   "sub": "Lo suyo sería que los|dos vierais *en qué*|*fase* está,|y *qué le falta* para|la siguiente.",
    "pausa": 0.42
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: ¡te damos gratis los criterios para decidir cuándo vuelve!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
+   "voz": "Síguenos si recuperas lesiones, y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve.",
+   "sub": "*Síguenos* si recuperas|lesiones,|y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
    "pausa": 0.9
   }
  ],
@@ -353,7 +353,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -430,7 +430,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -440,7 +440,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -465,5 +465,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "titular extremo",
+ "entrada": "lo suyo sería",
+ "cierre": "escalón"
 }

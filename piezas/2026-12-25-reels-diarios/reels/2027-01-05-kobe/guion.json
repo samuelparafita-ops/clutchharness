@@ -17,38 +17,38 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Si tú controlas las cargas, escucha esto. Se rompió el Aquiles. Y se fue andando a tirar... dos tiros libres.",
-   "sub": "Si tú *controlas las*|*cargas*,|escucha esto.|Se rompió *el Aquiles*.|Y se fue andando a|tirar *dos tiros*|*libres*.",
+   "voz": "Se acaba de romper el Aquiles. Y en vez de irse al vestuario, se fue andando a tirar dos tiros libres.",
+   "sub": "Se acaba de romper *el*|*Aquiles*.|Y en vez de irse al|vestuario,|se fue andando a|tirar *dos tiros*|*libres*.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Metió los dos.",
-   "sub": "Metió *los dos*.",
+   "voz": "Y metió los dos.",
+   "sub": "Y metió *los dos*.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Kobe Bryant tenía treinta y cuatro años. Y llevaba siete partidos jugando casi sin descanso: cuarenta y seis minutos, de cuarenta y ocho.",
-   "sub": "*Kobe Bryant* tenía|*treinta y cuatro*|años. Y llevaba|*siete partidos*|jugando casi|sin descanso:|*cuarenta y seis*|minutos,|de cuarenta y ocho.",
+   "voz": "Kobe Bryant tenía treinta y cuatro años, y llevaba siete partidos jugando casi sin descanso: cuarenta y seis minutos, de cuarenta y ocho.",
+   "sub": "*Kobe Bryant* tenía|*treinta y cuatro*|años, y llevaba *siete*|*partidos* jugando casi|sin descanso:|*cuarenta y seis*|minutos,|de cuarenta y ocho.",
    "pausa": 0.4
   },
   {
    "k": "r4",
    "voz": "Sus compañeros estaban preocupados. Uno llegó a decir: tenemos que protegerlo.",
-   "sub": "Sus compañeros|estaban *preocupados*.|Uno llegó a decir:|tenemos|que *protegerlo*.",
+   "sub": "Sus compañeros|estaban *preocupados*.|Uno llegó a decir:|tenemos que|*protegerlo*.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "Todos lo veían. Pero verlo... no es tenerlo delante cuando te toca decidir a ti.",
-   "sub": "*Todos lo veían*.|Pero verlo no es|*tenerlo delante*|cuando te toca|*decidir* a ti.",
+   "voz": "O sea, que todos lo veían. Pero verlo no es lo mismo que tenerlo delante cuando hay que decidir.",
+   "sub": "O sea, que *todos lo*|*veían*. Pero verlo no|es lo mismo que|*tenerlo delante*|cuando hay que|*decidir*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Imagínate esa carga, la de tu atleta, delante de ti. Antes de añadirle otra sesión.",
-   "sub": "*Imagínate* esa carga,|*la de tu atleta*,|delante de ti.|*Antes* de añadirle|otra sesión.",
+   "voz": "Imagínate que existe un sitio donde ves la carga de tu atleta, antes de añadirle otra sesión.",
+   "sub": "*Imagínate* que existe|un sitio donde ves *la*|*carga de tu atleta*,|*antes* de añadirle|otra sesión.",
    "pausa": 0.42
   },
   {
@@ -59,8 +59,8 @@
   },
   {
    "k": "r8",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
+   "voz": "Si decidir así es tu día a día, síguenos. Y comenta acceso: te damos treinta días gratis, para probarlo con tus pacientes.",
+   "sub": "Si decidir así es tu|día a día,|*síguenos*.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
    "pausa": 0.9
   }
  ],
@@ -325,7 +325,7 @@
   [
    "pop",
    "r8",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     420,
@@ -335,7 +335,7 @@
   [
    "golpe",
    "r8",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -360,5 +360,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "en plena acción",
+ "entrada": "imagínate",
+ "cierre": "duda"
 }

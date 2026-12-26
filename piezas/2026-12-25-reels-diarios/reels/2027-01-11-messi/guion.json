@@ -18,44 +18,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Fisio, ¿dónde apuntas lo de tus pacientes? Esta servilleta se vendió... ¡por casi un millón de dólares!",
-   "sub": "Fisio, ¿*dónde apuntas*|lo de tus pacientes?|Esta *servilleta* se|vendió por casi *un*|*millón* de dólares.",
+   "voz": "Esta servilleta se vendió por casi un millón de dólares. Y tiene escrita una frase.",
+   "sub": "Esta *servilleta* se|vendió por casi *un*|*millón* de dólares.|Y tiene escrita *una*|*frase*.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Diciembre del dos mil. Un niño argentino de trece años... está a punto de no fichar por el Barça.",
-   "sub": "Diciembre del dos|mil. Un niño|argentino|de *trece años* está|a punto de *no fichar*|por el Barça.",
+   "voz": "Diciembre del dos mil. Un niño argentino de trece años está a punto de no fichar por el Barça.",
+   "sub": "Diciembre del dos|mil. Un niño|argentino de *trece*|*años* está a punto de|*no fichar* por el|Barça.",
    "pausa": 0.4
   },
   {
    "k": "r3",
    "voz": "Su familia quiere un papel firmado. Y no hay papel.",
-   "sub": "Su familia quiere|*un papel* firmado.|Y *no hay papel*.",
+   "sub": "Su familia quiere *un*|*papel* firmado.|Y *no hay papel*.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Así que Carles Rexach coge una servilleta. Y escribe que ficha... a Leo Messi.",
-   "sub": "Así que Carles|Rexach coge|*una servilleta*.|Y escribe que ficha|a *Leo Messi*.",
+   "voz": "Así que un directivo coge una servilleta, y escribe que ficha a Leo Messi.",
+   "sub": "Así que un directivo|coge *una servilleta*,|y escribe que ficha a|*Leo Messi*.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "Le salió bien. ¿Y a ti? El peso, en una nota del móvil. El dolor, en un wasap. El test, en un cajón.",
-   "sub": "Le salió bien.|¿Y a ti?|*El peso*,|en una nota|del móvil.|*El dolor*,|en un wasap.|*El test*,|en un cajón.",
+   "voz": "Al Barça le salió bien. ¿Y a ti? Apuntas el peso en una nota del móvil, el dolor en un wasap, y el test en un cajón.",
+   "sub": "Al Barça le salió|bien. ¿Y a ti?|Apuntas *el peso* en|una nota del móvil,|*el dolor* en un wasap,|y *el test* en un|cajón.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Un día necesitas una. Y no sabes en cuál estaba.",
-   "sub": "Un día necesitas|*una*.|Y no sabes *en cuál*|estaba.",
+   "voz": "Y el día que necesitas una, no sabes en cuál estaba.",
+   "sub": "Y el día que|necesitas *una*,|no sabes *en cuál*|estaba.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate todo eso, en una sola ficha.",
-   "sub": "*Imagínate* todo eso,|*en una sola ficha*.",
+   "voz": "Ojalá estuviera todo en una sola ficha, ¿no?",
+   "sub": "Ojalá estuviera todo|*en una sola ficha*,|¿no?",
    "pausa": 0.42
   },
   {
@@ -66,8 +66,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta papeleo: ¡te damos gratis la calculadora de horas de papeleo!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *PAPELEO*:|te damos gratis la|calculadora de *horas*|*de papeleo*.",
+   "voz": "Si tu mesa está así un lunes, síguenos. Y comenta papeleo: te damos gratis la calculadora de horas de papeleo.",
+   "sub": "Si tu mesa está así|un lunes,|*síguenos*.|Y comenta *PAPELEO*:|te damos gratis la|calculadora de *horas*|*de papeleo*.",
    "pausa": 0.9
   }
  ],
@@ -247,7 +247,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -295,7 +295,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -305,7 +305,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -330,5 +330,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "objeto",
+ "entrada": "ojalá",
+ "cierre": "papeles"
 }

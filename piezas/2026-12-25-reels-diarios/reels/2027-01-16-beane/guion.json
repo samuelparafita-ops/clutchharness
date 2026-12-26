@@ -17,44 +17,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Preparador, esto se hizo con datos que ya estaban ahí. Uno de los tres equipos más baratos ganó... ¡veinte partidos seguidos!",
-   "sub": "Preparador,|esto se hizo con|datos que *ya estaban*|*ahí*. Uno de los *tres*|*equipos* más baratos|ganó *veinte partidos*|seguidos.",
+   "voz": "Era uno de los tres equipos con menos dinero de la liga. Y ganó veinte partidos seguidos.",
+   "sub": "Era uno de los *tres*|*equipos* con menos|dinero de la liga.|Y ganó *veinte*|*partidos* seguidos.",
    "pausa": 0.35
   },
   {
    "k": "r2",
    "voz": "Oakland, dos mil dos. Billy Beane no podía pagar a las estrellas.",
-   "sub": "Oakland,|*dos mil dos*.|Billy Beane|*no podía pagar*|a las estrellas.",
+   "sub": "Oakland,|*dos mil dos*.|Billy Beane *no podía*|*pagar* a las|estrellas.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Así que miró unos datos que todos tenían delante... y casi nadie usaba.",
-   "sub": "Así que miró|*unos datos* que todos|tenían delante|y *casi nadie* usaba.",
+   "voz": "Así que miró unos datos que todos tenían delante y casi nadie usaba.",
+   "sub": "Así que miró *unos*|*datos* que todos|tenían delante y *casi*|*nadie* usaba.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Fichó a jugadores que nadie quería. Y ganó... ciento tres partidos.",
-   "sub": "Fichó a jugadores|que *nadie quería*.|Y ganó *ciento tres*|partidos.",
+   "voz": "Fichó a jugadores que nadie quería, y ganó ciento tres partidos.",
+   "sub": "Fichó a jugadores que|*nadie quería*,|y ganó *ciento tres*|partidos.",
    "pausa": 0.42
   },
   {
    "k": "r5",
    "voz": "¿Perdió después, en las eliminatorias? Sí. Los datos no te hacen ganar siempre. Te hacen decidir mejor.",
-   "sub": "¿Perdió después,|en las *eliminatorias*?|*Sí*. Los datos no te|hacen *ganar siempre*.|Te hacen|*decidir mejor*.",
+   "sub": "¿Perdió después,|en las *eliminatorias*?|*Sí*. Los datos no te|hacen *ganar siempre*.|Te hacen *decidir*|*mejor*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Tú también tienes datos que no miras. En una libreta, en un correo... y en tu cabeza.",
-   "sub": "Tú también tienes|datos que *no miras*.|En *una libreta*,|en *un correo*|y en *tu cabeza*.",
+   "voz": "Seguro que tú también tienes datos parados: en una libreta, en un correo o en tu cabeza.",
+   "sub": "Seguro que tú también|tienes datos parados:|en *una libreta*,|en *un correo* o en *tu*|*cabeza*.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate verlos juntos. Y comparar a tus atletas de un vistazo.",
-   "sub": "*Imagínate* verlos|*juntos*.|Y comparar a tus|atletas|*de un vistazo*.",
+   "voz": "¿Y si los vieras juntos? Y pudieras comparar a tus atletas de un vistazo.",
+   "sub": "¿Y si los vieras|*juntos*?|Y pudieras comparar a|tus atletas *de un*|*vistazo*.",
    "pausa": 0.42
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
+   "voz": "Síguenos si trabajas con deportistas. Y comenta acceso: te damos treinta días gratis, para probarlo con tus pacientes.",
+   "sub": "*Síguenos* si trabajas|con deportistas.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
    "pausa": 0.9
   }
  ],
@@ -302,7 +302,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -360,7 +360,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -370,7 +370,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -395,5 +395,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "contradicción",
+ "entrada": "y si",
+ "cierre": "equipo"
 }

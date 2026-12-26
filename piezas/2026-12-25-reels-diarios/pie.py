@@ -1,6 +1,7 @@
 # python3 pie.py AAAA-MM-DD · imprime el pie de foto listo para publicar: historia (guiones.py) + frase de Clutch + llamada
 import sys;sys.dont_write_bytecode=True
-from guiones import G
+from guiones import G,TIPO
+from pro import cta
 from historias import H,CTA
 ENLACE={
 '12-26':'En Clutch le enseñas dónde estaba hace dos meses y dónde está hoy, en la misma pantalla.',
@@ -42,11 +43,11 @@ ENLACE={
 REL={'La doctora del Chelsea':'el Chelsea','Abraham Wald':'','Michael Jordan':'Michael Jordan ni con los Chicago Bulls','Billy Beane':'Billy Beane ni con los Oakland Athletics'}
 TEMA={'VUELTA':'#vueltaalacompeticion','DOLOR':'#dolor','ACCESO':'#fisioterapeutas','SESION':'#entrenamientodefuerza','ASIMETRIA':'#valoracionfuncional','FUERZA':'#entrenamientodefuerza','PAPELEO':'#clinicadefisioterapia','INFORME':'#clinicadefisioterapia','CASA':'#ejercicioterapeutico','AVISO':'#clinicadefisioterapia','PERFIL':'#entrenamientodefuerza','SIGUENOS':'#fisioterapeutas'}
 OFERTA={'VUELTA':'los criterios para decidir cuándo vuelve, por lesión','DOLOR':'la herramienta para seguir el dolor de tus pacientes','ASIMETRIA':'la calculadora de asimetría','SESION':'la herramienta para montar sesiones'}
+COMPARTE=['Mándaselo a ese compañero con el que comentas los casos.','Guárdalo para enseñárselo a tu próximo paciente.','¿Te ha pasado algo parecido? Cuéntalo en comentarios.','','¿Tú qué habrías hecho? Te leemos.']
 def pie(f):
-    h=[x for x in H if x[0]==f][0];c=h[6];n=REL.get(h[1],h[1])
+    h=[x for x in H if x[0]==f][0];c=h[6];n=REL.get(h[1],h[1]).replace(' y su fisio','')
     r=G[f]['voz'][0][0].split('. ')[0];i=[k for k in (r.find('?'),r.find('... ')) if k>0];r=r[:min(i)+1] if i else r.rstrip('.')+'.' # la pregunta o la primera frase del gancho
-    of='30 días gratis para probarlo con tus pacientes' if c=='ACCESO' else 'gratis '+OFERTA.get(c,CTA[c][0])
-    ll='Si eres fisio, preparador o readaptador, síguenos: cada día una historia para los que trabajamos con deportistas.' if c=='SIGUENOS' else f'Si eres fisio, preparador o readaptador, síguenos y comenta {c}. Te damos {of}.'
+    ll=cta(c,TIPO[f][2],f).replace('*','') # el mismo cierre que dice el vídeo
     en=ENLACE.get(f[5:]) or (f'En Clutch lo tienes en la ficha: {G[f]["app"]}.' if f[5:]!='01-21' else '')
-    return '\n\n'.join(x for x in [r,G[f]['caption'],en,'Mándaselo a ese compañero con el que comentas los casos.',ll,'#fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas '+TEMA[c],f'Clutch no tiene relación con {n}.' if n else ''] if x)
+    return '\n\n'.join(x for x in [r,G[f]['caption'],en,'' if TIPO[f][2]=='compártelo' else COMPARTE[int(f[-2:])%5],ll,'#fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas '+TEMA[c],f'Clutch no tiene relación con {n}.' if n else ''] if x)
 if __name__=='__main__': print(pie(sys.argv[1]))

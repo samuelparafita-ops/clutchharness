@@ -18,44 +18,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Preparador, ¿cómo la entrenas? Un tiburón le arrancó el brazo. Veintiséis días después... ¡estaba otra vez en el agua!",
-   "sub": "Preparador,|¿*cómo la entrenas*?|Un tiburón le *arrancó*|*el brazo*.|Veintiséis días|después estaba *otra*|*vez* en el agua.",
+   "voz": "Un tiburón le arrancó el brazo. Veintiséis días después, estaba otra vez en el agua.",
+   "sub": "Un tiburón le *arrancó*|*el brazo*.|Veintiséis días|después,|estaba *otra vez* en el|agua.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Bethany Hamilton tenía trece años. Perdió más de la mitad de la sangre.",
-   "sub": "*Bethany Hamilton*|tenía *trece años*.|Perdió más|de *la mitad*|de la sangre.",
+   "voz": "Bethany Hamilton tenía trece años, y perdió más de la mitad de la sangre.",
+   "sub": "*Bethany Hamilton*|tenía *trece años*,|y perdió más de *la*|*mitad* de la sangre.",
    "pausa": 0.4
   },
   {
    "k": "r3",
    "voz": "Con un solo brazo, no podía pasar la ola como los demás.",
-   "sub": "Con *un solo brazo*,|no podía pasar|*la ola* como|los demás.",
+   "sub": "Con *un solo brazo*,|no podía pasar *la ola*|como los demás.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Así que cambiaron la tabla. ¡Le pusieron un asa!",
-   "sub": "Así que cambiaron|*la tabla*.|Le pusieron *un asa*.",
+   "voz": "Así que cambiaron la tabla, y le pusieron un asa.",
+   "sub": "Así que cambiaron *la*|*tabla*, y le pusieron|*un asa*.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "Mismo deporte. Misma ola. Un detalle distinto.",
-   "sub": "Mismo deporte.|*Misma ola*.|Un detalle *distinto*.",
+   "voz": "El mismo deporte y la misma ola, con un detalle distinto.",
+   "sub": "El mismo deporte y la|*misma ola*,|con un detalle|*distinto*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Es lo que haces tú cuando un ejercicio no le va a tu paciente. No lo quitas: lo adaptas.",
-   "sub": "Es lo que haces tú|cuando un ejercicio|*no le va*|a tu paciente.|No lo quitas:|*lo adaptas*.",
+   "voz": "Cuando un ejercicio no le va a alguien, los buenos no lo quitan: lo adaptan.",
+   "sub": "Cuando un ejercicio|*no le va* a alguien,|los buenos no lo|quitan: *lo adaptan*.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate tener tus ejercicios guardados, y montarle una sesión a su medida en un momento.",
-   "sub": "*Imagínate* tener tus|ejercicios|*guardados*,|y montarle|una sesión|*a su medida*|en un momento.",
+   "voz": "La pega es el tiempo. ¿Y si tuvieras tus ejercicios guardados, y montaras la sesión a su medida en un momento?",
+   "sub": "La pega es el tiempo.|¿Y si tuvieras tus|ejercicios *guardados*,|y montaras la sesión|*a su medida* en un|momento?",
    "pausa": 0.42
   },
   {
@@ -66,8 +66,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta sesion: ¡te damos gratis la herramienta para montar sesiones!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *SESION*:|te damos gratis la|herramienta para|*montar sesiones*.",
+   "voz": "Si entrenas o recuperas a gente, síguenos. Y comenta sesion: te damos gratis la herramienta para montar sesiones.",
+   "sub": "Si entrenas o|recuperas a gente,|*síguenos*.|Y comenta *SESION*:|te damos gratis la|herramienta para|*montar sesiones*.",
    "pausa": 0.9
   }
  ],
@@ -245,7 +245,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -303,7 +303,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -313,7 +313,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -338,5 +338,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "cuenta atrás",
+ "entrada": "cuánto tardas",
+ "cierre": "taller"
 }

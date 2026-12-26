@@ -18,38 +18,38 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Preparador, ¿tú programarías esto? Cuentan que entrenaba... ¡con su mujer subida a la espalda!",
-   "sub": "Preparador,|¿*tú programarías*|*esto*? Cuentan que|entrenaba con *su*|*mujer* subida a *la*|*espalda*.",
+   "voz": "Este hombre entrenaba con su mujer subida a la espalda. O eso cuentan. Y luego ganó tres oros en los mismos Juegos.",
+   "sub": "Este hombre entrenaba|con *su mujer* subida a|*la espalda*.|O eso cuentan.|Y luego ganó *tres*|*oros* en los mismos|Juegos.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Emil Zátopek. Corría con botas del ejército. Y llegó a hacer cien series de cuatrocientos en un día.",
-   "sub": "*Emil Zátopek*.|Corría con|*botas del ejército*.|Y llegó a hacer|*cien series*|de cuatrocientos|en un día.",
+   "voz": "Era Emil Zátopek. Corría con botas del ejército, y llegó a hacer cien series de cuatrocientos en un día.",
+   "sub": "Era *Emil Zátopek*.|Corría con *botas del*|*ejército*,|y llegó a hacer *cien*|*series* de|cuatrocientos en un|día.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Helsinki, cincuenta y dos. Gana el cinco mil. Gana el diez mil. ¡Y gana el maratón! El primero de su vida.",
-   "sub": "Helsinki,|*cincuenta y dos*.|Gana el *cinco mil*.|Gana el *diez mil*.|Y gana *el maratón*.|El *primero*|de su vida.",
+   "voz": "Helsinki, cincuenta y dos. Gana el cinco mil. Gana el diez mil. Y gana el maratón, que era el primero de su vida.",
+   "sub": "Helsinki,|*cincuenta y dos*.|Gana el *cinco mil*.|Gana el *diez mil*.|Y gana *el maratón*,|que era el *primero* de|su vida.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Los médicos le habían aconsejado... no competir.",
-   "sub": "Los médicos|le habían aconsejado|*no competir*.",
+   "voz": "Y eso que los médicos le habían aconsejado no competir.",
+   "sub": "Y eso que los médicos|le habían aconsejado|*no competir*.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "¿Se lo mandarías a tu atleta? Claro que no. Porque esa es la dosis... de otro.",
-   "sub": "¿Se lo mandarías *a tu*|*atleta*?|Claro que no.|Porque esa es *la*|*dosis* de otro.",
+   "voz": "¿Copiarías ese entrenamiento para tu atleta? Claro que no, porque esa es la dosis de otro.",
+   "sub": "¿Copiarías ese|entrenamiento para *tu*|*atleta*?|Claro que no,|porque esa es *la*|*dosis* de otro.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Imagínate programarle a cada uno lo suyo: sus ejercicios, su carga, y su semana.",
-   "sub": "*Imagínate*|programarle|a *cada uno* lo suyo:|*sus ejercicios*,|su carga,|y *su semana*.",
+   "voz": "A cada uno le toca lo suyo: sus ejercicios, su carga y su semana. Y todo eso tiene que caber en algún sitio.",
+   "sub": "A *cada uno* le toca lo|suyo: *sus ejercicios*,|su carga y *su semana*.|Y todo eso tiene que|caber en *algún sitio*.",
    "pausa": 0.42
   },
   {
@@ -60,8 +60,8 @@
   },
   {
    "k": "r8",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta fuerza: ¡te damos gratis la calculadora de cargas!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *FUERZA*:|te damos gratis la|calculadora de|*cargas*.",
+   "voz": "Si programas para otros, síguenos. Y comenta fuerza: te damos gratis la calculadora de cargas.",
+   "sub": "Si programas para|otros, *síguenos*.|Y comenta *FUERZA*:|te damos gratis la|calculadora de|*cargas*.",
    "pausa": 0.9
   }
  ],
@@ -250,7 +250,7 @@
   [
    "piano",
    "r6",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -318,7 +318,7 @@
   [
    "pop",
    "r8",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     420,
@@ -328,7 +328,7 @@
   [
    "golpe",
    "r8",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -353,5 +353,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "escena absurda",
+ "entrada": "directa",
+ "cierre": "receta"
 }

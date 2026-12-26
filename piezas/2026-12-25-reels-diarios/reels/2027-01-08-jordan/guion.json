@@ -17,44 +17,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Para el atleta que quiere volver antes. Tienes diez pastillas. Nueve te quitan el dolor de cabeza. Una te mata. ¿Te tomas una?",
-   "sub": "Para el atleta que|*quiere volver antes*.|Tienes *diez*|*pastillas*.|Nueve te quitan el|dolor de cabeza.|*Una te mata*.|¿Te tomas una?",
+   "voz": "Tienes diez pastillas. Nueve te quitan el dolor de cabeza, y una te mata. ¿Te tomas una?",
+   "sub": "Tienes *diez*|*pastillas*.|Nueve te quitan el|dolor de cabeza,|y *una te mata*.|¿Te tomas una?",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Se lo preguntó el dueño de los Bulls... a Michael Jordan.",
-   "sub": "Se lo preguntó|*el dueño*|de los Bulls|a *Michael Jordan*.",
+   "voz": "Eso le preguntó el dueño de los Bulls a Michael Jordan.",
+   "sub": "Eso le preguntó *el*|*dueño* de los Bulls a|*Michael Jordan*.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Se había roto el pie en su tercer partido. Quería volver. Y los médicos hablaban de un diez por ciento de riesgo.",
-   "sub": "Se había roto *el pie*|en|su *tercer partido*.|Quería volver.|Y los médicos|hablaban|de un *diez por ciento*|de riesgo.",
+   "voz": "Se había roto el pie en su tercer partido. Quería volver, y los médicos hablaban de un diez por ciento de riesgo.",
+   "sub": "Se había roto *el pie*|en su *tercer partido*.|Quería volver,|y los médicos|hablaban de un *diez*|*por ciento* de riesgo.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Jordan contestó: depende. De lo que me duela la cabeza.",
-   "sub": "Jordan contestó:|*depende*.|De lo que me duela|*la cabeza*.",
+   "voz": "Jordan contestó: depende de lo que me duela la cabeza.",
+   "sub": "Jordan contestó:|*depende* de lo que me|duela *la cabeza*.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "Volvió, con los minutos contados. Y ese abril, le metió a Boston... ¡sesenta y tres puntos!",
-   "sub": "Volvió,|con|*los minutos contados*.|Y ese abril,|le metió a Boston|*sesenta y tres*|puntos.",
+   "voz": "Volvió, con los minutos contados. Y ese abril le metió a Boston sesenta y tres puntos.",
+   "sub": "Volvió, con *los*|*minutos contados*.|Y ese abril le metió|a Boston *sesenta y*|*tres* puntos.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Tu pregunta no es sí o no. Es cuánto. Y cuándo, un poco más.",
-   "sub": "Tu pregunta no es *sí*|*o no*. Es *cuánto*.|Y *cuándo*,|un poco más.",
+   "voz": "La pregunta nunca es sí o no. Es cuánto, y cuándo un poco más.",
+   "sub": "La pregunta nunca es|*sí o no*.|Es *cuánto*,|y *cuándo* un poco más.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate tener escrito qué tiene que cumplir tu paciente para subir al siguiente nivel.",
-   "sub": "*Imagínate* tener|escrito|*qué tiene que cumplir*|tu paciente|para subir|al *siguiente nivel*.",
+   "voz": "Piénsalo con tu próximo paciente. ¿Tienes escrito qué tiene que cumplir para subir al siguiente nivel?",
+   "sub": "Piénsalo con tu|próximo paciente.|¿Tienes escrito *qué*|*tiene que cumplir*|para subir al|*siguiente nivel*?",
    "pausa": 0.42
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: ¡te damos gratis los criterios para decidir cuándo vuelve!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
+   "voz": "¿Fisio, preparador, readaptador? Síguenos, y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve.",
+   "sub": "¿Fisio, preparador,|readaptador?|*Síguenos*,|y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
    "pausa": 0.9
   }
  ],
@@ -292,7 +292,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -395,5 +395,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "reto",
+ "entrada": "piensa",
+ "cierre": "elige"
 }

@@ -17,44 +17,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Preparador, haz cuentas. Con dieciocho años, jugó... ¡setenta y tres partidos en una temporada!",
-   "sub": "Preparador,|*haz cuentas*.|Con *dieciocho años*,|jugó *setenta y tres*|*partidos* en una|temporada.",
+   "voz": "Con dieciocho años, jugó setenta y tres partidos en una temporada. Setenta y tres.",
+   "sub": "Con *dieciocho años*,|jugó *setenta y tres*|*partidos* en una|temporada.|*Setenta y tres*.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Pedri. Barcelona, selección, Eurocopa y Juegos Olímpicos. En el mismo verano.",
-   "sub": "*Pedri*.|Barcelona,|*selección*,|Eurocopa|y *Juegos Olímpicos*.|En el mismo verano.",
+   "voz": "Es Pedri. Barcelona, selección, Eurocopa y Juegos Olímpicos, y en el mismo verano.",
+   "sub": "Es *Pedri*.|Barcelona,|*selección*,|Eurocopa y *Juegos*|*Olímpicos*,|y en el mismo verano.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Más de cuatro mil minutos.",
-   "sub": "Más de *cuatro mil*|minutos.",
+   "voz": "Fueron más de cuatro mil minutos.",
+   "sub": "Fueron más de *cuatro*|*mil* minutos.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "En septiembre, el isquio. Vuelve. Y a los tres días... otra vez.",
-   "sub": "En septiembre,|*el isquio*.|Vuelve.|Y a los *tres días*|*otra vez*.",
+   "voz": "En septiembre se rompe el isquio. Vuelve, y a los tres días, otra vez.",
+   "sub": "En septiembre se|rompe *el isquio*.|Vuelve, y a los *tres*|*días*, *otra vez*.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "¿Fue por los partidos? Nadie puede asegurarlo. Pero una torre así... hay que mirarla.",
-   "sub": "¿Fue|por *los partidos*?|Nadie puede|asegurarlo.|Pero una torre así|*hay que mirarla*.",
+   "voz": "¿Fue por los partidos? Nadie puede asegurarlo. Pero una torre así hay que mirarla.",
+   "sub": "¿Fue por *los*|*partidos*?|Nadie puede|asegurarlo.|Pero una torre así|*hay que mirarla*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Tu jugador también viene de algún sitio. Las vacaciones, el viaje, y el lunes que quiere recuperarlo todo.",
-   "sub": "Tu jugador también|*viene de algún sitio*.|Las vacaciones,|el viaje,|y el lunes que quiere|*recuperarlo todo*.",
+   "voz": "Y no hace falta ser Pedri. Piensa en el que vuelve de vacaciones, con el viaje encima, y el lunes quiere recuperarlo todo.",
+   "sub": "Y no hace falta ser|Pedri. Piensa en el|que vuelve de|vacaciones,|con el viaje encima,|y el lunes quiere|*recuperarlo todo*.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate ver lo que ha hecho esta semana, junto a lo que venía haciendo.",
-   "sub": "*Imagínate* ver|lo que ha hecho|*esta semana*,|junto a lo|que *venía haciendo*.",
+   "voz": "¿Y si vieras lo que ha hecho esta semana, justo al lado de lo que venía haciendo?",
+   "sub": "¿Y si vieras lo que|ha hecho *esta semana*,|justo al lado de lo|que *venía haciendo*?",
    "pausa": 0.42
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
+   "voz": "Si las cargas las controlas tú, síguenos. Y comenta acceso: te damos treinta días gratis, para probarlo con tus pacientes.",
+   "sub": "Si las cargas las|controlas tú,|*síguenos*.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
    "pausa": 0.9
   }
  ],
@@ -272,16 +272,6 @@
    ]
   ],
   [
-   "pop",
-   "r6",
-   "Las",
-   -0.04,
-   [
-    300,
-    0.13
-   ]
-  ],
-  [
    "golpe",
    "r6",
    "recuperarlo",
@@ -312,7 +302,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -380,7 +370,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -390,7 +380,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -415,5 +405,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "cifra",
+ "entrada": "y si",
+ "cierre": "cuentas"
 }

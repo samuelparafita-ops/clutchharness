@@ -17,32 +17,32 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Preparador, ¿le dejas competir? Cinco días antes de hacer historia... se cayó por las escaleras.",
-   "sub": "Preparador,|¿*le dejas competir*?|Cinco días antes de|*hacer historia* se|cayó por *las*|*escaleras*.",
+   "voz": "Faltan cinco días para la mejor tarde de la historia del atletismo. Y se cae por las escaleras.",
+   "sub": "Faltan *cinco días*|para la mejor tarde|de la historia del|atletismo.|Y se cae por *las*|*escaleras*.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Jesse Owens, mil novecientos treinta y cinco. Le duele la espalda. Y no sabe si competir.",
-   "sub": "*Jesse Owens*,|mil novecientos|*treinta y cinco*.|Le duele *la espalda*.|Y no sabe|*si competir*.",
+   "voz": "Es Jesse Owens, en mil novecientos treinta y cinco. Le duele la espalda, y no sabe si competir.",
+   "sub": "Es *Jesse Owens*,|en mil novecientos|*treinta y cinco*.|Le duele *la espalda*,|y no sabe *si*|*competir*.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Sale a la primera carrera. ¡Iguala el récord del mundo!",
-   "sub": "Sale a la primera|carrera.|*Iguala* el récord|del mundo.",
+   "voz": "Sale a la primera carrera, e iguala el récord del mundo.",
+   "sub": "Sale a la primera|carrera,|e *iguala* el récord|del mundo.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Diez minutos después, salta una sola vez. ¡Récord del mundo!",
-   "sub": "Diez minutos|después,|salta *una sola vez*.|*Récord* del mundo.",
+   "voz": "Diez minutos después, salta una sola vez. Récord del mundo.",
+   "sub": "Diez minutos después,|salta *una sola vez*.|*Récord* del mundo.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "Y luego, dos más. Todo... en unos cuarenta y cinco minutos.",
-   "sub": "Y luego,|*dos más*.|Todo en unos|*cuarenta y*|*cinco minutos*.",
+   "voz": "Y luego, dos más. Todo en unos cuarenta y cinco minutos.",
+   "sub": "Y luego,|*dos más*.|Todo en unos *cuarenta*|*y cinco minutos*.",
    "pausa": 0.45
   },
   {
@@ -53,8 +53,8 @@
   },
   {
    "k": "r7",
-   "voz": "Imagínate saberlo antes de empezar: cómo ha dormido, cómo está, y si le duele.",
-   "sub": "*Imagínate* saberlo|*antes de empezar*:|cómo *ha dormido*,|cómo *está*,|y si *le duele*.",
+   "voz": "Ojalá supieras antes de empezar cómo ha dormido, cómo está, y si le duele.",
+   "sub": "Ojalá supieras *antes*|*de empezar* cómo *ha*|*dormido*,|cómo *está*,|y si *le duele*.",
    "pausa": 0.42
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta dolor: ¡te damos gratis la herramienta para seguir el dolor de tus pacientes!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *DOLOR*:|te damos gratis la|herramienta para|*seguir el dolor* de|tus pacientes.",
+   "voz": "Si decidir así es tu día a día, síguenos. Y comenta dolor: te damos gratis la herramienta para seguir el dolor de tus pacientes.",
+   "sub": "Si decidir así es tu|día a día,|*síguenos*.|Y comenta *DOLOR*:|te damos gratis la|herramienta para|*seguir el dolor* de|tus pacientes.",
    "pausa": 0.9
   }
  ],
@@ -78,16 +78,6 @@
    -0.12,
    [
     0.5
-   ]
-  ],
-  [
-   "pop",
-   "r1",
-   "hacer",
-   -0.04,
-   [
-    300,
-    0.13
    ]
   ],
   [
@@ -322,7 +312,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -390,7 +380,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -400,7 +390,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -425,5 +415,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "cuenta atrás",
+ "entrada": "ojalá",
+ "cierre": "duda"
 }

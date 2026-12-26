@@ -17,20 +17,20 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "¿Con qué comparas a tu atleta? El récord lo tenía un hombre que nació sin dedos en el pie. ¡Y chutaba con ese!",
-   "sub": "¿*Con qué comparas* a|tu atleta?|El récord lo tenía un|hombre que nació *sin*|*dedos* en el pie.|Y *chutaba* con ese.",
+   "voz": "El récord de patada más larga lo tenía un hombre que nació sin dedos en el pie. Y chutaba con ese.",
+   "sub": "El récord de patada|más larga lo tenía un|hombre que nació *sin*|*dedos* en el pie.|Y *chutaba* con ese.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Tom Dempsey, mil novecientos setenta. Quedan dos segundos. Y su equipo pierde.",
-   "sub": "*Tom Dempsey*,|mil novecientos|*setenta*.|Quedan *dos segundos*.|Y su equipo *pierde*.",
+   "voz": "Tom Dempsey, en mil novecientos setenta. Quedan dos segundos, y su equipo pierde.",
+   "sub": "*Tom Dempsey*,|en mil novecientos|*setenta*.|Quedan *dos segundos*,|y su equipo *pierde*.",
    "pausa": 0.4
   },
   {
    "k": "r3",
    "voz": "La portería está a casi cincuenta y ocho metros. Nadie había metido una así.",
-   "sub": "La portería está|a casi *cincuenta y*|*ocho metros*.|*Nadie* había metido|una así.",
+   "sub": "La portería está a|casi *cincuenta y ocho*|*metros*.|*Nadie* había metido|una así.",
    "pausa": 0.4
   },
   {
@@ -41,8 +41,8 @@
   },
   {
    "k": "r5",
-   "voz": "Nadie lo superó... ¡en cuarenta y tres años!",
-   "sub": "Nadie lo superó|en *cuarenta y tres*|años.",
+   "voz": "Nadie lo superó en cuarenta y tres años.",
+   "sub": "Nadie lo superó en|*cuarenta y tres* años.",
    "pausa": 0.45
   },
   {
@@ -54,7 +54,7 @@
   {
    "k": "r7",
    "voz": "Nadie lo comparó con un pie normal. Imagínate medir así a tu paciente: contra sí mismo.",
-   "sub": "Nadie lo comparó|con *un pie normal*.|*Imagínate* medir así|a *tu paciente*:|contra *sí mismo*.",
+   "sub": "Nadie lo comparó con|*un pie normal*.|*Imagínate* medir así a|*tu paciente*:|contra *sí mismo*.",
    "pausa": 0.42
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas.",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Cada día,|*una historia* para los|que trabajamos con|deportistas.",
+   "voz": "Síguenos. Cada día, una historia para los que trabajamos con deportistas.",
+   "sub": "*Síguenos*.|Cada día,|*una historia* para los|que trabajamos con|deportistas.",
    "pausa": 0.9
   }
  ],
@@ -370,7 +370,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -380,7 +380,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -405,5 +405,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "contradicción",
+ "entrada": "imagínate",
+ "cierre": "historia"
 }

@@ -18,56 +18,56 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Preparador, ¿tu atleta te lo cuenta todo? Este escuchó cómo se le rompía la pierna. Y le quedaban... ¡doscientos metros!",
-   "sub": "Preparador,|¿tu atleta *te lo*|*cuenta todo*?|Este escuchó cómo se|le *rompía la pierna*.|Y le quedaban|*doscientos metros*.",
+   "voz": "En plena carrera oyó cómo se le rompía la pierna. Le quedaban doscientos metros. Y siguió.",
+   "sub": "En plena carrera oyó|cómo se le *rompía la*|*pierna*.|Le quedaban|*doscientos metros*.|Y *siguió*.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Londres, dos mil doce. Manteo Mitchell corre el relevo de Estados Unidos. A mitad de su vuelta, se le parte el peroné.",
-   "sub": "Londres,|dos mil doce.|*Manteo Mitchell*|corre el relevo|de *Estados Unidos*.|A mitad|de su vuelta,|se le parte|*el peroné*.",
+   "voz": "Era Londres, en dos mil doce. Manteo Mitchell corría el relevo de Estados Unidos, y a mitad de su vuelta se le parte el peroné.",
+   "sub": "Era Londres,|en dos mil doce.|*Manteo Mitchell*|corría el relevo de|*Estados Unidos*,|y a mitad de su|vuelta se le parte *el*|*peroné*.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Si se para, su equipo está fuera. Así que aprieta los dientes... ¡y acaba la vuelta!",
-   "sub": "Si se para,|su equipo está|*fuera*.|Así que aprieta|los dientes|y *acaba la vuelta*.",
+   "voz": "Si se para, su equipo está fuera. Así que aprieta los dientes y acaba la vuelta.",
+   "sub": "Si se para,|su equipo está *fuera*.|Así que aprieta los|dientes y *acaba la*|*vuelta*.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Se clasifican. Y al día siguiente, el equipo gana la plata.",
-   "sub": "Se clasifican.|Y al día siguiente,|el equipo gana|*la plata*.",
+   "voz": "Se clasifican, y al día siguiente el equipo gana la plata.",
+   "sub": "Se clasifican,|y al día siguiente el|equipo gana *la plata*.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "Pero hay algo de antes. Unos días antes, se había resbalado en unas escaleras. Y no le dio importancia.",
-   "sub": "Pero hay algo de|antes. Unos días|antes, se había|*resbalado* en unas|escaleras.|Y no le dio|*importancia*.",
+   "voz": "Lo que casi nadie cuenta es lo de antes. Unos días antes se había resbalado en unas escaleras, y no le dio importancia.",
+   "sub": "Lo que casi nadie|cuenta es lo de|antes. Unos días|antes se había|*resbalado* en unas|escaleras,|y no le dio|*importancia*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Tu atleta también se calla esas cosas. No es nada, un golpe. Y tú te enteras... tarde.",
-   "sub": "Tu atleta también *se*|*calla* esas cosas.|No es nada,|*un golpe*.|Y tú te enteras|*tarde*.",
+   "voz": "¿Te suena? Eso que un atleta se calla porque es solo un golpe, y del que tú te enteras tarde.",
+   "sub": "¿Te suena?|Eso que un atleta *se*|*calla* porque es solo|*un golpe*,|y del que tú te|enteras *tarde*.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate que te lo marca ese mismo día, y que a ti te salta el aviso.",
-   "sub": "*Imagínate* que te|lo marca|*ese mismo día*,|y que a ti te salta|*el aviso*.",
+   "voz": "Ojalá te lo marcara ese mismo día, y a ti te saltara el aviso.",
+   "sub": "Ojalá te lo marcara|*ese mismo día*,|y a ti te saltara *el*|*aviso*.",
    "pausa": 0.42
   },
   {
    "k": "r8",
-   "voz": "CLUTCH",
-   "sub": "Por eso hemos|creado *Clutch*.",
+   "voz": "CLUTCH:10",
+   "sub": "Que *no se te escape*|nada.|Por eso existe *Clutch*.",
    "pausa": 0.42
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta dolor: ¡te damos gratis la herramienta para seguir el dolor de tus pacientes!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *DOLOR*:|te damos gratis la|herramienta para|*seguir el dolor* de|tus pacientes.",
+   "voz": "¿Llevas a alguien así? Síguenos, y comenta dolor: te damos gratis la herramienta para seguir el dolor de tus pacientes.",
+   "sub": "¿Llevas a alguien|así? *Síguenos*,|y comenta *DOLOR*:|te damos gratis la|herramienta para|*seguir el dolor* de|tus pacientes.",
    "pausa": 0.9
   }
  ],
@@ -79,16 +79,6 @@
    -0.12,
    [
     0.5
-   ]
-  ],
-  [
-   "pop",
-   "r1",
-   "Escuchó",
-   -0.04,
-   [
-    300,
-    0.13
    ]
   ],
   [
@@ -295,7 +285,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -353,7 +343,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -363,7 +353,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -388,5 +378,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "en plena acción",
+ "entrada": "ojalá",
+ "cierre": "ficha"
 }

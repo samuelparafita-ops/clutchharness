@@ -17,56 +17,56 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "¿Comparas a tu paciente con los demás? Mira esto. Tardó más del doble... ¡y lo aplaudieron como a un campeón!",
-   "sub": "¿Comparas a tu|paciente *con los*|*demás*? Mira esto.|Tardó más del *doble* y|lo *aplaudieron* como a|un *campeón*.",
+   "voz": "Tardó más del doble que los mejores. Y el público lo aplaudió como a un campeón.",
+   "sub": "Tardó más del *doble*|que los mejores.|Y el público lo|*aplaudió* como a un|*campeón*.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Sídney, año dos mil. Eric Moussambani había entrenado en la piscina de un hotel. Nunca había visto una de cincuenta metros.",
-   "sub": "Sídney, año *dos mil*.|*Eric Moussambani*|había entrenado|en la piscina|de *un hotel*.|Nunca había visto|una de|*cincuenta metros*.",
+   "voz": "En Sídney, en el año dos mil, Eric Moussambani llegó a los Juegos entrenando en la piscina de un hotel. Nunca había visto una de cincuenta metros.",
+   "sub": "En Sídney,|en el año *dos mil*,|*Eric Moussambani*|llegó a los Juegos|entrenando en la|piscina de *un hotel*.|Nunca había visto una|de *cincuenta metros*.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Los otros dos de su serie hicieron salida nula. Le tocó nadar... ¡solo!",
-   "sub": "Los otros dos|de su serie|hicieron *salida nula*.|Le tocó nadar *solo*.",
+   "voz": "Los otros dos de su serie hicieron salida nula, así que le tocó nadar solo.",
+   "sub": "Los otros dos de su|serie hicieron *salida*|*nula*, así que le tocó|nadar *solo*.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Un minuto, y cincuenta y dos segundos. Los mejores bajaban de cincuenta.",
-   "sub": "*Un minuto*|y *cincuenta y dos*|segundos.|Los mejores|bajaban de *cincuenta*.",
+   "voz": "Acabó en un minuto y cincuenta y dos segundos, cuando los mejores bajaban de cincuenta.",
+   "sub": "Acabó en *un minuto* y|*cincuenta y dos*|segundos,|cuando los mejores|bajaban de *cincuenta*.",
    "pausa": 0.4
   },
   {
    "k": "r5",
-   "voz": "Pero años después, hizo cincuenta y siete. ¡La mitad!",
-   "sub": "Pero años después|hizo *cincuenta y siete*.|*La mitad*.",
+   "voz": "Pero años después hizo cincuenta y siete. Casi la mitad.",
+   "sub": "Pero años después|hizo *cincuenta y*|*siete*. Casi *la mitad*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Contra los demás, el último. Contra sí mismo... ¡una barbaridad!",
-   "sub": "Contra los demás,|*el último*.|Contra *sí mismo*,|una *barbaridad*.",
+   "voz": "Contra los demás, era el último. Contra sí mismo, una barbaridad.",
+   "sub": "Contra los demás,|era *el último*.|Contra *sí mismo*,|una *barbaridad*.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "¿Y tú, con qué comparas cada test? Imagínate ver cómo está hoy tu paciente, al lado de cómo estaba hace dos meses.",
-   "sub": "¿Y tú, *con qué*|*comparas* cada test?|*Imagínate* ver cómo|está *hoy* tu paciente,|al lado de cómo|estaba *hace dos*|*meses*.",
+   "voz": "¿Y si cada test de tu paciente se comparara así? Cómo está hoy, al lado de cómo estaba hace dos meses.",
+   "sub": "¿Y si cada test de tu|paciente se comparara|así? Cómo está *hoy*,|al lado de cómo|estaba *hace dos*|*meses*.",
    "pausa": 0.42
   },
   {
    "k": "r8",
-   "voz": "CLUTCH",
-   "sub": "Por eso hemos|creado *Clutch*.",
+   "voz": "CLUTCH:7",
+   "sub": "Con *Clutch*,|lo ves|*de un vistazo*.",
    "pausa": 0.42
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
+   "voz": "Síguenos, y mándaselo a ese compañero que tiene que verlo. Y comenta acceso: te damos treinta días gratis, para probarlo con tus pacientes.",
+   "sub": "*Síguenos*,|y mándaselo a ese|compañero que tiene|que verlo.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
    "pausa": 0.9
   }
  ],
@@ -292,7 +292,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -360,7 +360,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -370,7 +370,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -395,5 +395,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "contradicción",
+ "entrada": "y si",
+ "cierre": "compártelo"
 }

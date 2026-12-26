@@ -17,44 +17,44 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Si readaptas isquios, escucha esto. Tenía diecinueve años. Y él mismo dice que... nunca volvió a ser el mismo.",
-   "sub": "Si readaptas *isquios*,|escucha esto.|Tenía *diecinueve*|*años*. Y él mismo dice|que *nunca* volvió a|ser el mismo.",
+   "voz": "Tenía diecinueve años, un Mundial y todo por delante. Y él mismo dice que nunca volvió a ser el mismo.",
+   "sub": "Tenía *diecinueve*|*años*, un Mundial y|todo por delante.|Y él mismo dice que|*nunca* volvió a ser el|mismo.",
    "pausa": 0.35
   },
   {
    "k": "r2",
-   "voz": "Michael Owen. Con dieciocho, había dejado sentada a media Argentina en un Mundial.",
-   "sub": "*Michael Owen*.|Con *dieciocho*,|había dejado sentada|a *media Argentina*|en un Mundial.",
+   "voz": "Era Michael Owen. Con dieciocho había dejado sentada a media Argentina en un Mundial.",
+   "sub": "Era *Michael Owen*.|Con *dieciocho* había|dejado sentada a|*media Argentina* en un|Mundial.",
    "pausa": 0.4
   },
   {
    "k": "r3",
-   "voz": "Abril del noventa y nueve. Esprinta en Leeds... y se rompe el isquio.",
-   "sub": "Abril|del *noventa y nueve*.|Esprinta en Leeds|y se rompe|*el isquio*.",
+   "voz": "En abril del noventa y nueve, esprinta en Leeds y se rompe el isquio.",
+   "sub": "En abril del *noventa*|*y nueve*,|esprinta en Leeds y|se rompe *el isquio*.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Él cuenta que no se rehabilitó bien. Y que se quedó con la mitad de fuerza en una pierna.",
-   "sub": "Él cuenta que|*no se rehabilitó bien*.|Y que se quedó|con *la mitad*|de fuerza|en una pierna.",
+   "voz": "Él cuenta que no se rehabilitó bien, y que se quedó con la mitad de fuerza en una pierna.",
+   "sub": "Él cuenta que *no se*|*rehabilitó bien*,|y que se quedó con *la*|*mitad* de fuerza en|una pierna.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "El coche seguía corriendo. Pero después llegó la ingle. Y después, el muslo.",
-   "sub": "El coche|*seguía corriendo*.|Pero después llegó|*la ingle*.|Y después,|*el muslo*.",
+   "voz": "El coche seguía corriendo. Pero después llegó la ingle, y después el muslo.",
+   "sub": "El coche *seguía*|*corriendo*.|Pero después llegó *la*|*ingle*, y después *el*|*muslo*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Tú lo has visto: una pierna no te avisa de que va a medias. Hay que preguntárselo a las dos.",
-   "sub": "Tú lo has visto:|una pierna *no te*|*avisa* de que va a|medias. Hay que|*preguntárselo* a las|dos.",
+   "voz": "Una pierna no te avisa de que va a medias. Hay que preguntárselo a las dos.",
+   "sub": "Una pierna *no te*|*avisa* de que va a|medias. Hay que|*preguntárselo* a las|dos.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate ver la diferencia en cada test. Y ver cómo se cierra.",
-   "sub": "*Imagínate* ver|*la diferencia*|en cada test.|Y ver cómo|*se cierra*.",
+   "voz": "¿Cuándo fue la última vez que viste la diferencia en un test, y cómo se cierra semana a semana?",
+   "sub": "¿Cuándo fue la última|vez que viste *la*|*diferencia* en un|test, y cómo *se*|*cierra* semana a|semana?",
    "pausa": 0.42
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta asimetria: ¡te damos gratis la calculadora de asimetría!",
-   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ASIMETRIA*:|te damos gratis la|calculadora de|*asimetría*.",
+   "voz": "Si eres de los que miden, síguenos. Y comenta asimetria: te damos gratis la calculadora de asimetría.",
+   "sub": "Si eres de los que|miden, *síguenos*.|Y comenta *ASIMETRIA*:|te damos gratis la|calculadora de|*asimetría*.",
    "pausa": 0.9
   }
  ],
@@ -265,7 +265,7 @@
   [
    "piano",
    "r7",
-   "Imagínate",
+   "",
    -0.05,
    [
     659,
@@ -313,7 +313,7 @@
   [
    "pop",
    "r9",
-   "fisio",
+   "síguenos",
    -0.04,
    [
     480,
@@ -323,7 +323,7 @@
   [
    "golpe",
    "r9",
-   "preparador",
+   "síguenos",
    -0.03,
    [
     0.45
@@ -348,5 +348,8 @@
     0.45
    ]
   ]
- ]
+ ],
+ "gancho": "cita",
+ "entrada": "cuándo fue",
+ "cierre": "prueba"
 }
