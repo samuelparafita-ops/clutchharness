@@ -12,7 +12,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Se llama Santi Cazorla, y una infección se le había comido ocho centímetros del tendón de Aquiles. | Una cinta métrica se estira junto al tendón hasta el 8 |
 | Los médicos le dijeron que, si volvía a pasear con su hijo por el jardín, ya podía darse por satisfecho. | Un padre y un niño andando por el jardín, de espaldas |
 | Pero él siguió con su fisio, de diez de la mañana a once de la noche. Y más de seiscientos días después, volvió a jugar con el Villarreal. | El jardín se vuelve césped de estadio y se encienden los focos |
-| Eso es lo que sale en las noticias. Lo que no sale es ese martes en el que tu paciente te mira y te dice: esto no avanza. | Un calendario enorme; un martes gris en medio |
+| Eso es lo que cuentan las noticias. Lo que nunca sale es ese martes en el que tu paciente te dice que no avanza. | Un calendario enorme; un martes gris en medio |
 | Imagínate abrir su ficha y enseñarle dónde estaba hace dos meses y dónde está hoy, en la misma pantalla. | Captura real: evolución de los tests en la ficha |
 | Deja de imaginártelo. Se llama Clutch. | Logo |
 | Síguenos, que mañana hay otra historia como esta. Y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve. | Seguir, el comentario y la herramienta |

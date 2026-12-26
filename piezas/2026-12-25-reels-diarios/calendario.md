@@ -4,7 +4,7 @@ Generado por `montar.py`: no editar a mano. Las historias están en `historias.p
 
 | Fecha | Día | Protagonista | Gancho | Cómo lleva a Clutch | Palabra | Estado | Tipo de gancho | Entrada a Clutch | Cierre |
 |---|---|---|---|---|---|---|---|---|---|
-| 26/12 | sábado | Santi Cazorla | Este futbolista jugó con un trozo de su brazo en el tobillo. Y es literal. | El paciente al que le dijeron que no volvería necesita ver que avanza: evolución en su ficha | VUELTA | Guion escrito | dato imposible | imagínate | mañana |
+| 26/12 | sábado | Santi Cazorla | Este futbolista jugó con un trozo de su brazo en el tobillo. Y es literal. | El paciente al que le dijeron que no volvería necesita ver que avanza: evolución en su ficha | VUELTA | Vídeo hecho | dato imposible | imagínate | mañana |
 | 27/12 | domingo | Eric Moussambani | Tardó más del doble que los mejores. Y el público lo aplaudió como a un campeón. | Comparar cada test con el suyo anterior, no con el de otro | ACCESO | Guion escrito | contradicción | y si | compártelo |
 | 28/12 | lunes |  | El martes, otra vez en la camilla (isquio) |  | SIGUENOS | De Samu |  |  |  |
 | 29/12 | martes | Manteo Mitchell | En plena carrera oyó cómo se le rompía la pierna. Le quedaban doscientos metros. Y siguió. | El golpe que nadie te cuenta: que lo marque ese día y te salte el aviso | DOLOR | Guion escrito | en plena acción | ojalá | ficha |

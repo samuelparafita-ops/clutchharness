@@ -1,5 +1,6 @@
 #!/bin/bash
 # Desde la carpeta de un reel con voz/hecho y voz/mus: cuadra tiempos, monta el audio, exporta, revisa y guarda una copia. bash ../../motor/acabar.sh nombre-corto [soloaudio]
+exec 9>/tmp/acabar.lock; flock 9 # nunca dos montajes a la vez: se pisan los archivos
 set -eo pipefail; M=$(cd "$(dirname "$0")" && pwd); N=clutch-reel-$1; D=$(basename "$PWD")
 /tmp/tts/q/bin/python $M/cuadrar.py | grep REVISAR || true
 [ -f musica.wav ] || cp musica_11.wav musica.wav

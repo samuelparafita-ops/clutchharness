@@ -1,4 +1,4 @@
-import torch,copy,sys,re,unicodedata,json,difflib,numpy as np,soundfile as sf,librosa
+import os,torch,copy,sys,re,unicodedata,json,difflib,numpy as np,soundfile as sf,librosa
 from qwen_tts import Qwen3TTSModel
 from faster_whisper import WhisperModel
 from transformers import Wav2Vec2ForCTC
@@ -91,7 +91,9 @@ def relato(TR,p,seeds,PZ):
             while i1<len(q)-1 and q[i1]: i1+=1
             PZ[f['k']]=round(float(np.clip((i1-i0)/200,.3,.8)),2)
         else: h=len(ws);cort=len(w)/sr;PZ[f['k']]=.5
-        k=f['k'];t0=ini if j else 0;W_=[(x[0],round(max(0,x[1]-t0),2),round(x[2]-t0,2)) for x in ws[(0 if not j else h0):h]];sf.write(f'voz/{k}.wav',w[int(t0*sr):int(cort*sr)],sr);json.dump(W_,open(f'voz/{k}.json','w'),ensure_ascii=False);ini=cort;h0=h
+        k=f['k'];t0=ini if j else 0;W_=[(x[0],round(max(0,x[1]-t0),2),round(x[2]-t0,2)) for x in ws[(0 if not j else h0):h]];sf.write(f'voz/{k}.wav',w[int(t0*sr):int(cort*sr)],sr);json.dump(W_,open(f'voz/{k}.json','w'),ensure_ascii=False)
+        if os.path.exists(f'voz/{k}.oido'): os.remove(f'voz/{k}.oido') # lo de la toma anterior ya no vale
+        ini=cort;h0=h
     print('mejor',[f['k'] for f in TR],s,'%.2f'%sc,{f['k']:PZ[f['k']] for f in TR},flush=True)
 if __name__=='__main__' and sys.argv[1:2]==['relato']: # voz.py relato [semillas] [frase inicial del trozo, para repetir solo ese]
     import os,shutil

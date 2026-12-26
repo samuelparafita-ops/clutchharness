@@ -25,7 +25,7 @@ def ritmo(y,ts,mx=.42): # acorta los silencios de más de «mx» segundos y acel
     out.append(y[p:]);f=int(.006*SR)
     for x in out: x[:f]=x[:f]*np.linspace(0,1,f);x[-f:]=x[-f:]*np.linspace(1,0,f)
     ts=[(t-sum(max(0,min(t*SR,b)-a) for a,b in cut)/SR)/TEMPO for t in ts]
-    sf.write('/tmp/r.wav',np.concatenate(out),SR);subprocess.run(['ffmpeg','-y','-loglevel','error','-i','/tmp/r.wav','-af',f'atempo={TEMPO}','/tmp/r2.wav'],check=True);return sf.read('/tmp/r2.wav')[0],ts
+    sf.write('_r.wav',np.concatenate(out),SR);subprocess.run(['ffmpeg','-y','-loglevel','error','-i','_r.wav','-af',f'atempo={TEMPO}','_r2.wav'],check=True);return sf.read('_r2.wav')[0],ts
 def main():
     t=.12;V=[];W=[];G={}
     for k,x,gap in TXT:
