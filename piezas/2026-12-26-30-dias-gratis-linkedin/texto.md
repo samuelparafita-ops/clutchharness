@@ -32,11 +32,20 @@ Y al acabar decides si te quedas.
 
 Cómo conseguirlos:
 
-1. Entras en el enlace
-2. Rellenas el formulario
-3. Te escribo con tu acceso
+1. Comentas «ACCESO» en este post
+2. Te mando el formulario por privado
+3. Lo rellenas y te guardo tus 30 días
 
 El lanzamiento está previsto para el 21 de enero de 2027.
-Pídelo ya y te guardo tus 30 días.
+¿Quieres tus 30 días GRATIS?
 
-30 DÍAS GRATIS 👉 https://clutch-acceso.vercel.app
+Comenta «ACCESO» y te lo envío por privado 👇
+
+## Cómo se entrega (a mano)
+
+**Respuesta a cada comentario** (variar un poco la frase):
+> ¡Hecho! Te lo mando por privado. Si no te llega, escríbeme tú «ACCESO» y te lo paso.
+
+**Mensaje privado:**
+> Aquí tienes el formulario para tus 30 días gratis de Clutch: https://clutch-acceso.vercel.app
+> Rellénalo y te escribo con tu acceso. El lanzamiento está previsto para el 21 de enero de 2027.
