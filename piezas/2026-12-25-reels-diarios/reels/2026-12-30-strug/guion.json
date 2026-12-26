@@ -1,0 +1,405 @@
+{
+ "nombres": "Kerri Strug. Atlanta. Estados Unidos.",
+ "palabra": "ACCESO",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "evolucion": "evolucion.png",
+  "dat": "dat.png",
+  "ficha": "ficha.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, tense pizzicato strings and clicking digital scoreboard blips, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 112,
+  "tono": "E minor",
+  "segundos": 48
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Saltó con el tobillo lesionado para darle el oro a su país. Y resulta que no hacía falta.",
+   "sub": "Saltó con el tobillo|*lesionado* para darle|*el oro* a su país.|Y resulta que *no*|*hacía falta*.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Atlanta, mil novecientos noventa y seis. Kerri Strug se hace daño en su primer salto.",
+   "sub": "Atlanta,|mil novecientos|*noventa y seis*.|*Kerri Strug* se hace|daño en su *primer*|*salto*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Cree que el equipo necesita otro. Así que cojea, vuelve y salta.",
+   "sub": "Cree que el equipo|necesita *otro*.|Así que cojea,|vuelve *y salta*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r4",
+   "voz": "Oro para Estados Unidos, y una de las imágenes más famosas de los Juegos.",
+   "sub": "*Oro* para Estados|Unidos, y una de las|imágenes *más famosas*|de los Juegos.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r5",
+   "voz": "Pero al hacer las cuentas, ganaban también sin ese salto. En aquel momento, nadie lo sabía seguro.",
+   "sub": "Pero al hacer *las*|*cuentas*,|ganaban también *sin*|*ese salto*.|En aquel momento,|*nadie lo sabía*|seguro.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "El dato no llegó a tiempo. Y cuando falta el dato, casi siempre se fuerza.",
+   "sub": "El dato no llegó a|*tiempo*.|Y cuando falta el|dato, casi siempre *se*|*fuerza*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Piensa en la próxima vez. Con el dolor y los tests de tu atleta delante, ¿le dirías: venga, otra?",
+   "sub": "Piensa en la próxima|vez. Con *el dolor* y|*los tests* de tu|atleta delante,|¿le dirías:|*venga, otra*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH:8",
+   "sub": "*Tú* pones el criterio.|*Clutch* te pone|los datos *delante*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "Si decidir así es tu día a día, síguenos. Y comenta acceso: te damos treinta días gratis, para probarlo con tus pacientes.",
+   "sub": "Si decidir así es tu|día a día,|*síguenos*.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "tobillo",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "noventa",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "Kerri",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "primer",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "otro",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "Oro",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "más",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "las",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "sin",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "nadie",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "los",
+   -0.05,
+   [
+    880,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "venga",
+   -0.05,
+   [
+    1046,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "síguenos",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "ACCESO",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ],
+ "gancho": "giro final",
+ "entrada": "piensa",
+ "cierre": "duda"
+}

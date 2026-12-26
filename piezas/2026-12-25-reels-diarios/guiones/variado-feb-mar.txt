@@ -1,0 +1,206 @@
+# Segunda vuelta del 26-12 (Fabián, 9:04): el gancho no nombra siempre a fisios, preparadores y readaptadores. Cada reel lleva su tipo de gancho, su entrada a Clutch y su cierre, y no se repiten de un día al siguiente.
+# Sustituyen a las frases de febrero.txt y marzo.txt con ese número. Los nombres de fisios y médicos no se dicen nunca. Al montarlos: comprobar cada dato con su fuente y grabar con «voz.py relato».
+# @fecha | gancho | entrada a Clutch | cierre
+@2027-02-01 | escena | imagínate | orilla
+1: Su rival subió al podio olímpico con un pin de España en la mano. Y no era de su país.
+5: Tú no puedes prometer que no vuelva a pasar. Ni a ella, ni a tu paciente.
+6: Pero sí puedes saber qué había cumplido, antes de darle el sí.
+7: Imagínate tenerlo con fecha y con número. Y no solo con buenas sensaciones.
+@2027-02-02 | cuenta atrás | ojalá | duda
+1: Queda un minuto y veintidós segundos, y ganan de doce. ¿Lo sentarías?
+6: Pero antes de esa jugada, nadie tenía el resultado. Tú tampoco lo tienes con tu jugador.
+7: Ojalá tuvieras al menos lo otro: cuánto lleva encima, y cómo ha llegado hoy.
+@2027-02-03 | titular extremo | y si | equipo
+1: La mejor jugadora del mundo se rompió la rodilla el día antes de la Eurocopa.
+2: Alexia Putellas. Cinco de julio de dos mil veintidós.
+7: ¿Y si todos los que tocan esa rodilla leyerais lo mismo? Y no la versión que recuerda cada uno.
+@2027-02-04 | cifra | te imaginas | perfil
+1: Dos ligamentos rotos en Nochebuena. Y al año siguiente, se quedó a nueve yardas del récord.
+5: Y te va a decir: ¿y yo, en ocho meses y medio?
+6: Tú ya sabes qué contestar. Él no es Peterson, y las semanas no miden una pierna.
+7: La fuerza, sí. ¿Te imaginas enseñársela, test a test?
+@2027-02-05 | dato imposible | lo suyo sería | orilla
+1: Estuvo novecientos cuarenta y un días sin jugar. Y el peor no fue el primero.
+6: Tú conoces ese día. El trescientos. Cuando parece que no pasa nada.
+7: Lo suyo sería poder enseñarle, justo ese día, que sí está pasando.
+@2027-02-06 | escena | directa | escalón
+1: Quedaban unos minutos de partido, y el estadio entero se puso en pie para verle entrar.
+6: Fíjate en lo que hizo su equipo. No lo puso de titular en una final. Unos minutos, con el partido hecho.
+7: La vuelta no es una puerta, son escalones. Y el siguiente de tu paciente tiene que estar escrito en algún sitio.
+@2027-02-07 | cuenta atrás | depende de ti | duda
+1: Se rompe el cruzado y quiere competir en nueve días. ¿Tú qué harías?
+6: Y tú, ¿qué le habrías dicho?
+7: A veces no decides tú. Pero sí depende de ti que decida con todo delante. Y que quede escrito.
+@2027-02-08 | escena absurda | imagínate | perfil
+1: Viajó a Belgrado para que le pusieran placenta de caballo en la pierna.
+5: El truco siempre es más emocionante que lo que haces tú.
+6: Preguntar, medir, y mirar la semana entera.
+7: Es aburrido. Y mucho más barato que un vuelo a Belgrado. Imagínate tenerlo todo en una pantalla.
+@2027-02-09 | titular extremo | te imaginas | mentira
+1: Le pidió a su médico que le cortara las piernas. Y nadie en la grada sabía cuánto le dolía.
+6: ¿Cuánto aguanta tu paciente sin decírtelo? A lo mejor hoy es un tres. Y el mes pasado, un uno.
+7: Un número suelto no te dice nada. ¿Te imaginas ver la línea entera?
+@2027-02-10 | contradicción | directa | prueba
+1: Fue el último en clasificarse. Y ganó la final.
+6: Si te quedas solo con el test de ayer, ese día lo descartas tú.
+@2027-02-11 | dato imposible | ojalá | ficha
+1: Este portero terminó la final con el cuello roto. Y no lo sabía.
+7: La primera respuesta no siempre es la buena. Ojalá tuvieras escrito lo que te dijo cada día.
+@2027-02-12 | en plena acción | y si | perfil
+1: En pleno salto, dejó de saber dónde estaba el suelo.
+7: No llevaba nada roto, así que no lo habrías visto en una prueba. ¿Y si tu atleta te lo contara antes de entrenar?
+@2027-02-13 | escena absurda | te gustaría | casa
+1: Se rompió el menisco preparando el baño de sus hijas.
+7: Y tú te enteras el jueves, si te lo cuenta. ¿Te gustaría saberlo ese mismo día?
+@2027-02-14 | en plena acción | directa | ficha
+1: Esa mañana murió su hermana. Esa tarde salió a competir, y se cayó.
+7: Tu paciente también trae cosas que no se miden. Apúntalas. Cambian cómo le hablas.
+@2027-02-15 | cita | y si | equipo
+1: Avisaron por escrito. Y aun así, dos jugadores se lesionaron igual.
+7: Médico, fisio y preparador. ¿Os habláis? ¿Y si los tres leyerais lo mismo?
+@2027-02-16 | contradicción | piensa | papeles
+1: Entró al campo a atender a un jugador. Y le costó el puesto.
+7: Algún día te van a preguntar a ti: ¿por qué lo paraste? Piensa dónde tienes escrita la respuesta.
+@2027-02-17 | objeto | te imaginas | perfil
+1: Detrás del gol más importante de España hay un DVD.
+2: Andrés Iniesta, abril de dos mil diez. Más de doscientos cuarenta días de baja en año y medio. Y se rompe otra vez.
+3: La peor. No quería saber nada.
+7: Un paciente también tiene días así. ¿Te imaginas enseñarle su propia película? De dónde viene, y por dónde va.
+@2027-02-18 | contradicción | imagínate | equipo
+1: Eran los más rápidos del mundo. Y perdieron porque se les cayó un palo.
+6: Tu paciente también es un relevo. Del cirujano a ti. De ti, al siguiente.
+@2027-02-19 | escena | ojalá | compártelo
+1: Marcó dos goles, y se fue corriendo a abrazar a uno que no sale en la foto.
+6: El público vio los goles. Tú habrías mirado al hombre del chándal.
+7: Tu trabajo casi nunca sale en la foto. Ojalá, al menos, quede escrito.
+@2027-02-20 | contradicción | cuánto tardas | tiempo
+1: Son los mejores del mundo. Y barren su propio vestuario.
+6: Tu escoba son las notas. La sesión de mañana. El paciente que te falta por preparar.
+7: No es la parte bonita del trabajo. ¿Cuánto tardas en hacerla? ¿Y si fuera la mitad?
+@2027-02-21 | escena absurda | imagínate | perfil
+1: Un hospital llamó a Ferrari para pedirle ayuda con sus pacientes.
+7: Pasar un paciente también se entrena. Imagínate que nada dependa de tu memoria.
+@2027-02-22 | en plena acción | te gustaría | duda
+1: Todos dijeron que sí, que podía jugar. Y se rompió.
+6: Se puede decidir bien, y que salga mal. Tú lo sabes.
+7: Entonces te preguntan en qué te basaste. ¿Te gustaría tenerlo a un toque?
+@2027-02-23 | cifra | directa | alarma
+1: Le dieron la extremaunción. Cuarenta y dos días después, estaba en la pista.
+7: Volver es valiente, y decir hoy no, también. Pero para decirlo, hacen falta sus datos delante.
+@2027-02-24 | contradicción | imagínate | receta
+1: Se cayó en la última vuelta. Y ganó la carrera.
+7: Imagínate verlo así con tu atleta, y no tocarle el plan por un martes malo.
+@2027-02-25 | cifra | y si | perfil
+1: La herida se le cerró en unas semanas. Tardó más de dos años en volver.
+6: Tú también lo has visto: la rodilla perfecta, y no se atreve a saltar.
+7: Pregúntale también eso. ¿Y si vieras la respuesta semana a semana?
+@2027-02-26 | misterio | ojalá | duda
+1: Nadie sabía si iba a salir del túnel. Y salió, cojeando.
+7: Tu paciente no juega una séptima final, juega el domingo con los amigos. Ojalá supieras cómo está, antes de que salga del túnel.
+@2027-02-27 | dato imposible | te imaginas | prueba
+1: Saltó tan lejos, que el aparato de medir se quedó corto.
+7: Con tu atleta sí puedes saberlo. ¿Te imaginas ver qué le sobra, y qué le falta?
+@2027-02-28 | contradicción | imagínate | compártelo
+1: Se retiró del deporte. Cuatro años después, era campeona olímpica.
+7: Con tu paciente no te quedes con la foto de un día. Imagínate enseñarle la línea.
+@2027-03-01 | cifra | directa | perfil
+1: Cinco esguinces en veintiséis partidos. Todos le miraban el tobillo.
+2: Era Stephen Curry, antes de ser Stephen Curry.
+6: El tobillo se quejaba. El trabajo estaba en otro sitio. Y tú lo sabes.
+@2027-03-02 | titular extremo | y si | ficha
+1: Contaba los segundos que tardaba en llegar al baño. A gatas.
+7: Tu paciente te cuenta el dolor de la consulta. ¿Y si vieras también el de las tres de la mañana?
+@2027-03-03 | escena absurda | te gustaría | libreta
+1: En mitad del partido, este jugador se tumbaba en el suelo, delante de todos.
+7: Todo el mundo tiene su truco. ¿Te gustaría tenerlo apuntado, y no preguntárselo cada vez?
+@2027-03-04 | cuenta atrás | lo suyo sería | escalón
+1: Peroné roto en febrero. Y el Mundial empieza en junio.
+7: Llegó por poco. Y para llegar por poco, lo suyo sería saber cada semana por dónde va.
+@2027-03-05 | escena | imagínate | elige
+1: Por culpa de este pie, un país entero aprendió el nombre de un hueso.
+6: A tu paciente también le opinan el cuñado, el vestuario, y un vídeo de internet.
+7: Le convence el que se lo enseña. Imagínate abrir su ficha y que vea cómo va de verdad.
+@2027-03-06 | escena absurda | directa | receta
+1: El triple más famoso de la historia lo ensayó tumbado en el suelo.
+7: En el día grande sale lo que programaste un martes cualquiera. Por eso hay que tenerlo todo registrado.
+@2027-03-07 | en plena acción | te imaginas | compártelo
+1: Un hombre saltó a la carretera para arrancarle el dorsal. Y ella siguió corriendo.
+7: Antes de decirle a alguien que no puede, mides qué puede. ¿Te imaginas verlo crecer, test a test?
+@2027-03-08 | contradicción | y si | orilla
+1: El Aquiles roto, treinta y dos años, y todos lo dieron por acabado. Todos menos él.
+7: A tu paciente también le ponen fecha de caducidad. ¿Y si le enseñaras sus números, y no los de la media?
+@2027-03-09 | cifra | cuándo fue | perfil
+1: Esperó un año entero para volver. Y duró cuatro jugadas.
+7: La fecha es lo que te preguntan siempre. ¿Pero cuándo fue la última vez que tuviste escrito lo que tiene que cumplir?
+@2027-03-10 | reto | imagínate | elige
+1: Te dan a elegir: operarte, o cortarte la punta del dedo. ¿Qué haces?
+7: El tuyo también elige con prisa. Imagínate que ve lo que elige. Y que queda apuntado.
+@2027-03-11 | contradicción | directa | orilla
+1: Rótula rota, con treinta y siete años. Un año después, era campeón del mundo.
+7: Quien solo miró su edad, se lo perdió. Lo que había que mirar era cómo iba, semana a semana.
+@2027-03-12 | dato imposible | ojalá | mentira
+1: Jugó seis meses sin ligamento cruzado. Y levantó la copa.
+6: Pero él lo sabía. Su equipo lo sabía. Y decidieron seguir.
+7: ¿Y tu paciente? Se hincha después de entrenar, y te lo cuenta a la semana siguiente. Ojalá lo supieras esa noche.
+@2027-03-13 | escena absurda | te gustaría | casa
+1: Ganó el maratón olímpico. Había hecho una parte en coche.
+7: Tu paciente te dice que ha hecho los ejercicios. ¿Todos? ¿Te gustaría saberlo, sin hacer de policía?
+@2027-03-14 | cifra | imagínate | perfil
+1: Entró el primero en el estadio. Y tardó diez minutos en llegar a la meta.
+7: Tu atleta también llega a la meta como sea. Imagínate repartirle bien los kilómetros, antes.
+@2027-03-15 | contradicción | y si | duda
+1: Faltó a veintidós partidos. Y fue el mejor de la final.
+7: Parar porque no puede más no es lo mismo que haberlo previsto. ¿Y si lo vieras venir en su semana?
+@2027-03-16 | objeto | directa | elige
+1: En el acta oficial del partido, su entrenador escribió una sola palabra: viejo.
+6: Descansar al que está bien es lo más difícil de explicar. Lo has vivido.
+7: Cuesta menos si puedes enseñar por qué. Y para eso, necesitas su semana delante.
+@2027-03-17 | escena | te imaginas | equipo
+1: Lloró en el césped, lesionado. Una hora después, era el segundo entrenador.
+7: El que peor lo pasa es el que se queda fuera. ¿Te imaginas que ninguno desaparezca de tu vista?
+@2027-03-18 | dato imposible | ojalá | sillas
+1: Terminó el maratón en cincuenta y cuatro años. Y no es una errata.
+7: Hay pacientes que también se van un día, sin decir nada. Ojalá te enteraras esa misma semana.
+@2027-03-19 | contradicción | directa | cuentas
+1: No estaban lesionados. Y los pararon justo antes de los playoffs.
+7: ¿Cuánto lleva tu atleta esta semana? Eso hay que saberlo, y no imaginárselo.
+@2027-03-20 | dato imposible | imagínate | perfil
+1: Nadó la final olímpica sin ver nada. Y batió el récord del mundo.
+7: Cuando algo falla, sale lo que le has hecho repetir. Imagínate tenerlo programado, sesión a sesión.
+@2027-03-21 | cifra | te gustaría | prueba
+1: Operado de la rodilla el cinco de junio. Oro olímpico el cuatro de agosto.
+5: Tu paciente lo va a ver. Y te lo va a preguntar.
+7: ¿Te gustaría enseñarle en qué punto está él, y qué le falta para el siguiente?
+@2027-03-22 | misterio | imagínate | compártelo
+1: Aquella noche suspendieron el partido, porque nadie podía seguir jugando.
+7: Eso es lo que ves tú. Imagínate guardarlo todo, y un día, enseñárselo.
+@2027-03-23 | objeto | directa | ficha
+1: Jugó toda su vida con un casco, por algo que pasó en el primer minuto.
+2: Petr Čech, octubre de dos mil seis. Sale a por un balón, y una rodilla le da en la cabeza.
+@2027-03-24 | escena absurda | y si | perfil
+1: El campeón llegó tarde a la salida. Y perdió el Tour antes de empezar.
+7: ¿Y a ti, cuánto se te va buscando un papel, un mensaje, un Excel? ¿Y si estuviera en un solo sitio?
+@2027-03-25 | contradicción | te imaginas | sillas
+1: Iba el último. Se cayeron todos. Y ganó el oro.
+7: Tuvo suerte, y llevaba ocho años yendo a los Juegos. ¿Te imaginas ver quién sigue viniendo, y quién empieza a fallar?
+@2027-03-26 | escena absurda | ojalá | casa
+1: Se perdió el Mundial por un bote de colonia.
+7: La escalera, la mudanza, el perro. Ojalá te lo apuntaran, y tú lo vieras.
+@2027-03-27 | cifra | imagínate | prueba
+1: Ciento noventa y ocho jugadores salieron elegidos antes que él.
+5: Entonces, ¿no sirven? Sí. Para lo que miden.
+7: Mides a tu atleta para saber qué entrenar. No para ponerle techo. Imagínate verlo todo junto.
+@2027-03-28 | cita | y si | perfil
+1: Su médico le dio una posibilidad entre cien. Y se quedó con esa.
+7: Alguien tuvo que ser el primero, y alguien tuvo que apuntar cómo iba. ¿Y si, en tu caso, se apuntara solo?
+@2027-03-29 | en plena acción | imagínate | equipo
+1: Les faltaba el mejor. Y pusieron al novato en su sitio.
+6: Le salió, porque conocía el juego de los demás.
+7: Tu compañero no conoce a tu paciente. Imagínate que abre su ficha, y sabe por dónde va.
+@2027-03-30 | escena absurda | ojalá | cuentas
+1: No se lesionó en la pista. Se lesionó arreglándole la entrada a su madre.
+6: A tu atleta le mides la carga del gimnasio. ¿Y la del sábado en el jardín?
+7: Ojalá te lo dijera él, al día siguiente. Con un número.
+@2027-03-31 | cuenta atrás | imagínate | mañana
+1: Minuto noventa y dos, con cuarenta y ocho segundos. Media Lisboa ya estaba celebrando.
+7: Tu paciente también va a tener su minuto noventa y dos. Imagínate tener guardado todo lo que hicisteis hasta entonces.

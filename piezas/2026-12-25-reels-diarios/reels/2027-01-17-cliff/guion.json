@@ -1,0 +1,395 @@
+{
+ "nombres": "Cliff Young. Sídney. Melbourne.",
+ "palabra": "SESION",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "tool": "t-sesion.png",
+  "app-semana": "app-semana.png",
+  "app-sesion": "app-sesion.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, dusty banjo, slow stomp and night crickets ambience pads, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 96,
+  "tono": "G major",
+  "segundos": 55
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Un granjero de sesenta y un años se apunta a una carrera de ochocientos setenta y cinco kilómetros. Y les gana a todos.",
+   "sub": "Un granjero de|*sesenta y un años* se|apunta a una carrera|de *ochocientos*|*setenta y cinco*|kilómetros.|Y les gana a *todos*.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Cliff Young llegó con botas de trabajo, y contra profesionales.",
+   "sub": "*Cliff Young* llegó con|*botas de trabajo*,|y contra|*profesionales*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Salen todos, y él se queda atrás, arrastrando los pies.",
+   "sub": "Salen todos,|y él se queda *atrás*,|arrastrando los pies.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Pero esa noche los demás durmieron. Y Cliff no.",
+   "sub": "Pero esa noche los|demás *durmieron*.|Y Cliff *no*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Ganó, con diez horas de ventaja. Y repartió casi todo el premio.",
+   "sub": "*Ganó*, con *diez horas*|de ventaja.|Y repartió *casi todo*|el premio.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "No copió el ritmo de nadie, encontró el suyo. ¿Mandar a tu atleta no dormir? Ni se te ocurra.",
+   "sub": "No copió el ritmo de|nadie, *encontró el*|*suyo*. ¿Mandar a tu|atleta *no dormir*?|Ni se te ocurra.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Pero imagínate que cada uno de tus atletas tuviera un plan hecho a su medida.",
+   "sub": "Pero *imagínate* que|cada uno de tus|atletas tuviera un|plan hecho *a su*|*medida*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH:6",
+   "sub": "Se llama *Clutch*.|Y la hemos hecho|*para ti*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "Síguenos, y mándaselo a ese compañero que tiene que verlo. Y comenta sesion: te damos gratis la herramienta para montar sesiones.",
+   "sub": "*Síguenos*,|y mándaselo a ese|compañero que tiene|que verlo.|Y comenta *SESION*:|te damos gratis la|herramienta para|*montar sesiones*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "sesenta",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "ochocientos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "setenta",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Cliff",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "botas",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "profesionales",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "atrás",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "durmieron",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "Ganó",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "diez",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "casi",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "imagínate",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "síguenos",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "SESION",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ],
+ "gancho": "escena absurda",
+ "entrada": "imagínate",
+ "cierre": "compártelo"
+}

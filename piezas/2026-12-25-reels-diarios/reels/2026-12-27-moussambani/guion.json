@@ -1,0 +1,402 @@
+{
+ "nombres": "Eric Moussambani. Sídney.",
+ "palabra": "ACCESO",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "evolucion": "evolucion.png",
+  "dat": "dat.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, playful marimba and bubbling plucked synth ostinato, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 104,
+  "tono": "D minor",
+  "segundos": 48
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Tardó más del doble que los mejores. Y el público lo aplaudió como a un campeón.",
+   "sub": "Tardó más del *doble*|que los mejores.|Y el público lo|*aplaudió* como a un|*campeón*.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "En Sídney, en el año dos mil, Eric Moussambani llegó a los Juegos entrenando en la pizina de un hotel. Nunca había visto una de cincuenta metros.",
+   "sub": "En Sídney,|en el año *dos mil*,|*Eric Moussambani*|llegó a los Juegos|entrenando en la|piscina de *un hotel*.|Nunca había visto una|de *cincuenta metros*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Los otros dos de su serie hicieron salida nula, así que le tocó nadar solo.",
+   "sub": "Los otros dos de su|serie hicieron *salida*|*nula*, así que le tocó|nadar *solo*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Acabó en un minuto y cincuenta y dos segundos, cuando los mejores bajaban de cincuenta.",
+   "sub": "Acabó en *un minuto* y|*cincuenta y dos*|segundos,|cuando los mejores|bajaban de *cincuenta*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r5",
+   "voz": "Pero años después hizo cincuenta y siete. Casi la mitad.",
+   "sub": "Pero años después|hizo *cincuenta y*|*siete*. Casi *la mitad*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Contra los demás, era el último. Contra sí mismo, una barbaridad.",
+   "sub": "Contra los demás,|era *el último*.|Contra *sí mismo*,|una *barbaridad*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "¿Y si cada test de tu paciente se comparara así? Cómo está hoy, al lado de cómo estaba hace dos meses.",
+   "sub": "¿Y si cada test de tu|paciente se comparara|así? Cómo está *hoy*,|al lado de cómo|estaba *hace dos*|*meses*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH:7",
+   "sub": "Con *Clutch*,|lo ves|*de un vistazo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "Síguenos, y mándaselo a ese compañero que tiene que verlo. Y comenta acceso: te damos treinta días gratis, para probarlo con tus pacientes.",
+   "sub": "*Síguenos*,|y mándaselo a ese|compañero que tiene|que verlo.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "más",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "como",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "dos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "Eric",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "cincuenta",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "salida",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "solo",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "cincuenta",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "cincuenta",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "barbaridad",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "hoy",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "hace",
+   -0.05,
+   [
+    880,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "síguenos",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "ACCESO",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ],
+ "gancho": "contradicción",
+ "entrada": "y si",
+ "cierre": "compártelo"
+}

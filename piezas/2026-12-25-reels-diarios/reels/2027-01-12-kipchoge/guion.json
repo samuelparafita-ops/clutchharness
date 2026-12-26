@@ -1,0 +1,388 @@
+{
+ "nombres": "Eliud Kipchoge.",
+ "palabra": "ACCESO",
+ "anchoHerramienta": 850,
+ "silencio": "r6",
+ "capturas": {
+  "dat": "dat.png",
+  "evolucion": "evolucion.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, warm kalimba, hand percussion and rolling acoustic pulse, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 112,
+  "tono": "F major",
+  "segundos": 48
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "El mejor maratoniano de su época tiene un secreto. Y lo escribe a mano.",
+   "sub": "El *mejor maratoniano*|de su época tiene un|secreto.|Y lo escribe *a mano*.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Eliud Kipchoge empezó en dos mil tres, y llegó a juntar dieciocho cuadernos.",
+   "sub": "*Eliud Kipchoge* empezó|en *dos mil tres*,|y llegó a juntar|*dieciocho cuadernos*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Apunta los kilómetros, claro. Pero también los masajes, los ejercicios y hasta las zapatillas.",
+   "sub": "Apunta *los*|*kilómetros*,|claro. Pero también|*los masajes*,|*los ejercicios* y|hasta *las zapatillas*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "No lo hace para recordar una carrera. Lo hace para poder mirar atrás.",
+   "sub": "No lo hace para|*recordar* una carrera.|Lo hace para poder|*mirar atrás*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Y él lleva un atleta. ¿Cuántos llevas tú? ¿Veinte? ¿Cuarenta?",
+   "sub": "Y él lleva *un* atleta.|¿Cuántos llevas tú?|¿*Veinte*?|¿*Cuarenta*?",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Imagínate el cuaderno de cada paciente, ordenado solo. Y encontrar aquel test de noviembre en dos toques.",
+   "sub": "*Imagínate* el cuaderno|de *cada paciente*,|ordenado *solo*.|Y encontrar aquel|test de *noviembre* en|*dos toques*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "CLUTCH:1",
+   "sub": "*Deja* de imaginártelo.|Se llama *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: te damos treinta días gratis, para probarlo con tus pacientes.",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Eliud",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "dos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "dieciocho",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "Los",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "las",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "recordar",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "mirar",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "Veinte",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "Cuarenta",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r6",
+   "Imagínate",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r6",
+   "cada",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r6",
+   "solo",
+   -0.05,
+   [
+    880,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r6",
+   "noviembre",
+   -0.05,
+   [
+    1046,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r6",
+   "dos",
+   -0.05,
+   [
+    1046,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r8",
+   "síguenos",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r8",
+   "ACCESO",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ],
+ "gancho": "secreto",
+ "entrada": "imagínate",
+ "cierre": "perfil"
+}

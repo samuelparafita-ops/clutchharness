@@ -1,0 +1,412 @@
+{
+ "nombres": "Tom Dempsey.",
+ "palabra": "SIGUENOS",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "evolucion": "evolucion.png",
+  "dat": "dat.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, marching band snare, gritty blues guitar and stomp, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 102,
+  "tono": "E minor",
+  "segundos": 50
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "El récord de patada más larga lo tenía un hombre que nació sin dedos en el pie. Y chutaba con ese.",
+   "sub": "El récord de patada|más larga lo tenía un|hombre que nació *sin*|*dedos* en el pie.|Y *chutaba* con ese.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Tom Dempsey, en mil novecientos setenta. Quedan dos segundos, y su equipo pierde.",
+   "sub": "*Tom Dempsey*,|en mil novecientos|*setenta*.|Quedan *dos segundos*,|y su equipo *pierde*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "La portería está a casi cincuenta y ocho metros. Nadie había metido una así.",
+   "sub": "La portería está a|casi *cincuenta y ocho*|*metros*.|*Nadie* había metido|una así.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "... ¡Dentro!",
+   "sub": "*Dentro.*",
+   "pausa": 1.3
+  },
+  {
+   "k": "r5",
+   "voz": "Nadie lo superó en cuarenta y tres años.",
+   "sub": "Nadie lo superó en|*cuarenta y tres* años.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Dijeron que su bota le daba ventaja. Y él contestó: prueba tú. Con dos segundos.",
+   "sub": "Dijeron que *su bota*|le daba ventaja.|Y él contestó:|*prueba tú*.|Con *dos segundos*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Nadie lo comparó con un pie normal. Imagínate medir así a tu paciente: contra sí mismo.",
+   "sub": "Nadie lo comparó con|*un pie normal*.|*Imagínate* medir así a|*tu paciente*:|contra *sí mismo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH:4",
+   "sub": "Nos *faltaba*|algo así.|Y creamos *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "Síguenos. Cada día, una historia para los que trabajamos con deportistas.",
+   "sub": "*Síguenos*.|Cada día,|*una historia* para los|que trabajamos con|deportistas.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "sin",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "con",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Tom",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "setenta",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "dos",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "pierde",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "cincuenta",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "ocho",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "Nadie",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "Dentro",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "cuarenta",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "prueba",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "dos",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "Imagínate",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "síguenos",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "Síguenos",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "una",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ],
+ "gancho": "contradicción",
+ "entrada": "imagínate",
+ "cierre": "historia"
+}

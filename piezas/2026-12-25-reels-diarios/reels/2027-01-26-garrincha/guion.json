@@ -1,0 +1,345 @@
+{
+ "nombres": "Garrincha. Pelé. Brasil.",
+ "palabra": "SIGUENOS",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "ficha": "ficha.png",
+  "dat": "dat.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, brazilian samba percussion, cavaquinho and warm bass, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 118,
+  "tono": "D major",
+  "segundos": 47
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Tenía una pierna seis centímetros más corta que la otra. Y ganó dos Mundiales.",
+   "sub": "Tenía una pierna *seis*|*centímetros* más corta|que la otra.|Y ganó *dos Mundiales*.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "A Garrincha se le torcían las dos rodillas hacia el mismo lado. Eran piernas torcidas de verdad.",
+   "sub": "A *Garrincha* se le|torcían las dos|rodillas hacia *el*|*mismo lado*.|Eran piernas *torcidas*|de verdad.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Los médicos no le veían futuro.",
+   "sub": "Los médicos *no le*|*veían* futuro.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Pero en la banda, nadie sabía por dónde iba a salir.",
+   "sub": "Pero en la banda,|*nadie sabía* por dónde|iba a salir.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Con Pelé y él juntos, Brasil no perdió ni un partido.",
+   "sub": "Con *Pelé* y él juntos,|Brasil *no perdió* *ni*|*un partido*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Nadie le enderezó. Lo pusieron donde sus piernas eran una ventaja.",
+   "sub": "Nadie *le enderezó*.|Lo pusieron donde sus|piernas eran *una*|*ventaja*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Un libro te dice cómo es un cuerpo normal. Lo que nadie te da escrito es cómo es el de tu paciente.",
+   "sub": "Un libro te dice cómo|es *un cuerpo normal*.|Lo que nadie te da|escrito es cómo es el|de *tu paciente*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH:3",
+   "sub": "Para eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "Síguenos si trabajas con lesiones. Cada día, una historia que puedes usar en consulta.",
+   "sub": "*Síguenos* si trabajas|con lesiones.|Cada día,|*una historia* que|puedes usar en|consulta.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "seis",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "dos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Garrincha",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "nadie",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "Pelé",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "una",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "nadie",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "síguenos",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "Síguenos",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "una",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ],
+ "gancho": "dato imposible",
+ "entrada": "directa",
+ "cierre": "historia"
+}

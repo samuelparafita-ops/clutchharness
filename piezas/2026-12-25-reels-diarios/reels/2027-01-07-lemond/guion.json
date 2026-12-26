@@ -1,0 +1,383 @@
+{
+ "nombres": "Greg LeMond. Tour de Francia.",
+ "palabra": "ASIMETRIA",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "tool": "t-simetria.png",
+  "criterios": "criterios.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, ticking stopwatch groove, analog arpeggio and french electro bass, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 122,
+  "tono": "F minor",
+  "segundos": 53
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Ganó el Tour de Francia con treinta perdigones dentro del cuerpo.",
+   "sub": "Ganó el Tour de|Francia con *treinta*|*perdigones* dentro del|cuerpo.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "A Greg LeMond le habían disparado por accidente, en una cacería. Dos se quedaron junto al corazón.",
+   "sub": "A *Greg LeMond* le|habían disparado *por*|*accidente*,|en una cacería.|Dos se quedaron junto|*al corazón*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Dos años después, llega a la última etapa. Va segundo, a cincuenta segundos.",
+   "sub": "Dos años después,|llega a la *última*|*etapa*. Va *segundo*,|a *cincuenta segundos*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Pide que no le canten los tiempos. Y gana el Tour por ocho segundos.",
+   "sub": "Pide que *no le canten*|los tiempos.|Y gana el Tour por|*ocho segundos*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Ocho segundos, después de tres semanas. A ojo, eso es un empate.",
+   "sub": "Ocho segundos,|después de *tres*|*semanas*.|A ojo, eso es *un*|*empate*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Con dos piernas pasa igual: a simple vista son idénticas, hasta que las mides.",
+   "sub": "Con dos piernas pasa|igual: *a simple vista*|son idénticas,|hasta que *las mides*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "¿Te imaginas ver esa diferencia en cada test, sin sacar la calculadora?",
+   "sub": "¿Te imaginas ver esa|diferencia *en cada*|*test*, sin sacar *la*|*calculadora*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH:7",
+   "sub": "Con *Clutch*,|lo ves|*de un vistazo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "Si eres de los que miden, síguenos. Y comenta asimetria: te damos gratis la calculadora de asimetría.",
+   "sub": "Si eres de los que|miden, *síguenos*.|Y comenta *ASIMETRIA*:|te damos gratis la|calculadora de|*asimetría*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Greg",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "por",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "última",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "segundo",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "cincuenta",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "ocho",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "tres",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "dos",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "las",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "síguenos",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "ASIMETRIA",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ],
+ "gancho": "dato imposible",
+ "entrada": "te imaginas",
+ "cierre": "prueba"
+}

@@ -1,0 +1,411 @@
+{
+ "nombres": "Gianmarco Tamberi. Barshim. Tokio. Río.",
+ "palabra": "VUELTA",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "tool": "t-vuelta.png",
+  "criterios": "criterios.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, uplifting italian piano, handclaps and rising strings, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 116,
+  "tono": "C major",
+  "segundos": 49
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Se rompió el tobillo. Y en la escayola escribió su próximo destino.",
+   "sub": "Se rompió *el tobillo*.|Y en la escayola|escribió *su próximo*|*destino*.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Gianmarco Tamberi era favorito, y faltaban tres semanas para los Juegos de Río.",
+   "sub": "*Gianmarco Tamberi* era|*favorito*,|y faltaban *tres*|*semanas* para los|Juegos de *Río*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Le dijeron que quizá no volvería a competir.",
+   "sub": "Le dijeron que *quizá*|no volvería a|*competir*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Y él escribió: camino a Tokio. Faltaban cuatro años.",
+   "sub": "Y él escribió:|*camino a Tokio*.|Faltaban *cuatro años*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Tokio. Empata con Barshim, su amigo. ¿Podemos tener dos oros? Podían.",
+   "sub": "*Tokio*.|Empata con *Barshim*,|su amigo.|¿Podemos tener *dos*|*oros*? *Podían*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Y allí, en la pista, estaba la escayola.",
+   "sub": "Y allí, en la pista,|estaba *la escayola*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "¿Te imaginas que tu paciente también viera el destino, y las paradas que hay antes?",
+   "sub": "¿Te imaginas que *tu*|*paciente* también|viera *el destino*,|y *las paradas* que hay|antes?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH:8",
+   "sub": "*Tú* pones el criterio.|*Clutch* te pone|los datos *delante*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve.",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Gianmarco",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "favorito",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "tres",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "Río",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "quizá",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "competir",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "camino",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "cuatro",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "Tokio",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "Barshim",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "dos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "Podían",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "las",
+   -0.05,
+   [
+    1046,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "síguenos",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "VUELTA",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ],
+ "gancho": "objeto",
+ "entrada": "te imaginas",
+ "cierre": "perfil"
+}

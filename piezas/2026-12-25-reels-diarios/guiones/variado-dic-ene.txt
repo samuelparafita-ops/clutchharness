@@ -1,0 +1,299 @@
+# Segunda vuelta del 26-12 (Fabián, 9:04): originalidad. El gancho NO nombra siempre a fisios, preparadores y readaptadores: atrae la historia y, dentro, el problema de su trabajo.
+# De un día al siguiente cambian el tipo de gancho, las palabras, la entrada a Clutch, la frase de Clutch y el cierre. Frases más largas y enlazadas, para que la voz suene hablada.
+# @fecha | gancho | entrada a Clutch | cierre | frase de Clutch (frases-clutch.json). Lo demás, como en pro.py. Los nombres de fisios y médicos no se dicen nunca.
+@2026-12-26 | dato imposible | imagínate | mañana | 1
+r1: Este futbolista jugó con un trozo de *su brazo* en *el tobillo*. Y es *literal*.
+r2: Se llama *Santi Cazorla*, y una infección se le había comido *[ocho~8] centímetros* del tendón de Aquiles.
+r3: Los médicos le dijeron que, si volvía a *pasear* con su hijo por el jardín, ya podía darse por *satisfecho*.
+r4: Pero él siguió con *su fisio*, de *diez de la mañana* a *once de la noche*. Y más de *[seiscientos~600] días* después, *volvió* a jugar con el Villarreal.
+r4> Con=Villarreal
+r5: Eso es lo que cuentan las noticias. Lo que nunca sale es ese *martes* en el que tu paciente te dice que *no avanza*.
+r5> no=avanza
+r6: *Imagínate* abrir su ficha y enseñarle dónde estaba *hace dos meses* y dónde está *hoy*, en la *misma pantalla*.
+@2026-12-27 | contradicción | y si | compártelo | 7
+r1: Tardó más del *doble* que los mejores. Y el público lo *aplaudió* como a un *campeón*.
+r1> aplaudieron=aplaudió
+r2: En Sídney, en el año *dos mil*, *Eric Moussambani* llegó a los Juegos entrenando en la [pizina~piscina] de *un hotel*. Nunca había visto una de *cincuenta metros*.
+r3: Los otros dos de su serie hicieron *salida nula*, así que le tocó nadar *solo*.
+r4: Acabó en *un minuto* y *cincuenta y dos* segundos, cuando los mejores bajaban de *cincuenta*.
+r5: Pero años después hizo *cincuenta y siete*. Casi *la mitad*.
+r6: Contra los demás, era *el último*. Contra *sí mismo*, una *barbaridad*.
+r7: ¿Y si cada test de tu paciente se comparara así? Cómo está *hoy*, al lado de cómo estaba *hace dos meses*.
+@2026-12-28 | escena | lo suyo sería | libreta | 4
+r1: En plena pista le pusieron un *vídeo de despedida*. Y nueve meses después, ganó un torneo con una *cadera de metal*.
+r2: Es *Andy Murray*, en Australia, en dos mil *diecinueve*. Llevaba *veinte meses* con dolor de cadera, y acababa de perder en *cinco sets*.
+r3: Pero lo que más impresiona no es el tenis. Es que contó que le dolía hasta *ponerse los calcetines*.
+r4: Dos semanas después *se opera*. Le ponen una pieza *de metal*, y en *marzo* ya cuenta que la cadera *no le duele*.
+r5: Y en *octubre* levanta la copa en *Amberes*, y se echa *a llorar*.
+r6: Tus pacientes hablan *igual*. No te dicen que les duele *un seis*. Te dicen que no pueden *coger a su hijo*, o *atarse los cordones*.
+r7: Lo suyo sería apuntar *esa frase* el primer día, y volver a leérsela cuando *el dolor* haya bajado.
+@2026-12-29 | en plena acción | ojalá | perfil | 10
+r1: En plena carrera oyó cómo se le *rompía la pierna*. Le quedaban *doscientos metros*. Y *siguió*.
+r2: Era Londres, en dos mil doce. *Manteo Mitchell* corría el relevo de *Estados Unidos*, y a mitad de su vuelta se le parte *el peroné*.
+r3: Si se para, su equipo está *fuera*. Así que aprieta los dientes y *acaba la vuelta*.
+r4: Se clasifican, y al día siguiente el equipo gana *la plata*.
+r5: Lo que casi nadie cuenta es lo de antes. Unos días antes se había *resbalado* en unas escaleras, y no le dio *importancia*.
+r6: ¿Te suena? Eso que un atleta *se calla* porque es solo *un golpe*, y del que tú te enteras *tarde*.
+r7: Ojalá te lo marcara *ese mismo día*, y a ti te saltara *el aviso*.
+@2026-12-30 | giro final | piensa | duda | 8
+r1: Saltó con el tobillo *lesionado* para darle *el oro* a su país. Y resulta que *no hacía falta*.
+r2: Atlanta, mil novecientos *noventa y seis*. *Kerri Strug* se hace daño en su *primer salto*.
+r3: Cree que el equipo necesita *otro*. Así que cojea, vuelve *y salta*.
+r4: *Oro* para Estados Unidos, y una de las imágenes *más famosas* de los Juegos.
+r5: Pero al hacer *las cuentas*, ganaban también *sin ese salto*. En aquel momento, *nadie lo sabía* seguro.
+r6: El dato no llegó a *tiempo*. Y cuando falta el dato, casi siempre *se fuerza*.
+r7: Piensa en la próxima vez. Con *el dolor* y *los tests* de tu atleta delante, ¿le dirías: *venga, otra*?
+@2026-12-31 | contradicción | te gustaría | equipo | 9
+r1: En los resultados pone que *no terminó*. Y fue la carrera que puso a *todo* el estadio *de pie*.
+r2: En Barcelona, en el *noventa y dos*, en la semifinal de cuatrocientos metros, a *Derek Redmond* se le rompe *el isquio*.
+r3: Se levanta y sigue, a la *pata coja*. Y entonces *un hombre* salta de la grada y aparta a los jueces.
+r4: Era *su padre*. Llegaron *juntos*.
+r5: Pero había mucho antes de esa carrera: *ocho operaciones*, y unos Juegos perdidos *minuto y medio* antes de salir.
+r6: *Todo eso* también lo trae quien entra en tu consulta. Y muchas veces te lo cuenta en *un minuto*, mientras preparas la camilla.
+r7: ¿Te gustaría tener *su historia entera* en la ficha? Y poder mandarla *ordenada* a quien la necesite: el médico, el club, o el siguiente compañero.
+@2027-01-01 | misterio | imagínate | orilla | 6
+r1: Se rindió a *un paso* de conseguirlo, porque *no veía* la orilla.
+r2: Es California, en mil novecientos *cincuenta y dos*, y *Florence Chadwick* lleva *casi dieciséis horas* nadando.
+r3: Hay niebla, hay frío, hay *tiburones*. Y delante, *nada*. Pide que *la saquen*.
+r4: Y ya en la barca se entera de que le faltaba *una milla*, como mucho.
+r5: Lo dijo ella: si hubiera visto *tierra*, quizá lo habría *conseguido*. Dos meses después volvió, y *llegó*.
+r6: Así se abandona también *un tratamiento*. En la *semana diez* le sigue molestando, y no sabe *cuánto le queda*.
+r7: *Imagínate* enseñarle *la orilla*: de dónde salió, dónde está *hoy* y *qué le falta*.
+@2027-01-02 | titular extremo | lo suyo sería | perfil | 8
+r1: Le dijeron que quizá había que *amputarle la pierna*. Después de eso, ganó *tres anillos* de la NBA.
+r2: *Shaun Livingston*, en dos mil siete, cae mal después de *una bandeja*, y la rodilla se le rompe *casi entera*.
+r3: *Cruzado anterior*, *cruzado posterior*, *menisco* y *ligamento interno*. Todo en *una jugada*.
+r4: Tuvo que volver a *aprender a andar*.
+r5: Tardó *dieciséis meses* en volver a hacer cosas de baloncesto. Y *ocho años* en ser *campeón*.
+r6: Una lesión así *no se sube* mirando arriba. Se sube sabiendo *qué escalón* toca hoy.
+r7: Lo suyo sería que los dos vierais *en qué fase* está, y *qué le falta* para la siguiente.
+@2027-01-03 | cuenta atrás | cuánto tardas | taller | 6
+r1: Un tiburón le *arrancó el brazo*. Veintiséis días después, estaba *otra vez* en el agua.
+r2: *Bethany Hamilton* tenía *trece años*, y perdió más de *la mitad* de la sangre.
+r3: Con *un solo brazo*, no podía pasar *la ola* como los demás.
+r4: Así que cambiaron *la tabla*, y le pusieron *un asa*.
+r5: El mismo deporte y la *misma ola*, con un detalle *distinto*.
+r6: Cuando un ejercicio *no le va* a alguien, los buenos no lo quitan: *lo adaptan*.
+r6> adaptas=adaptan
+r7: La pega es el tiempo. ¿Y si tuvieras tus ejercicios *guardados*, y montaras la sesión *a su medida* en un momento?
+@2027-01-04 | cifra | y si | cuentas | 10
+r1: Con *dieciocho años*, jugó *setenta y tres partidos* en una temporada. *Setenta y tres*.
+r2: Es *Pedri*. Barcelona, *selección*, Eurocopa y *Juegos Olímpicos*, y en el mismo verano.
+r3: Fueron más de *cuatro mil* minutos.
+r4: En septiembre se rompe *el isquio*. Vuelve, y a los *tres días*, *otra vez*.
+r5: ¿Fue por *los partidos*? Nadie puede asegurarlo. Pero una torre así *hay que mirarla*.
+r6: Y no hace falta ser Pedri. Piensa en el que vuelve de vacaciones, con el viaje encima, y el lunes quiere *recuperarlo todo*.
+r7: ¿Y si vieras lo que ha hecho *esta semana*, justo al lado de lo que *venía haciendo*?
+@2027-01-05 | en plena acción | imagínate | duda | 0
+r1: Se acaba de romper *el Aquiles*. Y en vez de irse al vestuario, se fue andando a tirar *dos tiros libres*.
+r2: Y metió *los dos*.
+r3: *Kobe Bryant* tenía *treinta y cuatro* años, y llevaba *siete partidos* jugando casi sin descanso: *cuarenta y seis* minutos, de cuarenta y ocho.
+r4: Sus compañeros estaban *preocupados*. Uno llegó a decir: tenemos que *protegerlo*.
+r5: O sea, que *todos lo veían*. Pero verlo no es lo mismo que *tenerlo delante* cuando hay que *decidir*.
+r6: *Imagínate* que existe un sitio donde ves *la carga de tu atleta*, *antes* de añadirle otra sesión.
+@2027-01-06 | escena absurda | directa | perfil | 2
+r1: Este hombre entrenaba con *su mujer* subida a *la espalda*. O eso cuentan. Y luego ganó *tres oros* en los mismos Juegos.
+r2: Era *Emil Zátopek*. Corría con *botas del ejército*, y llegó a hacer *cien series* de cuatrocientos en un día.
+r3: Helsinki, *cincuenta y dos*. Gana el *cinco mil*. Gana el *diez mil*. Y gana *el maratón*, que era el *primero* de su vida.
+r4: Y eso que los médicos le habían aconsejado *no competir*.
+r5: ¿Copiarías ese entrenamiento para *tu atleta*? Claro que no, porque esa es *la dosis* de otro.
+r6: A *cada uno* le toca lo suyo: *sus ejercicios*, su carga y *su semana*. Y todo eso tiene que caber en *algún sitio*.
+@2027-01-07 | dato imposible | te imaginas | prueba | 7
+r1: Ganó el Tour de Francia con *treinta perdigones* dentro del cuerpo.
+r2: A *Greg LeMond* le habían disparado *por accidente*, en una cacería. Dos se quedaron junto *al corazón*.
+r3: Dos años después, llega a la *última etapa*. Va *segundo*, a *cincuenta segundos*.
+r4: Pide que *no le canten* los tiempos. Y gana el Tour por *ocho segundos*.
+r5: Ocho segundos, después de *tres semanas*. A ojo, eso es *un empate*.
+r6: Con dos piernas pasa igual: *a simple vista* son idénticas, hasta que *las mides*.
+r7: ¿Te imaginas ver esa diferencia *en cada test*, sin sacar *la calculadora*?
+@2027-01-08 | reto | piensa | elige | 8
+r1: Tienes *diez pastillas*. Nueve te quitan el dolor de cabeza, y *una te mata*. ¿Te tomas una?
+r2: Eso le preguntó *el dueño* de los Bulls a *Michael Jordan*.
+r3: Se había roto *el pie* en su *tercer partido*. Quería volver, y los médicos hablaban de un *diez por ciento* de riesgo.
+r4: Jordan contestó: *depende* de lo que me duela *la cabeza*.
+r5: Volvió, con *los minutos contados*. Y ese abril le metió a Boston *sesenta y tres* puntos.
+r6: La pregunta nunca es *sí o no*. Es *cuánto*, y *cuándo* un poco más.
+r7: Piénsalo con tu próximo paciente. ¿Tienes escrito *qué tiene que cumplir* para subir al *siguiente nivel*?
+@2027-01-09 | contradicción | imagínate | historia | 4
+r1: No podía mover *las piernas* de rodilla para abajo. Y ganó una *medalla olímpica* a caballo.
+r2: *Lis Hartel* tuvo *la polio* con veintitrés años, y estando *embarazada*.
+r3: Tres años después ya *competía*, aunque la tenían que ayudar a *subir* al caballo.
+r4: Y en Helsinki, en el *cincuenta y dos*, ganó *la plata* compitiendo *contra hombres*.
+r5: No trabajó con lo que *le faltaba*. Trabajó con lo que *tenía*.
+r6: *Imagínate* empezar así una valoración: medir lo que hay *hoy*, y ver *cómo crece*.
+@2027-01-10 | cita | cuándo fue | prueba | 7
+r1: Tenía *diecinueve años*, un Mundial y todo por delante. Y él mismo dice que *nunca* volvió a ser el mismo.
+r2: Era *Michael Owen*. Con *dieciocho* había dejado sentada a *media Argentina* en un Mundial.
+r3: En abril del *noventa y nueve*, esprinta en Leeds y se rompe *el isquio*.
+r4: Él cuenta que *no se rehabilitó bien*, y que se quedó con *la mitad* de fuerza en una pierna.
+r5: El coche *seguía corriendo*. Pero después llegó *la ingle*, y después *el muslo*.
+r6: Una pierna *no te avisa* de que va a medias. Hay que *preguntárselo* a las dos.
+r7: ¿Cuándo fue la última vez que viste *la diferencia* en un test, y cómo *se cierra* semana a semana?
+@2027-01-11 | objeto | ojalá | papeles | 9
+r1: Esta *servilleta* se vendió por casi *un millón* de dólares. Y tiene escrita *una frase*.
+r2: Diciembre del dos mil. Un niño argentino de *trece años* está a punto de *no fichar* por el Barça.
+r3: Su familia quiere *un papel* firmado. Y *no hay papel*.
+r4: Así que un directivo coge *una servilleta*, y escribe que ficha a *Leo Messi*.
+r5: Al Barça le salió bien. ¿Y a ti? Apuntas *el peso* en una nota del móvil, *el dolor* en un wasap, y *el test* en un cajón.
+r6: Y el día que necesitas *una*, no sabes *en cuál* estaba.
+r7: Ojalá estuviera todo *en una sola ficha*, ¿no?
+@2027-01-12 | secreto | imagínate | perfil | 1
+r1: El *mejor maratoniano* de su época tiene un secreto. Y lo escribe *a mano*.
+r2: *Eliud Kipchoge* empezó en *dos mil tres*, y llegó a juntar *dieciocho cuadernos*.
+r3: Apunta *los kilómetros*, claro. Pero también *los masajes*, *los ejercicios* y hasta *las zapatillas*.
+r4: No lo hace para *recordar* una carrera. Lo hace para poder *mirar atrás*.
+r5: Y él lleva *un* atleta. ¿Cuántos llevas tú? ¿*Veinte*? ¿*Cuarenta*?
+r6: *Imagínate* el cuaderno de *cada paciente*, ordenado *solo*. Y encontrar aquel test de *noviembre* en *dos toques*.
+@2027-01-13 | en plena acción | y si | mentira | 10
+r1: Salió volando a *más de cien* por hora. Y *tres días* después, era *campeón olímpico*.
+r2: Nagano, *noventa y ocho*. Hermann Maier sale despedido, y cae *detrás de las redes*, en la nieve.
+r3: Se levanta y mueve *el dedo*, como diciendo: *estoy bien*.
+r4: Tenía golpeados *un hombro* y *una rodilla*. A los tres días, *oro*. A los seis, *otro*.
+r5: Es una historia *increíble*. Y un ejemplo *horrible*.
+r6: Porque la mentira que más se oye en una consulta es esa: *estoy bien*, dicha por alguien que *no lo está*.
+r7: ¿Y si te lo contara *con un número* después de cada sesión? Si va mal, te enteras *ese día*.
+@2027-01-14 | reto | directa | tiempo | 3
+r1: ¿Qué se puede hacer con *una hora* al día? Él hizo lo que *nadie* había hecho en la historia.
+r2: *Roger Bannister* estudiaba *Medicina*, y *no tenía* más tiempo.
+r3: Quería correr la milla en menos de *cuatro minutos*. Un muro que *nadie* había pasado.
+r4: Oxford, mayo del *cincuenta y cuatro*. *Tres minutos*, cincuenta y nueve *y cuatro* décimas.
+r5: Tú tampoco tienes toda la tarde. Tienes *tres cuartos de hora* con cada persona, y tienen que *servir*.
+r5> sirvan=servir
+r6: No los gastes montando la sesión desde cero. Abre una que *ya tienes hecha*, y ajústala *para él* en un momento.
+@2027-01-15 | objeto | te gustaría | elige | 8
+r1: Este papel *arrugado* se vendió por *un millón* de euros. Salió de *la media* de un portero.
+r2: Mundial de *dos mil seis*. Alemania y Argentina se la juegan *a penaltis*, y antes de cada tiro, *Jens Lehmann* saca algo de *la media*.
+r3: Eran *siete nombres*, y hacia dónde solían tirar. Salía de una base con *trece mil* penaltis.
+r4: El último lo tira *Cambiasso*. Y *no estaba* en la lista.
+r5: Lehmann mira el papel *igual*, mueve *la cabeza* y *lo para*.
+r6: Datos tiene todo el mundo. Lo importante no es tenerlos, es llevar encima el que *necesitas*.
+r7: ¿Te gustaría abrir la ficha de *tu paciente* y ver justo *lo que toca decidir*?
+@2027-01-16 | contradicción | y si | equipo | 7
+r1: Era uno de los *tres equipos* con menos dinero de la liga. Y ganó *veinte partidos* seguidos.
+r2: Oakland, *dos mil dos*. Billy Beane *no podía pagar* a las estrellas.
+r3: Así que miró *unos datos* que todos tenían delante y *casi nadie* usaba.
+r4: Fichó a jugadores que *nadie quería*, y ganó *ciento tres* partidos.
+r5: ¿Perdió después, en las *eliminatorias*? *Sí*. Los datos no te hacen *ganar siempre*. Te hacen *decidir mejor*.
+r6: Seguro que tú también tienes datos parados: en *una libreta*, en *un correo* o en *tu cabeza*.
+r7: ¿Y si los vieras *juntos*? Y pudieras comparar a tus atletas *de un vistazo*.
+@2027-01-17 | escena absurda | imagínate | compártelo | 6
+r1: Un granjero de *sesenta y un años* se apunta a una carrera de *ochocientos setenta y cinco* kilómetros. Y les gana a *todos*.
+r2: *Cliff Young* llegó con *botas de trabajo*, y contra *profesionales*.
+r3: Salen todos, y él se queda *atrás*, arrastrando los pies.
+r4: Pero esa noche los demás *durmieron*. Y Cliff *no*.
+r5: *Ganó*, con *diez horas* de ventaja. Y repartió *casi todo* el premio.
+r6: No copió el ritmo de nadie, *encontró el suyo*. ¿Mandar a tu atleta *no dormir*? Ni se te ocurra.
+r7: Pero *imagínate* que cada uno de tus atletas tuviera un plan hecho *a su medida*.
+@2027-01-18 | pregunta | te imaginas | ficha | 2
+r1: Le mandan *tres semanas* de muletas. ¿Y qué hace? Se va a jugar el *US Open*.
+r2: *Tiger Woods*, en dos mil ocho, tenía *dos fracturas* por estrés en la tibia, y *el cruzado* roto.
+r3: Jugó *noventa y un hoyos*, y se doblaba *de dolor*.
+r4: *Ganó*. Y ocho días después, *al quirófano*.
+r5: ¿Su equipo *lo sabía*? *Sí*. ¿Y tú? ¿Sabes lo que *se está callando* tu paciente?
+r6: ¿Te imaginas que lo marca *después de cada sesión*, y te salta *un aviso* si se pasa?
+@2027-01-19 | reto | imagínate | perfil | 10
+r1: Estos aviones volvían de la guerra *llenos de agujeros*. ¿Dónde pondrías *el blindaje*?
+r2: Donde hay *más agujeros*, ¿no? Pues *no*.
+r3: Abraham Wald, un *matemático*, se fijó en otra cosa: esos aviones *habían vuelto*.
+r4: La respuesta la tenían los que *faltaban*.
+r5: En una consulta pasa *igual*. Miras al que *se queja*, porque *está ahí*.
+r6: ¿Y el que dejó de venir hace *tres semanas* *sin decir nada*?
+r7: *Imagínate* que existe algo que te enseña por la mañana *quién se está yendo*. *Antes* de que se vaya.
+@2027-01-20 | burla | cuándo fue | historia | 4
+r1: Todos saltaban de cara, y él *de espaldas*. *Se rieron* de él... hasta que ganó.
+r2: Un periódico escribió que parecía *un pez*, dando saltos en *una barca*.
+r3: A *Dick Fosbury*, el salto normal *no le salía*. Así que fue *probando*, *centímetro* a centímetro.
+r4: Su entrenador *tampoco* lo veía, hasta que batió *el récord* de la universidad.
+r5: México, *sesenta y ocho*: *oro*. Y hoy, *casi todos* saltan como él.
+r6: No ganó por *ser raro*. Ganó porque iba *midiendo* lo que le funcionaba.
+r7: Y tú, con cada paciente, ¿podrías decir ahora mismo qué *le funciona*, y desde *cuándo*?
+@2027-01-21 | cifra | imagínate | ficha | 1
+r1: *Ocho puntos* en *nueve segundos*. Pierdes de seis, y *ganas*.
+r2: Madison Square Garden, *noventa y cinco*. Indiana pierde *de seis*, y ya *no queda nada*.
+r3: *Reggie Miller* mete *un triple*. *Roba* el balón y mete *otro*. *Empate*.
+r4: A *siete segundos* del final, *dos tiros libres*. *Dentro*.
+r5: En baloncesto, a eso se le llama ser *clutch*: *decidir bien* cuando *no queda tiempo*.
+r6: Y ese momento también existe en tu trabajo. *Un martes*, con el paciente delante y *diez minutos*.
+r7: Hoy sale una plataforma *para ese momento*. *Imagínate* tenerlo *todo* delante, *en una ficha*.
+@2027-01-22 | dato imposible | y si | alarma | 7
+r1: Ganó *Roland Garros* *sin sentir* un pie. Y ese mismo día dijo que *así no*.
+r2: París, *dos mil veintidós*. A *Rafa Nadal* le duermen *el pie*, para que *no duela*.
+r3: Y gana *la final*. Su título número *catorce* allí.
+r4: Pero lo dijo al terminar: así *no podía seguir*.
+r5: Porque apagar *la alarma* no apaga *el fuego*.
+r6: Cuando alguien te dice que ya *no le duele*, bien. Falta *la otra mitad*: ¿qué puede *hacer* hoy?
+r7: ¿Y si vieras *su dolor* y *lo que ya cumple*, juntos?
+@2027-01-23 | objeto | te imaginas | perfil | 8
+r1: Se rompió *el tobillo*. Y en la escayola escribió *su próximo destino*.
+r2: *Gianmarco Tamberi* era *favorito*, y faltaban *tres semanas* para los Juegos de *Río*.
+r3: Le dijeron que *quizá* no volvería a *competir*.
+r4: Y él escribió: *camino a Tokio*. Faltaban *cuatro años*.
+r5: *Tokio*. Empata con *Barshim*, su amigo. ¿Podemos tener *dos oros*? *Podían*.
+r6: Y allí, en la pista, estaba *la escayola*.
+r7: ¿Te imaginas que *tu paciente* también viera *el destino*, y *las paradas* que hay antes?
+@2027-01-24 | cuenta atrás | ojalá | duda | 10
+r1: Faltan *cinco días* para la mejor tarde de la historia del atletismo. Y se cae por *las escaleras*.
+r1> cayó=cae
+r2: Es *Jesse Owens*, en mil novecientos *treinta y cinco*. Le duele *la espalda*, y no sabe *si competir*.
+r3: Sale a la primera carrera, e *iguala* el récord del mundo.
+r4: Diez minutos después, salta *una sola vez*. *Récord* del mundo.
+r5: Y luego, *dos más*. Todo en unos *cuarenta y cinco minutos*.
+r6: Es una historia *preciosa*. ¿Sabes en cuántos pacientes sale *así*? *Nosotros tampoco*.
+r7: Ojalá supieras *antes de empezar* cómo *ha dormido*, cómo *está*, y si *le duele*.
+@2027-01-25 | contradicción | imagínate | prueba | 5
+r1: El hombre *más rápido* del mundo corre *torcido*. Y si lo arreglas, *no* corre más.
+r2: Unos investigadores miraron una carrera de *Usain Bolt* *paso a paso*.
+r3: Y encontraron que su pierna *derecha* golpea el suelo con *un trece por ciento* más de fuerza.
+r4: ¿Y si *lo enderezan*? Dijeron que *no iría más rápido* por eso.
+r5: Entonces, ¿las asimetrías *dan igual*? *No*. Depende de *quién* es, y de *cómo cambia*.
+r6: Un trece por ciento en Bolt *es Bolt*. En *tu paciente*, a los tres meses, es *una pregunta*.
+r7: *Imagínate* tener *esa cifra* en cada test, y *con su fecha*.
+@2027-01-26 | dato imposible | directa | historia | 3
+r1: Tenía una pierna *seis centímetros* más corta que la otra. Y ganó *dos Mundiales*.
+r2: A *Garrincha* se le torcían las dos rodillas hacia *el mismo lado*. Eran piernas *torcidas* de verdad.
+r3: Los médicos *no le veían* futuro.
+r4: Pero en la banda, *nadie sabía* por dónde iba a salir.
+r5: Con *Pelé* y él juntos, Brasil *no perdió* *ni un partido*.
+r6: Nadie *le enderezó*. Lo pusieron donde sus piernas eran *una ventaja*.
+r7: Un libro te dice cómo es *un cuerpo normal*. Lo que nadie te da escrito es cómo es el de *tu paciente*.
+r7> Imagínate=nadie
+@2027-01-27 | cuenta atrás | y si | perfil | 7
+r1: Tiene *cuarenta años*, el pie roto, y los médicos *no le dan* muchas esperanzas. Quedan unos Juegos, y *quiere ir*.
+r2: Es *Pau Gasol*. *Una fractura* por estrés en el pie izquierdo, y *quirófano*.
+r3: Llevaba desde *dos mil diecinueve* sin jugar *un partido*.
+r4: Hubo médicos que *no lo veían* claro. Él *siguió*.
+r5: En *dos mil veintiuno* volvió con *el Barça*, y ese verano jugó sus *quintos Juegos*.
+r6: Lo contó él: *seguí creyendo* que iba a *salir bien*.
+r7: Creer *ayuda*. ¿Pero y si tu paciente, además, *lo viera*? *Semana* a semana.
+r7> imagínate=viera
+@2027-01-28 | contradicción | imagínate | historia | 4
+r1: El récord de patada más larga lo tenía un hombre que nació *sin dedos* en el pie. Y *chutaba* con ese.
+r2: *Tom Dempsey*, en mil novecientos *setenta*. Quedan *dos segundos*, y su equipo *pierde*.
+r3: La portería está a casi *cincuenta y ocho metros*. *Nadie* había metido una así.
+r5: Nadie lo superó en *cuarenta y tres* años.
+r6: Dijeron que *su bota* le daba ventaja. Y él contestó: *prueba tú*. Con *dos segundos*.
+r7: Nadie lo comparó con *un pie normal*. *Imagínate* medir así a *tu paciente*: contra *sí mismo*.
+@2027-01-29 | cuenta atrás | te gustaría | prueba | 2
+r1: En enero se rompe la rodilla *derecha*. Se recupera, vuelve, y en septiembre, *la izquierda*.
+r2: *Nicolò Zaniolo* tenía *veinte años* cuando se rompió *el cruzado*, contra la Juventus.
+r3: *Seis meses* después ya estaba *jugando*.
+r4: Dos meses más, partido con *Italia*, y *la otra*.
+r5: ¿Por qué? *Nadie* lo sabe seguro. Pero la pregunta es buena: ¿quién miraba *la sana*?
+r6: En una readaptación, la pierna sana *trabaja*, *se cansa* y *también cambia*.
+r7: ¿Te gustaría medir *las dos* cada vez, y tenerlas *una al lado* de la otra?
+@2027-01-30 | titular extremo | imagínate | secreto | 1
+r1: Una granada le destrozó *la mano* con la que disparaba. Así que ganó *el oro* con *la otra*.
+r2: Era *Károly Takács*, en mil novecientos *treinta y ocho*, tirador del *ejército húngaro*.
+r3: *Nadie supo* que estaba entrenando *la izquierda*.
+r4: *Un año* después apareció en el campeonato de Hungría, y *lo ganó*.
+r5: Londres, *cuarenta y ocho*: *oro*. Helsinki, *cincuenta y dos*: *otra vez*.
+r6: Todo lesionado tiene *un lado bueno*. Y cuando el otro *se para*, ese *sigue trabajando*.
+r7: *Imagínate* ver *los dos lados* en cada test, y no solo *el que duele*.
+@2027-01-31 | contradicción | ojalá | perfil | 10
+r1: Llevó *un aparato* en la pierna hasta los *doce años*. Con *veinte*, era la mujer *más rápida* del mundo.
+r2: *Wilma Rudolph* había tenido *la polio* de niña.
+r3: *Cada semana*, su madre la llevaba *en autobús* al hospital. Así durante *dos años*.
+r4: Pero había más. *En casa*, su familia le daba masajes en la pierna *cuatro veces* al día.
+r5: *Roma*, mil novecientos *sesenta*: *tres oros*.
+r6: Tú ves a tu paciente *una hora* a la semana. ¿Y las otras *ciento sesenta y siete*?
+r7: Ojalá supieras *qué hace*, y *qué no*, cuando *no está contigo*.
