@@ -8,14 +8,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| A este futbolista le pusieron un trozo de su brazo en el tobillo. | Un brazo con un tatuaje; la cámara baja y el mismo tatuaje, partido, aparece en el tobillo |
-| Era Santi Cazorla. Una infección se le había comido ocho centímetros del tendón de Aquiles. | Una cinta métrica se estira junto al tendón hasta el 8 |
-| Los médicos le dijeron: si vuelves a pasear con tu hijo por el jardín, date por satisfecho. | Un padre y un niño andando por el jardín, de espaldas |
-| Estuvo más de seiscientos días sin jugar. Y volvió, con el Villarreal. | El jardín se vuelve césped de estadio y se encienden los focos |
-| ¿Sabes qué es lo más difícil de seiscientos días? Que un martes cualquiera parece que no avanzas. | Un calendario enorme; un martes gris en medio |
-| Imagínate enseñarle a tu paciente dónde estaba hace tres meses y dónde está hoy. En la misma pantalla. | Captura real: evolución de los tests en la ficha |
+| Fisio, te llega este paciente. Tiene un trozo de su brazo... ¡en el tobillo! | Un brazo con un tatuaje; la cámara baja y el mismo tatuaje, partido, aparece en el tobillo |
+| Es Santi Cazorla. Una infección se le ha comido ocho centímetros del tendón de Aquiles. | Una cinta métrica se estira junto al tendón hasta el 8 |
+| Los médicos le han dicho que, si vuelve a pasear con su hijo por el jardín, se dé por satisfecho. | Un padre y un niño andando por el jardín, de espaldas |
+| Su fisio trabaja con él desde las diez de la mañana, hasta las once de la noche. Más de seiscientos días después... ¡volvió a jugar! Con el Villarreal. | El jardín se vuelve césped de estadio y se encienden los focos |
+| Pero tú sabes lo que pasa en medio. Un martes cualquiera, te dice: no avanzo. | Un calendario enorme; un martes gris en medio |
+| Imagínate abrir su ficha y enseñarle dónde estaba hace dos meses, y dónde está hoy. ¡En la misma pantalla! | Captura real: evolución de los tests en la ficha |
 | Por eso hemos creado Clutch. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -23,9 +23,11 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > Había perdido ocho centímetros del tendón de Aquiles. Le reconstruyeron el tobillo con piel de su propio brazo, tatuaje incluido.
 >
+> Su fisio, Juan Carlos Herranz, trabajó con él en Salamanca. Había días que empezaban a las diez de la mañana y acababan a las once de la noche.
+>
 > Más de 600 días después volvió a jugar.
 >
-> En un proceso así, lo que falta casi siempre es ver que se avanza.
+> Lo más difícil de un proceso así no es el ejercicio. Es el martes en que tu paciente te dice que no avanza.
 >
 > Hemos creado Clutch para eso.
 >
@@ -38,21 +40,21 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 - **Qué se enseña de Clutch:** evolución de los tests en la ficha del atleta
 - **Palabra y enlace:** VUELTA · https://clutch-herramientas.vercel.app/vuelta
 - **Fuente:** https://theweek.com/football/89478/arsenal-midfielder-santi-cazorla-i-nearly-had-to-have-my-foot-amputated
-- **A tener en cuenta:** Las fuentes no coinciden en el número de operaciones (ocho o diez): no se dice. Tampoco se atribuye su vuelta a ningún método.
+- **A tener en cuenta:** Las fuentes no coinciden en el número de operaciones (ocho o diez): no se dice. Tampoco se atribuye su vuelta a ningún método. El fisio y sus horarios salen de Bleacher Report (2808281).
 
 ## Domingo 27/12 · Eric Moussambani: El nadador más lento
 
 | Voz | Qué se ve |
 |---|---|
-| Tardó más del doble que los demás. Y lo aplaudieron como a un campeón. | Una sola calle con un nadador en una piscina gigantesca |
-| Sídney, dos mil. Eric Moussambani, de Guinea Ecuatorial, había entrenado en la piscina de un hotel. Nunca había visto una de cincuenta metros. | La piscina del hotel cabe dentro de una esquina de la olímpica |
-| Los otros dos de su serie hicieron salida nula. Le tocó nadar solo. | Dos siluetas caen al agua y se apagan |
-| Un minuto, cincuenta y dos segundos. Los mejores bajaban de cincuenta segundos. | Dos barras de tiempo, una el doble que la otra |
-| Pero años después bajó de un minuto: cincuenta y siete segundos. | La barra larga se encoge hasta la mitad |
-| Contra los demás, el último. Contra sí mismo, una barbaridad. | La cámara gira y solo queda su propia línea bajando |
-| Con tu paciente pasa igual. La marca que importa es la suya de hace un mes. | Captura real: un test con sus fechas anteriores |
+| ¿Comparas a tu paciente con los demás? Mira esto. Tardó más del doble... ¡y lo aplaudieron como a un campeón! | Una sola calle con un nadador en una piscina gigantesca |
+| Sídney, año dos mil. Eric Moussambani había entrenado en la piscina de un hotel. Nunca había visto una de cincuenta metros. | La piscina del hotel cabe dentro de una esquina de la olímpica |
+| Los otros dos de su serie hicieron salida nula. Le tocó nadar... ¡solo! | Dos siluetas caen al agua y se apagan |
+| Un minuto, y cincuenta y dos segundos. Los mejores bajaban de cincuenta. | Dos barras de tiempo, una el doble que la otra |
+| Pero años después, hizo cincuenta y siete. ¡La mitad! | La barra larga se encoge hasta la mitad |
+| Contra los demás, el último. Contra sí mismo... ¡una barbaridad! | La cámara gira y solo queda su propia línea bajando |
+| ¿Y tú, con qué comparas cada test? Imagínate ver cómo está hoy tu paciente, al lado de cómo estaba hace dos meses. | Captura real: un test con sus fechas anteriores |
 | Por eso hemos creado Clutch. | Logo |
-| Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -81,15 +83,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Escuchó cómo se le rompía la pierna. Y le quedaban doscientos metros. | Un corredor en la recta y una grieta que se enciende |
+| Preparador, ¿tu atleta te lo cuenta todo? Este escuchó cómo se le rompía la pierna. Y le quedaban... ¡doscientos metros! | Un corredor en la recta y una grieta que se enciende |
 | Londres, dos mil doce. Manteo Mitchell corre el relevo de Estados Unidos. A mitad de su vuelta, se le parte el peroné. | La pista desde arriba y el peroné |
-| Si se para, su equipo está fuera. Así que aprieta los dientes y acaba la vuelta. | Sigue corriendo hasta entregar el testigo |
+| Si se para, su equipo está fuera. Así que aprieta los dientes... ¡y acaba la vuelta! | Sigue corriendo hasta entregar el testigo |
 | Se clasifican. Y al día siguiente, el equipo gana la plata. | Medallas de plata |
 | Pero hay algo de antes. Unos días antes, se había resbalado en unas escaleras. Y no le dio importancia. | Unas escaleras y un resbalón |
-| Tu paciente también se calla esas cosas. No es nada, un golpe. Y tú te enteras tarde. | Un paciente en la camilla |
+| Tu atleta también se calla esas cosas. No es nada, un golpe. Y tú te enteras... tarde. | Un paciente en la camilla |
 | Imagínate que te lo marca ese mismo día, y que a ti te salta el aviso. | Captura real: escala de dolor y aviso |
 | Por eso hemos creado Clutch. | Logo |
-| Síguenos y comenta DOLOR. Te damos gratis la herramienta para ver su evolución. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta dolor: ¡te damos gratis la herramienta para seguir el dolor de tus pacientes! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -116,15 +118,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Saltó con el tobillo lesionado para ganar el oro. Y no hacía falta. | Una gimnasta clava la caída sobre una pierna; el marcador parpadea |
+| ¿Dejarías saltar a tu atleta con el tobillo lesionado? Ella saltó para ganar el oro. ¡Y no hacía falta! | Una gimnasta clava la caída sobre una pierna; el marcador parpadea |
 | Atlanta, mil novecientos noventa y seis. Kerri Strug se hace daño en su primer salto. | La carrera por el pasillo, vista de lado |
-| Cree que el equipo necesita otro. Cojea, vuelve y salta. | Vuelve andando a la salida; las huellas de un pie se marcan más |
+| Cree que el equipo necesita otro. Así que cojea, vuelve... ¡y salta! | Vuelve andando a la salida; las huellas de un pie se marcan más |
 | Oro para Estados Unidos. Una de las imágenes más famosas de los Juegos. | Flashes |
-| Pero al hacer las cuentas, ganaban también sin ese salto. En aquel momento, nadie lo sabía seguro. | El marcador suma solo y el oro sale igual, con el segundo salto tachado |
-| El dato no llegó a tiempo. Y sin el dato, siempre decides forzar. | Un papel con el resultado llega volando, tarde |
-| Imagínate tener el dolor, la carga y los tests de tu paciente delante, antes de decirle: venga, otra. | Captura real: la ficha del atleta con todo junto |
+| Pero al hacer las cuentas... ¡ganaban también sin ese salto! En aquel momento, nadie lo sabía seguro. | El marcador suma solo y el oro sale igual, con el segundo salto tachado |
+| El dato no llegó a tiempo. Y tú lo has vivido: sin el dato... casi siempre se fuerza. | Un papel con el resultado llega volando, tarde |
+| Imagínate tener el dolor y los tests de tu atleta delante, antes de decirle: ¡venga, otra! | Captura real: la ficha del atleta con todo junto |
 | Por eso hemos creado Clutch. | Logo |
-| Síguenos y comenta ACCESO. Te damos treinta días gratis. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -151,15 +153,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| En los resultados pone que no terminó. Y todo el estadio se puso de pie. | Una tabla de resultados con las letras DNF; empiezan a temblar por los aplausos |
-| Barcelona noventa y dos, semifinal de cuatrocientos. A Derek Redmond se le rompe el isquio. | Un corredor se para en la contrarrecta |
-| Se levanta. A la pata coja. Y un hombre salta de la grada y aparta a los jueces. | Una figura baja las gradas en línea recta |
-| Era su padre. Llegaron juntos. | Dos sombras, un solo paso |
-| Lo que casi nadie cuenta es lo de antes. Ocho operaciones. Y unos Juegos perdidos minuto y medio antes de salir. | La pista se convierte en línea de tiempo y se encienden ocho marcas |
-| Tu paciente también llega con todo eso detrás. Y muchas veces lo cuenta en un minuto, en la camilla. | La línea de tiempo se enrolla en una hoja arrugada |
-| Imagínate tener su historia entera, y poder mandársela ordenada a quien la necesite. | Captura real: antecedentes e informe |
+| Fisio, esta historia te va a sonar. En los resultados pone que no terminó. ¡Y todo el estadio se puso de pie! | Una tabla de resultados con las letras DNF; empiezan a temblar por los aplausos |
+| Barcelona, noventa y dos. Semifinal de cuatrocientos metros. A Derek Redmond se le rompe el isquio. | Un corredor se para en la contrarrecta |
+| Se levanta. A la pata coja. Y un hombre salta de la grada... y aparta a los jueces. | Una figura baja las gradas en línea recta |
+| ¡Era su padre! Llegaron juntos. | Dos sombras, un solo paso |
+| Lo que casi nadie cuenta es lo de antes: ocho operaciones. Y unos Juegos perdidos, minuto y medio antes de salir. | La pista se convierte en línea de tiempo y se encienden ocho marcas |
+| Tu paciente también llega con todo eso detrás. Y muchas veces, te lo cuenta en un minuto, mientras preparas la camilla. | La línea de tiempo se enrolla en una hoja arrugada |
+| Imagínate tener su historia entera en la ficha. Y mandarla ordenada a quien la necesite: el médico, el club, o el siguiente fisio. | Captura real: antecedentes e informe |
 | Por eso hemos creado Clutch. | Logo |
-| Síguenos y comenta INFORME. Te damos gratis la plantilla. | Seguir, el comentario y la plantilla |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta informe: ¡te damos gratis la plantilla de informe! | Seguir, el comentario y la plantilla |
 
 **Pie de foto**
 
@@ -188,15 +190,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Se rindió a un paso de la orilla. Porque no la veía. | Una nadadora desde arriba y la costa tapada por la niebla |
+| Así abandona un paciente. Se rindió a un paso de la orilla. ¡Porque no la veía! | Una nadadora desde arriba y la costa tapada por la niebla |
 | California, mil novecientos cincuenta y dos. Florence Chadwick lleva casi dieciséis horas nadando. | El mapa y las horas que suben |
-| Hay niebla. Hay frío. Hay tiburones. Y delante, nada. Pide que la saquen. | La nadadora de espaldas y las aletas |
+| Hay niebla. Hay frío. Hay tiburones. Y delante... nada. Pide que la saquen. | La nadadora de espaldas y las aletas |
 | Ya en la barca, se entera: le faltaba una milla, como mucho. | La niebla se abre y aparece la costa |
-| Lo dijo ella: si hubiera visto tierra, quizá lo habría conseguido. Dos meses después, volvió. Y llegó. | La misma travesía, hasta la arena |
-| Tu paciente también nada con niebla. Semana diez, le sigue molestando, y no sabe cuánto le queda. | Un paciente anda por la niebla |
+| Lo dijo ella: si hubiera visto tierra, quizá lo habría conseguido. Dos meses después, volvió. ¡Y llegó! | La misma travesía, hasta la arena |
+| Tu paciente también nada con niebla. Semana diez, le sigue molestando, y no sabe cuánto le queda. Tú sí. | Un paciente anda por la niebla |
 | Imagínate enseñarle la orilla: de dónde salió, dónde está hoy, y qué le falta. | Capturas reales: evolución y criterios |
 | Por eso hemos creado Clutch. | Logo |
-| Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -223,15 +225,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| A este jugador le dijeron que quizá había que amputarle la pierna. Después ganó tres anillos. | Tres anillos caen sobre una radiografía |
-| Shaun Livingston. Dos mil siete. Una caída después de una bandeja y la rodilla se rompe casi entera. | Silueta que cae, en negro; no se ve la lesión |
-| Cruzado anterior, cruzado posterior, menisco y ligamento lateral. Todo en una jugada. | La rodilla en dibujo; cuatro cuerdas se sueltan una a una |
+| Readaptador, ¿por dónde empiezas con esto? Le dijeron que quizá había que amputarle la pierna. Después... ¡ganó tres anillos! | Tres anillos caen sobre una radiografía |
+| Shaun Livingston, dos mil siete. Cae mal después de una bandeja, y la rodilla se rompe casi entera. | Silueta que cae, en negro; no se ve la lesión |
+| Cruzado anterior, cruzado posterior, menisco, y ligamento interno. ¡Todo en una jugada! | La rodilla en dibujo; cuatro cuerdas se sueltan una a una |
 | Tuvo que volver a aprender a andar. | Primer escalón: una huella |
-| Tardó dieciséis meses en volver a hacer cosas de baloncesto. Y ocho años en ser campeón. | Los escalones se encienden; la cámara se aleja y la escalera es larguísima |
-| Nadie sube eso mirando arriba. Lo subes sabiendo qué escalón toca. | La cámara vuelve al escalón de ahora |
-| Imagínate que tu paciente y tú veis en qué fase está y qué le falta para la siguiente. | Captura real: fases de readaptación con sus criterios |
+| Dieciséis meses para volver a hacer cosas de baloncesto. Y ocho años para ser campeón. | Los escalones se encienden; la cámara se aleja y la escalera es larguísima |
+| Tú lo sabes: nadie sube eso mirando arriba. Se sube sabiendo qué escalón toca hoy. | La cámara vuelve al escalón de ahora |
+| Imagínate que tu paciente y tú veis en qué fase está, y qué le falta para la siguiente. | Captura real: fases de readaptación con sus criterios |
 | Tú pones el criterio. Clutch te pone los datos delante. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta con los criterios. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -258,15 +260,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Un tiburón le arrancó el brazo. Veintiséis días después estaba otra vez en el agua. | La tabla desde abajo; una sombra pasa y la tabla queda sola |
+| Preparador, ¿cómo la entrenas? Un tiburón le arrancó el brazo. Veintiséis días después... ¡estaba otra vez en el agua! | La tabla desde abajo; una sombra pasa y la tabla queda sola |
 | Bethany Hamilton tenía trece años. Perdió más de la mitad de la sangre. | La pantalla se vacía de color hasta la mitad |
-| Con un solo brazo no podía pasar la ola como los demás. | Una ola la echa atrás, dos veces |
-| Así que cambiaron la tabla. Le pusieron un asa. | Aparece el asa y la mano se agarra |
+| Con un solo brazo, no podía pasar la ola como los demás. | Una ola la echa atrás, dos veces |
+| Así que cambiaron la tabla. ¡Le pusieron un asa! | Aparece el asa y la mano se agarra |
 | Mismo deporte. Misma ola. Un detalle distinto. | Pasa por debajo de la ola y sale a la luz |
-| Eso es lo que haces tú cuando un ejercicio no le va a tu paciente. No lo quitas: lo adaptas. | Un ejercicio dibujado cambia de altura y de apoyo |
-| Imagínate tener tus ejercicios guardados y montarle una sesión a su medida en un momento. | Captura real: biblioteca y sesión |
+| Es lo que haces tú cuando un ejercicio no le va a tu paciente. No lo quitas: lo adaptas. | Un ejercicio dibujado cambia de altura y de apoyo |
+| Imagínate tener tus ejercicios guardados, y montarle una sesión a su medida en un momento. | Captura real: biblioteca y sesión |
 | Se llama Clutch. Y la hemos hecho para ti. | Logo |
-| Síguenos y comenta SESION. Te damos gratis la herramienta para montarla. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta sesion: ¡te damos gratis la herramienta para montar sesiones! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -293,15 +295,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Con dieciocho años jugó setenta y tres partidos en una temporada. | Una ficha cae sobre otra; el contador sube hasta 73 |
-| Pedri. Barcelona, selección, Eurocopa y Juegos Olímpicos, en el mismo verano. | Cuatro colores de fichas en la misma torre |
+| Preparador, haz cuentas. Con dieciocho años, jugó... ¡setenta y tres partidos en una temporada! | Una ficha cae sobre otra; el contador sube hasta 73 |
+| Pedri. Barcelona, selección, Eurocopa y Juegos Olímpicos. En el mismo verano. | Cuatro colores de fichas en la misma torre |
 | Más de cuatro mil minutos. | La cámara recorre la torre de abajo arriba |
-| En septiembre, el isquio. Vuelve. Y a los tres días, otra vez. | La torre se inclina, se endereza y se vuelve a inclinar |
-| ¿Fue por los partidos? Nadie puede asegurarlo. Pero una torre así hay que mirarla. | La mano de alguien frena la siguiente ficha |
-| Tu paciente también viene de algún sitio. La semana de vacaciones, el viaje y el lunes que quiere recuperarlo todo. | Torre pequeña de fichas de gimnasio que crece en un día |
-| Imagínate ver lo que ha hecho esta semana junto a lo que venía haciendo. | Captura real: carga semanal y su relación con las anteriores |
+| En septiembre, el isquio. Vuelve. Y a los tres días... otra vez. | La torre se inclina, se endereza y se vuelve a inclinar |
+| ¿Fue por los partidos? Nadie puede asegurarlo. Pero una torre así... hay que mirarla. | La mano de alguien frena la siguiente ficha |
+| Tu jugador también viene de algún sitio. Las vacaciones, el viaje, y el lunes que quiere recuperarlo todo. | Torre pequeña de fichas de gimnasio que crece en un día |
+| Imagínate ver lo que ha hecho esta semana, junto a lo que venía haciendo. | Captura real: carga semanal y su relación con las anteriores |
 | Que no se te escape nada. Por eso existe Clutch. | Logo |
-| Síguenos y comenta ACCESO. Treinta días gratis para probarlo. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -330,14 +332,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Se rompió el Aquiles. Y se fue andando a tirar dos tiros libres. | Un aro, un foco y una sombra que cojea hacia la línea |
+| Si tú controlas las cargas, escucha esto. Se rompió el Aquiles. Y se fue andando a tirar... dos tiros libres. | Un aro, un foco y una sombra que cojea hacia la línea |
 | Metió los dos. | La red se mueve dos veces |
-| Kobe Bryant tenía treinta y cuatro años. Llevaba siete partidos jugando casi cuarenta y seis minutos de cuarenta y ocho. | Siete relojes en fila, casi llenos |
+| Kobe Bryant tenía treinta y cuatro años. Y llevaba siete partidos jugando casi sin descanso: cuarenta y seis minutos, de cuarenta y ocho. | Siete relojes en fila, casi llenos |
 | Sus compañeros estaban preocupados. Uno llegó a decir: tenemos que protegerlo. | El banquillo; una mano levantada que nadie ve |
-| Todos lo veían. Pero ver no es lo mismo que tenerlo delante cuando toca decidir. | Las siete esferas se juntan en una barra que sube |
-| Imagínate esa barra, con tu paciente, el jueves por la tarde. Antes de añadirle otra sesión. | Captura real: carga acumulada |
+| Todos lo veían. Pero verlo... no es tenerlo delante cuando te toca decidir a ti. | Las siete esferas se juntan en una barra que sube |
+| Imagínate esa carga, la de tu atleta, delante de ti. Antes de añadirle otra sesión. | Captura real: carga acumulada |
 | Por eso hemos creado Clutch. | Logo |
-| Síguenos y comenta ACCESO. Te damos treinta días gratis. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -364,14 +366,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Cuentan que este hombre entrenaba con su mujer subida a la espalda. | Un corredor cruza un bosque nevado con alguien a hombros |
-| Emil Zátopek. Corría con botas del ejército y hacía hasta cien series de cuatrocientos metros en un día. | El 400 se repite y da la vuelta a la pista; contador hasta 100 |
-| En Helsinki, en mil novecientos cincuenta y dos, ganó el cinco mil, el diez mil y el maratón. Era el primer maratón de su vida. | Tres medallas; la tercera cae en el último segundo |
-| Los médicos le habían aconsejado no competir. | Un papel doblado en el bolsillo |
-| ¿Se lo mandarías a tu paciente? Claro que no. Y no porque esté mal. Porque es la dosis de otro. | La misma mochila pasa de Zátopek a un hombre con traje, que se dobla |
-| Imagínate programarle a cada uno con su fuerza, su carga y su semana. | Captura real: programación |
+| Preparador, ¿tú programarías esto? Cuentan que entrenaba... ¡con su mujer subida a la espalda! | Un corredor cruza un bosque nevado con alguien a hombros |
+| Emil Zátopek. Corría con botas del ejército. Y llegó a hacer cien series de cuatrocientos en un día. | El 400 se repite y da la vuelta a la pista; contador hasta 100 |
+| Helsinki, cincuenta y dos. Gana el cinco mil. Gana el diez mil. ¡Y gana el maratón! El primero de su vida. | Tres medallas; la tercera cae en el último segundo |
+| Los médicos le habían aconsejado... no competir. | Un papel doblado en el bolsillo |
+| ¿Se lo mandarías a tu atleta? Claro que no. Porque esa es la dosis... de otro. | La misma mochila pasa de Zátopek a un hombre con traje, que se dobla |
+| Imagínate programarle a cada uno lo suyo: sus ejercicios, su carga, y su semana. | Captura real: programación |
 | Eso es justo lo que hace Clutch. | Logo |
-| Síguenos y comenta FUERZA. Te damos gratis la calculadora para ajustar sus kilos. | Seguir, el comentario y la calculadora |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta fuerza: ¡te damos gratis la calculadora de cargas! | Seguir, el comentario y la calculadora |
 
 **Pie de foto**
 
@@ -398,15 +400,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Ganó el Tour de Francia con unos treinta perdigones dentro del cuerpo. | Un ciclista a contraluz; treinta puntos se encienden dentro |
-| A Greg LeMond le dispararon por accidente en una cacería, en mil novecientos ochenta y siete. Dos de esos perdigones se quedaron junto al corazón. | Un bosque; dos puntos laten |
-| Dos años después llega a la última etapa. Va segundo, a cincuenta segundos. | Dos ciclistas separados en una carretera larguísima |
-| Pide que no le canten los tiempos. Y gana el Tour por ocho segundos. | El cronómetro se para. 8 |
-| Ocho segundos después de tres semanas. A ojo, eso es un empate. | Las dos ruedas parecen iguales; la lupa enseña la diferencia |
+| Fisio, hay diferencias que no se ven a ojo. Este hombre ganó el Tour... ¡con treinta perdigones en el cuerpo! | Un ciclista a contraluz; treinta puntos se encienden dentro |
+| A Greg LeMond le dispararon por accidente, en una cacería. Dos se quedaron junto al corazón. | Un bosque; dos puntos laten |
+| Dos años después, llega a la última etapa. Va segundo, a cincuenta segundos. | Dos ciclistas separados en una carretera larguísima |
+| Pide que no le canten los tiempos. ¡Y gana el Tour... por ocho segundos! | El cronómetro se para. 8 |
+| Ocho segundos, después de tres semanas. A ojo, eso es... un empate. | Las dos ruedas parecen iguales; la lupa enseña la diferencia |
 | Las dos piernas de tu paciente también parecen iguales. Hasta que las mides. | Dos piernas y dos barras que dejan de coincidir |
 | Imagínate verlo en cada test, sin sacar la calculadora. | Captura real: simetría entre piernas |
 | Con Clutch, lo ves de un vistazo. | Logo |
-| Síguenos y comenta ASIMETRIA. Te damos gratis la calculadora. | Seguir, el comentario y la calculadora |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta asimetria: ¡te damos gratis la calculadora de asimetría! | Seguir, el comentario y la calculadora |
 
 **Pie de foto**
 
@@ -433,15 +435,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Tienes diez pastillas. Nueve te quitan el dolor de cabeza. Una te mata. ¿Te tomas una? | Diez pastillas; una late en rojo un instante y se mezclan |
-| Se lo preguntó el dueño de los Bulls a Michael Jordan. | Dos siluetas a los lados de la mesa |
+| Para el atleta que quiere volver antes. Tienes diez pastillas. Nueve te quitan el dolor de cabeza. Una te mata. ¿Te tomas una? | Diez pastillas; una late en rojo un instante y se mezclan |
+| Se lo preguntó el dueño de los Bulls... a Michael Jordan. | Dos siluetas a los lados de la mesa |
 | Se había roto el pie en su tercer partido. Quería volver. Y los médicos hablaban de un diez por ciento de riesgo. | El hueso del pie en dibujo; una de diez se enciende |
-| Jordan contestó: depende de lo que me duela la cabeza. | La silueta se inclina hacia delante |
-| Volvió, con los minutos contados. Y ese abril le metió sesenta y tres puntos a Boston. | Las pastillas se convierten en balones; contador hasta 63 |
-| La respuesta buena no era sí o no. Era cuánto, y cuándo un poco más. | Un mando que gira despacio |
+| Jordan contestó: depende. De lo que me duela la cabeza. | La silueta se inclina hacia delante |
+| Volvió, con los minutos contados. Y ese abril, le metió a Boston... ¡sesenta y tres puntos! | Las pastillas se convierten en balones; contador hasta 63 |
+| Tu pregunta no es sí o no. Es cuánto. Y cuándo, un poco más. | Un mando que gira despacio |
 | Imagínate tener escrito qué tiene que cumplir tu paciente para subir al siguiente nivel. | Captura real: fases con criterios |
 | Tú pones el criterio. Clutch te pone los datos delante. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta con los criterios. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -470,14 +472,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| No podía mover las piernas de rodilla para abajo. Y ganó una medalla olímpica a caballo. | Unas botas quietas en los estribos; el caballo baila debajo |
-| Lis Hartel tuvo la polio en mil novecientos cuarenta y cuatro. Estaba embarazada. Le afectó también a los brazos y a las manos. | La silueta se apaga por partes: piernas, brazos, manos |
-| Tres años después quedó segunda en el campeonato escandinavo. La tenían que ayudar a subir al caballo. | Dos manos la levantan; arriba, la espalda se endereza |
-| En Helsinki, en el cincuenta y dos, ganó la plata. Compitiendo contra hombres. | Un podio con tres sombras; la de la izquierda es ella |
+| Cuando valoras, ¿apuntas lo que falta, o lo que hay? Ella no podía mover las piernas de rodilla para abajo. ¡Y ganó una medalla olímpica... a caballo! | Unas botas quietas en los estribos; el caballo baila debajo |
+| Lis Hartel tuvo la polio con veintitrés años. Estaba embarazada. | La silueta se apaga por partes: piernas, brazos, manos |
+| Tres años después, ya competía. La tenían que ayudar a subir al caballo. | Dos manos la levantan; arriba, la espalda se endereza |
+| Y en Helsinki, en el cincuenta y dos, ganó la plata. ¡Compitiendo contra hombres! | Un podio con tres sombras; la de la izquierda es ella |
 | No trabajó con lo que le faltaba. Trabajó con lo que tenía. | Las partes que sí responden se encienden en naranja |
 | Imagínate empezar así con tu paciente: medir lo que hay hoy, y ver cómo crece. | Captura real: tests con sus fechas |
 | Nos faltaba algo así. Y creamos Clutch. | Logo |
-| Síguenos. Mañana, otra historia. | El botón de seguir y el logo |
+| Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -504,15 +506,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Tenía diecinueve años. Y dice que nunca volvió a ser el mismo. | Un coche rapidísimo; una rueda se afloja |
-| Michael Owen. Con dieciocho había dejado sentada a media Argentina en un Mundial. | Una línea veloz atraviesa a tres rivales |
-| En abril del noventa y nueve se rompe el isquio, esprintando en Leeds. | La línea se corta |
-| Él mismo cuenta que no se lo rehabilitaron bien. Y que se quedó con la mitad de fuerza en una pierna. | Dos ruedas: una llena y otra a medias |
-| El coche seguía corriendo. Pero después llegó la ingle. Y el muslo. | El coche tira hacia un lado y se encienden más avisos |
-| Una pierna no te avisa de que va a medias. Tienes que preguntárselo a las dos. | Dos piernas empujan dos básculas |
-| Imagínate ver la diferencia en cada test, y ver cómo se cierra. | Captura real: simetría y su evolución |
+| Si readaptas isquios, escucha esto. Tenía diecinueve años. Y él mismo dice que... nunca volvió a ser el mismo. | Un coche rapidísimo; una rueda se afloja |
+| Michael Owen. Con dieciocho, había dejado sentada a media Argentina en un Mundial. | Una línea veloz atraviesa a tres rivales |
+| Abril del noventa y nueve. Esprinta en Leeds... y se rompe el isquio. | La línea se corta |
+| Él cuenta que no se rehabilitó bien. Y que se quedó con la mitad de fuerza en una pierna. | Dos ruedas: una llena y otra a medias |
+| El coche seguía corriendo. Pero después llegó la ingle. Y después, el muslo. | El coche tira hacia un lado y se encienden más avisos |
+| Tú lo has visto: una pierna no te avisa de que va a medias. Hay que preguntárselo a las dos. | Dos piernas empujan dos básculas |
+| Imagínate ver la diferencia en cada test. Y ver cómo se cierra. | Captura real: simetría y su evolución |
 | Con Clutch, lo ves de un vistazo. | Logo |
-| Síguenos y comenta ASIMETRIA. Te damos gratis la calculadora. | Seguir, el comentario y la calculadora |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta asimetria: ¡te damos gratis la calculadora de asimetría! | Seguir, el comentario y la calculadora |
 
 **Pie de foto**
 
@@ -539,15 +541,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Esta servilleta se vendió por casi un millón de dólares. | Una servilleta en blanco; un mazo golpea al lado |
-| Diciembre del dos mil. Un niño argentino de trece años está a punto de no fichar por el Barça. | Un balón pequeño al borde de la mesa |
+| Fisio, ¿dónde apuntas lo de tus pacientes? Esta servilleta se vendió... ¡por casi un millón de dólares! | Una servilleta en blanco; un mazo golpea al lado |
+| Diciembre del dos mil. Un niño argentino de trece años... está a punto de no fichar por el Barça. | Un balón pequeño al borde de la mesa |
 | Su familia quiere un papel firmado. Y no hay papel. | Manos que buscan en los bolsillos |
-| Así que Carles Rexach coge una servilleta y escribe que ficha a Leo Messi. | La tinta se va escribiendo sola |
-| Le salió bien. ¿Y a ti? El peso en una nota del móvil. El dolor en un wasap. El test en una hoja del cajón. | La cámara se aleja: la mesa está llena de servilletas |
+| Así que Carles Rexach coge una servilleta. Y escribe que ficha... a Leo Messi. | La tinta se va escribiendo sola |
+| Le salió bien. ¿Y a ti? El peso, en una nota del móvil. El dolor, en un wasap. El test, en un cajón. | La cámara se aleja: la mesa está llena de servilletas |
 | Un día necesitas una. Y no sabes en cuál estaba. | Una mano levanta servilletas sin encontrarla |
-| Imagínate todo eso en una sola ficha. | Las servilletas vuelan y se ordenan. Captura real: la ficha |
+| Imagínate todo eso, en una sola ficha. | Las servilletas vuelan y se ordenan. Captura real: la ficha |
 | Hartos de Excel y libretas, creamos Clutch. | Logo |
-| Síguenos y comenta PAPELEO. Te decimos gratis cuántas horas se te van en esto. | Seguir, el comentario y la calculadora |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta papeleo: ¡te damos gratis la calculadora de horas de papeleo! | Seguir, el comentario y la calculadora |
 
 **Pie de foto**
 
@@ -574,14 +576,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| El mejor maratoniano de su época lo apunta todo a mano. | Un bolígrafo escribe; la línea se convierte en carretera |
-| Eliud Kipchoge. Lo hace desde dos mil tres. Llegó a juntar dieciocho cuadernos. | Los cuadernos caen y forman una estantería |
-| El tiempo y los kilómetros, claro. Pero también los masajes, los ejercicios y las zapatillas. | Cada palabra se dibuja en el margen |
+| Preparador, ¿te da pereza registrar? El mejor maratoniano de su época lo apunta todo... ¡a mano! | Un bolígrafo escribe; la línea se convierte en carretera |
+| Eliud Kipchoge. Empezó en dos mil tres. Y llegó a juntar dieciocho cuadernos. | Los cuadernos caen y forman una estantería |
+| Los kilómetros, claro. Pero también los masajes, los ejercicios... ¡y hasta las zapatillas! | Cada palabra se dibuja en el margen |
 | No apunta para recordar una carrera. Apunta para poder mirar atrás. | Un corredor pequeño corre hacia atrás por las páginas |
-| Él lleva a un atleta. ¿Y tú? ¿Veinte? ¿Cuarenta? | La estantería se multiplica hasta no caber en pantalla |
-| Imagínate el cuaderno de cada paciente, ordenado solo, y encontrar el once de marzo en dos toques. | Captura real: historial con fechas |
+| Él lleva un atleta. ¿Y tú? ¿Veinte? ¿Cuarenta? | La estantería se multiplica hasta no caber en pantalla |
+| Imagínate el cuaderno de cada paciente, ordenado solo. Y encontrar aquel test de noviembre... en dos toques. | Captura real: historial con fechas |
 | Deja de imaginártelo. Se llama Clutch. | Logo |
-| Síguenos y comenta ACCESO. Te damos treinta días gratis. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -608,15 +610,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Salió volando a más de cien por hora. A los tres días era campeón olímpico. | Un punto rojo despega de una ladera blanca y no baja |
-| Nagano, mil novecientos noventa y ocho. Hermann Maier acaba detrás de las redes, en la nieve. | Las redes se doblan; silencio |
-| Se levanta. Y dice que está bien. | El punto rojo se pone de pie |
-| Un hombro y una rodilla golpeados. Tres días después, oro. Y a los seis, otro. | Dos medallas caen en la nieve |
-| Es una historia increíble. Y un ejemplo horrible. | La nieve borra las medallas |
-| Porque «estoy bien» también lo dice el paciente que no está bien. | Varias personas saludan igual; una se toca la rodilla cuando no miran |
-| Imagínate que, después de cada sesión, te lo cuenta con un número. Y si algo va mal, te enteras ese día. | Captura real: escala de dolor y aviso |
+| ¿Cuántos pacientes te han dicho: estoy bien? Este salió volando a más de cien por hora. ¡Y a los tres días... era campeón olímpico! | Un punto rojo despega de una ladera blanca y no baja |
+| Nagano, noventa y ocho. Hermann Maier sale despedido. Y cae detrás de las redes, en la nieve. | Las redes se doblan; silencio |
+| Se levanta. Y mueve el dedo, como diciendo: estoy bien. | El punto rojo se pone de pie |
+| Tenía golpeados un hombro y una rodilla. A los tres días, oro. A los seis, otro. | Dos medallas caen en la nieve |
+| Es una historia increíble. Y un ejemplo... horrible. | La nieve borra las medallas |
+| Porque estoy bien también lo dice el paciente que no lo está. | Varias personas saludan igual; una se toca la rodilla cuando no miran |
+| Imagínate que, después de cada sesión, te lo cuente con un número. Y si va mal, te enteras ese día. | Captura real: escala de dolor y aviso |
 | Que no se te escape nada. Por eso existe Clutch. | Logo |
-| Síguenos y comenta DOLOR. Te damos gratis la herramienta para ver su evolución. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta dolor: ¡te damos gratis la herramienta para seguir el dolor de tus pacientes! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -643,15 +645,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Entrenaba una hora al día. E hizo lo que nadie había hecho en la historia. | Un reloj de pared marca una hora; detrás, un corredor |
+| ¿Tu atleta dice que no tiene tiempo? Este entrenaba... una hora al día. ¡E hizo lo que nadie había hecho en la historia! | Un reloj de pared marca una hora; detrás, un corredor |
 | Roger Bannister estudiaba Medicina. No tenía más tiempo. | Una bata colgada junto a unas zapatillas de clavos |
 | La milla en menos de cuatro minutos. El muro que nadie había pasado. | Un muro hecho con el número cuatro |
-| Oxford, seis de mayo de mil novecientos cincuenta y cuatro. Tres minutos, cincuenta y nueve segundos y cuatro décimas. | El muro se rompe por una rendija de seis décimas |
-| A los cuarenta y seis días, otro corredor lo mejoró. | Por la rendija pasa una segunda sombra |
-| Tu paciente tampoco tiene toda la tarde. Tiene tres cuartos de hora, y quiere que sirvan. | El reloj de estación en la consulta |
-| Imagínate abrir una sesión que ya tienes hecha y ajustarla para él en un momento. | Captura real: plantilla de sesión |
+| Oxford, mayo del cincuenta y cuatro. Tres minutos, cincuenta y nueve... ¡y cuatro décimas! | El muro se rompe por una rendija de seis décimas |
+| Tu paciente tampoco tiene toda la tarde. Tiene tres cuartos de hora. Y quiere que sirvan. | El reloj de estación en la consulta |
+| Imagínate abrir una sesión que ya tienes hecha. Y ajustarla para él, en un momento. | Captura real: plantilla de sesión |
 | Para eso hemos creado Clutch. | Logo |
-| Síguenos y comenta SESION. Te damos gratis la herramienta para montar una sesión en dos minutos. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta sesion: ¡te damos gratis la herramienta para montar sesiones! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -678,15 +679,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Este papel arrugado costó un millón de euros. | Un papel hecho una bola se abre despacio |
-| Mundial de dos mil seis. Alemania y Argentina, a penaltis. Antes de cada tiro, Jens Lehmann saca algo de la media. | Una mano enguantada y un papel |
-| Eran siete nombres y hacia dónde solían tirar. Salía de una base con trece mil penaltis. | Trece mil puntos caen y quedan siete |
-| De esos siete, solo dos llegaron a tirar. Uno lo paró. | Cinco nombres se apagan |
-| El último penalti lo tiró Cambiasso. No estaba en la lista. Lehmann miró el papel igual. Y también lo paró. | El papel, en blanco; la mano llega al balón |
-| Trece mil datos no caben en una media. Lo importante es llevar el que necesitas. | La nube entera entra en un papel |
-| Imagínate abrir la ficha de tu paciente y ver lo que toca decidir hoy. | Captura real: resumen de la ficha |
+| Preparador, así se usa un dato. Este papel arrugado costó... ¡un millón de euros! | Un papel hecho una bola se abre despacio |
+| Mundial de dos mil seis. Alemania y Argentina, a penaltis. Y antes de cada tiro, Jens Lehmann saca algo de la media. | Una mano enguantada y un papel |
+| Eran siete nombres, y hacia dónde solían tirar. Salía de una base con... ¡trece mil penaltis! | Trece mil puntos caen y quedan siete |
+| El último lo tira Cambiasso. Y no estaba en la lista. | Cinco nombres se apagan |
+| Lehmann mira el papel igual. Mueve la cabeza... ¡y lo para! | El papel, en blanco; la mano llega al balón |
+| Tú también tienes datos de sobra. Lo importante no es tenerlos. Es llevar el que necesitas. | La nube entera entra en un papel |
+| Imagínate abrir la ficha de tu paciente. Y ver justo lo que toca decidir. | Captura real: resumen de la ficha |
 | Tú pones el criterio. Clutch te pone los datos delante. | Logo |
-| Síguenos y comenta ACCESO. Te damos treinta días gratis. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -715,15 +716,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Era uno de los tres equipos más baratos de la liga. Ganó veinte partidos seguidos. | Un puñado de monedas contra una montaña; el marcador sube a 20 |
+| Preparador, esto se hizo con datos que ya estaban ahí. Uno de los tres equipos más baratos ganó... ¡veinte partidos seguidos! | Un puñado de monedas contra una montaña; el marcador sube a 20 |
 | Oakland, dos mil dos. Billy Beane no podía pagar a las estrellas. | Los cromos brillantes se van volando |
-| Así que miró datos que los demás tenían delante y no usaban. | Una lupa pasa por la letra pequeña de los cromos viejos |
-| Fichó a jugadores que nadie quería. Y ganó ciento tres partidos. | Los cromos viejos forman un equipo |
-| ¿Perdió después en las eliminatorias? Sí. Los datos no te hacen ganar siempre. Te hacen decidir mejor. | El último cromo se tambalea y cae de pie |
-| Tú también tienes datos que no miras. Están en una libreta, en un correo y en tu cabeza. | La lupa sale del estadio y entra en un cajón de consulta |
-| Imagínate verlos juntos y comparar a tus atletas con un par de toques. | Captura real: comparación de tests |
+| Así que miró unos datos que todos tenían delante... y casi nadie usaba. | Una lupa pasa por la letra pequeña de los cromos viejos |
+| Fichó a jugadores que nadie quería. Y ganó... ciento tres partidos. | Los cromos viejos forman un equipo |
+| ¿Perdió después, en las eliminatorias? Sí. Los datos no te hacen ganar siempre. Te hacen decidir mejor. | El último cromo se tambalea y cae de pie |
+| Tú también tienes datos que no miras. En una libreta, en un correo... y en tu cabeza. | La lupa sale del estadio y entra en un cajón de consulta |
+| Imagínate verlos juntos. Y comparar a tus atletas de un vistazo. | Captura real: comparación de tests |
 | Con Clutch, lo ves de un vistazo. | Logo |
-| Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -750,15 +751,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Un granjero de sesenta y un años se apuntó a una carrera de ochocientos setenta y cinco kilómetros. Llegó con botas de trabajo. | Unas botas embarradas entre zapatillas de colores |
-| Todos se rieron. Eran de Sídney a Melbourne, contra profesionales. | Los corredores salen disparados; él queda atrás, arrastrando los pies |
-| Pero esa noche, los demás durmieron. Y Cliff Young no. | Se apagan las tiendas una a una; una luz sigue andando |
-| Ganó. Con diez horas de ventaja. | Amanece y no hay nadie detrás |
-| Y repartió casi todo el premio entre los otros corredores. | Billetes que pasan de mano en mano |
-| No ganó copiando el ritmo de nadie. Encontró el suyo. | Dos líneas: una a tirones y otra continua |
-| ¿No dormir? Ni se te ocurra mandarlo. Pero un plan hecho a la medida de tu paciente, eso sí. | Captura real: programación |
+| Preparador, ¿qué plan le pones? Un granjero de sesenta y un años, en una carrera de... ¡ochocientos setenta y cinco kilómetros! | Unas botas embarradas entre zapatillas de colores |
+| Cliff Young. Llegó con botas de trabajo. Y contra profesionales. | Los corredores salen disparados; él queda atrás, arrastrando los pies |
+| Salen todos. Y él se queda atrás, arrastrando los pies. | Se apagan las tiendas una a una; una luz sigue andando |
+| Pero esa noche, los demás durmieron. Y Cliff... no. | Amanece y no hay nadie detrás |
+| Ganó. ¡Con diez horas de ventaja! Y repartió casi todo el premio. | Billetes que pasan de mano en mano |
+| No copió el ritmo de nadie. Encontró el suyo. ¿Mandar a tu atleta no dormir? Ni se te ocurra. | Dos líneas: una a tirones y otra continua |
+| Pero imagínate un plan hecho a la medida de cada atleta tuyo. Y no de otro. | Captura real: programación |
 | Se llama Clutch. Y la hemos hecho para ti. | Logo |
-| Síguenos y comenta SESION. Te damos gratis la herramienta para montar una sesión en dos minutos. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta sesion: ¡te damos gratis la herramienta para montar sesiones! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -785,14 +786,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Le mandaron tres semanas de muletas. Se fue a jugar el US Open. | Unas muletas clavadas en el césped, como banderines |
-| Tiger Woods, dos mil ocho. La tibia, con dos fracturas por estrés. El cruzado, roto desde el año anterior. | La pierna por dentro; dos grietas y una cuerda suelta |
-| Noventa y un hoyos. Se doblaba después de cada golpe. | Las luces se encienden una a una; la grieta crece |
-| Ganó. Y ocho días después estaba en el quirófano. | El trofeo se refleja en una lámpara de hospital |
+| Le mandas a tu paciente tres semanas de muletas. Y se te va... ¡a jugar el US Open! | Unas muletas clavadas en el césped, como banderines |
+| Tiger Woods, dos mil ocho. Dos fracturas por estrés en la tibia. Y el cruzado roto. | La pierna por dentro; dos grietas y una cuerda suelta |
+| Jugó noventa y un hoyos. Y se doblaba... de dolor. | Las luces se encienden una a una; la grieta crece |
+| Ganó. Y ocho días después... al quirófano. | El trofeo se refleja en una lámpara de hospital |
 | ¿Su equipo lo sabía? Sí. ¿Y tú? ¿Sabes lo que se está callando tu paciente? | La cámara entra en la consulta; el paciente sonríe con la mano en la rodilla |
-| Imagínate que lo marca después de cada sesión, y te salta un aviso si se pasa. | Captura real: escala de dolor y aviso |
+| Imagínate que lo marca después de cada sesión. Y te salta un aviso, si se pasa. | Captura real: escala de dolor y aviso |
 | Eso es justo lo que hace Clutch. | Logo |
-| Síguenos y comenta DOLOR. Te damos gratis la herramienta para ver su evolución. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta dolor: ¡te damos gratis la herramienta para seguir el dolor de tus pacientes! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -819,15 +820,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Estos aviones volvían de la guerra llenos de agujeros. ¿Dónde pondrías el blindaje? | Un avión en papel azul se llena de puntos en las alas y la cola |
-| Donde hay más agujeros, ¿no? Pues no. | Las planchas van a las alas y caen al suelo |
-| Abraham Wald, matemático, se fijó en otra cosa. Esos aviones habían vuelto. | Los puntos se apagan; se encienden los huecos vacíos |
-| Los que faltaban eran los que tenían la respuesta. | Una fila de aviones; en medio, siluetas vacías |
+| Fisio, este error está en tu consulta. Estos aviones volvían de la guerra... llenos de agujeros. ¿Dónde pondrías el blindaje? | Un avión en papel azul se llena de puntos en las alas y la cola |
+| Donde hay más agujeros, ¿no? Pues... no. | Las planchas van a las alas y caen al suelo |
+| Abraham Wald, matemático, se fijó en otra cosa: esos aviones... habían vuelto. | Los puntos se apagan; se encienden los huecos vacíos |
+| La respuesta la tenían los que faltaban. | Una fila de aviones; en medio, siluetas vacías |
 | En tu consulta pasa igual. Miras al que se queja, porque está ahí. | Una sala de espera con sillas; unas ocupadas y otras vacías |
-| ¿Y el que dejó de venir hace tres semanas sin decir nada? | La cámara va a la silla vacía |
-| Imagínate abrir por la mañana y ver a quién le falta la semana. Antes de que se vaya del todo. | Captura real: avisos del inicio |
+| ¿Y el que dejó de venir hace tres semanas... sin decir nada? | La cámara va a la silla vacía |
+| Imagínate abrir por la mañana, y ver quién se está yendo. Antes de que se vaya. | Captura real: avisos del inicio |
 | Que no se te escape nada. Por eso existe Clutch. | Logo |
-| Síguenos y comenta AVISO. Te damos gratis la herramienta para ver qué pacientes se te van. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta aviso: ¡te damos gratis la herramienta para ver qué pacientes se te van! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -852,15 +853,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Todos saltaban de cara. Él, de espaldas. Y se rieron de él. | Cinco sombras pasan el listón de frente; una, al revés |
-| Un periódico escribió que parecía un pez dando saltos en una barca. | La sombra se convierte en pez un segundo |
-| A Dick Fosbury el salto normal no le salía. Así que fue probando, centímetro a centímetro. | El listón sube y la postura cambia cada vez |
+| Preparador, ¿le corregirías? Todos saltaban de cara. Él... ¡de espaldas! Y se rieron de él. | Cinco sombras pasan el listón de frente; una, al revés |
+| Un periódico escribió que parecía... un pez, dando saltos en una barca. | La sombra se convierte en pez un segundo |
+| A Dick Fosbury, el salto normal no le salía. Así que fue probando. Centímetro a centímetro. | El listón sube y la postura cambia cada vez |
 | Su entrenador tampoco lo veía. Hasta que batió el récord de la universidad. | Una libreta tacha «no» y escribe la marca |
-| México, mil novecientos sesenta y ocho. Oro. | Se enciende el estadio |
-| Hoy, casi todos saltan como él. | Todas las sombras se dan la vuelta |
-| No ganó por ser raro. Ganó porque iba midiendo lo que le funcionaba. | Captura real: evolución de un test |
+| México, sesenta y ocho. ¡Oro! Y hoy, casi todos saltan como él. | Se enciende el estadio |
+| No ganó por ser raro. Ganó porque iba midiendo lo que le funcionaba. | Todas las sombras se dan la vuelta |
+| Imagínate ver eso con tu paciente: qué le funciona, y desde cuándo. | Captura real: evolución de un test |
 | Nos faltaba algo así. Y creamos Clutch. | Logo |
-| Síguenos, y mándaselo a un fisio que la cuente mejor. | El botón de seguir y el logo |
+| Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -887,15 +888,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Ocho puntos. En nueve segundos. | El reloj marca 18,7 y late |
-| Madison Square Garden, mil novecientos noventa y cinco. Indiana pierde de seis y queda nada. | La gente ya se va por el pasillo |
-| Reggie Miller mete un triple. Roba el balón. Mete otro. Empate. | Dos arcos de luz cruzan la pantalla |
-| Y a siete segundos del final, dos tiros libres. Dentro. | Dos golpes de red; el pabellón se apaga |
-| En baloncesto, a eso se le llama ser clutch. Decidir bien cuando no queda tiempo. | La palabra se escribe en el parqué |
-| A ti también te pasa. Un martes, con el paciente delante y diez minutos. | El reloj de posesión, en la pared de la consulta |
-| Hoy sale una plataforma para ese momento. | Captura real: la ficha se abre |
+| Si decides con el reloj encima, esto es para ti. Ocho puntos... ¡en nueve segundos! | El reloj marca 18,7 y late |
+| Madison Square Garden, noventa y cinco. Indiana pierde de seis. Y ya no queda nada. | La gente ya se va por el pasillo |
+| Reggie Miller mete un triple. Roba el balón... ¡y mete otro! Empate. | Dos arcos de luz cruzan la pantalla |
+| A siete segundos del final, dos tiros libres. Dentro. | Dos golpes de red; el pabellón se apaga |
+| En baloncesto, a eso se le llama ser... clutch Decidir bien, cuando no queda tiempo. | La palabra se escribe en el parqué |
+| A ti también te pasa. Un martes, con el paciente delante... y diez minutos. | El reloj de posesión, en la pared de la consulta |
+| Hoy sale una plataforma para ese momento. Imagínate tenerlo todo delante, en una ficha. | Captura real: la ficha se abre |
 | Deja de imaginártelo. Se llama Clutch. | Logo |
-| Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -922,15 +923,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Ganó Roland Garros sin sentir un pie. | Huellas en la tierra: una clara y otra borrada |
-| París, dos mil veintidós. A Rafa Nadal le infiltran el nervio para que el pie no duela. | Un interruptor se apaga dentro del pie |
-| Y gana la final en tres sets. Su decimocuarto título allí. | Catorce marcas en la tierra |
-| Después dijo que así no podía seguir. | La huella borrada se queda sola |
-| Apagar la alarma no apaga el fuego. | Un detector de humo pita; alguien le quita la pila |
-| Cuando tu paciente te dice que ya no le duele, falta la otra mitad. ¿Qué puede hacer hoy? | La pila vuelve a su sitio |
-| Imagínate ver su dolor y los criterios que cumple en la misma pantalla. | Captura real: evolución y criterios |
+| Fisio, que no duela no es estar listo. Este hombre ganó Roland Garros... ¡sin sentir un pie! | Huellas en la tierra: una clara y otra borrada |
+| París, dos mil veintidós. A Rafa Nadal le duermen el pie, para que no duela. | Un interruptor se apaga dentro del pie |
+| Y gana la final. Su título número catorce allí. | Catorce marcas en la tierra |
+| Pero ese mismo día lo dijo: así no podía seguir. | La huella borrada se queda sola |
+| Porque apagar la alarma... no apaga el fuego. | Un detector de humo pita; alguien le quita la pila |
+| Tu paciente te dice que ya no le duele. Bien. Falta la otra mitad: ¿qué puede hacer hoy? | La pila vuelve a su sitio |
+| Imagínate ver su dolor... y lo que ya cumple, juntos. | Captura real: evolución y criterios |
 | Con Clutch, lo ves de un vistazo. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -957,15 +958,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| En la escayola escribió su próximo destino. Faltaban cuatro años. | Un rotulador negro sobre una escayola blanca |
-| Gianmarco Tamberi se rompe el tobillo unas tres semanas antes de los Juegos de Río. Era uno de los favoritos. | Un salto se queda congelado en el aire |
+| Readaptador, ¿tu paciente sabe a dónde va? Este se rompió el tobillo. Y en la escayola escribió... su próximo destino. | Un rotulador negro sobre una escayola blanca |
+| Gianmarco Tamberi. Era favorito. Y faltaban tres semanas para los Juegos de Río. | Un salto se queda congelado en el aire |
 | Le dijeron que quizá no volvería a competir. | La escayola ocupa toda la pantalla |
-| Y él escribió: camino a Tokio. | La frase se va escribiendo |
-| Cinco años más tarde, Tokio. Empatado a dos treinta y siete con Barshim, un amigo. ¿Podemos tener dos oros? Podían. | Dos sombras se abrazan sobre un listón |
-| Se había llevado aquella escayola a la pista. | La escayola en el suelo, bajo los focos |
-| Tu paciente también necesita ver el destino. Y las paradas que hay antes. | Captura real: fases |
+| Y él escribió: camino a Tokio. ¡Faltaban cuatro años! | La frase se va escribiendo |
+| Tokio. Empata con Barshim, su amigo. ¿Podemos tener dos oros? ... ¡Podían! | Dos sombras se abrazan sobre un listón |
+| Y allí, en la pista, estaba... la escayola. | La escayola en el suelo, bajo los focos |
+| Imagínate que tu paciente también ve el destino. Y las paradas que hay antes. | Captura real: fases |
 | Tú pones el criterio. Clutch te pone los datos delante. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -992,15 +993,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Cinco días antes de hacer historia, se cayó por las escaleras. | Un cuerpo rueda por una escalera de madera, en sombra |
-| Jesse Owens, mil novecientos treinta y cinco. Le duele la espalda y no sabe si competir. | Un vestuario; alguien no llega a atarse la zapatilla |
-| Sale a la primera carrera. Iguala el récord del mundo. | 9,4 en el marcador |
-| Diez minutos después salta una sola vez. Récord del mundo. | Una huella en la arena, lejísimos |
-| Y luego, dos más. En unos cuarenta y cinco minutos. | La aguja da tres cuartos de vuelta y se encienden las marcas |
+| Preparador, ¿le dejas competir? Cinco días antes de hacer historia... se cayó por las escaleras. | Un cuerpo rueda por una escalera de madera, en sombra |
+| Jesse Owens, mil novecientos treinta y cinco. Le duele la espalda. Y no sabe si competir. | Un vestuario; alguien no llega a atarse la zapatilla |
+| Sale a la primera carrera. ¡Iguala el récord del mundo! | 9,4 en el marcador |
+| Diez minutos después, salta una sola vez. ¡Récord del mundo! | Una huella en la arena, lejísimos |
+| Y luego, dos más. Todo... en unos cuarenta y cinco minutos. | La aguja da tres cuartos de vuelta y se encienden las marcas |
 | Es una historia preciosa. ¿Sabes en cuántos pacientes sale así? Nosotros tampoco. | La escalera, vacía |
-| Por eso preguntamos antes de empezar. Cómo ha dormido, cómo está y si le duele. | Captura real: wellness |
+| Imagínate saberlo antes de empezar: cómo ha dormido, cómo está, y si le duele. | Captura real: wellness |
 | Que no se te escape nada. Por eso existe Clutch. | Logo |
-| Síguenos y comenta DOLOR. Te damos gratis la herramienta para ver su evolución. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta dolor: ¡te damos gratis la herramienta para seguir el dolor de tus pacientes! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1027,15 +1028,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| El hombre más rápido del mundo corre torcido. | Un rayo en zigzag; su sombra se inclina a un lado |
-| Unos investigadores miraron una carrera de Usain Bolt, paso a paso. | Los apoyos se marcan en la cuadrícula |
-| Su pierna derecha golpea el suelo con un trece por ciento más de fuerza. La izquierda se queda más tiempo apoyada. | Dos columnas: una más alta y otra más ancha |
+| ¿Buscas la simetría perfecta? Pues mira. El hombre más rápido del mundo... corre torcido. | Un rayo en zigzag; su sombra se inclina a un lado |
+| Unos investigadores miraron una carrera de Usain Bolt... paso a paso. | Los apoyos se marcan en la cuadrícula |
+| Y encontraron que su pierna derecha golpea el suelo con un trece por ciento más de fuerza. | Dos columnas: una más alta y otra más ancha |
 | ¿Y si lo enderezan? Dijeron que no iría más rápido por eso. | Alguien intenta enderezar el rayo y se apaga |
-| Entonces, ¿las asimetrías dan igual? No. Depende de a quién se la mides y de cómo cambia. | El mismo rayo dentro de una rodilla vendada |
-| Un trece por ciento en Bolt es Bolt. En tu paciente, a los tres meses, es una pregunta. | Dos barras con una interrogación |
-| Imagínate tener esa cifra en cada test, con su fecha. | Captura real: simetría |
+| Entonces, ¿las asimetrías dan igual? No. Depende de quién es. Y de cómo cambia. | El mismo rayo dentro de una rodilla vendada |
+| Un trece por ciento en Bolt... es Bolt. En tu paciente, a los tres meses... es una pregunta. | Dos barras con una interrogación |
+| Imagínate tener esa cifra en cada test. Y con su fecha. | Captura real: simetría |
 | Lo queríamos a nuestra manera. Así nació Clutch. | Logo |
-| Síguenos y comenta ASIMETRIA. Te damos gratis la calculadora de asimetría. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta asimetria: ¡te damos gratis la calculadora de asimetría! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1062,15 +1063,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Tenía una pierna seis centímetros más corta que la otra. Y ganó dos Mundiales. | Dos piernas de distinto largo; el suelo se inclina para igualarlas |
-| Garrincha. Las rodillas torcidas hacia el mismo lado. | La silueta, de frente, como un garabato |
+| Fisio, ¿tú le corregirías? Tenía una pierna seis centímetros más corta. ¡Y ganó dos Mundiales! | Dos piernas de distinto largo; el suelo se inclina para igualarlas |
+| Garrincha. Las rodillas torcidas... hacia el mismo lado. | La silueta, de frente, como un garabato |
 | Los médicos no le veían futuro. | Un informe con un sello |
-| En la banda, nadie sabía por dónde iba a salir. | Tres defensas caen hacia el lado contrario |
-| Con Pelé y él juntos, Brasil no perdió ni un partido. | Dos sombras y cuarenta marcas en la pared |
+| Pero en la banda, nadie sabía por dónde iba a salir. | Tres defensas caen hacia el lado contrario |
+| Con Pelé y él juntos, Brasil no perdió... ¡ni un partido! | Dos sombras y cuarenta marcas en la pared |
 | Nadie le enderezó. Lo pusieron donde sus piernas eran una ventaja. | La inclinación del suelo se vuelve rampa |
-| Un libro te dice cómo es un cuerpo normal. La ficha te dice cómo es el de tu paciente. | Captura real: la ficha |
+| Un libro te dice cómo es un cuerpo normal. Imagínate tener escrito cómo es... el de tu paciente. | Captura real: la ficha |
 | Para eso hemos creado Clutch. | Logo |
-| Síguenos, y mándaselo a un fisio que la cuente mejor. | El botón de seguir y el logo |
+| Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -1097,15 +1098,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Los médicos no le daban muchas esperanzas. Tenía cuarenta años. | Una bota ortopédica en una pista vacía |
-| Pau Gasol. Una fractura por estrés en el pie izquierdo. Quirófano. | El hueso del pie, con una grieta fina |
-| Desde dos mil diecinueve, sin jugar un partido. | Las hojas del calendario caen sobre la pista |
+| Readaptador, te llega con cuarenta años y el pie roto. Y los médicos... no le dan muchas esperanzas. | Una bota ortopédica en una pista vacía |
+| Pau Gasol. Una fractura por estrés, en el pie izquierdo. Quirófano. | El hueso del pie, con una grieta fina |
+| Desde dos mil diecinueve... sin jugar un partido. | Las hojas del calendario caen sobre la pista |
 | Hubo médicos que no lo veían claro. Él siguió. | Un camino de pasos cortos |
-| En dos mil veintiuno volvió con el Barça, donde había empezado. Y ese verano jugó sus quintos Juegos. | Cinco puntos de luz en fila |
-| Dijo: seguí creyendo que iba a salir bien. Y salió. | La frase, escrita en la pista |
-| Creer ayuda. Ver que avanzas ayuda a creer. | Captura real: evolución |
+| Y en dos mil veintiuno, volvió con el Barça. ¡Y ese verano jugó sus quintos Juegos! | Cinco puntos de luz en fila |
+| Dijo: seguí creyendo que iba a salir bien. | La frase, escrita en la pista |
+| Creer ayuda. Pero imagínate que tu paciente, además, lo ve. Semana a semana. | Captura real: evolución |
 | Con Clutch, lo ves de un vistazo. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1132,15 +1133,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| El récord lo tenía un hombre que había nacido sin dedos en el pie. Y chutaba con ese. | Una bota cuadrada delante de un balón |
-| Tom Dempsey. Mil novecientos setenta. Quedan dos segundos y su equipo pierde. | El reloj, en dos |
-| La portería está a sesenta y tres yardas. Casi cincuenta y ocho metros. Nadie había metido una así. | La cámara recorre todo el campo |
-| Dentro. | El balón pasa rozando |
-| El récord duró cuarenta y tres años, aunque otros lo igualaron. | Cuarenta y tres marcas en el poste |
-| Dijeron que la bota le daba ventaja. Él contestó: prueba tú, a sesenta y tres yardas y con dos segundos. | La bota sola, bajo un foco |
-| Nadie le comparó con un pie normal. El balón entró o no entró. | Captura real: un test y su marca anterior |
+| ¿Con qué comparas a tu atleta? El récord lo tenía un hombre que nació sin dedos en el pie. ¡Y chutaba con ese! | Una bota cuadrada delante de un balón |
+| Tom Dempsey, mil novecientos setenta. Quedan dos segundos. Y su equipo pierde. | El reloj, en dos |
+| La portería está a casi cincuenta y ocho metros. Nadie había metido una así. | La cámara recorre todo el campo |
+| ... ¡Dentro! | El balón pasa rozando |
+| Nadie lo superó... ¡en cuarenta y tres años! | Cuarenta y tres marcas en el poste |
+| Dijeron que su bota le daba ventaja. Y él contestó: prueba tú. Con dos segundos. | La bota sola, bajo un foco |
+| Nadie lo comparó con un pie normal. Imagínate medir así a tu paciente: contra sí mismo. | Captura real: un test y su marca anterior |
 | Nos faltaba algo así. Y creamos Clutch. | Logo |
-| Síguenos. Contamos una historia así cada día. | El botón de seguir y el logo |
+| Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -1167,15 +1168,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| En enero, la rodilla derecha. En septiembre, la izquierda. | Dos lunas; se apaga una y después la otra |
-| Nicolò Zaniolo tenía veinte años cuando se rompió el cruzado contra la Juventus. | Una rodilla encendida en azul; la cuerda se suelta |
-| Seis meses después ya estaba jugando. | La primera luna vuelve a encenderse |
-| Dos meses más, partido con Italia. La otra. | La segunda luna se apaga de golpe |
-| ¿Por qué? Nadie lo sabe seguro. Pero todos miraban la misma rodilla. | Diez linternas apuntan a la derecha; la izquierda está a oscuras |
-| En una readaptación, la pierna sana trabaja, se cansa y también cambia. | Las linternas se reparten |
-| Imagínate medir las dos cada vez y tenerlas una al lado de la otra. | Captura real: simetría |
+| Si readaptas cruzados, esta es tu pesadilla. En enero, la rodilla derecha. Y en septiembre... la izquierda. | Dos lunas; se apaga una y después la otra |
+| Nicolò Zaniolo tenía veinte años cuando se rompió el cruzado, contra la Juventus. | Una rodilla encendida en azul; la cuerda se suelta |
+| Seis meses después... ya estaba jugando. | La primera luna vuelve a encenderse |
+| Dos meses más. Partido con Italia. Y... la otra. | La segunda luna se apaga de golpe |
+| ¿Por qué? Nadie lo sabe seguro. Pero la pregunta es buena: ¿quién miraba la sana? | Diez linternas apuntan a la derecha; la izquierda está a oscuras |
+| En una readaptación, la pierna sana trabaja, se cansa... y también cambia. | Las linternas se reparten |
+| Imagínate medir las dos, cada vez. Y tenerlas... una al lado de la otra. | Captura real: simetría |
 | Eso es justo lo que hace Clutch. | Logo |
-| Síguenos y comenta ASIMETRIA. Te damos gratis la calculadora de asimetría. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta asimetria: ¡te damos gratis la calculadora de asimetría! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1202,15 +1203,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Una granada le destrozó la mano con la que disparaba. Ganó el oro olímpico con la otra. | Una mano se apaga; la otra se abre despacio |
+| Fisio, ¿qué haces con el lado sano? Una granada le destrozó la mano con la que disparaba. ¡Y ganó el oro... con la otra! | Una mano se apaga; la otra se abre despacio |
 | Károly Takács, mil novecientos treinta y ocho. Era tirador del ejército húngaro. | Una diana con todos los tiros en el centro |
-| Nadie supo que estaba entrenando la izquierda. | Los primeros tiros caen fuera; luego se van juntando |
-| Un año después apareció en el campeonato de su país. Pensaban que venía a mirar. Lo ganó. | Una fila de espaldas que se gira |
-| Londres, mil novecientos cuarenta y ocho. Oro. Helsinki, cincuenta y dos. Otra vez. | Dos dianas |
-| Tu paciente también tiene un lado bueno. Y cuando el otro está parado, ese sigue trabajando. | Dos barras; una quieta y otra que sube |
-| Imagínate ver los dos lados en cada test, y no solo el que duele. | Captura real: simetría |
+| Nadie supo que estaba entrenando... la izquierda. | Los primeros tiros caen fuera; luego se van juntando |
+| Un año después, apareció en el campeonato de Hungría. ¡Y lo ganó! | Una fila de espaldas que se gira |
+| Londres, cuarenta y ocho: oro. Helsinki, cincuenta y dos: otra vez. | Dos dianas |
+| Tu paciente también tiene un lado bueno. Y cuando el otro se para, ese... sigue trabajando. | Dos barras; una quieta y otra que sube |
+| Imagínate ver los dos lados en cada test. Y no solo el que duele. | Captura real: simetría |
 | Deja de imaginártelo. Se llama Clutch. | Logo |
-| Síguenos y comenta ASIMETRIA. Te damos gratis la calculadora de asimetría. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta asimetria: ¡te damos gratis la calculadora de asimetría! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1237,15 +1238,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Llevó un aparato en la pierna hasta los doce años. Con veinte era la mujer más rápida del mundo. | Un aparato metálico cae; unos pies salen corriendo |
+| ¿Qué hace tu paciente cuando no estás? Ella llevó un aparato en la pierna hasta los doce años. Con veinte, era la mujer más rápida del mundo. | Un aparato metálico cae; unos pies salen corriendo |
 | Wilma Rudolph había tenido la polio de niña. | Una niña sentada mira por la ventana |
-| Cada semana, su madre la llevaba en autobús al hospital. Durante dos años. | El autobús cruza la pantalla una y otra vez |
-| Pero el tratamiento de verdad estaba en casa. Su familia le daba masajes en la pierna. Cuatro veces al día. | Muchas manos y un reloj con cuatro marcas |
-| Roma, mil novecientos sesenta. Tres oros. | Tres destellos en la pista |
-| Tú ves a tu paciente una hora a la semana. ¿Y las otras ciento sesenta y siete? | Un cuadrado encendido en una cuadrícula enorme |
-| Lo que hace en casa decide. Mejor si lo sabes. | Captura real: sesiones del calendario |
+| Cada semana, su madre la llevaba en autobús al hospital. ¡Durante dos años! | El autobús cruza la pantalla una y otra vez |
+| Pero había más. En casa, su familia le daba masajes en la pierna. ¡Cuatro veces al día! | Muchas manos y un reloj con cuatro marcas |
+| Roma, mil novecientos sesenta. ¡Tres oros! | Tres destellos en la pista |
+| Tú ves a tu paciente una hora a la semana. ¿Y las otras... ciento sesenta y siete? | Un cuadrado encendido en una cuadrícula enorme |
+| Imagínate saber qué hace, y qué no, cuando no está contigo. | Captura real: sesiones del calendario |
 | Que no se te escape nada. Por eso existe Clutch. | Logo |
-| Síguenos y comenta CASA. Te damos gratis la calculadora de adherencia. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta casa: ¡te damos gratis la calculadora de adherencia! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1274,15 +1275,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Su rival subió al podio olímpico con un pin de España en la mano. | Un podio; en una mano, un punto rojo y amarillo |
+| Si readaptas cruzados, no le prometas esto a nadie. Su rival subió al podio olímpico con un pin de España en la mano. | Un podio; en una mano, un punto rojo y amarillo |
 | Era por Carolina Marín. Unos días antes iba ganando la semifinal contra ella. | Una pluma vuela de lado a lado |
 | Y se le fue la rodilla. | La pluma cae a cámara lenta; silencio |
 | Ya había vuelto una vez de una rodilla. Y otra vez de la otra. | Dos cuerdas se sueltan y se tensan |
-| Nadie puede prometerte que no vuelva a pasar. Ni a ella ni a tu paciente. | El plano de una rodilla, con zonas en blanco |
-| Pero sí puedes saber qué había cumplido antes de decirle que sí. | Una lista se marca línea a línea |
-| Con fecha y con número. No solo con buenas sensaciones. | Captura real: criterios de la fase |
+| Tú no puedes prometer que no vuelva a pasar. Ni a ella, ni a tu paciente. | El plano de una rodilla, con zonas en blanco |
+| Pero sí puedes saber qué había cumplido, antes de darle el sí. | Una lista se marca línea a línea |
+| Imagínate tenerlo con fecha y con número. Y no solo con buenas sensaciones. | Captura real: criterios de la fase |
 | Tú pones el criterio. Clutch te pone los datos delante. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1309,15 +1310,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Quedaba un minuto y veintidós segundos. Iban ganando de doce. | Un marcador con el tiempo parado |
+| Preparador, ¿tú lo sientas? Queda un minuto y veintidós segundos, y vais ganando de doce. | Un marcador con el tiempo parado |
 | Derrick Rose seguía en la pista. El mejor jugador de la liga el año anterior. | Una silueta bota sola en medio de un pabellón vacío |
 | Salta. Y se rompe el cruzado. | La cuerda de la rodilla se suelta; el balón rueda |
 | Todo el mundo preguntó por qué no estaba sentado. | Mil dedos señalan una silla vacía |
 | Su entrenador dijo que no habría hecho nada distinto. Y desde fuera, sabiendo el final, es fácil opinar. | El marcador va hacia delante y hacia atrás |
-| Antes de esa jugada, nadie tenía el resultado. Tú tampoco lo tienes con tu paciente. | El marcador se queda en interrogación |
-| Imagínate tener al menos lo otro: cuánto lleva encima y cómo ha llegado hoy. | Captura real: carga y wellness |
+| Pero antes de esa jugada, nadie tenía el resultado. Tú tampoco lo tienes con tu jugador. | El marcador se queda en interrogación |
+| Imagínate tener al menos lo otro: cuánto lleva encima, y cómo ha llegado hoy. | Captura real: carga y wellness |
 | Por eso hemos creado Clutch. | Logo |
-| Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta ACCESO: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -1344,15 +1345,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| La mejor jugadora del mundo se rompió el día antes. | Una maleta en la puerta; el asa se suelta |
-| Alexia Putellas. Cinco de julio de dos mil veintidós. La Eurocopa empezaba al día siguiente. | El calendario; un círculo rojo que se borra |
+| ¿Cuántas personas tocan la rodilla de tu paciente? La mejor jugadora del mundo se rompió el día antes de la Eurocopa. | Una maleta en la puerta; el asa se suelta |
+| Alexia Putellas. Cinco de julio de dos mil veintidós. | El calendario; un círculo rojo que se borra |
 | Un entrenamiento. La rodilla izquierda. El cruzado. | Un césped vacío, un balón y la cuerda suelta |
 | Casi diez meses sin jugar. Y en medio, le dan otro Balón de Oro. | Una bola dorada baja sobre unas muletas |
 | En agosto de dos mil veintitrés, campeona del mundo. | La maleta vuelve a rodar |
 | En diez meses pasan muchas manos por una rodilla. Médico, fisio, preparador, club y selección. | Cinco manos se pasan la misma carpeta |
-| Imagínate que todos leen lo mismo, y no la versión que recuerda cada uno. | Captura real: el informe |
+| Imagínate que todos leéis lo mismo. Y no la versión que recuerda cada uno. | Captura real: el informe |
 | Hartos de Excel y libretas, creamos Clutch. | Logo |
-| Síguenos y comenta INFORME. Te damos gratis la plantilla de informe. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta INFORME: ¡te damos gratis la plantilla de informe! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1379,15 +1380,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Se rompió dos ligamentos en Nochebuena. Al año siguiente se quedó a nueve yardas del récord. | Una regla larguísima; al final faltan nueve marcas |
+| Tu paciente te va a enseñar este caso. Dos ligamentos rotos en Nochebuena, y al año siguiente, a nueve yardas del récord. | Una regla larguísima; al final faltan nueve marcas |
 | Adrian Peterson. El cruzado y el lateral interno de la rodilla. | Dos cuerdas se sueltan |
 | Ocho meses y medio después estaba en el primer partido de la temporada. | Hojas que caen; un casco se enciende |
 | Corrió dos mil noventa y siete yardas. Lo eligieron mejor jugador de la liga. | La silueta deja atrás las marcas de la regla |
-| La tentación es decirle a tu paciente: mira, en ocho meses y medio. | Un calendario con el dedo encima |
-| No lo hagas. Él no es Peterson, y las semanas no miden una pierna. | El calendario se dobla y sale una báscula |
-| La fuerza, sí. | Captura real: test de fuerza |
+| Y te va a decir: ¿y yo, en ocho meses y medio? | Un calendario con el dedo encima |
+| Tú ya sabes qué contestar. Él no es Peterson, y las semanas no miden una pierna. | El calendario se dobla y sale una báscula |
+| La fuerza, sí. Imagínate enseñársela, test a test. | Captura real: test de fuerza |
 | Lo queríamos a nuestra manera. Así nació Clutch. | Logo |
-| Síguenos y comenta FUERZA. Te damos gratis la calculadora de cargas. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta FUERZA: ¡te damos gratis la calculadora de cargas! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1414,15 +1415,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Novecientos cuarenta y un días sin jugar. | Un contador sube entre la niebla |
+| Readaptador, ¿qué le dices el día trescientos? Este jugador estuvo novecientos cuarenta y un días sin jugar. | Un contador sube entre la niebla |
 | Klay Thompson. Sexto partido de la final, dos mil diecinueve. Se rompe el cruzado. Vuelve a la pista, mete dos tiros libres y se va. | Dos balones entran; una cuerda se suelta |
 | Está a punto de volver. Y se rompe el Aquiles de la otra pierna. | La niebla se abre, y se vuelve a cerrar |
 | El contador empieza otra vez. | El número parpadea |
 | Enero de dos mil veintidós. Vuelve. En junio, campeón. | La niebla se levanta; un aro, y el balón dentro |
-| En una baja tan larga, lo difícil es el día trescientos. Cuando no pasa nada. | El contador en 300, solo |
-| Imagínate poder enseñarle ese día que sí está pasando. | Captura real: evolución |
+| Tú conoces ese día. El trescientos. Cuando parece que no pasa nada. | El contador en 300, solo |
+| Imagínate poder enseñarle, justo ese día, que sí está pasando. | Captura real: evolución |
 | Tú pones el criterio. Clutch te pone los datos delante. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1449,15 +1450,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Solo quedaban unos minutos de partido. Y el estadio entero se puso en pie. | Una maqueta de estadio se enciende grada a grada |
+| Así se devuelve a un jugador. Quedaban unos minutos de partido, y el estadio entero se puso en pie. | Una maqueta de estadio se enciende grada a grada |
 | Gavi llevaba trescientos cuarenta y ocho días sin jugar. | Trescientas cuarenta y ocho rayas en una pared |
 | Diecinueve años y una rodilla rota con la selección. | Un balón se desinfla en silencio |
 | El Barça iba goleando. No había prisa. No había nada que demostrar. | Un marcador tranquilo; el reloj avanza |
 | Dijo que llevaba tiempo soñando con ese momento. | Las rayas se convierten en gradas |
-| Fíjate en cómo volvió. No de titular en una final. Unos minutos, con el partido hecho. | Un grifo que se abre muy poco |
-| Volver no es una puerta. Son escalones. ¿Cuál es el siguiente de tu paciente? | Captura real: fases |
+| Fíjate en lo que hizo su equipo. No lo puso de titular en una final. Unos minutos, con el partido hecho. | Un grifo que se abre muy poco |
+| La vuelta no es una puerta. Son escalones. Imagínate tener escrito cuál es el siguiente de tu paciente. | Captura real: fases |
 | Por eso hemos creado Clutch. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1484,15 +1485,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Se rompió el cruzado. Nueve días después estaba en la salida de una final olímpica. | Una línea blanca baja y se quiebra; abajo, una caseta de salida |
+| Fisio, tu paciente se rompe el cruzado y quiere competir en nueve días. ¿Qué haces? | Una línea blanca baja y se quiebra; abajo, una caseta de salida |
 | Lindsey Vonn. Cuarenta y un años y una prótesis en la otra rodilla. | Dos rodillas; una de metal y otra con la cuerda suelta |
 | Había estado casi seis años retirada. | Seis inviernos pasan por la montaña |
 | Salió. Se cayó. La bajaron en helicóptero con la tibia rota. Ella dice que no fue por la rodilla. | La línea se corta; una sombra de hélice |
 | Unos dijeron que era una locura. Otros, que era su vida y su decisión. | La montaña se parte en dos mitades de color |
-| Y tú, ¿qué habrías hecho si fuera tu paciente? | La cámara entra en la consulta, sobre dos sillas |
-| A veces no decides tú. Lo que sí depende de ti es que decida con todo delante. Y que quede escrito. | Captura real: notas de la ficha |
+| Y tú, ¿qué le habrías dicho? | La cámara entra en la consulta, sobre dos sillas |
+| A veces no decides tú. Pero sí depende de ti que decida con todo delante. Y que quede escrito. | Captura real: notas de la ficha |
 | Se llama Clutch. Y la hemos hecho para ti. | Logo |
-| Síguenos. Contamos una historia así cada día. | El botón de seguir y el logo |
+| Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -1519,15 +1520,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Viajó a Belgrado para que le pusieran placenta de caballo en la pierna. Tenía una final en unos días. | Un avión de papel vuela sobre un frasco con un caballo dibujado |
+| Seguro que un paciente te ha pedido el truco. Este viajó a Belgrado para que le pusieran placenta de caballo en la pierna. | Un avión de papel vuela sobre un frasco con un caballo dibujado |
 | Diego Costa, dos mil catorce. El isquio, tocado. Quedaba la final de la Champions. | Un muslo con una grieta naranja |
 | Salió de titular. Duró nueve minutos. | Un reloj se para en el nueve |
 | ¿El tratamiento no funcionó? No lo sabemos. Lo que sí sabemos es que no llegaba. | El frasco se vacía sin que cambie nada |
-| Buscamos el truco porque es más emocionante que la respuesta aburrida. | Frascos de colores desfilan; al fondo, una libreta |
-| La respuesta aburrida es preguntar, medir y mirar la semana entera. | La libreta se abre y se enciende |
-| Aburrido. Y mucho más barato que un vuelo a Belgrado. | Captura real: wellness |
+| El truco siempre es más emocionante que lo que haces tú. | Frascos de colores desfilan; al fondo, una libreta |
+| Preguntar, medir, y mirar la semana entera. | La libreta se abre y se enciende |
+| Es aburrido. Y mucho más barato que un vuelo a Belgrado. Imagínate tenerlo todo en una pantalla. | Captura real: wellness |
 | Lo queríamos a nuestra manera. Así nació Clutch. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1554,15 +1555,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Le pidió a su médico que le cortara las piernas. | Una habitación a oscuras; una lámpara y dos tobillos encendidos |
+| Fisio, ¿cuánto dolor te están callando? Este futbolista le pidió a su médico que le cortara las piernas. | Una habitación a oscuras; una lámpara y dos tobillos encendidos |
 | Gabriel Batistuta. Uno de los mejores delanteros de su época. | Una red se mueve en la pared, como un recuerdo |
 | Había dejado de jugar. Y una noche no pudo llegar al baño, que estaba a tres metros. | El pasillo se estira y la puerta se aleja |
 | Los tobillos no le aguantaban. | Hueso contra hueso, dibujado en rojo |
 | Durante años siguió jugando con dolor. Y la gente lo aplaudía. | Los aplausos se apagan de golpe |
 | ¿Cuánto aguanta tu paciente sin decírtelo? A lo mejor hoy es un tres. Y el mes pasado, un uno. | Una línea de puntos que sube muy despacio |
-| Un número suelto no dice nada. La línea entera, sí. | Captura real: evolución del dolor |
+| Un número suelto no te dice nada. Imagínate ver la línea entera. | Captura real: evolución del dolor |
 | Que no se te escape nada. Por eso existe Clutch. | Logo |
-| Síguenos y comenta DOLOR. Te damos gratis la herramienta para ver su evolución. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta DOLOR: ¡te damos gratis la herramienta para seguir el dolor de tus pacientes! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1589,15 +1590,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Fue el último en clasificarse. Ganó la final. | Ocho calles; la última se enciende la última |
+| Preparador, no descartes a nadie por un mal test. Este fue el último en clasificarse, y ganó la final. | Ocho calles; la última se enciende la última |
 | Kieren Perkins, Atlanta, mil novecientos noventa y seis. El campeón, por los pelos. | Una puerta se cierra y una mano se cuela |
 | Pasó por veinticuatro centésimas. Y no se encontraba bien. | Un hilo muy fino |
 | Le tocó la calle ocho, pegado a la pared. Donde nadie mira. | La cámara se va al centro, y tiene que volver |
 | Se puso delante. Treinta largos. Nadie lo alcanzó. | Una estela de luz en la calle del borde |
-| Si te quedas solo con el test de ayer, ese día lo descartas. | Una hoja con un mal número va a la papelera |
+| Si te quedas solo con el test de ayer, ese día lo descartas tú. | Una hoja con un mal número va a la papelera |
 | Un mal día es un punto. Imagínate verlo junto a todos los demás. | Captura real: historial de un test |
 | Para eso hemos creado Clutch. | Logo |
-| Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta ACCESO: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -1624,15 +1625,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Terminó la final con el cuello roto. Y no lo sabía. | Una radiografía en blanco que empieza a revelarse |
+| Fisio, vuelve a preguntar. Este portero terminó la final con el cuello roto, y no lo sabía. | Una radiografía en blanco que empieza a revelarse |
 | Bert Trautmann, portero del Manchester City. Mil novecientos cincuenta y seis. | Unos guantes viejos sobre barro |
 | Minuto setenta y cinco. Se tira a los pies de un delantero. Golpe en el cuello. | Dos sombras chocan; todo se nubla |
 | No había cambios. Siguió jugando, como entre niebla. Y ganaron. | El campo se vuelve borroso; el balón aparece y desaparece |
 | En el primer hospital le dijeron que era una tortícolis. | Un sello cae sobre un papel |
 | Tres días después, otra radiografía. Cinco vértebras dislocadas. Una, partida en dos. | La placa termina de revelarse |
-| La primera respuesta no siempre es la buena. Por eso se vuelve a preguntar. | Captura real: dolor tras la sesión |
+| La primera respuesta de tu paciente no siempre es la buena. Imagínate tener escrito lo que te dijo cada día. | Captura real: dolor tras la sesión |
 | Por eso hemos creado Clutch. | Logo |
-| Síguenos y comenta DOLOR. Te damos gratis la herramienta para ver su evolución. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta DOLOR: ¡te damos gratis la herramienta para seguir el dolor de tus pacientes! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1659,15 +1660,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| En pleno salto dejó de saber dónde estaba el suelo. | Una figura de papel gira; arriba y abajo se cambian |
+| Hay cosas que no vas a encontrar en la camilla. En pleno salto, ella dejó de saber dónde estaba el suelo. | Una figura de papel gira; arriba y abajo se cambian |
 | Simone Biles. Tokio. La mejor gimnasta de la historia. | Un aparato de gimnasia flota del revés |
 | Lo llaman twisties. Tu cuerpo gira y tu cabeza se pierde. | Una brújula que no se detiene |
 | Con esos saltos, te puedes caer de cabeza. Y paró. | La figura se queda quieta, sentada en el borde |
 | Le dijeron de todo. Días después volvió para una sola prueba y ganó un bronce. | Bocadillos de tebeo que caen al suelo |
 | En París ganó tres oros. | La figura aterriza de pie |
-| No llevaba nada roto. Nadie lo habría visto en una radiografía. Había que preguntar. | Captura real: wellness |
+| No llevaba nada roto. No lo habrías visto en una prueba. Había que preguntar. Imagínate que tu atleta te lo cuenta antes de entrenar. | Captura real: wellness |
 | Lo queríamos a nuestra manera. Así nació Clutch. | Logo |
-| Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta ACCESO: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -1694,15 +1695,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Se rompió el menisco preparando el baño de sus hijas. | Una casa de muñecas; se llena una bañera con un patito |
+| Fisio, ¿le has preguntado qué hace en casa? Este se rompió el menisco preparando el baño de sus hijas. | Una casa de muñecas; se llena una bañera con un patito |
 | Roger Federer. Treinta y cuatro años y diecisiete grandes. | Una raqueta apoyada en la puerta del baño |
 | Se gira. Oye un clic. | Silencio y un clic |
 | Había jugado una semifinal el día anterior. Y fue en casa. | La pista y el baño, uno al lado del otro |
 | Aquel año paró seis meses. Volvió y ganó el Open de Australia, con treinta y cinco. | La raqueta se levanta |
 | Tu paciente también vive en su casa. Sube a los niños en brazos, carga la compra, duerme mal. | Las luces de la casa se encienden, cuarto a cuarto |
-| Y tú, de eso, te enteras el jueves. Si te lo cuenta. | Captura real: dolor entre sesiones |
+| Y tú te enteras el jueves. Si te lo cuenta. Imagínate saberlo ese mismo día. | Captura real: dolor entre sesiones |
 | Eso es justo lo que hace Clutch. | Logo |
-| Síguenos y comenta CASA. Te damos gratis la calculadora de adherencia. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta CASA: ¡te damos gratis la calculadora de adherencia! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1729,15 +1730,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Esa mañana murió su hermana. Esa tarde salió a competir. Y se cayó. | Hielo negro; una luz se apaga y unas cuchillas resbalan |
+| Esto no te lo va a decir ningún test. Esa mañana murió su hermana. Esa tarde salió a competir, y se cayó. | Hielo negro; una luz se apaga y unas cuchillas resbalan |
 | Dan Jansen, mil novecientos ochenta y ocho. Era el favorito. | Una silueta sentada en el hielo |
 | Cuatro días más tarde, otra carrera. Se volvió a caer. | La misma marca, dos veces |
 | Cuatro años después, cuarto. Y luego, octavo. Siete carreras olímpicas sin medalla. | Siete líneas en el hielo |
 | Le quedaba una. No era su distancia buena. | Una sola calle encendida |
 | Oro y récord del mundo. Tenía una hija. La había llamado Jane. | La luz del principio se vuelve a encender |
-| Hay cosas de tu paciente que no salen en ningún test. Apúntalas. Cambian cómo le hablas. | Captura real: notas de la ficha |
+| Tu paciente también trae cosas que no se miden. Apúntalas. Cambian cómo le hablas. | Captura real: notas de la ficha |
 | Nos faltaba algo así. Y creamos Clutch. | Logo |
-| Síguenos, y mándaselo a un fisio que la cuente mejor. | El botón de seguir y el logo |
+| Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -1764,15 +1765,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| El club avisó por escrito. Dos jugadores se lesionaron igual. | Un sobre cruza de un edificio a otro |
+| Si trabajas con clubes, esto te va a sonar. Avisaron por escrito. Y dos jugadores se lesionaron igual. | Un sobre cruza de un edificio a otro |
 | Septiembre de dos mil veinticinco. Dembélé y Doué se lesionan con Francia. | Dos luces se apagan en un campo azul |
 | El París dice que había mandado informes médicos con el riesgo de cada uno. | Papeles que salen por una ventana |
 | Y que nadie habló con sus médicos. | Un teléfono que suena en un despacho vacío |
 | Ojo: esa es la versión del club. No sabemos la historia completa. | El sobre, a medio camino |
 | Pero sabemos lo que pidieron. Que médicos y médicos se pasen la información siempre. Y por escrito. | Dos ventanas se encienden a la vez |
-| Tu paciente también tiene médico, fisio y preparador. ¿Se hablan? | Captura real: el informe |
+| Tu paciente también tiene médico, fisio y preparador. ¿Os habláis? Imagínate que todos leéis lo mismo. | Captura real: el informe |
 | Hartos de Excel y libretas, creamos Clutch. | Logo |
-| Síguenos y comenta INFORME. Te damos gratis la plantilla de informe. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta INFORME: ¡te damos gratis la plantilla de informe! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1799,15 +1800,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Entró al campo a atender a un jugador. Le costó el puesto. | Un maletín se abre, visto desde dentro |
+| Esto le puede pasar a cualquier sanitario. Entró al campo a atender a un jugador, y le costó el puesto. | Un maletín se abre, visto desde dentro |
 | Eva Carneiro era la doctora del Chelsea. Ocho de agosto de dos mil quince. | Unas zapatillas cruzan la línea de cal |
 | El árbitro la llama. Ella entra. | Una mano que hace señas |
 | Su entrenador se enfada: el equipo se queda con uno menos. | Una silla de la banda se queda vacía |
 | Dejó el club. Fue a juicio. Y el Chelsea acabó pidiendo perdón. | Un papel con una firma |
 | Hizo lo que tenía que hacer. Y tuvo que demostrarlo. | El maletín, sobre una mesa |
-| A ti también te pueden preguntar: ¿por qué lo paraste ese día? Que la respuesta esté escrita. | Captura real: notas con fecha |
+| A ti también te van a preguntar: ¿por qué lo paraste ese día? Imagínate tener la respuesta escrita. | Captura real: notas con fecha |
 | Se llama Clutch. Y la hemos hecho para ti. | Logo |
-| Síguenos. Contamos una historia así cada día. | El botón de seguir y el logo |
+| Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -1834,15 +1835,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Tres meses antes de marcar el gol del Mundial, se rompió otra vez. | Una tele vieja; una pierna se apaga en la pantalla |
-| Andrés Iniesta, abril de dos mil diez. Había estado más de doscientos cuarenta días de baja en año y medio. | Doscientas cuarenta rayas en la pared del salón |
-| Otra rotura. La peor. No quería saber nada. | La tele se queda en nieve |
+| Detrás del gol del Mundial hay un fisio. Y un DVD. | Una tele vieja; una pierna se apaga en la pantalla |
+| Andrés Iniesta, abril de dos mil diez. Más de doscientos cuarenta días de baja en año y medio. Y se rompe otra vez. | Doscientas cuarenta rayas en la pared del salón |
+| La peor. No quería saber nada. | La tele se queda en nieve |
 | Su fisio, Emili Ricart, le puso un DVD. Alonso, Federer. Gente que se había caído y había vuelto. | Un disco entra; la nieve se aclara |
 | No le habló del músculo. Le enseñó que se podía salir. | La luz de la tele llena la habitación |
 | Once de julio. Minuto ciento dieciséis. Ya sabes el resto. | Un balón bota en la pantalla y se apaga |
-| Tu paciente también tiene días así. Enséñale su propia película: de dónde viene y por dónde va. | Captura real: evolución |
+| Tu paciente también tiene días así. Imagínate enseñarle su propia película: de dónde viene, y por dónde va. | Captura real: evolución |
 | Tú pones el criterio. Clutch te pone los datos delante. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1869,15 +1870,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Eran los más rápidos del mundo. Y se les cayó un palo. | Un tubo metálico cae a cámara lenta |
+| ¿Quién recibe a tu paciente cuando tú acabas? Eran los más rápidos del mundo, y se les cayó un palo. | Un tubo metálico cae a cámara lenta |
 | Pekín, dos mil ocho. Relevo de Estados Unidos. Al suelo. | El tubo rebota; la calle se apaga |
 | Menos de media hora después salen las mujeres. Al suelo también. | El mismo rebote en otra calle |
 | A nadie le faltaban piernas. Se perdió en el paso de una mano a otra. | Dos manos que no llegan a tocarse |
 | Tyson Gay dijo que sentía haberles fallado a sus compañeros. | El tubo, solo en la pista |
-| Tu paciente también es un relevo. Del cirujano a ti. De ti al preparador. | Tres manos en fila |
+| Tu paciente también es un relevo. Del cirujano a ti. De ti, al siguiente. | Tres manos en fila |
 | Imagínate que en cada entrega no se cae nada. | Captura real: el informe |
 | Deja de imaginártelo. Se llama Clutch. | Logo |
-| Síguenos y comenta INFORME. Te damos gratis la plantilla de informe. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta INFORME: ¡te damos gratis la plantilla de informe! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1904,15 +1905,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Marcó dos goles y se fue corriendo a abrazar a su fisio. | Una silueta cruza el campo en dirección contraria a la fiesta |
+| Este vídeo es para el que nunca sale en la foto. Marcó dos goles, y se fue corriendo a abrazar a su fisio. | Una silueta cruza el campo en dirección contraria a la fiesta |
 | Luis Suárez, Mundial de dos mil catorce. Lo habían operado de la rodilla menos de un mes antes. | Una rodilla con una marca pequeña y reciente |
 | Walter Ferreira había trabajado con él día y noche. Y estaba en tratamiento por un cáncer. | Dos sombras en una camilla; el reloj da vueltas |
 | Había acabado la quimio unos días antes de viajar. | Una maleta pequeña junto a una silla |
 | Uruguay ganó a Inglaterra. Y Suárez dijo: si no fuera por él, hoy no estaría aquí. | Una luz recorre la banda y se para en él |
-| El público vio los goles. Él sabía quién había detrás. | Se encienden las siluetas del banquillo |
-| Tu trabajo casi nunca sale en la foto. Al menos, que quede escrito. | Captura real: historial de sesiones |
+| El público vio los goles. Tú habrías mirado al hombre del chándal. | Se encienden las siluetas del banquillo |
+| Tu trabajo casi nunca sale en la foto. Imagínate que, al menos, queda escrito. | Captura real: historial de sesiones |
 | Para eso hemos creado Clutch. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1939,15 +1940,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Los mejores del mundo barren su propio vestuario. | Una escoba cruza un suelo lleno de barro |
+| ¿Quién barre en tu clínica? Los mejores del mundo barren su propio vestuario. | Una escoba cruza un suelo lleno de barro |
 | Los All Blacks. Después de cada partido, se quedan dos jugadores con la escoba. Y no son los nuevos. | Dos siluetas enormes con una escoba diminuta |
 | Son los veteranos. | Una camiseta vieja colgada |
 | Uno de ellos lo explicó así: no esperes que otro haga tu trabajo. | La frase aparece bajo el barro |
 | Nadie los aplaude por eso. Lo hacen igual. | Las luces se apagan; el suelo brilla |
 | Tu escoba son las notas. La sesión de mañana. El paciente que te falta por preparar. | La escoba se convierte en un bolígrafo |
-| No es la parte bonita. Pero se nota cuando no está hecha. | Captura real: semana preparada |
+| No es la parte bonita del trabajo. Imagínate tardar la mitad. | Captura real: semana preparada |
 | Por eso hemos creado Clutch. | Logo |
-| Síguenos y comenta SESION. Te damos gratis la herramienta para montar una sesión en dos minutos. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta SESION: ¡te damos gratis la herramienta para montar sesiones! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1974,15 +1975,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Un hospital llamó a Ferrari. Para que los niños llegaran mejor a la UCI. | Un coche entra en boxes; al parar, es una cama de hospital |
+| Fisio, esto lo cambió todo al pasar un paciente. Un hospital llamó a Ferrari. | Un coche entra en boxes; al parar, es una cama de hospital |
 | Londres. Dos médicos ven una carrera en la tele, después de una noche de quirófano. | Una tele pequeña con luz roja |
 | Cambiar cuatro ruedas en segundos, sin gritos. Cada uno sabe lo suyo. | Un baile de manos alrededor del coche |
 | Y ellos, al mover a un niño recién operado, tenían cables, ruido y varios hablando a la vez. | Cables enredados |
 | Fueron a Maranello. Copiaron una cosa: que una persona dirija y cada uno tenga su tarea. | Los cables se ordenan |
 | Midieron antes y después. Hubo menos errores. | Dos columnas; la segunda es más baja |
-| Pasar un paciente también se entrena. Empieza por que nada dependa de la memoria. | Captura real: el informe |
+| Pasar un paciente también se entrena. Imagínate que nada dependa de tu memoria. | Captura real: el informe |
 | Hartos de Excel y libretas, creamos Clutch. | Logo |
-| Síguenos y comenta INFORME. Te damos gratis la plantilla de informe. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta INFORME: ¡te damos gratis la plantilla de informe! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2009,15 +2010,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Todos dijeron que sí. Y se rompió. | Un semáforo en verde sobre una mesa redonda; parpadea |
+| Le das el alta. Todos decís que sí. Y se rompe. | Un semáforo en verde sobre una mesa redonda; parpadea |
 | Kevin Durant, finales de dos mil diecinueve. Un mes parado por el gemelo. | Una silla vacía junto a la pista |
 | Vuelve en el quinto partido. Mete los dos primeros tiros. | Dos arcos de luz |
 | Segundo cuarto. El tendón de Aquiles. | Una cuerda se suelta; silencio |
 | Su directivo salió a hablar. Dijo que tenía el alta. Que lo decidieron entre todos. Que no había un culpable. | Un micrófono y un vaso de agua |
-| Puede ser verdad. Se puede decidir bien y que salga mal. | El semáforo, entre verde y ámbar |
-| Entonces te preguntarán en qué te basaste. ¿Lo tienes? | Captura real: criterios con fecha |
+| Se puede decidir bien, y que salga mal. Tú lo sabes. | El semáforo, entre verde y ámbar |
+| Entonces te preguntarán en qué te basaste. Imagínate tenerlo a un toque. | Captura real: criterios con fecha |
 | Tú pones el criterio. Clutch te pone los datos delante. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2044,15 +2045,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Le dieron la extremaunción. Cuarenta y dos días después estaba corriendo. | Un casco quemado; una vela que se vuelve faro |
+| Readaptador, ¿tú lo dejas correr? Le dieron la extremaunción, y cuarenta y dos días después estaba en la pista. | Un casco quemado; una vela que se vuelve faro |
 | Niki Lauda, mil novecientos setenta y seis. Su coche se incendia en Alemania. | Una silueta de coche con un resplandor naranja |
 | Quemaduras en la cara. Los pulmones, dañados. | Humo que llena la pantalla |
 | Vuelve en Monza. Acaba cuarto. | Un cuatro de luz entre la lluvia |
 | Última carrera. Llueve muchísimo. Entra en boxes y se baja del coche. Demasiado peligro. | La puerta del box; el motor se apaga |
 | Perdió el Mundial por un punto. | Un punto rojo en el negro |
-| Volver es valiente. Saber cuándo parar, también. Con los datos de tu paciente delante, cuesta menos. | Captura real: evolución |
+| Volver es valiente. Decir hoy no, también. Imagínate decirlo con sus datos delante. | Captura real: evolución |
 | Lo queríamos a nuestra manera. Así nació Clutch. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2079,15 +2080,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Se cayó en la última vuelta. Y ganó la carrera. | Una espiral; una silueta cae y las demás se alejan |
+| Preparador, no cambies el plan por un mal día. Ella se cayó en la última vuelta, y ganó la carrera. | Una espiral; una silueta cae y las demás se alejan |
 | Sifan Hassan, Tokio. Primera ronda de los mil quinientos. | Once sombras por delante |
 | Se levanta la última. Las adelanta a todas. | Las sombras se quedan atrás, una a una |
 | Esa misma tarde corre los cinco mil. Oro. | El sol baja; una segunda pista se enciende |
 | Acabó con tres medallas en tres distancias. | Tres puntos de luz |
 | Una caída a falta de una vuelta no te dice quién va a ganar. Una mala semana, tampoco. | Una gráfica que baja un día y sigue subiendo |
-| Imagínate verlo así con tu paciente, y no cambiarle el plan por un martes malo. | Captura real: evolución |
+| Imagínate verlo así con tu atleta, y no tocarle el plan por un martes malo. | Captura real: evolución |
 | Eso es justo lo que hace Clutch. | Logo |
-| Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta ACCESO: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -2114,15 +2115,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| La herida se curó en unas semanas. Ella tardó más de dos años en volver. | Una marca pequeña se cierra; la pista sigue vacía |
+| El tejido está curado. Y tu paciente no se atreve. A ella, la herida se le cerró en unas semanas. Tardó más de dos años en volver. | Una marca pequeña se cierra; la pista sigue vacía |
 | Monica Seles era la número uno del mundo. Tenía diecinueve años. | Un uno de luz sobre la red |
 | Hamburgo, mil novecientos noventa y tres. Un hombre la ataca por la espalda en un descanso. | Una silla vacía en la pista; se va la luz |
 | Poco más de un centímetro. El cuerpo sanó pronto. Lo demás, no. | Una herida de lápiz que se borra; la sombra no |
 | Volvió en el noventa y cinco. Y ganó el primer torneo que jugó. | Se enciende un foco sobre la silla |
-| Tu paciente puede tener la rodilla perfecta y no atreverse a saltar. | Un cajón de saltos y unos pies que dudan |
-| Pregúntale también eso. Y apunta la respuesta. | Captura real: wellness y notas |
+| Tú también lo has visto: la rodilla perfecta, y no se atreve a saltar. | Un cajón de saltos y unos pies que dudan |
+| Pregúntale también eso. Imagínate ver la respuesta semana a semana. | Captura real: wellness y notas |
 | Nos faltaba algo así. Y creamos Clutch. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2149,15 +2150,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Nadie sabía si iba a salir del túnel. | Un túnel negro; un rumor de gente |
+| Fisio, ¿tú lo habrías infiltrado? Nadie sabía si iba a salir del túnel. | Un túnel negro; un rumor de gente |
 | Willis Reed, final de mil novecientos setenta. Séptimo partido. El muslo, roto. | Un músculo con una grieta |
 | Le habían infiltrado para que pudiera andar. | Una aguja dibujada con una sola línea |
 | Y sale. Cojeando. El pabellón se vuelve loco. | La luz del túnel lo inunda todo |
 | Mete los dos primeros tiros. No volvió a anotar. Solo cuatro puntos. Y ganaron la final. | Dos destellos, y luego nada |
 | Fue un momento precioso. Como plan, es malísimo. | La luz se apaga; queda la cojera |
-| Tu paciente no juega una séptima final. Juega el domingo con los amigos. Pregúntale antes de que salga del túnel. | Captura real: dolor y wellness |
+| Tu paciente no juega una séptima final. Juega el domingo con los amigos. Imagínate saber cómo está, antes de que salga del túnel. | Captura real: dolor y wellness |
 | Se llama Clutch. Y la hemos hecho para ti. | Logo |
-| Síguenos, y mándaselo a un fisio que la cuente mejor. | El botón de seguir y el logo |
+| Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -2184,15 +2185,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Saltó tan lejos que el aparato de medir no llegaba. | Un riel se acaba antes que la huella |
+| Preparador, ¿de dónde sale un salto? Este llegó tan lejos, que el aparato de medir se quedó corto. | Un riel se acaba antes que la huella |
 | Bob Beamon, México, mil novecientos sesenta y ocho. | Una silueta vuela y no termina de caer |
 | Tuvieron que sacar una cinta métrica. Tardaron veinte minutos. | La cinta sale, y sale, y sale |
 | Ocho metros con noventa. Cincuenta y cinco centímetros más que el récord. | La marca vieja se queda muy atrás |
 | Cuando se lo explicaron, se le doblaron las piernas. | La silueta, de rodillas en la arena |
 | Midieron el salto. Pero ¿de dónde salió? ¿De la carrera? ¿De la fuerza? ¿De la batida? | La huella se divide en tres colores |
-| Con tu atleta sí puedes saberlo. Qué tiene de sobra y qué le falta. | Captura real: cuadrante fuerza-velocidad |
+| Con tu atleta sí puedes saberlo. Imagínate ver qué le sobra, y qué le falta. | Captura real: cuadrante fuerza-velocidad |
 | Con Clutch, lo ves de un vistazo. | Logo |
-| Síguenos y comenta PERFIL. Te damos gratis el cuadrante de fuerza y velocidad. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta PERFIL: ¡te damos gratis el cuadrante de fuerza y velocidad! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2219,15 +2220,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Se retiró. Cuatro años después era campeona olímpica. | Unas zapatillas colgadas de un clavo; el clavo cede |
+| ¿Cuántos pacientes te han dicho: lo dejo? Ella se retiró. Cuatro años después era campeona olímpica. | Unas zapatillas colgadas de un clavo; el clavo cede |
 | Ruth Beitia, Londres, dos mil doce. Cuarta. A un paso de la medalla. Y lo dejó. | Un listón tiembla; tres luces, y ella en la cuarta |
 | A los pocos meses volvió. | Unas manos descuelgan las zapatillas |
 | Río, dos mil dieciséis. Treinta y siete años. Un metro noventa y siete. Oro. | La silueta pasa el listón sin tocarlo |
 | Y años después le dieron también la medalla de Londres. A una rival la descalificaron por dopaje. | Se enciende la cuarta luz |
 | Si solo miras el día que lo dejó, la historia se acaba ahí. | La gráfica se corta; y luego sigue |
-| Con tu paciente, no te quedes con la foto de un día. Mira la línea. | Captura real: evolución |
+| Con tu paciente no te quedes con la foto de un día. Imagínate enseñarle la línea. | Captura real: evolución |
 | Para eso hemos creado Clutch. | Logo |
-| Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta ACCESO: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -2256,15 +2257,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Cinco esguinces en veintiséis partidos. Decían que tenía los tobillos de cristal. | Dos tobillos de cristal; una grieta detrás de otra |
-| Stephen Curry, antes de ser Stephen Curry. | Una camiseta sin número |
+| Fisio, te llega con cinco esguinces en veintiséis partidos. ¿Tú qué miras? | Dos tobillos de cristal; una grieta detrás de otra |
+| Era Stephen Curry, antes de ser Stephen Curry. | Una camiseta sin número |
 | Después de operarse, su preparador miró más arriba. A la cadera. | La cámara sube del tobillo a la cadera |
 | Le enseñó a usarla. Y a levantar peso. | Una barra en el suelo; un disco, y otro |
 | Llegó a mover unos ciento ochenta kilos. Él, que parecía el flaco del equipo. | Los discos no caben en la pantalla |
-| El tobillo se quejaba. El trabajo estaba en otro sitio. | El cristal se vuelve metal, de arriba abajo |
+| El tobillo se quejaba. El trabajo estaba en otro sitio. Y tú lo sabes. | El cristal se vuelve metal, de arriba abajo |
 | Imagínate ver subir la fuerza de tu paciente mes a mes, y no solo dónde le duele. | Captura real: test de fuerza |
 | Deja de imaginártelo. Se llama Clutch. | Logo |
-| Síguenos y comenta SESION. Te damos gratis la herramienta para montar una sesión en dos minutos. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta SESION: ¡te damos gratis la herramienta para montar sesiones! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2291,15 +2292,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Contaba los segundos que tardaba en llegar al baño. A gatas. Nunca bajó de ciento veinte. | Un pasillo en penumbra; un contador que sube |
+| Hay un dolor que no llega a tu consulta. Este futbolista contaba los segundos que tardaba en llegar al baño. A gatas. | Un pasillo en penumbra; un contador que sube |
 | Marco van Basten. Tres Balones de Oro. | Tres esferas doradas rebotan y se apagan |
 | Jugó su último partido con veintiocho años. | Un foco de estadio se cierra |
 | Tres operaciones en el tobillo. Ninguna le quitó el dolor. | Tres marcas sobre un hueso |
 | De noche no podía apoyar el pie. | Dos manos en el suelo del pasillo |
 | Fuera, la gente seguía preguntando cuándo iba a volver. | Voces dibujadas detrás de una puerta |
-| Tu paciente te cuenta el dolor de la consulta. ¿Y el de las tres de la mañana? | Captura real: escala de dolor y evolución |
+| Tu paciente te cuenta el dolor de la consulta. ¿Y el de las tres de la mañana? Imagínate verlo. | Captura real: escala de dolor y evolución |
 | Que no se te escape nada. Por eso existe Clutch. | Logo |
-| Síguenos y comenta DOLOR. Te damos gratis la herramienta para ver su evolución. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta DOLOR: ¡te damos gratis la herramienta para seguir el dolor de tus pacientes! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2326,15 +2327,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| ¿Por qué este jugador se tumbaba en el suelo en mitad del partido? | Una silueta tumbada junto a la pista; el partido sigue |
+| Fisio, ¿tú le habrías dicho que se levantara? Este jugador se tumbaba en el suelo, en mitad del partido. | Una silueta tumbada junto a la pista; el partido sigue |
 | Steve Nash. Dos veces el mejor de la liga. | Dos destellos en el parqué |
 | Una vértebra se le desplazaba sobre la otra. De nacimiento. | Dos bloques; uno resbala |
 | Si se sentaba en el banquillo, la espalda se le quedaba rígida. | Una silla que se convierte en piedra |
 | Así que no se sentaba. Se tumbaba, delante de todo el mundo. | La silla se aparta; aparece una colchoneta |
 | Parecía raro. Era lo que a él le funcionaba. | Las gradas miran; él mira al techo |
-| Tu paciente también tiene su truco. ¿Lo tienes apuntado, o se lo preguntas cada vez? | Captura real: notas de la ficha |
+| Tu paciente también tiene su truco. Imagínate tenerlo apuntado, y no preguntárselo cada vez. | Captura real: notas de la ficha |
 | Por eso hemos creado Clutch. | Logo |
-| Síguenos. Mañana, otra historia. | El botón de seguir y el logo |
+| Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -2361,15 +2362,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Se rompió el peroné en febrero. En junio tiró el penalti que decidía el partido. En un Mundial. | Un punto blanco; la portería, muy pequeña |
+| Readaptador, tienes menos de cuatro meses. Peroné roto en febrero. Mundial en junio. | Un punto blanco; la portería, muy pequeña |
 | Francesco Totti, dos mil seis. | Una bota romana dibujada con una línea |
 | El tobillo, roto. Una placa y tornillos. Quedaban menos de cuatro meses. | Una placa se atornilla a un hueso |
 | Volvió en mayo. Fue al Mundial y jugó los siete partidos. | Siete luces en fila |
 | Octavos de final. Minuto noventa y cinco. Penalti. | El público desaparece; solo se oye una respiración |
 | Dentro. Y dos semanas después, campeón del mundo. | La red se mueve |
-| Llegó por poco. Y para llegar por poco hay que saber cada semana por dónde vas. | Captura real: fases |
+| Llegó por poco. Y para llegar por poco, tienes que saber cada semana por dónde va. Imagínate verlo. | Captura real: fases |
 | Tú pones el criterio. Clutch te pone los datos delante. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2396,15 +2397,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Un país entero aprendió el nombre de un hueso. | Un mapa se llena de letras alrededor de un hueso diminuto |
+| ¿Tu paciente viene con plazos de internet? Con este, un país entero aprendió el nombre de un hueso. | Un mapa se llena de letras alrededor de un hueso diminuto |
 | Abril de dos mil dos. David Beckham se rompe el segundo metatarsiano. Faltan siete semanas para el Mundial. | Una bota; dentro, una línea roja |
 | Un periódico puso su pie en portada y pidió a la gente que rezara. | Miles de manos sobre un papel |
 | Todos opinaban de los plazos. Nadie había visto la radiografía. | Bocadillos que se amontonan |
 | Llegó. Y marcó el penalti contra Argentina. | Un balón cruza el mapa |
-| A tu paciente también le opinan el cuñado, el vestuario y un vídeo de internet. | Tres bocadillos con caras de tebeo |
-| Gana el que le enseña cómo va de verdad. | Captura real: informe |
+| A tu paciente también le opinan el cuñado, el vestuario, y un vídeo de internet. | Tres bocadillos con caras de tebeo |
+| Le convence el que se lo enseña. Imagínate abrir su ficha y que vea cómo va de verdad. | Captura real: informe |
 | Lo queríamos a nuestra manera. Así nació Clutch. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2431,15 +2432,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| El triple más famoso de la historia lo ensayó tumbado en el suelo. | Una silueta tumbada en la zona; un aro al fondo |
+| Preparador, este ejercicio parecía una tontería. El triple más famoso de la historia lo ensayó tumbado en el suelo. | Una silueta tumbada en la zona; un aro al fondo |
 | Ray Allen. Se tumbaba bajo el aro. Se levantaba de golpe. | Un muelle dibujado bajo la espalda |
 | Corría hacia atrás hasta la esquina, sin mirar la línea. Y tiraba. | Unas zapatillas frenan a un dedo de la raya |
 | Un ejercicio raro. Se lo había inventado él. Años antes. | Hojas de calendario |
 | Dos mil trece. Sexto partido de la final. Quedan cinco segundos y pierden de tres. | El reloj, en rojo |
 | Corre hacia atrás. No mira la línea. Dentro. | El mismo gesto, con todo el pabellón |
-| En el día grande sale lo que se ha hecho un martes sin público. Apúntalo. | Captura real: sesiones |
+| En el día grande sale lo que programaste un martes cualquiera. Imagínate tenerlo todo registrado. | Captura real: sesiones |
 | Eso es justo lo que hace Clutch. | Logo |
-| Síguenos y comenta CASA. Te damos gratis la calculadora de adherencia. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta CASA: ¡te damos gratis la calculadora de adherencia! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2466,15 +2467,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Un hombre saltó a la carretera para arrancarle el dorsal. | Un dorsal con el 261; una mano se acerca |
+| ¿A cuántos pacientes les han dicho: tú no puedes? A ella, un hombre saltó a la carretera para arrancarle el dorsal. | Un dorsal con el 261; una mano se acerca |
 | Kathrine Switzer, maratón de Boston, mil novecientos sesenta y siete. Las mujeres no corrían oficialmente. | Una fila de siluetas; una lleva pendientes |
 | Fuera de mi carrera, le gritó. Era el director. | Las letras del grito empujan |
 | Los que corrían con ella lo apartaron. Y ella siguió. Cuarenta y dos kilómetros. | El dorsal ondea; la carretera avanza |
 | Cinco años después, las mujeres ya podían correr. | Una fila entera de dorsales |
 | Durante años les dijeron que su cuerpo no servía para eso. Nadie lo había medido. | Una regla sin marcas |
-| Antes de decirle a alguien que no puede, mira qué puede. | Captura real: tests |
+| Antes de decirle a alguien que no puede, tú mides qué puede. Imagínate verlo crecer, test a test. | Captura real: tests |
 | Nos faltaba algo así. Y creamos Clutch. | Logo |
-| Síguenos. Contamos una historia así cada día. | El botón de seguir y el logo |
+| Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -2501,15 +2502,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Con treinta y dos años se rompió el Aquiles. Todos lo dieron por acabado. | Una silueta en pleno salto; la cuerda se suelta y no aterriza |
+| Fisio, te llega un Aquiles con treinta y dos años. Todos lo dan por acabado. ¿Y tú? | Una silueta en pleno salto; la cuerda se suelta y no aterriza |
 | Dominique Wilkins. Vivía de saltar. | Rascacielos; la silueta los pasaba por encima |
 | Enero de mil novecientos noventa y dos. En aquella época, de eso casi no se volvía. | Las ventanas se apagan |
 | Nueve meses de trabajo. | Una ventana se enciende cada noche |
 | Primer partido. Treinta puntos. | La ciudad entera se ilumina |
 | Le habían puesto fecha de caducidad por la edad y por el nombre de la lesión. | Una etiqueta que se despega |
-| A tu paciente también le pasa. Enséñale sus números, y no los de la media. | Captura real: evolución de un test |
+| A tu paciente también le ponen fecha de caducidad. Imagínate enseñarle sus números, y no los de la media. | Captura real: evolución de un test |
 | Se llama Clutch. Y la hemos hecho para ti. | Logo |
-| Síguenos y comenta FUERZA. Te damos gratis la calculadora de cargas. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta FUERZA: ¡te damos gratis la calculadora de cargas! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2536,15 +2537,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Un año de espera. Cuatro jugadas. Y se acabó. | Se abre un telón enorme; cuatro golpes, y se cierra |
+| ¿Cuándo vuelvo? La pregunta que te hacen todos los días. Este esperó un año, y duró cuatro jugadas. | Se abre un telón enorme; cuatro golpes, y se cierra |
 | Aaron Rodgers, septiembre de dos mil veintitrés. Treinta y nueve años. Equipo nuevo. | Una ciudad entera hace cola en la puerta |
 | Sale al campo. El estadio se viene abajo. | Luces y confeti |
 | Cuarta jugada. El tendón de Aquiles. | El confeti se queda quieto en el aire |
 | Todo el mundo empezó a contar semanas. ¿Llega para enero? | Un calendario con mil manos encima |
 | No jugó ese año. Volvió en el siguiente, con cuarenta. | El telón se vuelve a abrir, despacio |
-| La fecha es lo que todos preguntan. Tú necesitas otra cosa: qué tiene que cumplir. | Captura real: criterios |
+| La fecha es lo que te preguntan. Tú necesitas otra cosa: qué tiene que cumplir. Imagínate tenerlo escrito. | Captura real: criterios |
 | Para eso hemos creado Clutch. | Logo |
-| Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta ACCESO: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -2571,15 +2572,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Le dieron a elegir: operarse, o cortarse la punta del dedo. | Una mano en sombra chinesca; una línea de puntos en el meñique |
+| Tu paciente quiere decidir rápido. A este le dieron a elegir: operarse, o cortarse la punta del dedo. | Una mano en sombra chinesca; una línea de puntos en el meñique |
 | Ronnie Lott, defensa de fútbol americano. El meñique, aplastado. | Dos cascos chocan |
 | Con la operación, la recuperación era larga. | Un reloj de arena enorme |
 | Eligió cortar. | La sombra pierde un trocito |
 | Al año siguiente fue el que más balones robó de toda la liga. Todo el mundo lo llamó valiente. | Diez balones caen en la mano |
 | Años después contó que se arrepentía. | La sombra mira su propia mano |
-| Tu paciente también elige con prisa. Que sepa lo que elige, y que quede apuntado. | Captura real: notas de la ficha |
+| El tuyo también elige con prisa. Imagínate que ve lo que elige. Y que queda apuntado. | Captura real: notas de la ficha |
 | Por eso hemos creado Clutch. | Logo |
-| Síguenos. Contamos una historia así cada día. | El botón de seguir y el logo |
+| Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -2606,15 +2607,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Se rompió la rodilla en la primera etapa. Un año después era campeón del mundo. | Asfalto mojado; una rueda patina en una curva |
+| Rótula rota con treinta y siete años. ¿Qué pronóstico le das? Un año después, era campeón del mundo. | Asfalto mojado; una rueda patina en una curva |
 | Alejandro Valverde, Tour de dos mil diecisiete. Una contrarreloj con lluvia. | Una silueta contra una valla |
 | La rótula, rota. Treinta y siete años. | Un plato que se parte en dos |
 | Con esa edad, lo fácil era dejarlo ahí. | Un titular que se deshace con la lluvia |
 | Septiembre de dos mil dieciocho. Mundial de Innsbruck. Al esprint. | La carretera se enrosca y sube |
 | Oro. Con treinta y ocho. | La línea de meta, seca |
-| Quien solo mirara su edad se lo perdió. Tú mira cómo va. | Captura real: evolución |
+| Quien solo miró su edad, se lo perdió. Imagínate mirar cómo va, semana a semana. | Captura real: evolución |
 | Tú pones el criterio. Clutch te pone los datos delante. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2641,15 +2642,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Seis meses jugando sin cruzado. Y levantó la copa. | Un globo con forma de rodilla; la cuerda de dentro no está |
+| Fisio, ¿y si se le hincha la rodilla y no te lo dice? Este jugó seis meses sin cruzado, y levantó la copa. | Un globo con forma de rodilla; la cuerda de dentro no está |
 | Zlatan Ibrahimović, con cuarenta años. Lo contó él. | Una silueta enorme delante de un espejo |
 | Más de veinte inyecciones. Le vaciaban la rodilla una vez por semana. | El globo se hincha, se vacía, y vuelve a empezar |
 | En esos meses entrenó con el equipo diez veces. | Diez rayas en una pared grandísima |
 | Ganaron la liga. Y esa misma semana lo operaron. | Confeti sobre una sábana de hospital |
-| Él lo sabía. Su equipo lo sabía. Y decidieron seguir. | Varias sombras alrededor del globo |
-| ¿Tu paciente se hincha después de entrenar y te lo cuenta a la semana siguiente? | Captura real: aviso de dolor |
+| Pero él lo sabía. Su equipo lo sabía. Y decidieron seguir. | Varias sombras alrededor del globo |
+| ¿Y tu paciente? Se hincha después de entrenar, y te lo cuenta a la semana siguiente. Imagínate saberlo esa noche. | Captura real: aviso de dolor |
 | Que no se te escape nada. Por eso existe Clutch. | Logo |
-| Síguenos y comenta DOLOR. Te damos gratis la herramienta para ver su evolución. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta DOLOR: ¡te damos gratis la herramienta para seguir el dolor de tus pacientes! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2676,15 +2677,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Ganó el maratón olímpico. Había hecho parte en coche. | Cine mudo: un corredor entra en el estadio; detrás, humo de un tubo de escape |
+| Sí, sí, los he hecho todos. ¿Te suena? Este ganó el maratón olímpico. Había hecho parte en coche. | Cine mudo: un corredor entra en el estadio; detrás, humo de un tubo de escape |
 | Fred Lorz, San Luis, mil novecientos cuatro. | Un cartel antiguo gira |
 | A los catorce kilómetros no puede más. Se sube al coche de su entrenador. | Un coche de época recoge a una silueta |
 | Diecisiete kilómetros después, se baja y sigue corriendo. | La silueta saluda desde el coche |
 | Entra el primero. Lo reciben como a un campeón. Hasta que alguien habla. | La corona de laurel se queda en el aire |
 | Dijo que era una broma. | El público se cruza de brazos |
-| Tu paciente te dice que ha hecho los ejercicios. ¿Todos? Mejor saberlo sin tener que hacer de policía. | Captura real: sesiones registradas |
+| Tu paciente te dice que ha hecho los ejercicios. ¿Todos? Imagínate saberlo sin hacer de policía. | Captura real: sesiones registradas |
 | Lo queríamos a nuestra manera. Así nació Clutch. | Logo |
-| Síguenos y comenta CASA. Te damos gratis la calculadora de adherencia. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta CASA: ¡te damos gratis la calculadora de adherencia! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2711,15 +2712,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Entró el primero en el estadio. Y tardó diez minutos en llegar a la meta. | Una recta que se estira como goma |
+| Preparador, mira lo que pasa si repartes mal la carga. Entró el primero en el estadio. Y tardó diez minutos en llegar a la meta. | Una recta que se estira como goma |
 | Dorando Pietri, Londres, mil novecientos ocho. Le quedaban trescientos cincuenta metros. | Un hombre pequeño en una grada inmensa |
 | Se equivoca de dirección. Se cae. Se levanta. Se vuelve a caer. | La pista gira bajo sus pies |
 | Cinco veces. Los jueces lo ayudan a levantarse. | Cinco marcas en la ceniza |
 | Cruza la meta. Y lo descalifican por esa ayuda. | Una cinta que se rompe; un sello |
 | Al día siguiente, la reina le dio una copa. | Una copa dorada, sola |
-| Tu paciente también llega a la meta como sea. Mejor repartir bien los kilómetros antes. | Captura real: carga por semanas |
+| Tu atleta también llega a la meta como sea. Imagínate repartirle bien los kilómetros, antes. | Captura real: carga por semanas |
 | Eso es justo lo que hace Clutch. | Logo |
-| Síguenos y comenta CASA. Te damos gratis la calculadora de adherencia. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta CASA: ¡te damos gratis la calculadora de adherencia! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2746,15 +2747,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Faltó a veintidós partidos. Y fue el mejor de la final. | Un tablero con ochenta y dos casillas; veintidós se apagan |
+| Preparador, ¿te atreves a sentar a tu mejor jugador? Este faltó a veintidós partidos. Y fue el mejor de la final. | Un tablero con ochenta y dos casillas; veintidós se apagan |
 | Kawhi Leonard, Toronto, dos mil diecinueve. | Una pieza de ajedrez con sombra de gigante |
 | El año anterior casi no había jugado, por el cuádriceps. | La pieza, tumbada |
 | Descansaba cuando su equipo jugaba dos días seguidos. Mucha gente se quejó. | Bocadillos sobre las casillas vacías |
 | Junio. Primer título en la historia del equipo. | La pieza llega al otro lado del tablero |
 | ¿Fue por descansar? No se puede saber. Pero estaba planeado. | Una línea une las casillas apagadas |
-| Descansar porque ya no puede más no es lo mismo que haberlo previsto. | Captura real: carga por semanas |
+| Parar porque no puede más no es lo mismo que haberlo previsto. Imagínate verlo venir en su semana. | Captura real: carga por semanas |
 | Nos faltaba algo así. Y creamos Clutch. | Logo |
-| Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta ACCESO: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -2781,15 +2782,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| En el acta del partido pusieron el motivo de su ausencia: viejo. | Una máquina de escribir; una palabra y un golpe |
+| Preparador, ¿cómo explicas que descansa el que está bien? En el acta del partido, su entrenador escribió: viejo. | Una máquina de escribir; una palabra y un golpe |
 | Tim Duncan. Casi treinta y seis años. No estaba lesionado. | Un sillón de abuelo en medio de una pista |
 | Su entrenador, Gregg Popovich, lo dejó descansar. Y lo escribió así. Sin más. | El papel sale de la máquina |
 | Todos se rieron. Pero detrás del chiste había un plan. | Una libreta debajo del papel |
 | Dos años después, Duncan ganó su quinto anillo. Con treinta y ocho. | El sillón se convierte en trono |
-| Descansar a alguien que está bien es lo más difícil de explicar. | Una balanza vacía |
-| Menos, si puedes enseñar por qué. | Captura real: wellness y carga |
+| Descansar al que está bien es lo más difícil de explicar. Lo has vivido. | Una balanza vacía |
+| Menos, si puedes enseñar por qué. Imagínate tener su semana delante. | Captura real: wellness y carga |
 | Se llama Clutch. Y la hemos hecho para ti. | Logo |
-| Síguenos y comenta SESION. Te damos gratis la herramienta para montar una sesión en dos minutos. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta SESION: ¡te damos gratis la herramienta para montar sesiones! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2816,15 +2817,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Lloró en el césped. Una hora después era el segundo entrenador. | Una camilla sale; una silueta vuelve cojeando |
+| ¿Qué haces con tu jugador lesionado? Este lloró en el césped. Y una hora después, era el segundo entrenador. | Una camilla sale; una silueta vuelve cojeando |
 | Cristiano Ronaldo, final de la Eurocopa de dos mil dieciséis. | Un foco sigue a una sola sombra |
 | Minuto ocho. Un golpe en la rodilla. Aguanta hasta el veinticinco. | Una venda; una polilla da vueltas en la luz |
 | Se podía haber quedado en el vestuario. | Una puerta entornada |
 | Salió a la banda. Gritaba, empujaba, animaba a Éder. Y Éder marcó el gol. | La sombra corre por la banda; una red se mueve |
 | Lesionado, y dentro del equipo. | Dos sombras se abrazan |
-| El que peor lo pasa con una lesión es el que se queda fuera. Que tu paciente no desaparezca de tu vista. | Captura real: avisos del inicio |
+| El que peor lo pasa es el que se queda fuera. Imagínate que ninguno desaparece de tu vista. | Captura real: avisos del inicio |
 | Que no se te escape nada. Por eso existe Clutch. | Logo |
-| Síguenos y comenta AVISO. Te damos gratis la herramienta para ver qué pacientes se te van. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta AVISO: ¡te damos gratis la herramienta para ver qué pacientes se te van! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2851,15 +2852,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Terminó el maratón en cincuenta y cuatro años. | Un cronómetro con años en vez de minutos |
+| ¿Cuántos pacientes dejaste a medias este año? Este terminó el maratón en cincuenta y cuatro años. | Un cronómetro con años en vez de minutos |
 | Shizo Kanakuri, Estocolmo, mil novecientos doce. Hace muchísimo calor. | El sol ocupa toda la pantalla |
 | Se para en un jardín donde hay una fiesta. Le dan un zumo. Y se queda. | Una mesa con vasos; unas zapatillas debajo |
 | Se vuelve a Japón sin avisar a nadie. En Suecia lo dieron por desaparecido. | Un cartel con una silueta y una interrogación |
 | Mil novecientos sesenta y siete. Lo invitan a terminar. Y cruza la meta. | Un abuelo con abrigo rompe una cinta |
 | Por el camino, dijo, me he casado, he tenido seis hijos y diez nietos. | Una fila de siluetas detrás de él |
-| Tu paciente también se va un día sin decir nada. Mejor enterarte esa semana. | Captura real: aviso de semana sin preparar |
+| Tu paciente también se va un día, sin decir nada. Imagínate enterarte esa misma semana. | Captura real: aviso de semana sin preparar |
 | Para eso hemos creado Clutch. | Logo |
-| Síguenos y comenta AVISO. Te damos gratis la herramienta para ver qué pacientes se te van. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta AVISO: ¡te damos gratis la herramienta para ver qué pacientes se te van! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2886,15 +2887,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Pararon a su mejor lanzador justo antes de los playoffs. Y no estaba lesionado. | Un depósito casi lleno llega a una marca roja; alguien cierra el grifo |
+| Preparador, no está lesionado y lo paras. ¿Cómo lo defiendes? Ellos lo hicieron justo antes de los playoffs. | Un depósito casi lleno llega a una marca roja; alguien cierra el grifo |
 | Stephen Strasburg, dos mil doce. Venía de operarse del codo. | Un codo con un hilo nuevo |
 | El equipo había puesto un tope de entradas. Llegó al tope. Y a casa. | La puerta del estadio se cierra |
 | Sin él, los eliminaron. Los pusieron verdes. | Periódicos que caen como nieve |
 | Siete años después ganó el título. Y fue el mejor de la final. | El depósito se abre |
 | ¿Tenían razón? Todavía se discute. Pero sabían cuánto llevaba y dónde estaba su límite. | La marca roja, sola |
-| ¿Cuánto lleva tu paciente esta semana? ¿Lo sabes, o te lo imaginas? | Captura real: carga por semanas |
+| ¿Cuánto lleva tu atleta esta semana? Imagínate saberlo, y no imaginártelo. | Captura real: carga por semanas |
 | Por eso hemos creado Clutch. | Logo |
-| Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta ACCESO: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -2921,15 +2922,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Nadó la final olímpica sin ver nada. Batió el récord del mundo. | Unas gafas se llenan de agua; la pantalla se emborrona |
+| Preparador, ¿tu atleta sabe qué hacer cuando todo falla? Este nadó la final olímpica sin ver nada. Y batió el récord del mundo. | Unas gafas se llenan de agua; la pantalla se emborrona |
 | Michael Phelps, Pekín, dos mil ocho. Doscientos mariposa. | Una calle entre la niebla |
 | Nada más tirarse, se le llenan las gafas. | Burbujas dentro del cristal |
 | No se las puede quitar. No ve la pared. | Una pared que aparece y desaparece |
 | Entonces hace lo mismo que entrenando. Cuenta las brazadas. | Números que salen del agua, uno a uno |
 | Toca. Mira el marcador. Un minuto, cincuenta y dos segundos. Récord. | La niebla se aclara de golpe |
-| Cuando algo falla, sale lo que tienes repetido. Eso se prepara antes. | Captura real: programación |
+| Cuando algo falla, sale lo que le has hecho repetir. Imagínate tenerlo programado, sesión a sesión. | Captura real: programación |
 | Lo queríamos a nuestra manera. Así nació Clutch. | Logo |
-| Síguenos y comenta SESION. Te damos gratis la herramienta para montar una sesión en dos minutos. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta SESION: ¡te damos gratis la herramienta para montar sesiones! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2956,15 +2957,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| El cinco de junio, operado de la rodilla. El cuatro de agosto, oro olímpico. | Un engranaje se para; dos fechas, una a cada lado |
+| ¿Y yo por qué no? Prepárate para esta pregunta. Operado de la rodilla el cinco de junio. Oro olímpico el cuatro de agosto. | Un engranaje se para; dos fechas, una a cada lado |
 | Novak Djokovic, dos mil veinticuatro. El menisco, roto. Treinta y siete años. | El engranaje pierde un diente |
 | A las cinco semanas y media jugaba la final de Wimbledon. La perdió. | La hierba; una pelota se queda en la red |
 | Y tres semanas después, París. El oro que le faltaba. | Una esfera dorada en la tierra |
-| Tu paciente va a ver esto y te va a decir: ¿y yo por qué no? | Un móvil encima de la camilla |
+| Tu paciente lo va a ver. Y te lo va a preguntar. | Un móvil encima de la camilla |
 | Porque ni su menisco, ni su semana, ni su equipo son los de Djokovic. | Dos rodillas, una al lado de la otra |
-| Enséñale en qué punto está él. Y qué le falta para el siguiente. | Captura real: fases |
+| Imagínate enseñarle en qué punto está él. Y qué le falta para el siguiente. | Captura real: fases |
 | Tú pones el criterio. Clutch te pone los datos delante. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2991,15 +2992,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Aquella noche suspendieron el partido. Nadie podía seguir jugando. | Una pizarra con una canasta; la tiza se parte |
+| Esto es lo que nadie graba de tu trabajo. Aquella noche, suspendieron el partido. Nadie podía seguir jugando. | Una pizarra con una canasta; la tiza se parte |
 | Paul George, dos mil catorce. Un partido de preparación con la selección. | Un balón rueda y nadie lo recoge |
 | Cae contra la base de la canasta. La tibia y el peroné, rotos. | La pizarra se queda en negro |
 | Ocho meses después volvió a jugar. | La tiza vuelve a dibujar |
 | Dos años después, oro olímpico. Y cuarenta y un puntos en un partido de las estrellas. | Cuarenta y un puntos de tiza |
 | La segunda parte no la grabó nadie. Los martes de escaleras. La primera vez que apoyó el pie. | Rayas pequeñas en una esquina de la pizarra |
-| Eso es lo que ves tú. Guárdalo. Un día se lo vas a enseñar. | Captura real: evolución |
+| Eso es lo que ves tú. Imagínate guardarlo todo, y un día, enseñárselo. | Captura real: evolución |
 | Eso es justo lo que hace Clutch. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -3026,15 +3027,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Este portero jugó toda su vida con un casco. Por algo que pasó en el primer minuto. | Una portería de noche; un casco colgado del larguero |
-| Petr Čech, octubre de dos mil seis. Sale a por un balón. Una rodilla le da en la cabeza. | Dos sombras se cruzan; silencio |
+| Fisio, ¿tienes apuntado lo que ya se curó? Este portero jugó toda su vida con un casco. Por algo que pasó en el primer minuto. | Una portería de noche; un casco colgado del larguero |
+| Petr Čech, octubre de dos mil seis. Sale a por un balón, y una rodilla le da en la cabeza. | Dos sombras se cruzan; silencio |
 | Fractura de cráneo. | Una grieta fina en una cáscara |
 | Tres meses después volvía a estar bajo los palos. Con el casco. | Dos guantes ajustan una correa |
 | Jugó más de doce años así. Hasta el último partido. | El casco pasa de un estadio a otro |
 | Hay cosas que se curan y siguen contando. | Una cicatriz se enciende bajo el casco |
 | Imagínate que tu paciente no tiene que repetir su historia cada vez que cambia algo. | Captura real: antecedentes en la ficha |
 | Deja de imaginártelo. Se llama Clutch. | Logo |
-| Síguenos, y mándaselo a un fisio que la cuente mejor. | El botón de seguir y el logo |
+| Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -3061,15 +3062,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| El campeón llegó tarde a la salida. Perdió el Tour antes de empezar. | Una rampa vacía; un reloj suma segundos |
+| ¿Cuánto tiempo pierdes buscando papeles? Este campeón llegó tarde a la salida. Y perdió el Tour antes de empezar. | Una rampa vacía; un reloj suma segundos |
 | Perico Delgado, Luxemburgo, mil novecientos ochenta y nueve. | Una bici da vueltas por una calle cualquiera |
 | Estaba calentando. Su equipo lo buscaba por todas partes. | Linternas entre los coches |
 | Salió dos minutos y cuarenta segundos tarde. Ese día acabó último. | Una silueta baja por la rampa a toda prisa |
 | Tres semanas remontando. Terminó tercero, a tres minutos y medio. | Una línea que sube y se queda corta |
 | Tenía las piernas. Le falló la agenda. | La rampa, otra vez vacía |
-| ¿Cuánto tiempo se te va a ti buscando un papel, un mensaje, un Excel? | Captura real: calendario |
+| ¿Y a ti, cuánto se te va buscando un papel, un mensaje, un Excel? Imagínate tenerlo en un solo sitio. | Captura real: calendario |
 | Hartos de Excel y libretas, creamos Clutch. | Logo |
-| Síguenos y comenta PAPELEO. Te damos gratis la calculadora de horas de papeleo. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta PAPELEO: ¡te damos gratis la calculadora de horas de papeleo! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -3096,15 +3097,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Iba el último. Se cayeron todos los demás. Oro olímpico. | Cinco bolas en el hielo; cuatro chocan |
+| Fisio, el que más mejora no siempre es el más rápido. Este iba el último, se cayeron todos, y ganó el oro. | Cinco bolas en el hielo; cuatro chocan |
 | Steven Bradbury, dos mil dos. Patinaje en pista corta. | Una silueta sola, muy atrás |
 | La gente se rio. El campeón por accidente. | Una medalla con una piel de plátano |
 | Pero antes le habían dado ciento once puntos en una pierna. | Una línea de puntadas cruza la pantalla |
 | Y se había roto el cuello. | Dos piezas apiladas; una se mueve |
 | Aquel día sabía que no era el más rápido. Así que se quedó detrás, a esperar el lío. | La silueta mira y no se mete |
-| Tuvo suerte. Y llevaba ocho años yendo a los Juegos. Que tu paciente siga viniendo también es un dato. | Captura real: sesiones hechas |
+| Tuvo suerte. Y llevaba ocho años yendo a los Juegos. Imagínate ver quién sigue viniendo, y quién empieza a fallar. | Captura real: sesiones hechas |
 | Nos faltaba algo así. Y creamos Clutch. | Logo |
-| Síguenos y comenta CASA. Te damos gratis la calculadora de adherencia. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta CASA: ¡te damos gratis la calculadora de adherencia! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -3131,15 +3132,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Se perdió el Mundial por un bote de colonia. | Un baño de hotel precintado; un frasco en el suelo |
+| Fisio, pregunta también por lo tonto. Este portero se perdió el Mundial por un bote de colonia. | Un baño de hotel precintado; un frasco en el suelo |
 | Santiago Cañizares, dos mil dos. El portero titular de España. | Unos guantes en el lavabo |
 | Se le cae el frasco. Y, sin pensar, pone el pie. | El frasco cae a cámara lenta; un pie se mueve |
 | El cristal le corta el tendón del dedo gordo. Un corte de un centímetro. | Una línea diminuta y un hilo suelto |
 | Adiós al Mundial. | Una maleta que se queda en el pasillo |
 | Años de entrenamiento. Y se decide en un cuarto de baño. | El precinto se mueve con el aire |
-| Con tu paciente, pregunta también por lo tonto. La escalera, la mudanza, el perro. Y apúntalo. | Captura real: notas de la ficha |
+| La escalera, la mudanza, el perro. Imagínate que tu paciente lo apunta, y tú lo ves. | Captura real: notas de la ficha |
 | Se llama Clutch. Y la hemos hecho para ti. | Logo |
-| Síguenos, y mándaselo a un fisio que la cuente mejor. | El botón de seguir y el logo |
+| Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -3166,15 +3167,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Ciento noventa y ocho jugadores salieron elegidos antes que él. | Una fila de sillas que no se acaba |
+| Preparador, ¿para qué sirven tus tests? Ciento noventa y ocho jugadores salieron elegidos antes que él. | Una fila de sillas que no se acaba |
 | Tom Brady, dos mil. Había hecho las pruebas físicas. Horribles. | Una silueta corre y las demás la dejan atrás |
 | Casi cinco segundos y tres décimas en cuarenta yardas. Saltaba sesenta y dos centímetros. | Un cronómetro bosteza |
 | Ganó siete títulos. Más que nadie. | La silla 199 crece hasta el techo |
-| Entonces, ¿los tests no sirven? Sí. Para lo que miden. | Una regla intenta medir un pensamiento |
+| Entonces, ¿no sirven? Sí. Para lo que miden. | Una regla intenta medir un pensamiento |
 | Te dicen si es lento. No te dicen si es bueno. | La regla se dobla |
-| Mide a tu atleta para saber qué entrenar. No para ponerle techo. | Captura real: perfil del atleta |
+| Mides a tu atleta para saber qué entrenar. No para ponerle techo. Imagínate verlo todo junto. | Captura real: perfil del atleta |
 | Con Clutch, lo ves de un vistazo. | Logo |
-| Síguenos y comenta PERFIL. Te damos gratis el cuadrante de fuerza y velocidad. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta PERFIL: ¡te damos gratis el cuadrante de fuerza y velocidad! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -3201,15 +3202,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Su médico le dio una posibilidad entre cien. | Cien bolas; noventa y nueve se apagan |
+| ¿Qué haces cuando no hay protocolo? A este, su médico le dio una posibilidad entre cien. | Cien bolas; noventa y nueve se apagan |
 | Tommy John, mil novecientos setenta y cuatro. Lanzador de béisbol. El ligamento del codo, roto. | Un hilo se rompe dentro de un codo |
 | Hasta entonces, eso era el final. | Una puerta con el cartel de cerrado |
 | El doctor Frank Jobe prueba algo que no se había hecho en un lanzador: coger un tendón y ponerlo en el codo. | Una aguja y un hilo nuevo cruzan el hueso |
 | Un año y medio después volvió a lanzar. | El hilo se tensa |
 | Ganó ciento sesenta y cuatro partidos más. Hoy la operación lleva su nombre. | Las cien bolas se encienden |
-| Alguien tuvo que ser el primero. Y alguien tuvo que apuntar cómo iba. | Captura real: evolución |
+| Alguien tuvo que ser el primero. Y alguien tuvo que apuntar cómo iba. Imagínate que, en tu caso, se apunta solo. | Captura real: evolución |
 | Tú pones el criterio. Clutch te pone los datos delante. | Logo |
-| Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: ¡te damos gratis los criterios para decidir cuándo vuelve! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -3236,15 +3237,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Faltaba el mejor. Pusieron al novato en su sitio. | Una zapatilla enorme, vacía; otra más pequeña se acerca |
+| Si mañana faltas tú, ¿quién lleva a tus pacientes? A este equipo le faltaba el mejor. Y pusieron al novato en su sitio. | Una zapatilla enorme, vacía; otra más pequeña se acerca |
 | Magic Johnson, mil novecientos ochenta. Final, sexto partido. Veinte años. | Una sonrisa dibujada con una línea |
 | Kareem, el pívot, tiene un esguince de tobillo. Se queda en casa. | Un sillón delante de una tele |
 | Magic es base. Sale a saltar en el centro. | La ficha se mueve por toda la pista |
 | Cuarenta y dos puntos. Quince rebotes. Siete asistencias. Campeones. | La ficha recorre la pista y deja una estela |
-| Le salió porque conocía el juego de los demás. | Líneas que unen los cinco puestos |
-| Si mañana faltas tú, ¿alguien sabe por dónde va tu paciente? | Captura real: la ficha |
+| Le salió, porque conocía el juego de los demás. | Líneas que unen los cinco puestos |
+| Tu compañero no conoce a tu paciente. Imagínate que abre su ficha, y sabe por dónde va. | Captura real: la ficha |
 | Para eso hemos creado Clutch. | Logo |
-| Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta ACCESO: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -3271,15 +3272,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| No se lesionó en la pista. Se lesionó arreglándole la entrada a su madre. | Una pala y un montón de piedras delante de una casa |
+| Preparador, hay una carga que no estás midiendo. Este no se lesionó en la pista. Se lesionó arreglándole la entrada a su madre. | Una pala y un montón de piedras delante de una casa |
 | Larry Bird, verano de mil novecientos ochenta y cinco. El mejor jugador del mundo. | Tres coronas en una valla de madera |
 | Podía pagar a quien quisiera. Cogió la pala él. | La pala sube y baja |
 | La espalda ya no volvió a ser la misma. | Una columna de piedras; una se mueve |
 | Siguió jugando con ella siete años. Y se retiró con treinta y cinco. | Siete vallas; la silueta camina cada vez más doblada |
-| A tu paciente le has medido la carga del gimnasio. ¿Y la del sábado en el jardín? | Una carretilla llena de discos de pesas |
-| El dolor te lo dice, si le preguntas al día siguiente. | Captura real: reporte de dolor |
+| A tu atleta le mides la carga del gimnasio. ¿Y la del sábado en el jardín? | Una carretilla llena de discos de pesas |
+| Imagínate que te lo dice él, al día siguiente. Con un número. | Captura real: reporte de dolor |
 | Que no se te escape nada. Por eso existe Clutch. | Logo |
-| Síguenos y comenta DOLOR. Te damos gratis la herramienta para ver su evolución. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta DOLOR: ¡te damos gratis la herramienta para seguir el dolor de tus pacientes! | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -3306,15 +3307,15 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 
 | Voz | Qué se ve |
 |---|---|
-| Noventa y dos minutos y cuarenta y ocho segundos. Media Lisboa ya estaba celebrando. | Un reloj de estadio; confeti a punto de caer |
+| Todo tu trabajo se decide en un minuto. Aquí fue el noventa y dos, con cuarenta y ocho segundos. Media Lisboa ya estaba celebrando. | Un reloj de estadio; confeti a punto de caer |
 | Sergio Ramos, final de la Champions de dos mil catorce. | Una sombra en el área, quieta |
 | El Madrid pierde uno a cero. Quedan segundos. Córner. | Una esquina iluminada |
 | Saca Modrić. Ramos salta. Gol. | Una cabeza, un balón, y el confeti se queda en el aire |
 | En la prórroga ganaron cuatro a uno. | El confeti cambia de lado |
 | Todos recuerdan ese segundo. Nadie recuerda los miles de córners que hubo antes. | Mil hilos salen del balón y van hacia atrás |
-| Tu paciente también va a tener su minuto noventa y dos. Lo que hagáis hasta entonces, guárdalo. | Captura real: recorrido por la ficha |
+| Tu paciente también va a tener su minuto noventa y dos. Imagínate tener guardado todo lo que hicisteis hasta entonces. | Captura real: recorrido por la ficha |
 | Por eso hemos creado Clutch. | Logo |
-| Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta ACCESO: ¡te damos treinta días gratis, para probarlo con tus pacientes! | Seguir y el comentario |
 
 **Pie de foto**
 

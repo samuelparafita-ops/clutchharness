@@ -17,8 +17,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Con dieciocho años, jugó... ¡setenta y tres partidos en una temporada!",
-   "sub": "Con *dieciocho años*,|jugó *setenta y tres*|partidos|en una temporada.",
+   "voz": "Preparador, haz cuentas. Con dieciocho años, jugó... ¡setenta y tres partidos en una temporada!",
+   "sub": "Preparador,|*haz cuentas*.|Con *dieciocho años*,|jugó *setenta y tres*|*partidos* en una|temporada.",
    "pausa": 0.35
   },
   {
@@ -47,8 +47,8 @@
   },
   {
    "k": "r6",
-   "voz": "Tu paciente también viene de algún sitio. Las vacaciones, el viaje, y el lunes que quiere recuperarlo todo.",
-   "sub": "Tu paciente también|viene de algún|sitio.|*Las vacaciones*,|el viaje,|y el lunes|que quiere|*recuperarlo todo*.",
+   "voz": "Tu jugador también viene de algún sitio. Las vacaciones, el viaje, y el lunes que quiere recuperarlo todo.",
+   "sub": "Tu jugador también|*viene de algún sitio*.|Las vacaciones,|el viaje,|y el lunes que quiere|*recuperarlo todo*.",
    "pausa": 0.5
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta acceso. ¡Te damos treinta días gratis para probarlo!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*ACCESO*.|Te damos|*treinta días gratis*|para probarlo.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
    "pausa": 0.9
   }
  ],
@@ -390,7 +390,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

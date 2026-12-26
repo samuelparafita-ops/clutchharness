@@ -1,7 +1,7 @@
 #!/bin/bash
 # Desde la carpeta de un reel con voz/hecho y voz/mus: cuadra tiempos, monta el audio, exporta, revisa y guarda una copia. bash ../../motor/acabar.sh nombre-corto [soloaudio]
 set -e; M=$(cd "$(dirname "$0")" && pwd); N=clutch-reel-$1; D=$(basename "$PWD")
-ls voz/*.oido >/dev/null 2>&1 || /tmp/tts/q/bin/python $M/cuadrar.py | grep REVISAR || true
+/tmp/tts/q/bin/python $M/cuadrar.py | grep REVISAR || true
 [ -f musica.wav ] || cp musica_11.wav musica.wav
 python3 -c "
 import soundfile as sf,numpy as np

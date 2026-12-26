@@ -17,8 +17,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Tenía cuarenta años. Y los médicos... no le daban muchas esperanzas.",
-   "sub": "Tenía *cuarenta años*.|Y los médicos|no le daban|*muchas esperanzas*.",
+   "voz": "Readaptador, te llega con cuarenta años y el pie roto. Y los médicos... no le dan muchas esperanzas.",
+   "sub": "Readaptador,|te llega *con cuarenta*|*años* y el pie roto.|Y los médicos *no le*|*dan* muchas|esperanzas.",
    "pausa": 0.35
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta vuelta. ¡Te damos gratis la herramienta con los criterios!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*VUELTA*.|Te damos *gratis*|la herramienta|con los criterios.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: ¡te damos gratis los criterios para decidir cuándo vuelve!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
    "pausa": 0.9
   }
  ],
@@ -381,7 +381,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

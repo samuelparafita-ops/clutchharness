@@ -3,6 +3,12 @@ import sys;sys.dont_write_bytecode=True
 from guiones import G
 from historias import H,CTA
 ENLACE={
+'12-26':'En Clutch le enseñas dónde estaba hace dos meses y dónde está hoy, en la misma pantalla.',
+'12-27':'En Clutch cada test se compara con el suyo anterior.',
+'12-29':'En Clutch lo marca ese mismo día y a ti te salta el aviso.',
+'12-30':'En Clutch tienes el dolor y los tests delante antes de decidir.',
+'12-31':'En Clutch su historia está entera en la ficha y sale en un informe ordenado.',
+'01-01':'En Clutch le enseñas de dónde salió, dónde está y qué le falta.',
 '01-02':'En Clutch tenéis delante la fase en la que está y los criterios que le faltan para la siguiente.',
 '01-03':'En Clutch guardas tus ejercicios y montas una sesión a su medida en un momento.',
 '01-04':'En Clutch ves lo que ha hecho esta semana junto a lo que venía haciendo.',
@@ -34,9 +40,13 @@ ENLACE={
 '01-30':'En Clutch ves los dos lados en cada test.',
 '01-31':'En Clutch ves lo que tenía programado y lo que te cuenta de cada sesión.'}
 REL={'Abraham Wald':'','Michael Jordan':'Michael Jordan ni con los Chicago Bulls','Billy Beane':'Billy Beane ni con los Oakland Athletics'}
+TEMA={'VUELTA':'#vueltaalacompeticion','DOLOR':'#dolor','ACCESO':'#fisioterapeutas','SESION':'#entrenamientodefuerza','ASIMETRIA':'#valoracionfuncional','FUERZA':'#entrenamientodefuerza','PAPELEO':'#clinicadefisioterapia','INFORME':'#clinicadefisioterapia','CASA':'#ejercicioterapeutico','AVISO':'#clinicadefisioterapia','PERFIL':'#entrenamientodefuerza','SIGUENOS':'#fisioterapeutas'}
+OFERTA={'VUELTA':'los criterios para decidir cuándo vuelve, por lesión','DOLOR':'la herramienta para seguir el dolor de tus pacientes','ASIMETRIA':'la calculadora de asimetría','SESION':'la herramienta para montar sesiones'}
 def pie(f):
     h=[x for x in H if x[0]==f][0];c=h[6];n=REL.get(h[1],h[1])
-    of='30 días gratis para probarlo' if c=='ACCESO' else 'gratis '+CTA[c][0]
-    ll='¿Eres fisio o entrenador? Síguenos: cada día contamos una historia como esta.' if c=='SIGUENOS' else f'¿Eres fisio o entrenador? Síguenos y comenta {c}. Te damos {of}.'
-    return '\n\n'.join(x for x in [G[f]['caption'],ENLACE[f[5:]],ll,f'Clutch no tiene relación con {n}.' if n else ''] if x)
+    r=G[f]['voz'][0][0].split('. ')[0];i=[k for k in (r.find('?'),r.find('... ')) if k>0];r=r[:min(i)+1] if i else r.rstrip('.')+'.' # la pregunta o la primera frase del gancho
+    of='30 días gratis para probarlo con tus pacientes' if c=='ACCESO' else 'gratis '+OFERTA.get(c,CTA[c][0])
+    ll='Si eres fisio, preparador o readaptador, síguenos: cada día una historia para los que trabajamos con deportistas.' if c=='SIGUENOS' else f'Si eres fisio, preparador o readaptador, síguenos y comenta {c}. Te damos {of}.'
+    en=ENLACE.get(f[5:]) or (f'En Clutch lo tienes en la ficha: {G[f]["app"]}.' if f[5:]!='01-21' else '')
+    return '\n\n'.join(x for x in [r,G[f]['caption'],en,'Mándaselo a ese compañero con el que comentas los casos.',ll,'#fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas '+TEMA[c],f'Clutch no tiene relación con {n}.' if n else ''] if x)
 if __name__=='__main__': print(pie(sys.argv[1]))

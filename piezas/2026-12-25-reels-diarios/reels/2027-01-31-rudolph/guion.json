@@ -18,8 +18,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Llevó un aparato en la pierna hasta los doce años. Con veinte, era la mujer más rápida del mundo.",
-   "sub": "Llevó *un aparato*|en la pierna hasta|los *doce años*.|Con veinte,|era|*la mujer más rápida*|del mundo.",
+   "voz": "¿Qué hace tu paciente cuando no estás? Ella llevó un aparato en la pierna hasta los doce años. Con veinte, era la mujer más rápida del mundo.",
+   "sub": "¿*Qué hace tu paciente*|cuando no estás?|Ella llevó *un aparato*|en la pierna hasta|los *doce años*.|Con veinte,|era la mujer *más*|*rápida* del mundo.",
    "pausa": 0.35
   },
   {
@@ -66,8 +66,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta casa. ¡Te damos gratis la herramienta!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*CASA*.|Te damos *gratis*|la herramienta.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta casa: ¡te damos gratis la calculadora de adherencia!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *CASA*:|te damos gratis la|calculadora de|*adherencia*.",
    "pausa": 0.9
   }
  ],
@@ -362,7 +362,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

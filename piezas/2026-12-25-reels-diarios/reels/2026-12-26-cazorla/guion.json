@@ -13,43 +13,43 @@
   "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
   "bpm": 100,
   "tono": "A minor",
-  "segundos": 46
+  "segundos": 56
  },
  "frases": [
   {
    "k": "r1",
-   "voz": "A este futbolista le pusieron un trozo de su brazo... ¡en el tobillo!",
-   "sub": "A este futbolista|le pusieron un trozo|de *su brazo*|en *el tobillo*.",
+   "voz": "Fisio, te llega este paciente. Tiene un trozo de su brazo... ¡en el tobillo!",
+   "sub": "Fisio, te llega *este*|*paciente*.|Tiene un trozo de *su*|*brazo* en *el tobillo*.",
    "pausa": 0.3
   },
   {
    "k": "r2",
-   "voz": "Era Santi Cazorla. Una infección se le había comido ocho centímetros del tendón de Aquiles.",
-   "sub": "Era *Santi Cazorla*.|Una infección|se le había comido|*ocho centímetros*|del tendón de Aquiles.",
+   "voz": "Es Santi Cazorla. Una infección se le ha comido ocho centímetros del tendón de Aquiles.",
+   "sub": "Es *Santi Cazorla*.|Una infección se le|ha comido *8*|*centímetros* del|tendón de Aquiles.",
    "pausa": 0.35
   },
   {
    "k": "r3",
-   "voz": "Los médicos le dijeron: si vuelves a pasear con tu hijo por el jardín, date por satisfecho.",
-   "sub": "Los médicos le dijeron:|si vuelves a *pasear*|con tu hijo|por el jardín,|*date por satisfecho*.",
+   "voz": "Los médicos le han dicho que, si vuelve a pasear con su hijo por el jardín, se dé por satisfecho.",
+   "sub": "Los médicos le han|dicho que,|si vuelve a *pasear*|con su hijo por el|jardín, se dé por|*satisfecho*.",
    "pausa": 0.4
   },
   {
    "k": "r4",
-   "voz": "Estuvo más de seiscientos días sin jugar. ¡Y volvió! Con el Villarreal.",
-   "sub": "Estuvo más de|*600 días* sin jugar.|*Y volvió*.|Con el Villarreal.",
+   "voz": "Su fisio trabaja con él desde las diez de la mañana, hasta las once de la noche. Más de seiscientos días después... ¡volvió a jugar! Con el Villarreal.",
+   "sub": "Su fisio trabaja con|él desde *las diez* de|la mañana,|hasta *las once* de la|noche. Más de *600*|*días* después *volvió* a|jugar. Con el|Villarreal.",
    "pausa": 0.42
   },
   {
    "k": "r5",
-   "voz": "¿Sabes qué es lo más difícil de seiscientos días? Que un martes cualquiera, parece que no avanzas.",
-   "sub": "¿Sabes qué es|lo más difícil|de *600 días*?|Que un *martes cualquiera*|parece que *no avanzas*.",
+   "voz": "Pero tú sabes lo que pasa en medio. Un martes cualquiera, te dice: no avanzo.",
+   "sub": "Pero tú sabes lo que|pasa en medio.|Un *martes cualquiera*,|te dice:|*no avanzo*.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Imagínate enseñarle a tu paciente dónde estaba hace dos meses, y dónde está hoy. ¡En la misma pantalla!",
-   "sub": "*Imagínate* enseñarle|a tu paciente|dónde estaba|*hace dos meses*|y dónde está *hoy*.|En la *misma pantalla*.",
+   "voz": "Imagínate abrir su ficha y enseñarle dónde estaba hace dos meses, y dónde está hoy. ¡En la misma pantalla!",
+   "sub": "*Imagínate* abrir su|ficha y enseñarle|dónde estaba *hace dos*|*meses*, y dónde está|*hoy*. En la *misma*|*pantalla*.",
    "pausa": 0.42
   },
   {
@@ -60,8 +60,8 @@
   },
   {
    "k": "r8",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta vuelta. ¡Te damos gratis la herramienta para saber si está listo para volver!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y|comenta *VUELTA*.|Te damos gratis|la herramienta|para saber si está|*listo para volver*.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: ¡te damos gratis los criterios para decidir cuándo vuelve!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
    "pausa": 0.9
   }
  ],
@@ -195,7 +195,7 @@
   [
    "golpe",
    "r3",
-   "date",
+   "satisfecho",
    0,
    [
     0.6
@@ -204,7 +204,7 @@
   [
    "pop",
    "r3",
-   "date",
+   "satisfecho",
    0.05,
    [
     260,
@@ -304,7 +304,7 @@
   [
    "soplo",
    "r5",
-   "avanzas",
+   "avanzo",
    -0.1,
    [
     0.6,

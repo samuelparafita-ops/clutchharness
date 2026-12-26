@@ -18,8 +18,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Esta servilleta se vendió... ¡por casi un millón de dólares!",
-   "sub": "*Esta servilleta*|se vendió por casi|*un millón*|de dólares.",
+   "voz": "Fisio, ¿dónde apuntas lo de tus pacientes? Esta servilleta se vendió... ¡por casi un millón de dólares!",
+   "sub": "Fisio, ¿*dónde apuntas*|lo de tus pacientes?|Esta *servilleta* se|vendió por casi *un*|*millón* de dólares.",
    "pausa": 0.35
   },
   {
@@ -66,8 +66,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta papeleo. ¡Te decimos gratis cuántas horas se te van en esto!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*PAPELEO*.|Te decimos *gratis*|cuántas horas se te|van en esto.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta papeleo: ¡te damos gratis la calculadora de horas de papeleo!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *PAPELEO*:|te damos gratis la|calculadora de *horas*|*de papeleo*.",
    "pausa": 0.9
   }
  ],
@@ -305,7 +305,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

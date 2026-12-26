@@ -18,8 +18,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Le mandaron tres semanas de muletas. Y se fue... ¡a jugar el US Open!",
-   "sub": "Le mandaron|*tres semanas*|de muletas.|Y se fue a jugar|*el US Open*.",
+   "voz": "Le mandas a tu paciente tres semanas de muletas. Y se te va... ¡a jugar el US Open!",
+   "sub": "Le mandas a tu|paciente *tres semanas*|de muletas.|Y se te va a jugar el|*US Open*.",
    "pausa": 0.35
   },
   {
@@ -60,8 +60,8 @@
   },
   {
    "k": "r8",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta dolor. ¡Te damos gratis la herramienta para ver su evolución!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*DOLOR*.|Te damos *gratis*|la herramienta|para ver|su evolución.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta dolor: ¡te damos gratis la herramienta para seguir el dolor de tus pacientes!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *DOLOR*:|te damos gratis la|herramienta para|*seguir el dolor* de|tus pacientes.",
    "pausa": 0.9
   }
  ],
@@ -300,7 +300,7 @@
   [
    "golpe",
    "r8",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

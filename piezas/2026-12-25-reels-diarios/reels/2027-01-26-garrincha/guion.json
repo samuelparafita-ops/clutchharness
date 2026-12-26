@@ -17,8 +17,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Tenía una pierna seis centímetros más corta. ¡Y ganó dos Mundiales!",
-   "sub": "Tenía una pierna|*seis centímetros* más|corta.|Y ganó|*dos Mundiales*.",
+   "voz": "Fisio, ¿tú le corregirías? Tenía una pierna seis centímetros más corta. ¡Y ganó dos Mundiales!",
+   "sub": "Fisio, ¿tú *le*|*corregirías*?|Tenía una pierna *seis*|*centímetros* más|corta. Y ganó *dos*|*Mundiales*.",
    "pausa": 0.35
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos. ¡Cada día, una historia como esta!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|*Síguenos*.|Cada día,|*una historia* como|esta.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas.",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Cada día,|*una historia* para los|que trabajamos con|deportistas.",
    "pausa": 0.9
   }
  ],
@@ -313,7 +313,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

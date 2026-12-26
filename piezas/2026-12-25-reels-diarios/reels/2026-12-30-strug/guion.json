@@ -18,8 +18,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Saltó con el tobillo lesionado para ganar el oro. ¡Y no hacía falta!",
-   "sub": "Saltó con|el *tobillo lesionado*|para ganar el oro.|Y *no hacía falta*.",
+   "voz": "¿Dejarías saltar a tu atleta con el tobillo lesionado? Ella saltó para ganar el oro. ¡Y no hacía falta!",
+   "sub": "¿Dejarías saltar a tu|atleta con el tobillo|*lesionado*?|Ella saltó para ganar|*el oro*.|Y *no hacía falta*.",
    "pausa": 0.35
   },
   {
@@ -48,14 +48,14 @@
   },
   {
    "k": "r6",
-   "voz": "El dato no llegó a tiempo. Y sin el dato... casi siempre se fuerza.",
-   "sub": "El dato|*no llegó a tiempo*.|Y sin el dato|casi siempre|*se fuerza*.",
+   "voz": "El dato no llegó a tiempo. Y tú lo has vivido: sin el dato... casi siempre se fuerza.",
+   "sub": "El dato no llegó a|*tiempo*.|Y tú lo has vivido:|sin el dato casi|siempre *se fuerza*.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate tener el dolor y los tests de tu paciente delante, antes de decirle: ¡venga, otra!",
-   "sub": "*Imagínate* tener|*el dolor*|y *los tests*|de tu paciente|delante,|antes de decirle:|*venga, otra*.",
+   "voz": "Imagínate tener el dolor y los tests de tu atleta delante, antes de decirle: ¡venga, otra!",
+   "sub": "*Imagínate* tener *el*|*dolor* y *los tests* de|tu atleta delante,|antes de decirle:|*venga, otra*.",
    "pausa": 0.42
   },
   {
@@ -66,8 +66,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta acceso. ¡Te damos treinta días gratis para probarlo!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y|comenta *ACCESO*.|Te damos|*treinta días gratis*|para probarlo.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
    "pausa": 0.9
   }
  ],
@@ -373,7 +373,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

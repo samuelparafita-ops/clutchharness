@@ -17,8 +17,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Era uno de los tres equipos más baratos de la liga. Y ganó... ¡veinte partidos seguidos!",
-   "sub": "Era uno|de los *tres equipos*|más baratos|de la liga.|Y ganó|*veinte partidos*|seguidos.",
+   "voz": "Preparador, esto se hizo con datos que ya estaban ahí. Uno de los tres equipos más baratos ganó... ¡veinte partidos seguidos!",
+   "sub": "Preparador,|esto se hizo con|datos que *ya estaban*|*ahí*. Uno de los *tres*|*equipos* más baratos|ganó *veinte partidos*|seguidos.",
    "pausa": 0.35
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta acceso. ¡Te damos treinta días gratis para probarlo!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*ACCESO*.|Te damos|*treinta días gratis*|para probarlo.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
    "pausa": 0.9
   }
  ],
@@ -370,7 +370,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

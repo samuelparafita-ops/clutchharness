@@ -17,8 +17,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Ganó el Tour de Francia... ¡con treinta perdigones dentro del cuerpo!",
-   "sub": "Ganó *el Tour*|de Francia con|*treinta perdigones*|dentro del cuerpo.",
+   "voz": "Fisio, hay diferencias que no se ven a ojo. Este hombre ganó el Tour... ¡con treinta perdigones en el cuerpo!",
+   "sub": "Fisio, hay|diferencias que *no se*|*ven a ojo*.|Este hombre ganó el|Tour con *treinta*|*perdigones* en el|cuerpo.",
    "pausa": 0.35
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta asimetria. ¡Te damos gratis la calculadora!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*ASIMETRIA*.|Te damos *gratis*|la calculadora.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta asimetria: ¡te damos gratis la calculadora de asimetría!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ASIMETRIA*:|te damos gratis la|calculadora de|*asimetría*.",
    "pausa": 0.9
   }
  ],
@@ -360,7 +360,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

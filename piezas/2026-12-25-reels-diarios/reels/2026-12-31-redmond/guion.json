@@ -18,8 +18,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "En los resultados pone que no terminó. ¡Y todo el estadio se puso de pie!",
-   "sub": "En los resultados|pone que|*no terminó*.|Y *todo el estadio*|se puso de pie.",
+   "voz": "Fisio, esta historia te va a sonar. En los resultados pone que no terminó. ¡Y todo el estadio se puso de pie!",
+   "sub": "Fisio, esta historia|*te va a sonar*.|En los resultados|pone que *no terminó*.|Y todo el estadio *se*|*puso de pie*.",
    "pausa": 0.35
   },
   {
@@ -48,14 +48,14 @@
   },
   {
    "k": "r6",
-   "voz": "Tu paciente también llega con todo eso detrás. Y muchas veces, te lo cuenta en un minuto.",
-   "sub": "*Tu paciente*|también llega|con *todo eso*|detrás.|Y muchas veces|te lo cuenta|en *un minuto*.",
+   "voz": "Tu paciente también llega con todo eso detrás. Y muchas veces, te lo cuenta en un minuto, mientras preparas la camilla.",
+   "sub": "Tu paciente también|llega con *todo eso*|detrás. Y muchas|veces, te lo cuenta|en *un minuto*,|mientras preparas la|camilla.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Imagínate tener su historia entera en la ficha, y poder mandarla ordenada a quien la necesite.",
-   "sub": "*Imagínate* tener|su *historia entera*|en la ficha,|y poder mandarla|*ordenada*|a quien|la necesite.",
+   "voz": "Imagínate tener su historia entera en la ficha. Y mandarla ordenada a quien la necesite: el médico, el club, o el siguiente fisio.",
+   "sub": "*Imagínate* tener *su*|*historia entera* en la|ficha. Y mandarla|*ordenada* a quien la|necesite:|el médico,|el club,|o el siguiente fisio.",
    "pausa": 0.42
   },
   {
@@ -66,8 +66,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta informe. ¡Te damos gratis la plantilla!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y|comenta *INFORME*.|Te damos *gratis*|la plantilla.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta informe: ¡te damos gratis la plantilla de informe!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *INFORME*:|te damos gratis la|*plantilla de informe*.",
    "pausa": 0.9
   }
  ],
@@ -351,7 +351,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

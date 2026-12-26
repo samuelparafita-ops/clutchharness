@@ -17,8 +17,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Entrenaba... una hora al día. ¡E hizo lo que nadie había hecho en la historia!",
-   "sub": "Entrenaba *una hora*|al día.|E hizo lo que *nadie*|había hecho|en la historia.",
+   "voz": "¿Tu atleta dice que no tiene tiempo? Este entrenaba... una hora al día. ¡E hizo lo que nadie había hecho en la historia!",
+   "sub": "¿Tu atleta dice que|*no tiene tiempo*?|Este entrenaba *una*|*hora* al día.|E hizo lo que *nadie*|había hecho en la|historia.",
    "pausa": 0.35
   },
   {
@@ -59,8 +59,8 @@
   },
   {
    "k": "r8",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta sesion. ¡Te damos gratis la herramienta para montarla!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*SESION*.|Te damos *gratis*|la herramienta|para montarla.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta sesion: ¡te damos gratis la herramienta para montar sesiones!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *SESION*:|te damos gratis la|herramienta para|*montar sesiones*.",
    "pausa": 0.9
   }
  ],
@@ -345,7 +345,7 @@
   [
    "golpe",
    "r8",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

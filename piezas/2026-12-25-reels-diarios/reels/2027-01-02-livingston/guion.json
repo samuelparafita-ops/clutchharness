@@ -17,8 +17,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "A este jugador le dijeron que quizá había que amputarle la pierna. Después... ¡ganó tres anillos!",
-   "sub": "A este jugador|le dijeron que quizá|había que *amputarle*|*la pierna*.|Después ganó|*tres anillos*.",
+   "voz": "Readaptador, ¿por dónde empiezas con esto? Le dijeron que quizá había que amputarle la pierna. Después... ¡ganó tres anillos!",
+   "sub": "Readaptador,|¿*por dónde empiezas*|con esto?|Le dijeron que quizá|había que *amputarle*|*la pierna*.|Después ganó *tres*|*anillos*.",
    "pausa": 0.35
   },
   {
@@ -47,8 +47,8 @@
   },
   {
    "k": "r6",
-   "voz": "Nadie sube eso mirando arriba. Se sube sabiendo qué escalón toca hoy.",
-   "sub": "Nadie sube eso|*mirando arriba*.|Se sube sabiendo|*qué escalón*|toca *hoy*.",
+   "voz": "Tú lo sabes: nadie sube eso mirando arriba. Se sube sabiendo qué escalón toca hoy.",
+   "sub": "Tú lo sabes:|*nadie sube eso*|mirando arriba.|Se sube sabiendo *qué*|*escalón* toca hoy.",
    "pausa": 0.5
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta vuelta. ¡Te damos gratis la herramienta con los criterios!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y|comenta *VUELTA*.|Te damos *gratis*|la herramienta|con los criterios.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: ¡te damos gratis los criterios para decidir cuándo vuelve!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
    "pausa": 0.9
   }
  ],
@@ -440,7 +440,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

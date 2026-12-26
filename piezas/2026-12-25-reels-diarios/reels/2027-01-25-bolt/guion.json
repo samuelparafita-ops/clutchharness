@@ -17,8 +17,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "El hombre más rápido del mundo... corre torcido.",
-   "sub": "El hombre *más rápido*|del mundo corre|*torcido*.",
+   "voz": "¿Buscas la simetría perfecta? Pues mira. El hombre más rápido del mundo... corre torcido.",
+   "sub": "¿Buscas la *simetría*|*perfecta*?|Pues mira.|El hombre *más rápido*|del mundo corre|*torcido*.",
    "pausa": 0.35
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta asimetria. ¡Te damos gratis la calculadora!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*ASIMETRIA*.|Te damos *gratis*|la calculadora.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta asimetria: ¡te damos gratis la calculadora de asimetría!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ASIMETRIA*:|te damos gratis la|calculadora de|*asimetría*.",
    "pausa": 0.9
   }
  ],
@@ -362,7 +362,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

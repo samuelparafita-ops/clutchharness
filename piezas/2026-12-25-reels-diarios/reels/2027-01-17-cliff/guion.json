@@ -18,8 +18,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Un granjero de sesenta y un años se apuntó a una carrera de... ¡ochocientos setenta y cinco kilómetros!",
-   "sub": "Un granjero|de *sesenta y un años*|se apuntó|a una carrera|de *ochocientos*|*setenta y cinco*|kilómetros.",
+   "voz": "Preparador, ¿qué plan le pones? Un granjero de sesenta y un años, en una carrera de... ¡ochocientos setenta y cinco kilómetros!",
+   "sub": "Preparador,|¿*qué plan le pones*?|Un granjero de|*sesenta y un años*,|en una carrera de|*ochocientos setenta y*|*cinco* kilómetros.",
    "pausa": 0.35
   },
   {
@@ -48,14 +48,14 @@
   },
   {
    "k": "r6",
-   "voz": "No copió el ritmo de nadie. Encontró el suyo. ¿Mandar a alguien no dormir? Ni se te ocurra.",
-   "sub": "No copió *el ritmo*|de nadie.|Encontró *el suyo*.|¿Mandar a alguien|*no dormir*?|*Ni se te ocurra*.",
+   "voz": "No copió el ritmo de nadie. Encontró el suyo. ¿Mandar a tu atleta no dormir? Ni se te ocurra.",
+   "sub": "No copió el ritmo de|nadie. *Encontró el*|*suyo*. ¿Mandar a tu|atleta *no dormir*?|Ni se te ocurra.",
    "pausa": 0.5
   },
   {
    "k": "r7",
-   "voz": "Pero imagínate un plan hecho a la medida de tu paciente. Y no de otro.",
-   "sub": "Pero *imagínate*|un plan hecho|*a la medida*|de *tu paciente*.|Y no de otro.",
+   "voz": "Pero imagínate un plan hecho a la medida de cada atleta tuyo. Y no de otro.",
+   "sub": "Pero *imagínate* un|plan hecho *a la*|*medida* de cada atleta|tuyo. Y no de otro.",
    "pausa": 0.42
   },
   {
@@ -66,8 +66,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta sesion. ¡Te damos gratis la herramienta para montarla!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*SESION*.|Te damos *gratis*|la herramienta|para montarla.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta sesion: ¡te damos gratis la herramienta para montar sesiones!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *SESION*:|te damos gratis la|herramienta para|*montar sesiones*.",
    "pausa": 0.9
   }
  ],
@@ -363,7 +363,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

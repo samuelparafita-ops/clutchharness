@@ -17,8 +17,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Tienes diez pastillas. Nueve te quitan el dolor de cabeza. Una te mata. ¿Te tomas una?",
-   "sub": "Tienes|*diez pastillas*.|Nueve te quitan|el dolor de cabeza.|*Una te mata*.|¿Te tomas *una*?",
+   "voz": "Para el atleta que quiere volver antes. Tienes diez pastillas. Nueve te quitan el dolor de cabeza. Una te mata. ¿Te tomas una?",
+   "sub": "Para el atleta que|*quiere volver antes*.|Tienes *diez*|*pastillas*.|Nueve te quitan el|dolor de cabeza.|*Una te mata*.|¿Te tomas una?",
    "pausa": 0.35
   },
   {
@@ -47,8 +47,8 @@
   },
   {
    "k": "r6",
-   "voz": "La pregunta buena no era sí o no. Era cuánto. Y cuándo, un poco más.",
-   "sub": "La pregunta buena|no era *sí o no*.|Era *cuánto*.|Y *cuándo*,|un poco más.",
+   "voz": "Tu pregunta no es sí o no. Es cuánto. Y cuándo, un poco más.",
+   "sub": "Tu pregunta no es *sí*|*o no*. Es *cuánto*.|Y *cuándo*,|un poco más.",
    "pausa": 0.5
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta vuelta. ¡Te damos gratis la herramienta con los criterios!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*VUELTA*.|Te damos *gratis*|la herramienta|con los criterios.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: ¡te damos gratis los criterios para decidir cuándo vuelve!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
    "pausa": 0.9
   }
  ],
@@ -370,7 +370,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

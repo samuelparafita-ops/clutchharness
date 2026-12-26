@@ -17,8 +17,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Tardó más del doble que los demás... ¡Y lo aplaudieron como a un campeón!",
-   "sub": "Tardó *más del doble*|que los demás.|Y lo aplaudieron|*como a un campeón*.",
+   "voz": "¿Comparas a tu paciente con los demás? Mira esto. Tardó más del doble... ¡y lo aplaudieron como a un campeón!",
+   "sub": "¿Comparas a tu|paciente *con los*|*demás*? Mira esto.|Tardó más del *doble* y|lo *aplaudieron* como a|un *campeón*.",
    "pausa": 0.35
   },
   {
@@ -53,8 +53,8 @@
   },
   {
    "k": "r7",
-   "voz": "Imagínate verlo así con tu paciente: cómo está hoy, al lado de cómo estaba hace dos meses.",
-   "sub": "*Imagínate* verlo así|con tu paciente:|cómo está *hoy*,|al lado de|cómo estaba|*hace dos meses*.",
+   "voz": "¿Y tú, con qué comparas cada test? Imagínate ver cómo está hoy tu paciente, al lado de cómo estaba hace dos meses.",
+   "sub": "¿Y tú, *con qué*|*comparas* cada test?|*Imagínate* ver cómo|está *hoy* tu paciente,|al lado de cómo|estaba *hace dos*|*meses*.",
    "pausa": 0.42
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta acceso. ¡Te damos treinta días gratis para probarlo!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y|comenta *ACCESO*.|Te damos|*treinta días gratis*|para probarlo.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
    "pausa": 0.9
   }
  ],
@@ -370,7 +370,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

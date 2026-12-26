@@ -8,7 +8,7 @@ const parte=async(k,a,z)=>{const [b,p]=await abre();const ff=spawn('ffmpeg',['-y
  for(let i=a;i<z;i++){const j=await p.evaluate(t=>{seek(t);return cv.toDataURL('image/jpeg',.94)},i/30);if(!ff.stdin.write(Buffer.from(j.slice(23),'base64')))await new Promise(r=>ff.stdin.once('drain',r))}ff.stdin.end();await new Promise(r=>ff.on('close',r));await b.close()};
 (async()=>{await new Promise(r=>srv.listen(0,r));fs.mkdirSync('partes',{recursive:true});
 if(process.argv[2]=='foto'){const [b,p]=await abre();for(const t of process.argv[3].split(',')){await p.evaluate(t=>seek(t),+t);await p.screenshot({path:`st_${t.padStart(5,'0')}.jpg`,type:'jpeg',quality:85})}await b.close()}
-else if(process.argv[2]=='portada'){const [b,p]=await abre();await p.evaluate(()=>{GR_.length=0;portada()});await p.screenshot({path:'portada.jpg',type:'jpeg',quality:92});await b.close()}
+else if(process.argv[2]=='portada'){const [b,p]=await abre();await p.evaluate(()=>{GR_.length=0;portada();PARA()});await p.screenshot({path:'portada.jpg',type:'jpeg',quality:92});await b.close()}
 else{const n=+process.argv[3]||3;const [b,p]=await abre(),f=Math.round((+process.argv[4]||await p.evaluate(()=>D))*30),d=Math.round((+process.argv[5]||0)*30);await b.close();await Promise.all([...Array(n)].map((_,k)=>parte(k,d+Math.round((f-d)*k/n),d+Math.round((f-d)*(k+1)/n))));
  fs.writeFileSync('partes/l.txt',[...Array(n)].map((_,k)=>`file '${k}.mp4'`).join('\n'));execSync('ffmpeg -y -loglevel error -f concat -safe 0 -i partes/l.txt -c copy mudo.mp4')}
 srv.close()})()

@@ -17,8 +17,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "El récord lo tenía un hombre que nació sin dedos en el pie. ¡Y chutaba con ese!",
-   "sub": "El récord lo tenía|un hombre que nació|*sin dedos* en el pie.|Y chutaba *con ese*.",
+   "voz": "¿Con qué comparas a tu atleta? El récord lo tenía un hombre que nació sin dedos en el pie. ¡Y chutaba con ese!",
+   "sub": "¿*Con qué comparas* a|tu atleta?|El récord lo tenía un|hombre que nació *sin*|*dedos* en el pie.|Y *chutaba* con ese.",
    "pausa": 0.35
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos. ¡Cada día, una historia como esta!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|*Síguenos*.|Cada día,|*una historia* como|esta.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas.",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Cada día,|*una historia* para los|que trabajamos con|deportistas.",
    "pausa": 0.9
   }
  ],
@@ -380,7 +380,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

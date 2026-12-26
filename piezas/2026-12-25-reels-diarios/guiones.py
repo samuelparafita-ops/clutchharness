@@ -11,8 +11,8 @@ G={
 ('Imagínate enseñarle a tu paciente dónde estaba hace tres meses y dónde está hoy. En la misma pantalla.','Captura real: evolución de los tests en la ficha'),
 (CLUTCH,'Logo'),
 ('Síguenos y comenta VUELTA. Te damos gratis la herramienta para saber si está listo para volver.','Seguir, el comentario y la herramienta')],
-'A Santi Cazorla le dijeron que se diera por satisfecho si volvía a pasear con su hijo por el jardín.\n\nHabía perdido ocho centímetros del tendón de Aquiles. Le reconstruyeron el tobillo con piel de su propio brazo, tatuaje incluido.\n\nMás de 600 días después volvió a jugar.\n\nEn un proceso así, lo que falta casi siempre es ver que se avanza.',
-'Las fuentes no coinciden en el número de operaciones (ocho o diez): no se dice. Tampoco se atribuye su vuelta a ningún método.','evolución de los tests en la ficha del atleta'),
+'A Santi Cazorla le dijeron que se diera por satisfecho si volvía a pasear con su hijo por el jardín.\n\nHabía perdido ocho centímetros del tendón de Aquiles. Le reconstruyeron el tobillo con piel de su propio brazo, tatuaje incluido.\n\nSu fisio, Juan Carlos Herranz, trabajó con él en Salamanca. Había días que empezaban a las diez de la mañana y acababan a las once de la noche.\n\nMás de 600 días después volvió a jugar.\n\nLo más difícil de un proceso así no es el ejercicio. Es el martes en que tu paciente te dice que no avanza.',
+'Las fuentes no coinciden en el número de operaciones (ocho o diez): no se dice. Tampoco se atribuye su vuelta a ningún método. El fisio y sus horarios salen de Bleacher Report (2808281).','evolución de los tests en la ficha del atleta'),
 '2026-12-27':g('El nadador más lento','Una piscina vacía vista desde arriba. Azul, silencio y luego grada.',[
 ('Tardó más del doble que los demás. Y lo aplaudieron como a un campeón.','Una sola calle con un nadador en una piscina gigantesca'),
 ('Sídney, dos mil. Eric Moussambani, de Guinea Ecuatorial, había entrenado en la piscina de un hotel. Nunca había visto una de cincuenta metros.','La piscina del hotel cabe dentro de una esquina de la olímpica'),
@@ -236,7 +236,23 @@ def _lee(ruta):
         assert fecha not in G,fecha
         G[fecha]=g(titulo,mundo,voz,'\n\n'.join(l[2:] for l in lineas if l.startswith('> ')),' '.join(l[2:] for l in lineas if l.startswith('! ')),app)
 for _r in sorted(glob('guiones/*.txt')):
-    if not _r.endswith('tanda.txt'): _lee(_r) # tanda.txt tiene otro formato: es el texto de producción (motor/nueva.py)
+    if not _r.endswith(('tanda.txt','pro-dic-ene.txt','pro-feb-mar.txt')): _lee(_r) # tanda.txt tiene otro formato: es el texto de producción (motor/nueva.py)
 import json
 _f=json.load(open('frases-clutch.json',encoding='utf-8')) # la frase de Clutch cambia de un reel a otro
 for _d,_n in _f['dias'].items(): G[_d]['voz']=[(_f['frases'][_n]['voz'],b) if a==CLUTCH else (a,b) for a,b in G[_d]['voz']]
+
+# Desde el 26-12 cada guion le habla a fisios, preparadores y readaptadores (pro-dic-ene.txt y pro-feb-mar.txt), y cierra con la llamada de motor/pro.py
+import sys as _s,os as _o;_s.path.insert(0,_o.path.join(_o.path.dirname(_o.path.abspath(__file__)),'motor'))
+from pro import cta as _cta,voz as _voz
+_k=None
+for _l in open('guiones/pro-feb-mar.txt',encoding='utf-8'):
+    if _l[0]=='@': _k=_l[1:].strip()
+    elif _l[0].isdigit(): _n,_t=_l.strip().split(': ',1);G[_k]['voz'][int(_n)-1]=(_t,G[_k]['voz'][int(_n)-1][1])
+for _d in G: G[_d]['voz'][-1]=(_voz(_cta(_palabra[_d])),G[_d]['voz'][-1][1])
+def _ve(t,V): # qué se ve: lo de la frase del guion largo que más se parece
+    import difflib;return max(V,key=lambda v:difflib.SequenceMatcher(None,v[0].lower(),t.lower()).ratio())[1]
+for _r in sorted(glob('reels/*/guion.json')): # los ya dibujados mandan: es lo que de verdad se oye
+    _d=_r.split('/')[1][:10]
+    if _d not in G: continue
+    _q=json.load(open(_r,encoding='utf-8'))['frases'];_v=G[_d]['voz'];_b=_v[:-2] # sin la frase de Clutch ni el cierre
+    G[_d]['voz']=[(_f['frases'][(x['voz'].split(':')+['0'])[1]]['voz'] if x['voz'].startswith('CLUTCH') else x['voz'].replace('clutch!','clutch'),_v[-2][1] if x['voz'].startswith('CLUTCH') else _v[-1][1] if i==len(_q)-1 else _b[i][1] if len(_b)==len(_q)-2 else _ve(x['voz'],_b)) for i,x in enumerate(_q)]

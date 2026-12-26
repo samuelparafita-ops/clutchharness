@@ -17,8 +17,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "No podía mover las piernas de rodilla para abajo. ¡Y ganó una medalla olímpica... a caballo!",
-   "sub": "No podía mover|*las piernas*|de rodilla|para abajo.|Y ganó una medalla|olímpica *a caballo*.",
+   "voz": "Cuando valoras, ¿apuntas lo que falta, o lo que hay? Ella no podía mover las piernas de rodilla para abajo. ¡Y ganó una medalla olímpica... a caballo!",
+   "sub": "Cuando valoras,|¿apuntas *lo que*|*falta*, o *lo que hay*?|Ella no podía mover|*las piernas* de|rodilla para abajo.|Y ganó una *medalla*|*olímpica* a caballo.",
    "pausa": 0.35
   },
   {
@@ -59,8 +59,8 @@
   },
   {
    "k": "r8",
-   "voz": "¿Eres fisio o entrenador? Síguenos. ¡Cada día, una historia como esta!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|*Síguenos*.|Cada día,|*una historia* como|esta.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Cada día, una historia para los que trabajamos con deportistas.",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Cada día,|*una historia* para los|que trabajamos con|deportistas.",
    "pausa": 0.9
   }
  ],
@@ -328,7 +328,7 @@
   [
    "golpe",
    "r8",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

@@ -17,8 +17,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Se rompió el Aquiles. Y se fue andando a tirar... dos tiros libres.",
-   "sub": "Se rompió|*el Aquiles*.|Y se fue andando|a tirar|*dos tiros libres*.",
+   "voz": "Si tú controlas las cargas, escucha esto. Se rompió el Aquiles. Y se fue andando a tirar... dos tiros libres.",
+   "sub": "Si tú *controlas las*|*cargas*,|escucha esto.|Se rompió *el Aquiles*.|Y se fue andando a|tirar *dos tiros*|*libres*.",
    "pausa": 0.35
   },
   {
@@ -41,14 +41,14 @@
   },
   {
    "k": "r5",
-   "voz": "Todos lo veían. Pero verlo... no es tenerlo delante cuando toca decidir.",
-   "sub": "*Todos* lo veían.|Pero verlo|no es tenerlo|delante cuando toca|*decidir*.",
+   "voz": "Todos lo veían. Pero verlo... no es tenerlo delante cuando te toca decidir a ti.",
+   "sub": "*Todos lo veían*.|Pero verlo no es|*tenerlo delante*|cuando te toca|*decidir* a ti.",
    "pausa": 0.45
   },
   {
    "k": "r6",
-   "voz": "Imagínate esa carga, la de tu paciente, delante de ti. Antes de añadirle otra sesión.",
-   "sub": "*Imagínate* esa carga,|la de *tu paciente*,|delante de ti.|*Antes* de añadirle|otra sesión.",
+   "voz": "Imagínate esa carga, la de tu atleta, delante de ti. Antes de añadirle otra sesión.",
+   "sub": "*Imagínate* esa carga,|*la de tu atleta*,|delante de ti.|*Antes* de añadirle|otra sesión.",
    "pausa": 0.42
   },
   {
@@ -59,8 +59,8 @@
   },
   {
    "k": "r8",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta acceso. ¡Te damos treinta días gratis para probarlo!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*ACCESO*.|Te damos|*treinta días gratis*|para probarlo.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
    "pausa": 0.9
   }
  ],
@@ -335,7 +335,7 @@
   [
    "golpe",
    "r8",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

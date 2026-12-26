@@ -9,6 +9,7 @@ HECHOS=dict(l.strip().split('|') for l in open('hechos.txt') if l.strip()) if os
 D='lunes martes miércoles jueves viernes sábado domingo'.split();L0=date(2026,12,28)
 filas=[]
 for f,p,dep,gan,hist,paso,cta,ok,src in H:
+    if f in G: gan=G[f]['voz'][0][0].replace('... ',' ').replace('¡','').replace('!','.')
     d=date.fromisoformat(f);s=(d-L0).days//7+1
     est=HECHOS.get(f) or ('Guion escrito' if f in G else 'Historia elegida')
     filas.append((d,D[d.weekday()],max(s,0) or '',TEMAS[s-1] if s>0 else '',p,dep,gan,hist if hist!='guion' else G[f]['titulo'],paso,cta,CTA[cta][0],'Sí' if ok else 'Al hacerlo','Viral de Samu' if d.weekday() in(0,1,4) and s>0 else 'Extra',est,src))

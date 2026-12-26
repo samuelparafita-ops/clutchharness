@@ -17,8 +17,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Se rindió a un paso de la orilla. ¡Porque no la veía!",
-   "sub": "Se rindió a *un paso*|de la orilla.|Porque *no la veía*.",
+   "voz": "Así abandona un paciente. Se rindió a un paso de la orilla. ¡Porque no la veía!",
+   "sub": "Así *abandona un*|*paciente*.|Se rindió a *un paso*|de la orilla.|Porque *no la veía*.",
    "pausa": 0.35
   },
   {
@@ -47,8 +47,8 @@
   },
   {
    "k": "r6",
-   "voz": "Tu paciente también nada con niebla. Semana diez, le sigue molestando, y no sabe cuánto le queda.",
-   "sub": "Tu paciente también|*nada con niebla*.|Semana diez,|le sigue molestando,|y *no sabe* cuánto|le queda.",
+   "voz": "Tu paciente también nada con niebla. Semana diez, le sigue molestando, y no sabe cuánto le queda. Tú sí.",
+   "sub": "Tu paciente también|*nada con niebla*.|*Semana diez*,|le sigue molestando,|y no sabe *cuánto le*|*queda*. Tú sí.",
    "pausa": 0.5
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta acceso. ¡Te damos treinta días gratis para probarlo!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*ACCESO*.|Te damos|*treinta días gratis*|para probarlo.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
    "pausa": 0.9
   }
  ],
@@ -372,7 +372,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

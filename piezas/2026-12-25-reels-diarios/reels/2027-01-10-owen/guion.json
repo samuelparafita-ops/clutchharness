@@ -17,8 +17,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Tenía diecinueve años. Y él mismo dice que... nunca volvió a ser el mismo.",
-   "sub": "Tenía|*diecinueve años*.|Y él mismo dice|que *nunca* volvió|a ser *el mismo*.",
+   "voz": "Si readaptas isquios, escucha esto. Tenía diecinueve años. Y él mismo dice que... nunca volvió a ser el mismo.",
+   "sub": "Si readaptas *isquios*,|escucha esto.|Tenía *diecinueve*|*años*. Y él mismo dice|que *nunca* volvió a|ser el mismo.",
    "pausa": 0.35
   },
   {
@@ -47,8 +47,8 @@
   },
   {
    "k": "r6",
-   "voz": "Una pierna no te avisa de que va a medias. Hay que preguntárselo a las dos.",
-   "sub": "Una pierna|*no te avisa*|de que va a medias.|Hay|que preguntárselo|*a las dos*.",
+   "voz": "Tú lo has visto: una pierna no te avisa de que va a medias. Hay que preguntárselo a las dos.",
+   "sub": "Tú lo has visto:|una pierna *no te*|*avisa* de que va a|medias. Hay que|*preguntárselo* a las|dos.",
    "pausa": 0.5
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta asimetria. ¡Te damos gratis la calculadora!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*ASIMETRIA*.|Te damos *gratis*|la calculadora.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta asimetria: ¡te damos gratis la calculadora de asimetría!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ASIMETRIA*:|te damos gratis la|calculadora de|*asimetría*.",
    "pausa": 0.9
   }
  ],
@@ -323,7 +323,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

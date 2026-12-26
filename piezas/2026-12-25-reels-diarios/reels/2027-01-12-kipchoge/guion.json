@@ -17,8 +17,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "El mejor maratoniano de su época lo apunta todo... ¡a mano!",
-   "sub": "El mejor maratoniano|de su época|lo apunta *todo*|*a mano*.",
+   "voz": "Preparador, ¿te da pereza registrar? El mejor maratoniano de su época lo apunta todo... ¡a mano!",
+   "sub": "Preparador,|¿te da pereza|*registrar*?|El *mejor maratoniano*|de su época lo apunta|todo *a mano*.",
    "pausa": 0.35
   },
   {
@@ -59,8 +59,8 @@
   },
   {
    "k": "r8",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta acceso. ¡Te damos treinta días gratis para probarlo!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*ACCESO*.|Te damos|*treinta días gratis*|para probarlo.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
    "pausa": 0.9
   }
  ],
@@ -366,7 +366,7 @@
   [
    "golpe",
    "r8",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

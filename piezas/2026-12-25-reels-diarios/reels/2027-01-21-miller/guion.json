@@ -17,8 +17,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Ocho puntos... ¡en nueve segundos!",
-   "sub": "*Ocho puntos*|en *nueve segundos*.",
+   "voz": "Si decides con el reloj encima, esto es para ti. Ocho puntos... ¡en nueve segundos!",
+   "sub": "Si decides *con el*|*reloj encima*,|esto es para ti.|*Ocho puntos* en *nueve*|*segundos*.",
    "pausa": 0.35
   },
   {
@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta acceso. ¡Te damos treinta días gratis para probarlo!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*ACCESO*.|Te damos|*treinta días gratis*|para probarlo.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: ¡te damos treinta días gratis, para probarlo con tus pacientes!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
    "pausa": 0.9
   }
  ],
@@ -411,7 +411,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

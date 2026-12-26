@@ -1,0 +1,100 @@
+# Enfoque del 26-12 (Fabián): cada reel le habla a fisios, preparadores y readaptadores desde la primera frase. Aquí van las frases que cambian en los reels ya dibujados.
+# @fecha · k: frase. *clave* va en caja; [lo que se oye~lo que se ve]; línea «k> a=b» cambia la palabra que mueve el dibujo.
+@2026-12-26
+r1: Fisio, te llega *este paciente*. Tiene un trozo de *su brazo*... ¡en *el tobillo*!
+r2: Es *Santi Cazorla*. Una infección se le ha comido *[ocho~8] centímetros* del tendón de Aquiles.
+r3: Los médicos le han dicho que, si vuelve a *pasear* con su hijo por el jardín, se dé por *satisfecho*.
+r3> date=satisfecho
+r4: Su fisio trabaja con él desde *las diez* de la mañana, hasta *las once* de la noche. Más de *[seiscientos~600] días* después... ¡*volvió* a jugar! Con el Villarreal.
+r5: Pero tú sabes lo que pasa en medio. Un *martes cualquiera*, te dice: *no avanzo*.
+r5> avanzas=avanzo
+r6: *Imagínate* abrir su ficha y enseñarle dónde estaba *hace dos meses*, y dónde está *hoy*. ¡En la *misma pantalla*!
+@2026-12-27
+r1: ¿Comparas a tu paciente *con los demás*? Mira esto. Tardó más del *doble*... ¡y lo *aplaudieron* como a un *campeón*!
+r7: ¿Y tú, *con qué comparas* cada test? *Imagínate* ver cómo está *hoy* tu paciente, al lado de cómo estaba *hace dos meses*.
+@2026-12-29
+r1: Preparador, ¿tu atleta *te lo cuenta todo*? Este escuchó cómo se le *rompía la pierna*. Y le quedaban... ¡*doscientos metros*!
+r5: Pero hay algo de antes. Unos días antes, se había *resbalado* en unas escaleras. Y no le dio *importancia*.
+r6: Tu atleta también *se calla* esas cosas. No es nada, *un golpe*. Y tú te enteras... *tarde*.
+@2026-12-30
+r1: ¿Dejarías saltar a tu atleta con el tobillo *lesionado*? Ella saltó para ganar *el oro*. ¡Y *no hacía falta*!
+r6: El dato no llegó a *tiempo*. Y tú lo has vivido: sin el dato... casi siempre *se fuerza*.
+r7: *Imagínate* tener *el dolor* y *los tests* de tu atleta delante, antes de decirle: ¡*venga, otra*!
+@2026-12-31
+r1: Fisio, esta historia *te va a sonar*. En los resultados pone que *no terminó*. ¡Y todo el estadio *se puso de pie*!
+r6: Tu paciente también llega con *todo eso* detrás. Y muchas veces, te lo cuenta en *un minuto*, mientras preparas la camilla.
+r7: *Imagínate* tener *su historia entera* en la ficha. Y mandarla *ordenada* a quien la necesite: el médico, el club, o el siguiente fisio.
+@2027-01-01
+r1: Así *abandona un paciente*. Se rindió a *un paso* de la orilla. ¡Porque *no la veía*!
+r6: Tu paciente también *nada con niebla*. *Semana diez*, le sigue molestando, y no sabe *cuánto le queda*. Tú sí.
+@2027-01-02
+r1: Readaptador, ¿*por dónde empiezas* con esto? Le dijeron que quizá había que *amputarle la pierna*. Después... ¡ganó *tres anillos*!
+r6: Tú lo sabes: *nadie sube eso* mirando arriba. Se sube sabiendo *qué escalón* toca hoy.
+@2027-01-03
+r1: Preparador, ¿*cómo la entrenas*? Un tiburón le *arrancó el brazo*. Veintiséis días después... ¡estaba *otra vez* en el agua!
+@2027-01-04
+r1: Preparador, *haz cuentas*. Con *dieciocho años*, jugó... ¡*setenta y tres partidos* en una temporada!
+r6: Tu jugador también *viene de algún sitio*. Las vacaciones, el viaje, y el lunes que quiere *recuperarlo todo*.
+@2027-01-05
+r1: Si tú *controlas las cargas*, escucha esto. Se rompió *el Aquiles*. Y se fue andando a tirar... *dos tiros libres*.
+r5: *Todos lo veían*. Pero verlo... no es *tenerlo delante* cuando te toca *decidir* a ti.
+r6: *Imagínate* esa carga, *la de tu atleta*, delante de ti. *Antes* de añadirle otra sesión.
+@2027-01-06
+r1: Preparador, ¿*tú programarías esto*? Cuentan que entrenaba... ¡con *su mujer* subida a *la espalda*!
+r5: ¿Se lo mandarías *a tu atleta*? Claro que no. Porque esa es *la dosis*... de otro.
+@2027-01-07
+r1: Fisio, hay diferencias que *no se ven a ojo*. Este hombre ganó el Tour... ¡con *treinta perdigones* en el cuerpo!
+@2027-01-08
+r1: Para el atleta que *quiere volver antes*. Tienes *diez pastillas*. Nueve te quitan el dolor de cabeza. *Una te mata*. ¿Te tomas una?
+r6: Tu pregunta no es *sí o no*. Es *cuánto*. Y *cuándo*, un poco más.
+@2027-01-09
+r1: Cuando valoras, ¿apuntas *lo que falta*, o *lo que hay*? Ella no podía mover *las piernas* de rodilla para abajo. ¡Y ganó una *medalla olímpica*... a caballo!
+@2027-01-10
+r1: Si readaptas *isquios*, escucha esto. Tenía *diecinueve años*. Y él mismo dice que... *nunca* volvió a ser el mismo.
+r6: Tú lo has visto: una pierna *no te avisa* de que va a medias. Hay que *preguntárselo* a las dos.
+@2027-01-11
+r1: Fisio, ¿*dónde apuntas* lo de tus pacientes? Esta *servilleta* se vendió... ¡por casi *un millón* de dólares!
+@2027-01-12
+r1: Preparador, ¿te da pereza *registrar*? El *mejor maratoniano* de su época lo apunta todo... ¡*a mano*!
+@2027-01-13
+r1: ¿Cuántos pacientes te han dicho: *estoy bien*? Este salió volando a *más de cien* por hora. ¡Y a los *tres días*... era *campeón olímpico*!
+@2027-01-14
+r1: ¿Tu atleta dice que *no tiene tiempo*? Este entrenaba... *una hora* al día. ¡E hizo lo que *nadie* había hecho en la historia!
+@2027-01-15
+r1: Preparador, así *se usa un dato*. Este papel *arrugado* costó... ¡*un millón* de euros!
+r6: Tú también tienes datos *de sobra*. Lo importante no es tenerlos. Es llevar el que *necesitas*.
+@2027-01-16
+r1: Preparador, esto se hizo con datos que *ya estaban ahí*. Uno de los *tres equipos* más baratos ganó... ¡*veinte partidos* seguidos!
+@2027-01-17
+r1: Preparador, ¿*qué plan le pones*? Un granjero de *sesenta y un años*, en una carrera de... ¡*ochocientos setenta y cinco* kilómetros!
+r6: No copió el ritmo de nadie. *Encontró el suyo*. ¿Mandar a tu atleta *no dormir*? Ni se te ocurra.
+r7: Pero *imagínate* un plan hecho *a la medida* de cada atleta tuyo. Y no de otro.
+@2027-01-18
+r1: Le mandas a tu paciente *tres semanas* de muletas. Y se te va... ¡a jugar el *US Open*!
+r1> fue=va
+@2027-01-19
+r1: Fisio, este error está *en tu consulta*. Estos aviones volvían de la guerra... *llenos de agujeros*. ¿Dónde pondrías *el blindaje*?
+@2027-01-20
+r1: Preparador, ¿*le corregirías*? Todos saltaban de cara. Él... ¡*de espaldas*! Y *se rieron* de él.
+@2027-01-21
+r1: Si decides *con el reloj encima*, esto es para ti. *Ocho puntos*... ¡en *nueve segundos*!
+@2027-01-22
+r1: Fisio, que no duela *no es estar listo*. Este hombre ganó *Roland Garros*... ¡*sin sentir* un pie!
+@2027-01-23
+r1: Readaptador, ¿tu paciente *sabe a dónde va*? Este se rompió *el tobillo*. Y en la escayola escribió... *su próximo destino*.
+@2027-01-24
+r1: Preparador, ¿*le dejas competir*? Cinco días antes de *hacer historia*... se cayó por *las escaleras*.
+@2027-01-25
+r1: ¿Buscas la *simetría perfecta*? Pues mira. El hombre *más rápido* del mundo... corre *torcido*.
+@2027-01-26
+r1: Fisio, ¿tú *le corregirías*? Tenía una pierna *seis centímetros* más corta. ¡Y ganó *dos Mundiales*!
+@2027-01-27
+r1: Readaptador, te llega *con cuarenta años* y el pie roto. Y los médicos... *no le dan* muchas esperanzas.
+@2027-01-28
+r1: ¿*Con qué comparas* a tu atleta? El récord lo tenía un hombre que nació *sin dedos* en el pie. ¡Y *chutaba* con ese!
+@2027-01-29
+r1: Si readaptas *cruzados*, esta es *tu pesadilla*. En enero, la rodilla *derecha*. Y en septiembre... *la izquierda*.
+@2027-01-30
+r1: Fisio, ¿qué haces con *el lado sano*? Una granada le destrozó *la mano* con la que disparaba. ¡Y ganó *el oro*... con *la otra*!
+@2027-01-31
+r1: ¿*Qué hace tu paciente* cuando no estás? Ella llevó *un aparato* en la pierna hasta los *doce años*. Con veinte, era la mujer *más rápida* del mundo.

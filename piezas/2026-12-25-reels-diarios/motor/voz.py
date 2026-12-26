@@ -49,6 +49,7 @@ if __name__=='__main__':
     for f in GU['frases']:
         k=f['k']
         if k not in q: continue
+        if len(sys.argv)>1 and sys.argv[1]=='todas' and os.path.exists(f'voz/{k}.wav'): continue # ya está; pro.py borra las que cambian
         if f['voz'].startswith('CLUTCH'): # frase de Clutch ya grabada: CLUTCH (la original) o CLUTCH:n, de frases-clutch.json
             i=(f['voz'].split(':')+['0'])[1];o='/mnt/project-files/reels/_metodo/voz-referencia/'+('por-eso-hemos-creado-clutch' if i=='0' else 'clutch-'+i)
             assert os.path.exists(o+'.wav'),f'falta grabar la frase {i} de frases-clutch.json en {o}.wav'

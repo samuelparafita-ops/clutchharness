@@ -18,8 +18,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Cuentan que este hombre entrenaba... ¡con su mujer subida a la espalda!",
-   "sub": "Cuentan que este|hombre entrenaba|con *su mujer* subida|a *la espalda*.",
+   "voz": "Preparador, ¿tú programarías esto? Cuentan que entrenaba... ¡con su mujer subida a la espalda!",
+   "sub": "Preparador,|¿*tú programarías*|*esto*? Cuentan que|entrenaba con *su*|*mujer* subida a *la*|*espalda*.",
    "pausa": 0.35
   },
   {
@@ -42,8 +42,8 @@
   },
   {
    "k": "r5",
-   "voz": "¿Se lo mandarías a tu paciente? Claro que no. Porque esa es la dosis... de otro.",
-   "sub": "¿Se lo mandarías|a *tu paciente*?|*Claro que no*.|Porque esa|es la dosis *de otro*.",
+   "voz": "¿Se lo mandarías a tu atleta? Claro que no. Porque esa es la dosis... de otro.",
+   "sub": "¿Se lo mandarías *a tu*|*atleta*?|Claro que no.|Porque esa es *la*|*dosis* de otro.",
    "pausa": 0.45
   },
   {
@@ -60,8 +60,8 @@
   },
   {
    "k": "r8",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta fuerza. ¡Te damos gratis la calculadora para ajustar sus kilos!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*FUERZA*.|Te damos *gratis*|la calculadora|para ajustar sus|kilos.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta fuerza: ¡te damos gratis la calculadora de cargas!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *FUERZA*:|te damos gratis la|calculadora de|*cargas*.",
    "pausa": 0.9
   }
  ],
@@ -328,7 +328,7 @@
   [
    "golpe",
    "r8",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

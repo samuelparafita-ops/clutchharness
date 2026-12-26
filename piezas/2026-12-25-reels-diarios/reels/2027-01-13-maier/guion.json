@@ -18,8 +18,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Salió volando a más de cien por hora. ¡Y a los tres días... era campeón olímpico!",
-   "sub": "Salió volando|a *más de cien*|por hora.|Y a los tres días|era|*campeón olímpico*.",
+   "voz": "¿Cuántos pacientes te han dicho: estoy bien? Este salió volando a más de cien por hora. ¡Y a los tres días... era campeón olímpico!",
+   "sub": "¿Cuántos pacientes te|han dicho:|*estoy bien*?|Este salió volando a|*más de cien* por hora.|Y a los *tres días* era|*campeón olímpico*.",
    "pausa": 0.35
   },
   {
@@ -66,8 +66,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta dolor. ¡Te damos gratis la herramienta para ver su evolución!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*DOLOR*.|Te damos *gratis*|la herramienta|para ver|su evolución.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta dolor: ¡te damos gratis la herramienta para seguir el dolor de tus pacientes!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *DOLOR*:|te damos gratis la|herramienta para|*seguir el dolor* de|tus pacientes.",
    "pausa": 0.9
   }
  ],
@@ -380,7 +380,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45

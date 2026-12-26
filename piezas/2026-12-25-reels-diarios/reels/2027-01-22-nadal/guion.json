@@ -18,8 +18,8 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Ganó Roland Garros... ¡sin sentir un pie!",
-   "sub": "Ganó *Roland Garros*|*sin sentir* un pie.",
+   "voz": "Fisio, que no duela no es estar listo. Este hombre ganó Roland Garros... ¡sin sentir un pie!",
+   "sub": "Fisio, que no duela|*no es estar listo*.|Este hombre ganó|*Roland Garros* *sin*|*sentir* un pie.",
    "pausa": 0.35
   },
   {
@@ -66,8 +66,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Eres fisio o entrenador? Síguenos y comenta vuelta. ¡Te damos gratis la herramienta con los criterios!",
-   "sub": "¿Eres *fisio*|o *entrenador*?|Síguenos y comenta|*VUELTA*.|Te damos *gratis*|la herramienta|con los criterios.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: ¡te damos gratis los criterios para decidir cuándo vuelve!",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
    "pausa": 0.9
   }
  ],
@@ -313,7 +313,7 @@
   [
    "golpe",
    "r9",
-   "entrenador",
+   "preparador",
    -0.03,
    [
     0.45
