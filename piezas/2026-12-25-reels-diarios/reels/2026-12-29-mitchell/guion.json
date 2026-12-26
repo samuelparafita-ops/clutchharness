@@ -66,8 +66,8 @@
   },
   {
    "k": "r9",
-   "voz": "¿Llevas a alguien así? Síguenos, y comenta dolor: te damos gratis la herramienta para seguir el dolor de tus pacientes.",
-   "sub": "¿Llevas a alguien|así? *Síguenos*,|y comenta *DOLOR*:|te damos gratis la|herramienta para|*seguir el dolor* de|tus pacientes.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta dolor: te damos gratis la herramienta para seguir el dolor de tus pacientes.",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *DOLOR*:|te damos gratis la|herramienta para|*seguir el dolor* de|tus pacientes.",
    "pausa": 0.9
   }
  ],
@@ -381,5 +381,5 @@
  ],
  "gancho": "en plena acción",
  "entrada": "ojalá",
- "cierre": "ficha"
+ "cierre": "perfil"
 }

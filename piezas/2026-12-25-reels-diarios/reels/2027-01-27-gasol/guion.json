@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Síguenos, que mañana hay otra historia como esta. Y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve.",
-   "sub": "*Síguenos*,|que mañana hay otra|historia como esta.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve.",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
    "pausa": 0.9
   }
  ],
@@ -409,5 +409,5 @@
  ],
  "gancho": "cuenta atrás",
  "entrada": "y si",
- "cierre": "mañana"
+ "cierre": "perfil"
 }

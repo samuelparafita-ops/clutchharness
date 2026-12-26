@@ -66,8 +66,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si tienes consulta, síguenos. Y comenta aviso: te damos gratis la herramienta para ver qué pacientes se te van.",
-   "sub": "Si tienes consulta,|*síguenos*.|Y comenta *AVISO*:|te damos gratis la|herramienta para ver|*qué pacientes se te*|*van*.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta aviso: te damos gratis la herramienta para ver qué pacientes se te van.",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *AVISO*:|te damos gratis la|herramienta para ver|*qué pacientes se te*|*van*.",
    "pausa": 0.9
   }
  ],
@@ -391,5 +391,5 @@
  ],
  "gancho": "reto",
  "entrada": "imagínate",
- "cierre": "sillas"
+ "cierre": "perfil"
 }

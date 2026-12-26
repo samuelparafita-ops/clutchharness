@@ -75,7 +75,7 @@ def relato(TR,p,seeds,PZ):
         r=difflib.SequenceMatcher(None,n(' '.join(x[0] for x in ws)),n(txt)).ratio();fo=fon(y);c=min(1,(fo.count('θ')+fo.count('f'))/z) if z else 1;e,det=entona(y,ws,txt);sc=5*(r>.93)+r+2*c+3*e
         print(TR[0]['k'],s,'r%.2f z%.2f ent%.2f %.1fs sc%.2f [%s]'%(r,c,e,len(y)/16000,sc,det),' '.join(x[0] for x in ws),'|',fo,flush=True)
         if best is None or sc>best[0]: best=(sc,w[0],sr,ws,s,y)
-        if r>.96 and c>=.9 and e>.93: break
+        if r>.96 and c>=.9 and e>.8 or s!=seeds[0] and best[0]>5+.95+1.8+1.9: break # buena toma, o dos tomas y la mejor es aceptable
     sc,w,sr,ws,s,y=best;C=''.join(''.join(n(x[0])) for x in ws);A=[];q=0 # corta donde acaba cada frase del guion
     for x in ws: A.append(q);q+=len(''.join(n(x[0])))
     B_=''.join(''.join(n(f['voz'])) for f in TR);M=difflib.SequenceMatcher(None,B_,C,autojunk=False).get_matching_blocks();pos=0;ini=0

@@ -60,8 +60,8 @@
   },
   {
    "k": "r8",
-   "voz": "Si programas para otros, síguenos. Y comenta fuerza: te damos gratis la calculadora de cargas.",
-   "sub": "Si programas para|otros, *síguenos*.|Y comenta *FUERZA*:|te damos gratis la|calculadora de|*cargas*.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta fuerza: te damos gratis la calculadora de cargas.",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *FUERZA*:|te damos gratis la|calculadora de|*cargas*.",
    "pausa": 0.9
   }
  ],
@@ -356,5 +356,5 @@
  ],
  "gancho": "escena absurda",
  "entrada": "directa",
- "cierre": "receta"
+ "cierre": "perfil"
 }

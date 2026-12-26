@@ -14,7 +14,7 @@
 1: La mejor jugadora del mundo se rompió la rodilla el día antes de la Eurocopa.
 2: Alexia Putellas. Cinco de julio de dos mil veintidós.
 7: ¿Y si todos los que tocan esa rodilla leyerais lo mismo? Y no la versión que recuerda cada uno.
-@2027-02-04 | cifra | te imaginas | prueba
+@2027-02-04 | cifra | te imaginas | perfil
 1: Dos ligamentos rotos en Nochebuena. Y al año siguiente, se quedó a nueve yardas del récord.
 5: Y te va a decir: ¿y yo, en ocho meses y medio?
 6: Tú ya sabes qué contestar. Él no es Peterson, y las semanas no miden una pierna.
@@ -31,7 +31,7 @@
 1: Se rompe el cruzado y quiere competir en nueve días. ¿Tú qué harías?
 6: Y tú, ¿qué le habrías dicho?
 7: A veces no decides tú. Pero sí depende de ti que decida con todo delante. Y que quede escrito.
-@2027-02-08 | escena absurda | imagínate | receta
+@2027-02-08 | escena absurda | imagínate | perfil
 1: Viajó a Belgrado para que le pusieran placenta de caballo en la pierna.
 5: El truco siempre es más emocionante que lo que haces tú.
 6: Preguntar, medir, y mirar la semana entera.
@@ -46,7 +46,7 @@
 @2027-02-11 | dato imposible | ojalá | ficha
 1: Este portero terminó la final con el cuello roto. Y no lo sabía.
 7: La primera respuesta no siempre es la buena. Ojalá tuvieras escrito lo que te dijo cada día.
-@2027-02-12 | en plena acción | y si | duda
+@2027-02-12 | en plena acción | y si | perfil
 1: En pleno salto, dejó de saber dónde estaba el suelo.
 7: No llevaba nada roto, así que no lo habrías visto en una prueba. ¿Y si tu atleta te lo contara antes de entrenar?
 @2027-02-13 | escena absurda | te gustaría | casa
@@ -61,7 +61,7 @@
 @2027-02-16 | contradicción | piensa | papeles
 1: Entró al campo a atender a un jugador. Y le costó el puesto.
 7: Algún día te van a preguntar a ti: ¿por qué lo paraste? Piensa dónde tienes escrita la respuesta.
-@2027-02-17 | objeto | te imaginas | orilla
+@2027-02-17 | objeto | te imaginas | perfil
 1: Detrás del gol más importante de España hay un DVD.
 2: Andrés Iniesta, abril de dos mil diez. Más de doscientos cuarenta días de baja en año y medio. Y se rompe otra vez.
 3: La peor. No quería saber nada.
@@ -77,7 +77,7 @@
 1: Son los mejores del mundo. Y barren su propio vestuario.
 6: Tu escoba son las notas. La sesión de mañana. El paciente que te falta por preparar.
 7: No es la parte bonita del trabajo. ¿Cuánto tardas en hacerla? ¿Y si fuera la mitad?
-@2027-02-21 | escena absurda | imagínate | equipo
+@2027-02-21 | escena absurda | imagínate | perfil
 1: Un hospital llamó a Ferrari para pedirle ayuda con sus pacientes.
 7: Pasar un paciente también se entrena. Imagínate que nada dependa de tu memoria.
 @2027-02-22 | en plena acción | te gustaría | duda
@@ -90,7 +90,7 @@
 @2027-02-24 | contradicción | imagínate | receta
 1: Se cayó en la última vuelta. Y ganó la carrera.
 7: Imagínate verlo así con tu atleta, y no tocarle el plan por un martes malo.
-@2027-02-25 | cifra | y si | escalón
+@2027-02-25 | cifra | y si | perfil
 1: La herida se le cerró en unas semanas. Tardó más de dos años en volver.
 6: Tú también lo has visto: la rodilla perfecta, y no se atreve a saltar.
 7: Pregúntale también eso. ¿Y si vieras la respuesta semana a semana?
@@ -103,7 +103,7 @@
 @2027-02-28 | contradicción | imagínate | compártelo
 1: Se retiró del deporte. Cuatro años después, era campeona olímpica.
 7: Con tu paciente no te quedes con la foto de un día. Imagínate enseñarle la línea.
-@2027-03-01 | cifra | directa | prueba
+@2027-03-01 | cifra | directa | perfil
 1: Cinco esguinces en veintiséis partidos. Todos le miraban el tobillo.
 2: Era Stephen Curry, antes de ser Stephen Curry.
 6: El tobillo se quejaba. El trabajo estaba en otro sitio. Y tú lo sabes.
@@ -129,7 +129,7 @@
 @2027-03-08 | contradicción | y si | orilla
 1: El Aquiles roto, treinta y dos años, y todos lo dieron por acabado. Todos menos él.
 7: A tu paciente también le ponen fecha de caducidad. ¿Y si le enseñaras sus números, y no los de la media?
-@2027-03-09 | cifra | cuándo fue | escalón
+@2027-03-09 | cifra | cuándo fue | perfil
 1: Esperó un año entero para volver. Y duró cuatro jugadas.
 7: La fecha es lo que te preguntan siempre. ¿Pero cuándo fue la última vez que tuviste escrito lo que tiene que cumplir?
 @2027-03-10 | reto | imagínate | elige
@@ -145,7 +145,7 @@
 @2027-03-13 | escena absurda | te gustaría | casa
 1: Ganó el maratón olímpico. Había hecho una parte en coche.
 7: Tu paciente te dice que ha hecho los ejercicios. ¿Todos? ¿Te gustaría saberlo, sin hacer de policía?
-@2027-03-14 | cifra | imagínate | cuentas
+@2027-03-14 | cifra | imagínate | perfil
 1: Entró el primero en el estadio. Y tardó diez minutos en llegar a la meta.
 7: Tu atleta también llega a la meta como sea. Imagínate repartirle bien los kilómetros, antes.
 @2027-03-15 | contradicción | y si | duda
@@ -164,7 +164,7 @@
 @2027-03-19 | contradicción | directa | cuentas
 1: No estaban lesionados. Y los pararon justo antes de los playoffs.
 7: ¿Cuánto lleva tu atleta esta semana? Eso hay que saberlo, y no imaginárselo.
-@2027-03-20 | dato imposible | imagínate | receta
+@2027-03-20 | dato imposible | imagínate | perfil
 1: Nadó la final olímpica sin ver nada. Y batió el récord del mundo.
 7: Cuando algo falla, sale lo que le has hecho repetir. Imagínate tenerlo programado, sesión a sesión.
 @2027-03-21 | cifra | te gustaría | prueba
@@ -177,7 +177,7 @@
 @2027-03-23 | objeto | directa | ficha
 1: Jugó toda su vida con un casco, por algo que pasó en el primer minuto.
 2: Petr Čech, octubre de dos mil seis. Sale a por un balón, y una rodilla le da en la cabeza.
-@2027-03-24 | escena absurda | y si | papeles
+@2027-03-24 | escena absurda | y si | perfil
 1: El campeón llegó tarde a la salida. Y perdió el Tour antes de empezar.
 7: ¿Y a ti, cuánto se te va buscando un papel, un mensaje, un Excel? ¿Y si estuviera en un solo sitio?
 @2027-03-25 | contradicción | te imaginas | sillas
@@ -190,7 +190,7 @@
 1: Ciento noventa y ocho jugadores salieron elegidos antes que él.
 5: Entonces, ¿no sirven? Sí. Para lo que miden.
 7: Mides a tu atleta para saber qué entrenar. No para ponerle techo. Imagínate verlo todo junto.
-@2027-03-28 | cita | y si | secreto
+@2027-03-28 | cita | y si | perfil
 1: Su médico le dio una posibilidad entre cien. Y se quedó con esa.
 7: Alguien tuvo que ser el primero, y alguien tuvo que apuntar cómo iba. ¿Y si, en tu caso, se apuntara solo?
 @2027-03-29 | en plena acción | imagínate | equipo

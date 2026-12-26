@@ -66,8 +66,8 @@
   },
   {
    "k": "r9",
-   "voz": "Síguenos si mandas ejercicios para casa. Y comenta casa: te damos gratis la calculadora de adherencia.",
-   "sub": "*Síguenos* si mandas|ejercicios para casa.|Y comenta *CASA*:|te damos gratis la|calculadora de|*adherencia*.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta casa: te damos gratis la calculadora de adherencia.",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *CASA*:|te damos gratis la|calculadora de|*adherencia*.",
    "pausa": 0.9
   }
  ],
@@ -390,5 +390,5 @@
  ],
  "gancho": "contradicción",
  "entrada": "ojalá",
- "cierre": "casa"
+ "cierre": "perfil"
 }

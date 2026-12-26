@@ -59,8 +59,8 @@
   },
   {
    "k": "r8",
-   "voz": "¿Tú también lo apuntas todo? Síguenos, y comenta acceso: te damos treinta días gratis, para probarlo con tus pacientes.",
-   "sub": "¿Tú también lo|apuntas todo?|*Síguenos*,|y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: te damos treinta días gratis, para probarlo con tus pacientes.",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
    "pausa": 0.9
   }
  ],
@@ -384,5 +384,5 @@
  ],
  "gancho": "secreto",
  "entrada": "imagínate",
- "cierre": "libreta"
+ "cierre": "perfil"
 }

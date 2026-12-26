@@ -54,7 +54,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Voz | Qué se ve |
 |---|---|
 | Tardó más del doble que los mejores. Y el público lo aplaudió como a un campeón. | Una sola calle con un nadador en una piscina gigantesca |
-| En Sídney, en el año dos mil, Eric Moussambani llegó a los Juegos entrenando en la piscina de un hotel. Nunca había visto una de cincuenta metros. | La piscina del hotel cabe dentro de una esquina de la olímpica |
+| En Sídney, en el año dos mil, Eric Moussambani llegó a los Juegos entrenando en la pizina de un hotel. Nunca había visto una de cincuenta metros. | La piscina del hotel cabe dentro de una esquina de la olímpica |
 | Los otros dos de su serie hicieron salida nula, así que le tocó nadar solo. | Dos siluetas caen al agua y se apagan |
 | Acabó en un minuto y cincuenta y dos segundos, cuando los mejores bajaban de cincuenta. | Dos barras de tiempo, una el doble que la otra |
 | Pero años después hizo cincuenta y siete. Casi la mitad. | La barra larga se encoge hasta la mitad |
@@ -103,7 +103,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | ¿Te suena? Eso que un atleta se calla porque es solo un golpe, y del que tú te enteras tarde. | Un paciente en la camilla |
 | Ojalá te lo marcara ese mismo día, y a ti te saltara el aviso. | Captura real: escala de dolor y aviso |
 | Que no se te escape nada. Por eso existe Clutch. | Logo |
-| ¿Llevas a alguien así? Síguenos, y comenta dolor: te damos gratis la herramienta para seguir el dolor de tus pacientes. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta dolor: te damos gratis la herramienta para seguir el dolor de tus pacientes. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -119,14 +119,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > ¿Tú qué habrías hecho? Te leemos.
 >
-> ¿Llevas a alguien así? Síguenos, y comenta DOLOR: te damos gratis la herramienta para seguir el dolor de tus pacientes.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta DOLOR: te damos gratis la herramienta para seguir el dolor de tus pacientes.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #dolor
 >
 > Clutch no tiene relación con Manteo Mitchell.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** en plena acción · ojalá · ficha
+- **Tipo de gancho, entrada a Clutch y cierre:** en plena acción · ojalá · perfil
 - **Aspecto del vídeo:** Estadio de noche, la recta y una radiografía.
 - **Qué se enseña de Clutch:** escala de dolor y aviso dentro de la app
 - **Palabra y enlace:** DOLOR · https://clutch-herramientas.vercel.app/dolor
@@ -273,7 +273,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Una lesión así no se sube mirando arriba. Se sube sabiendo qué escalón toca hoy. | La cámara vuelve al escalón de ahora |
 | Lo suyo sería que los dos vierais en qué fase está, y qué le falta para la siguiente. | Captura real: fases de readaptación con sus criterios |
 | Tú pones el criterio. Clutch te pone los datos delante. | Logo |
-| Síguenos si recuperas lesiones, y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -289,14 +289,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > ¿Te ha pasado algo parecido? Cuéntalo en comentarios.
 >
-> Síguenos si recuperas lesiones, y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #vueltaalacompeticion
 >
 > Clutch no tiene relación con Shaun Livingston.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** titular extremo · lo suyo sería · escalón
+- **Tipo de gancho, entrada a Clutch y cierre:** titular extremo · lo suyo sería · perfil
 - **Aspecto del vídeo:** Una escalera que sube desde una cama de hospital hasta un pabellón.
 - **Qué se enseña de Clutch:** fases con criterios que marca el profesional
 - **Palabra y enlace:** VUELTA · https://clutch-herramientas.vercel.app/vuelta
@@ -439,7 +439,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | ¿Copiarías ese entrenamiento para tu atleta? Claro que no, porque esa es la dosis de otro. | La misma mochila pasa de Zátopek a un hombre con traje, que se dobla |
 | A cada uno le toca lo suyo: sus ejercicios, su carga y su semana. Y todo eso tiene que caber en algún sitio. | Captura real: programación |
 | Eso es justo lo que hace Clutch. | Logo |
-| Si programas para otros, síguenos. Y comenta fuerza: te damos gratis la calculadora de cargas. | Seguir, el comentario y la calculadora |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta fuerza: te damos gratis la calculadora de cargas. | Seguir, el comentario y la calculadora |
 
 **Pie de foto**
 
@@ -455,14 +455,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > Guárdalo para enseñárselo a tu próximo paciente.
 >
-> Si programas para otros, síguenos. Y comenta FUERZA: te damos gratis la calculadora de cargas.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta FUERZA: te damos gratis la calculadora de cargas.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #entrenamientodefuerza
 >
 > Clutch no tiene relación con Emil Zátopek.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** escena absurda · directa · receta
+- **Tipo de gancho, entrada a Clutch y cierre:** escena absurda · directa · perfil
 - **Aspecto del vídeo:** Cartel antiguo de los años cincuenta que se mueve, con nieve y botas.
 - **Qué se enseña de Clutch:** programación individual
 - **Palabra y enlace:** FUERZA · https://clutch-herramientas.vercel.app/rm
@@ -689,7 +689,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Y él lleva un atleta. ¿Cuántos llevas tú? ¿Veinte? ¿Cuarenta? | La estantería se multiplica hasta no caber en pantalla |
 | Imagínate el cuaderno de cada paciente, ordenado solo. Y encontrar aquel test de noviembre en dos toques. | Captura real: historial con fechas |
 | Deja de imaginártelo. Se llama Clutch. | Logo |
-| ¿Tú también lo apuntas todo? Síguenos, y comenta acceso: te damos treinta días gratis, para probarlo con tus pacientes. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta acceso: te damos treinta días gratis, para probarlo con tus pacientes. | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -705,14 +705,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > ¿Te ha pasado algo parecido? Cuéntalo en comentarios.
 >
-> ¿Tú también lo apuntas todo? Síguenos, y comenta ACCESO: te damos treinta días gratis, para probarlo con tus pacientes.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta ACCESO: te damos treinta días gratis, para probarlo con tus pacientes.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #fisioterapeutas
 >
 > Clutch no tiene relación con Eliud Kipchoge.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** secreto · imagínate · libreta
+- **Tipo de gancho, entrada a Clutch y cierre:** secreto · imagínate · perfil
 - **Aspecto del vídeo:** Páginas de cuaderno que pasan; los kilómetros se corren por las líneas.
 - **Qué se enseña de Clutch:** historial del atleta
 - **Palabra y enlace:** ACCESO · WhatsApp
@@ -977,7 +977,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | ¿Y el que dejó de venir hace tres semanas sin decir nada? | La cámara va a la silla vacía |
 | Imagínate que existe algo que te enseña por la mañana quién se está yendo. Antes de que se vaya. | Captura real: avisos del inicio |
 | Que no se te escape nada. Por eso existe Clutch. | Logo |
-| Si tienes consulta, síguenos. Y comenta aviso: te damos gratis la herramienta para ver qué pacientes se te van. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta aviso: te damos gratis la herramienta para ver qué pacientes se te van. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -993,12 +993,12 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > ¿Tú qué habrías hecho? Te leemos.
 >
-> Si tienes consulta, síguenos. Y comenta AVISO: te damos gratis la herramienta para ver qué pacientes se te van.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta AVISO: te damos gratis la herramienta para ver qué pacientes se te van.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #clinicadefisioterapia
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** reto · imagínate · sillas
+- **Tipo de gancho, entrada a Clutch y cierre:** reto · imagínate · perfil
 - **Aspecto del vídeo:** Planos de avión en papel azul, llenos de puntos rojos.
 - **Qué se enseña de Clutch:** avisos y semana sin preparar
 - **Palabra y enlace:** AVISO · https://clutch-herramientas.vercel.app/abandono
@@ -1141,7 +1141,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Y allí, en la pista, estaba la escayola. | La escayola en el suelo, bajo los focos |
 | ¿Te imaginas que tu paciente también viera el destino, y las paradas que hay antes? | Captura real: fases |
 | Tú pones el criterio. Clutch te pone los datos delante. | Logo |
-| Si acompañas a alguien en su recuperación, síguenos. Y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1155,14 +1155,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > En Clutch cada fase tiene sus criterios, para que se vea el camino entero.
 >
-> Si acompañas a alguien en su recuperación, síguenos. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #vueltaalacompeticion
 >
 > Clutch no tiene relación con Gianmarco Tamberi.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** objeto · te imaginas · orilla
+- **Tipo de gancho, entrada a Clutch y cierre:** objeto · te imaginas · perfil
 - **Aspecto del vídeo:** Una escayola en blanco que se llena de letras y se convierte en pista.
 - **Qué se enseña de Clutch:** fases con criterios
 - **Palabra y enlace:** VUELTA · https://clutch-herramientas.vercel.app/vuelta
@@ -1307,7 +1307,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Lo contó él: seguí creyendo que iba a salir bien. | La frase, escrita en la pista |
 | Creer ayuda. ¿Pero y si tu paciente, además, lo viera? Semana a semana. | Captura real: evolución |
 | Con Clutch, lo ves de un vistazo. | Logo |
-| Síguenos, que mañana hay otra historia como esta. Y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1323,14 +1323,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > ¿Te ha pasado algo parecido? Cuéntalo en comentarios.
 >
-> Síguenos, que mañana hay otra historia como esta. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #vueltaalacompeticion
 >
 > Clutch no tiene relación con Pau Gasol.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** cuenta atrás · y si · mañana
+- **Tipo de gancho, entrada a Clutch y cierre:** cuenta atrás · y si · perfil
 - **Aspecto del vídeo:** Una pista de baloncesto que se alarga con cada paso.
 - **Qué se enseña de Clutch:** evolución en la ficha
 - **Palabra y enlace:** VUELTA · https://clutch-herramientas.vercel.app/vuelta
@@ -1473,7 +1473,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Tú ves a tu paciente una hora a la semana. ¿Y las otras ciento sesenta y siete? | Un cuadrado encendido en una cuadrícula enorme |
 | Ojalá supieras qué hace, y qué no, cuando no está contigo. | Captura real: sesiones del calendario |
 | Que no se te escape nada. Por eso existe Clutch. | Logo |
-| Síguenos si mandas ejercicios para casa. Y comenta casa: te damos gratis la calculadora de adherencia. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta casa: te damos gratis la calculadora de adherencia. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1489,14 +1489,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > Guárdalo para enseñárselo a tu próximo paciente.
 >
-> Síguenos si mandas ejercicios para casa. Y comenta CASA: te damos gratis la calculadora de adherencia.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta CASA: te damos gratis la calculadora de adherencia.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #ejercicioterapeutico
 >
 > Clutch no tiene relación con Wilma Rudolph.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** contradicción · ojalá · casa
+- **Tipo de gancho, entrada a Clutch y cierre:** contradicción · ojalá · perfil
 - **Aspecto del vídeo:** Una casa llena de hermanos y un autobús que va y viene.
 - **Qué se enseña de Clutch:** sesiones y registro del atleta
 - **Palabra y enlace:** CASA · https://clutch-herramientas.vercel.app/adherencia
@@ -1641,7 +1641,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Tú ya sabes qué contestar. Él no es Peterson, y las semanas no miden una pierna. | El calendario se dobla y sale una báscula |
 | La fuerza, sí. ¿Te imaginas enseñársela, test a test? | Captura real: test de fuerza |
 | Lo queríamos a nuestra manera. Así nació Clutch. | Logo |
-| Si eres de los que miden, síguenos. Y comenta FUERZA: te damos gratis la calculadora de cargas. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta FUERZA: te damos gratis la calculadora de cargas. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1657,14 +1657,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > ¿Tú qué habrías hecho? Te leemos.
 >
-> Si eres de los que miden, síguenos. Y comenta FUERZA: te damos gratis la calculadora de cargas.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta FUERZA: te damos gratis la calculadora de cargas.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #entrenamientodefuerza
 >
 > Clutch no tiene relación con Adrian Peterson.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** cifra · te imaginas · prueba
+- **Tipo de gancho, entrada a Clutch y cierre:** cifra · te imaginas · perfil
 - **Aspecto del vídeo:** Un campo de fútbol americano convertido en regla de medir.
 - **Qué se enseña de Clutch:** test de fuerza con evolución
 - **Palabra y enlace:** FUERZA · https://clutch-herramientas.vercel.app/rm
@@ -1809,7 +1809,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Preguntar, medir, y mirar la semana entera. | La libreta se abre y se enciende |
 | Es aburrido. Y mucho más barato que un vuelo a Belgrado. Imagínate tenerlo todo en una pantalla. | Captura real: wellness |
 | Lo queríamos a nuestra manera. Así nació Clutch. | Logo |
-| Si programas para otros, síguenos. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -1823,14 +1823,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > En Clutch lo tienes en la ficha: dolor y wellness antes de la sesión.
 >
-> Si programas para otros, síguenos. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #vueltaalacompeticion
 >
 > Clutch no tiene relación con Diego Costa.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** escena absurda · imagínate · receta
+- **Tipo de gancho, entrada a Clutch y cierre:** escena absurda · imagínate · perfil
 - **Aspecto del vídeo:** Un laboratorio de tebeo, con frascos y un avión de papel.
 - **Qué se enseña de Clutch:** dolor y wellness antes de la sesión
 - **Palabra y enlace:** VUELTA · https://clutch-herramientas.vercel.app/vuelta
@@ -1975,7 +1975,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | En París ganó tres oros. | La figura aterriza de pie |
 | No llevaba nada roto, así que no lo habrías visto en una prueba. ¿Y si tu atleta te lo contara antes de entrenar? | Captura real: wellness |
 | Lo queríamos a nuestra manera. Así nació Clutch. | Logo |
-| Si decidir así es tu día a día, síguenos. Y comenta ACCESO: te damos treinta días gratis, para probarlo con tus pacientes. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta ACCESO: te damos treinta días gratis, para probarlo con tus pacientes. | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -1991,14 +1991,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > ¿Te ha pasado algo parecido? Cuéntalo en comentarios.
 >
-> Si decidir así es tu día a día, síguenos. Y comenta ACCESO: te damos treinta días gratis, para probarlo con tus pacientes.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta ACCESO: te damos treinta días gratis, para probarlo con tus pacientes.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #fisioterapeutas
 >
 > Clutch no tiene relación con Simone Biles.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** en plena acción · y si · duda
+- **Tipo de gancho, entrada a Clutch y cierre:** en plena acción · y si · perfil
 - **Aspecto del vídeo:** Un cuerpo de papel que gira y pierde el arriba y el abajo.
 - **Qué se enseña de Clutch:** wellness
 - **Palabra y enlace:** ACCESO · WhatsApp
@@ -2183,7 +2183,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Once de julio. Minuto ciento dieciséis. Ya sabes el resto. | Un balón bota en la pantalla y se apaga |
 | Un paciente también tiene días así. ¿Te imaginas enseñarle su propia película? De dónde viene, y por dónde va. | Captura real: evolución |
 | Tú pones el criterio. Clutch te pone los datos delante. | Logo |
-| Si acompañas a alguien en su recuperación, síguenos. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2199,14 +2199,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > ¿Te ha pasado algo parecido? Cuéntalo en comentarios.
 >
-> Si acompañas a alguien en su recuperación, síguenos. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #vueltaalacompeticion
 >
 > Clutch no tiene relación con Andrés Iniesta.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** objeto · te imaginas · orilla
+- **Tipo de gancho, entrada a Clutch y cierre:** objeto · te imaginas · perfil
 - **Aspecto del vídeo:** Una tele antigua en un salón a oscuras.
 - **Qué se enseña de Clutch:** fases y evolución
 - **Palabra y enlace:** VUELTA · https://clutch-herramientas.vercel.app/vuelta
@@ -2347,7 +2347,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Midieron antes y después. Hubo menos errores. | Dos columnas; la segunda es más baja |
 | Pasar un paciente también se entrena. Imagínate que nada dependa de tu memoria. | Captura real: el informe |
 | Hartos de Excel y libretas, creamos Clutch. | Logo |
-| Síguenos si trabajas con deportistas. Y comenta INFORME: te damos gratis la plantilla de informe. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta INFORME: te damos gratis la plantilla de informe. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2363,14 +2363,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > Guárdalo para enseñárselo a tu próximo paciente.
 >
-> Síguenos si trabajas con deportistas. Y comenta INFORME: te damos gratis la plantilla de informe.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta INFORME: te damos gratis la plantilla de informe.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #clinicadefisioterapia
 >
 > Clutch no tiene relación con Ferrari y un hospital.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** escena absurda · imagínate · equipo
+- **Tipo de gancho, entrada a Clutch y cierre:** escena absurda · imagínate · perfil
 - **Aspecto del vídeo:** Un box de carreras que se transforma en quirófano.
 - **Qué se enseña de Clutch:** informe y ficha compartida
 - **Palabra y enlace:** INFORME · https://clutch-herramientas.vercel.app/informe
@@ -2513,7 +2513,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Tú también lo has visto: la rodilla perfecta, y no se atreve a saltar. | Un cajón de saltos y unos pies que dudan |
 | Pregúntale también eso. ¿Y si vieras la respuesta semana a semana? | Captura real: wellness y notas |
 | Nos faltaba algo así. Y creamos Clutch. | Logo |
-| Síguenos si recuperas lesiones, y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2529,14 +2529,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > Mándaselo a ese compañero con el que comentas los casos.
 >
-> Síguenos si recuperas lesiones, y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #vueltaalacompeticion
 >
 > Clutch no tiene relación con Monica Seles.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** cifra · y si · escalón
+- **Tipo de gancho, entrada a Clutch y cierre:** cifra · y si · perfil
 - **Aspecto del vídeo:** Una pista de tenis vacía al anochecer y una silla.
 - **Qué se enseña de Clutch:** wellness y notas
 - **Palabra y enlace:** VUELTA · https://clutch-herramientas.vercel.app/vuelta
@@ -2681,7 +2681,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | El tobillo se quejaba. El trabajo estaba en otro sitio. Y tú lo sabes. | El cristal se vuelve metal, de arriba abajo |
 | Imagínate ver subir la fuerza de tu paciente mes a mes, y no solo dónde le duele. | Captura real: test de fuerza |
 | Deja de imaginártelo. Se llama Clutch. | Logo |
-| Si eres de los que miden, síguenos. Y comenta SESION: te damos gratis la herramienta para montar sesiones. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta SESION: te damos gratis la herramienta para montar sesiones. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -2697,14 +2697,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > Guárdalo para enseñárselo a tu próximo paciente.
 >
-> Si eres de los que miden, síguenos. Y comenta SESION: te damos gratis la herramienta para montar sesiones.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta SESION: te damos gratis la herramienta para montar sesiones.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #entrenamientodefuerza
 >
 > Clutch no tiene relación con Stephen Curry.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** cifra · directa · prueba
+- **Tipo de gancho, entrada a Clutch y cierre:** cifra · directa · perfil
 - **Aspecto del vídeo:** Dos tobillos de cristal que se van llenando de metal.
 - **Qué se enseña de Clutch:** test de fuerza con evolución
 - **Palabra y enlace:** SESION · https://clutch-herramientas.vercel.app/sesion
@@ -3011,7 +3011,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | No jugó ese año. Volvió en el siguiente, con cuarenta. | El telón se vuelve a abrir, despacio |
 | La fecha es lo que te preguntan siempre. ¿Pero cuándo fue la última vez que tuviste escrito lo que tiene que cumplir? | Captura real: criterios |
 | Para eso hemos creado Clutch. | Logo |
-| Síguenos si recuperas lesiones, y comenta ACCESO: te damos treinta días gratis, para probarlo con tus pacientes. | Seguir y el comentario |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta ACCESO: te damos treinta días gratis, para probarlo con tus pacientes. | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -3027,14 +3027,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > ¿Tú qué habrías hecho? Te leemos.
 >
-> Síguenos si recuperas lesiones, y comenta ACCESO: te damos treinta días gratis, para probarlo con tus pacientes.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta ACCESO: te damos treinta días gratis, para probarlo con tus pacientes.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #fisioterapeutas
 >
 > Clutch no tiene relación con Aaron Rodgers.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** cifra · cuándo fue · escalón
+- **Tipo de gancho, entrada a Clutch y cierre:** cifra · cuándo fue · perfil
 - **Aspecto del vídeo:** Un escenario con telón que se abre y se cierra.
 - **Qué se enseña de Clutch:** fases con criterios
 - **Palabra y enlace:** ACCESO · WhatsApp
@@ -3219,7 +3219,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Al día siguiente, la reina le dio una copa. | Una copa dorada, sola |
 | Tu atleta también llega a la meta como sea. Imagínate repartirle bien los kilómetros, antes. | Captura real: carga por semanas |
 | Eso es justo lo que hace Clutch. | Logo |
-| Si las cargas las controlas tú, síguenos. Y comenta CASA: te damos gratis la calculadora de adherencia. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta CASA: te damos gratis la calculadora de adherencia. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -3235,14 +3235,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > ¿Tú qué habrías hecho? Te leemos.
 >
-> Si las cargas las controlas tú, síguenos. Y comenta CASA: te damos gratis la calculadora de adherencia.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta CASA: te damos gratis la calculadora de adherencia.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #ejercicioterapeutico
 >
 > Clutch no tiene relación con Dorando Pietri.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** cifra · imagínate · cuentas
+- **Tipo de gancho, entrada a Clutch y cierre:** cifra · imagínate · perfil
 - **Aspecto del vídeo:** Una pista en blanco y negro que se dobla como si fuera de goma.
 - **Qué se enseña de Clutch:** sesiones y carga
 - **Palabra y enlace:** CASA · https://clutch-herramientas.vercel.app/adherencia
@@ -3469,7 +3469,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Toca. Mira el marcador. Un minuto, cincuenta y dos segundos. Récord. | La niebla se aclara de golpe |
 | Cuando algo falla, sale lo que le has hecho repetir. Imagínate tenerlo programado, sesión a sesión. | Captura real: programación |
 | Lo queríamos a nuestra manera. Así nació Clutch. | Logo |
-| Si programas para otros, síguenos. Y comenta SESION: te damos gratis la herramienta para montar sesiones. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta SESION: te damos gratis la herramienta para montar sesiones. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -3485,14 +3485,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > Mándaselo a ese compañero con el que comentas los casos.
 >
-> Si programas para otros, síguenos. Y comenta SESION: te damos gratis la herramienta para montar sesiones.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta SESION: te damos gratis la herramienta para montar sesiones.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #entrenamientodefuerza
 >
 > Clutch no tiene relación con Michael Phelps.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** dato imposible · imagínate · receta
+- **Tipo de gancho, entrada a Clutch y cierre:** dato imposible · imagínate · perfil
 - **Aspecto del vídeo:** Agua por dentro de unas gafas; todo borroso.
 - **Qué se enseña de Clutch:** programación y plantillas de sesión
 - **Palabra y enlace:** SESION · https://clutch-herramientas.vercel.app/sesion
@@ -3633,7 +3633,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Tenía las piernas. Le falló la agenda. | La rampa, otra vez vacía |
 | ¿Y a ti, cuánto se te va buscando un papel, un mensaje, un Excel? ¿Y si estuviera en un solo sitio? | Captura real: calendario |
 | Hartos de Excel y libretas, creamos Clutch. | Logo |
-| Si tu mesa está así un lunes, síguenos. Y comenta PAPELEO: te damos gratis la calculadora de horas de papeleo. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta PAPELEO: te damos gratis la calculadora de horas de papeleo. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -3649,14 +3649,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > ¿Tú qué habrías hecho? Te leemos.
 >
-> Si tu mesa está así un lunes, síguenos. Y comenta PAPELEO: te damos gratis la calculadora de horas de papeleo.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta PAPELEO: te damos gratis la calculadora de horas de papeleo.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #clinicadefisioterapia
 >
 > Clutch no tiene relación con Perico Delgado.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** escena absurda · y si · papeles
+- **Tipo de gancho, entrada a Clutch y cierre:** escena absurda · y si · perfil
 - **Aspecto del vídeo:** Una rampa de salida vacía y un reloj.
 - **Qué se enseña de Clutch:** registro único y calendario
 - **Palabra y enlace:** PAPELEO · https://clutch-herramientas.vercel.app/papeleo
@@ -3801,7 +3801,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Ganó ciento sesenta y cuatro partidos más. Hoy la operación lleva su nombre. | Las cien bolas se encienden |
 | Alguien tuvo que ser el primero, y alguien tuvo que apuntar cómo iba. ¿Y si, en tu caso, se apuntara solo? | Captura real: evolución |
 | Tú pones el criterio. Clutch te pone los datos delante. | Logo |
-| Síguenos, y no lo guardes en secreto. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve. | Seguir, el comentario y la herramienta |
+| Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -3815,14 +3815,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > En Clutch lo tienes en la ficha: fases y evolución.
 >
-> Síguenos, y no lo guardes en secreto. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve.
+> Si eres fisio, preparador o readaptador, síguenos. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #vueltaalacompeticion
 >
 > Clutch no tiene relación con Tommy John.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** cita · y si · secreto
+- **Tipo de gancho, entrada a Clutch y cierre:** cita · y si · perfil
 - **Aspecto del vídeo:** Un taller de costura con hilos y un brazo.
 - **Qué se enseña de Clutch:** fases y evolución
 - **Palabra y enlace:** VUELTA · https://clutch-herramientas.vercel.app/vuelta

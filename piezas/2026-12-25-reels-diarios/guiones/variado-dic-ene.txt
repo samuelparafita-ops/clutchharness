@@ -13,13 +13,13 @@ r6: *Imagínate* abrir su ficha y enseñarle dónde estaba *hace dos meses* y d�
 @2026-12-27 | contradicción | y si | compártelo | 7
 r1: Tardó más del *doble* que los mejores. Y el público lo *aplaudió* como a un *campeón*.
 r1> aplaudieron=aplaudió
-r2: En Sídney, en el año *dos mil*, *Eric Moussambani* llegó a los Juegos entrenando en la piscina de *un hotel*. Nunca había visto una de *cincuenta metros*.
+r2: En Sídney, en el año *dos mil*, *Eric Moussambani* llegó a los Juegos entrenando en la [pizina~piscina] de *un hotel*. Nunca había visto una de *cincuenta metros*.
 r3: Los otros dos de su serie hicieron *salida nula*, así que le tocó nadar *solo*.
 r4: Acabó en *un minuto* y *cincuenta y dos* segundos, cuando los mejores bajaban de *cincuenta*.
 r5: Pero años después hizo *cincuenta y siete*. Casi *la mitad*.
 r6: Contra los demás, era *el último*. Contra *sí mismo*, una *barbaridad*.
 r7: ¿Y si cada test de tu paciente se comparara así? Cómo está *hoy*, al lado de cómo estaba *hace dos meses*.
-@2026-12-29 | en plena acción | ojalá | ficha | 10
+@2026-12-29 | en plena acción | ojalá | perfil | 10
 r1: En plena carrera oyó cómo se le *rompía la pierna*. Le quedaban *doscientos metros*. Y *siguió*.
 r2: Era Londres, en dos mil doce. *Manteo Mitchell* corría el relevo de *Estados Unidos*, y a mitad de su vuelta se le parte *el peroné*.
 r3: Si se para, su equipo está *fuera*. Así que aprieta los dientes y *acaba la vuelta*.
@@ -51,7 +51,7 @@ r4: Y ya en la barca se entera de que le faltaba *una milla*, como mucho.
 r5: Lo dijo ella: si hubiera visto *tierra*, quizá lo habría *conseguido*. Dos meses después volvió, y *llegó*.
 r6: Así se abandona también *un tratamiento*. En la *semana diez* le sigue molestando, y no sabe *cuánto le queda*.
 r7: *Imagínate* enseñarle *la orilla*: de dónde salió, dónde está *hoy* y *qué le falta*.
-@2027-01-02 | titular extremo | lo suyo sería | escalón | 8
+@2027-01-02 | titular extremo | lo suyo sería | perfil | 8
 r1: Le dijeron que quizá había que *amputarle la pierna*. Después de eso, ganó *tres anillos* de la NBA.
 r2: *Shaun Livingston*, en dos mil siete, cae mal después de *una bandeja*, y la rodilla se le rompe *casi entera*.
 r3: *Cruzado anterior*, *cruzado posterior*, *menisco* y *ligamento interno*. Todo en *una jugada*.
@@ -83,7 +83,7 @@ r3: *Kobe Bryant* tenía *treinta y cuatro* años, y llevaba *siete partidos* ju
 r4: Sus compañeros estaban *preocupados*. Uno llegó a decir: tenemos que *protegerlo*.
 r5: O sea, que *todos lo veían*. Pero verlo no es lo mismo que *tenerlo delante* cuando hay que *decidir*.
 r6: *Imagínate* que existe un sitio donde ves *la carga de tu atleta*, *antes* de añadirle otra sesión.
-@2027-01-06 | escena absurda | directa | receta | 2
+@2027-01-06 | escena absurda | directa | perfil | 2
 r1: Este hombre entrenaba con *su mujer* subida a *la espalda*. O eso cuentan. Y luego ganó *tres oros* en los mismos Juegos.
 r2: Era *Emil Zátopek*. Corría con *botas del ejército*, y llegó a hacer *cien series* de cuatrocientos en un día.
 r3: Helsinki, *cincuenta y dos*. Gana el *cinco mil*. Gana el *diez mil*. Y gana *el maratón*, que era el *primero* de su vida.
@@ -129,7 +129,7 @@ r4: Así que un directivo coge *una servilleta*, y escribe que ficha a *Leo Mess
 r5: Al Barça le salió bien. ¿Y a ti? Apuntas *el peso* en una nota del móvil, *el dolor* en un wasap, y *el test* en un cajón.
 r6: Y el día que necesitas *una*, no sabes *en cuál* estaba.
 r7: Ojalá estuviera todo *en una sola ficha*, ¿no?
-@2027-01-12 | secreto | imagínate | libreta | 1
+@2027-01-12 | secreto | imagínate | perfil | 1
 r1: El *mejor maratoniano* de su época tiene un secreto. Y lo escribe *a mano*.
 r2: *Eliud Kipchoge* empezó en *dos mil tres*, y llegó a juntar *dieciocho cuadernos*.
 r3: Apunta *los kilómetros*, claro. Pero también *los masajes*, *los ejercicios* y hasta *las zapatillas*.
@@ -183,7 +183,7 @@ r3: Jugó *noventa y un hoyos*, y se doblaba *de dolor*.
 r4: *Ganó*. Y ocho días después, *al quirófano*.
 r5: ¿Su equipo *lo sabía*? *Sí*. ¿Y tú? ¿Sabes lo que *se está callando* tu paciente?
 r6: ¿Te imaginas que lo marca *después de cada sesión*, y te salta *un aviso* si se pasa?
-@2027-01-19 | reto | imagínate | sillas | 10
+@2027-01-19 | reto | imagínate | perfil | 10
 r1: Estos aviones volvían de la guerra *llenos de agujeros*. ¿Dónde pondrías *el blindaje*?
 r2: Donde hay *más agujeros*, ¿no? Pues *no*.
 r3: Abraham Wald, un *matemático*, se fijó en otra cosa: esos aviones *habían vuelto*.
@@ -215,7 +215,7 @@ r4: Pero lo dijo al terminar: así *no podía seguir*.
 r5: Porque apagar *la alarma* no apaga *el fuego*.
 r6: Cuando alguien te dice que ya *no le duele*, bien. Falta *la otra mitad*: ¿qué puede *hacer* hoy?
 r7: ¿Y si vieras *su dolor* y *lo que ya cumple*, juntos?
-@2027-01-23 | objeto | te imaginas | orilla | 8
+@2027-01-23 | objeto | te imaginas | perfil | 8
 r1: Se rompió *el tobillo*. Y en la escayola escribió *su próximo destino*.
 r2: *Gianmarco Tamberi* era *favorito*, y faltaban *tres semanas* para los Juegos de *Río*.
 r3: Le dijeron que *quizá* no volvería a *competir*.
@@ -249,7 +249,7 @@ r5: Con *Pelé* y él juntos, Brasil *no perdió* *ni un partido*.
 r6: Nadie *le enderezó*. Lo pusieron donde sus piernas eran *una ventaja*.
 r7: Un libro te dice cómo es *un cuerpo normal*. Lo que nadie te da escrito es cómo es el de *tu paciente*.
 r7> Imagínate=nadie
-@2027-01-27 | cuenta atrás | y si | mañana | 7
+@2027-01-27 | cuenta atrás | y si | perfil | 7
 r1: Tiene *cuarenta años*, el pie roto, y los médicos *no le dan* muchas esperanzas. Quedan unos Juegos, y *quiere ir*.
 r2: Es *Pau Gasol*. *Una fractura* por estrés en el pie izquierdo, y *quirófano*.
 r3: Llevaba desde *dos mil diecinueve* sin jugar *un partido*.
@@ -281,7 +281,7 @@ r4: *Un año* después apareció en el campeonato de Hungría, y *lo ganó*.
 r5: Londres, *cuarenta y ocho*: *oro*. Helsinki, *cincuenta y dos*: *otra vez*.
 r6: Todo lesionado tiene *un lado bueno*. Y cuando el otro *se para*, ese *sigue trabajando*.
 r7: *Imagínate* ver *los dos lados* en cada test, y no solo *el que duele*.
-@2027-01-31 | contradicción | ojalá | casa | 10
+@2027-01-31 | contradicción | ojalá | perfil | 10
 r1: Llevó *un aparato* en la pierna hasta los *doce años*. Con *veinte*, era la mujer *más rápida* del mundo.
 r2: *Wilma Rudolph* había tenido *la polio* de niña.
 r3: *Cada semana*, su madre la llevaba *en autobús* al hospital. Así durante *dos años*.

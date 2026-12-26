@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Si acompañas a alguien en su recuperación, síguenos. Y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve.",
-   "sub": "Si acompañas a|alguien en su|recuperación,|*síguenos*.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve.",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
    "pausa": 0.9
   }
  ],
@@ -407,5 +407,5 @@
  ],
  "gancho": "objeto",
  "entrada": "te imaginas",
- "cierre": "orilla"
+ "cierre": "perfil"
 }
