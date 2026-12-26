@@ -25,6 +25,18 @@ G={
 ('Síguenos y comenta ACCESO. Te damos treinta días gratis para probarlo.','Seguir y el comentario')],
 '1:52,72 en los 100 libres. Más del doble que los mejores del mundo.\n\nEric Moussambani había entrenado en la piscina de un hotel y nunca había visto una olímpica. Nadó solo, y la grada lo empujó hasta la pared.\n\nAños después bajó a 57 segundos.\n\nComparado con otros, el último. Comparado con él, un salto enorme. Por eso cada test de tu paciente se mira contra el suyo anterior.',
 'No se dice cuántos meses entrenó, porque las fuentes no coinciden.','historial de un test'),
+'2026-12-28':g('El vídeo de despedida','Pista de tenis de noche, morada, con una pantalla gigante. Luego una habitación pequeña y un calcetín.',[
+('En plena pista le pusieron un vídeo de despedida. Y nueve meses después, ganó un torneo con una cadera de metal.','Un tenista solo mira la pantalla gigante; pasan los meses y se enciende el metal de la cadera'),
+('Es Andy Murray, en Australia, en dos mil diecinueve. Llevaba veinte meses con dolor de cadera, y acababa de perder en cinco sets.','Veinte marcas de meses y el marcador de los cinco sets'),
+('Pero lo que más impresiona no es el tenis. Es que contó que le dolía hasta ponerse los calcetines.','Sentado en la cama, el calcetín no llega al pie'),
+('Dos semanas después se opera. Le ponen una pieza de metal, y en marzo ya cuenta que la cadera no le duele.','La cabeza del fémur recibe una pieza de metal y se apaga el rojo'),
+('Y en octubre levanta la copa en Amberes, y se echa a llorar.','La copa, el confeti y una lágrima'),
+('Tus pacientes hablan igual. No te dicen que les duele un seis. Te dicen que no pueden coger a su hijo, o atarse las zapatillas.','Un paciente en consulta: se tacha el 6 y salen un niño y una zapatilla'),
+('Lo suyo sería apuntar esa frase el primer día, y volver a leérsela cuando el dolor haya bajado.','Capturas reales: la ficha, con la pestaña Anamnesis, y la evolución del dolor'),
+(CLUTCH,'Logo'),
+('Síguenos y comenta INFORME. Te damos gratis la plantilla de informe.','Seguir, el comentario y la herramienta')],
+'Enero de 2019, Australia. Andy Murray pierde en cinco sets y la organización le pone en la pista un vídeo de despedida, con Federer, Nadal y Djokovic.\n\nLlevaba veinte meses con dolor de cadera. Dijo que le dolía hasta ponerse los zapatos y los calcetines.\n\nEse mismo mes se operó. En octubre ganó en Amberes, con una cadera de metal, y rompió a llorar.\n\nFíjate en la frase de los calcetines. Tus pacientes hablan así: no te dicen un número, te dicen lo que no pueden hacer.',
+'Fuentes leídas el 26-12-2026: tennis365 (calcetines, 20 meses), the42 (vídeo visto desde la pista), CNN (6-3-2019, cadera sin dolor), Boston.com/AP (Amberes, 20-10-2019, lágrimas). La operación fue un recubrimiento de la cabeza del fémur, no una prótesis completa. No se dice que su plazo sirva de ejemplo.','anamnesis en la ficha y evolución del dolor'),
 '2026-12-29':g('Le quedaban doscientos metros','Estadio de noche, la recta y una radiografía.',[
 ('Escuchó cómo se le rompía la pierna. Y le quedaban doscientos metros.','Un corredor en la recta y una grieta que se enciende'),
 ('Londres, dos mil doce. Manteo Mitchell corre el relevo de Estados Unidos. A mitad de su vuelta, se le parte el peroné.','La pista desde arriba y el peroné'),

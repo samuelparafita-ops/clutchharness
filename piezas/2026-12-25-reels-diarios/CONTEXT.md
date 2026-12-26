@@ -33,7 +33,9 @@ lleva_video: sí
 - `hechos.txt`: qué vídeos están terminados.
 
 ## Para Samu
-- Tu calendario del trimestre tiene 3 virales por semana (lunes, martes y viernes). Fabián quiere uno al día. No he tocado tus días: en la columna «Hueco» están marcados, y el resto figura como extra. Tenéis que hablarlo.
+- Tu calendario del trimestre tiene 3 virales por semana (lunes, martes y viernes). Fabián quiere uno al día.
+- **28 de diciembre:** Fabián pidió el 26-12 que ese día vaya un reel suyo (Andy Murray, los calcetines). Estaba reservado para tu «El martes, otra vez en la camilla» (isquio): te queda libre para otra fecha.
+- El resto de tus días no los he tocado: en la columna «Hueco» están marcados, y el resto figura como extra. Tenéis que hablarlo.
 - El CTA es doble («síguenos y comenta»), como pidió Fabián el 25-12. Es distinto de la regla de un solo CTA.
 - Salen nombres de deportistas sin permiso suyo: sin caras, escudos ni patrocinadores, y con «Clutch no tiene relación con…» en el pie. El riesgo de derechos de imagen sigue ahí.
 - Hay que activar la etiqueta de IA de Instagram al subir cada uno.

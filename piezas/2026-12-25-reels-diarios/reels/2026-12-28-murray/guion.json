@@ -1,0 +1,422 @@
+{
+ "nombres": "Andy Murray. Australia. Amberes.",
+ "palabra": "INFORME",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "tool": "t-informe.png",
+  "ficha": "ficha.png",
+  "evolucion": "evolucion.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, nostalgic felt piano ostinato, brushed drums and warm upright bass, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 100,
+  "tono": "E minor",
+  "segundos": 74
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "En plena pista le pusieron un vídeo de despedida. Y nueve meses después, ganó un torneo con una cadera de metal.",
+   "sub": "En plena pista le|pusieron un *vídeo de*|*despedida*.|Y nueve meses|después,|ganó un torneo con|una *cadera de metal*.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Es Andy Murray, en Australia, en dos mil diecinueve. Llevaba veinte meses con dolor de cadera, y acababa de perder en cinco sets.",
+   "sub": "Es *Andy Murray*,|en Australia,|en dos mil|*diecinueve*.|Llevaba *veinte meses*|con dolor de cadera,|y acababa de perder|en *cinco sets*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Pero lo que más impresiona no es el tenis. Es que contó que le dolía hasta ponerse los calcetines.",
+   "sub": "Pero lo que más|impresiona no es el|tenis. Es que contó|que le dolía hasta|*ponerse los*|*calcetines*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Dos semanas después se opera. Le ponen una pieza de metal, y en marzo ya cuenta que la cadera no le duele.",
+   "sub": "Dos semanas después|*se opera*.|Le ponen una pieza *de*|*metal*, y en *marzo* ya|cuenta que la cadera|*no le duele*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Y en octubre levanta la copa en Amberes, y se echa a llorar.",
+   "sub": "Y en *octubre* levanta|la copa en *Amberes*,|y se echa *a llorar*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Tus pacientes hablan igual. No te dicen que les duele un seis. Te dicen que no pueden coger a su hijo, o atarse las zapatillas.",
+   "sub": "Tus pacientes hablan|*igual*.|No te dicen que les|duele *un seis*.|Te dicen que no|pueden *coger a su*|*hijo*, o *atarse las*|*zapatillas*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Lo suyo sería apuntar esa frase el primer día, y volver a leérsela cuando el dolor haya bajado.",
+   "sub": "Lo suyo sería apuntar|*esa frase* el primer|día, y volver a|leérsela cuando *el*|*dolor* haya bajado.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH:4",
+   "sub": "Nos *faltaba*|algo así.|Y creamos *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "¿Tú también lo apuntas todo? Síguenos, y comenta informe: te damos gratis la plantilla de informe.",
+   "sub": "¿Tú también lo|apuntas todo?|*Síguenos*,|y comenta *INFORME*:|te damos gratis la|*plantilla de informe*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "vídeo",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "cadera",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Andy",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "diecinueve",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "veinte",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "cinco",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "ponerse",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "calcetines",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "marzo",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "octubre",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "Amberes",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "igual",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "coger",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "atarse",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "esa",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "síguenos",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "INFORME",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ],
+ "gancho": "escena",
+ "entrada": "lo suyo sería",
+ "cierre": "libreta"
+}

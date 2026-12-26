@@ -6,6 +6,7 @@ from historias import H,CTA
 ENLACE={
 '12-26':'En Clutch le enseñas dónde estaba hace dos meses y dónde está hoy, en la misma pantalla.',
 '12-27':'En Clutch cada test se compara con el suyo anterior.',
+'12-28':'En Clutch lo apuntas el primer día en su ficha y, al lado, ves cómo baja su dolor.',
 '12-29':'En Clutch lo marca ese mismo día y a ti te salta el aviso.',
 '12-30':'En Clutch tienes el dolor y los tests delante antes de decidir.',
 '12-31':'En Clutch su historia está entera en la ficha y sale en un informe ordenado.',

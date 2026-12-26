@@ -91,6 +91,48 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 - **Fuente:** https://www.nbcsports.com/olympics/news/eric-moussambani-eel-swimming-olympics
 - **A tener en cuenta:** No se dice cuántos meses entrenó, porque las fuentes no coinciden.
 
+## Lunes 28/12 · Andy Murray: El vídeo de despedida
+
+| Voz | Qué se ve |
+|---|---|
+| En plena pista le pusieron un vídeo de despedida. Y nueve meses después, ganó un torneo con una cadera de metal. | Un tenista solo mira la pantalla gigante; pasan los meses y se enciende el metal de la cadera |
+| Es Andy Murray, en Australia, en dos mil diecinueve. Llevaba veinte meses con dolor de cadera, y acababa de perder en cinco sets. | Veinte marcas de meses y el marcador de los cinco sets |
+| Pero lo que más impresiona no es el tenis. Es que contó que le dolía hasta ponerse los calcetines. | Sentado en la cama, el calcetín no llega al pie |
+| Dos semanas después se opera. Le ponen una pieza de metal, y en marzo ya cuenta que la cadera no le duele. | La cabeza del fémur recibe una pieza de metal y se apaga el rojo |
+| Y en octubre levanta la copa en Amberes, y se echa a llorar. | La copa, el confeti y una lágrima |
+| Tus pacientes hablan igual. No te dicen que les duele un seis. Te dicen que no pueden coger a su hijo, o atarse las zapatillas. | Un paciente en consulta: se tacha el 6 y salen un niño y una zapatilla |
+| Lo suyo sería apuntar esa frase el primer día, y volver a leérsela cuando el dolor haya bajado. | Capturas reales: la ficha, con la pestaña Anamnesis, y la evolución del dolor |
+| Nos faltaba algo así. Y creamos Clutch. | Logo |
+| ¿Tú también lo apuntas todo? Síguenos, y comenta informe: te damos gratis la plantilla de informe. | Seguir, el comentario y la herramienta |
+
+**Pie de foto**
+
+> En plena pista le pusieron un vídeo de despedida.
+>
+> Enero de 2019, Australia. Andy Murray pierde en cinco sets y la organización le pone en la pista un vídeo de despedida, con Federer, Nadal y Djokovic.
+>
+> Llevaba veinte meses con dolor de cadera. Dijo que le dolía hasta ponerse los zapatos y los calcetines.
+>
+> Ese mismo mes se operó. En octubre ganó en Amberes, con una cadera de metal, y rompió a llorar.
+>
+> Fíjate en la frase de los calcetines. Tus pacientes hablan así: no te dicen un número, te dicen lo que no pueden hacer.
+>
+> En Clutch lo apuntas el primer día en su ficha y, al lado, ves cómo baja su dolor.
+>
+> ¿Tú también lo apuntas todo? Síguenos, y comenta INFORME: te damos gratis la plantilla de informe.
+>
+> #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #clinicadefisioterapia
+>
+> Clutch no tiene relación con Andy Murray.
+>
+
+- **Tipo de gancho, entrada a Clutch y cierre:** escena · lo suyo sería · libreta
+- **Aspecto del vídeo:** Pista de tenis de noche, morada, con una pantalla gigante. Luego una habitación pequeña y un calcetín.
+- **Qué se enseña de Clutch:** anamnesis en la ficha y evolución del dolor
+- **Palabra y enlace:** INFORME · https://clutch-herramientas.vercel.app/informe
+- **Fuente:** https://www.tennis365.com/atp-tour/andy-murray-injury-retirement-shoes-socks
+- **A tener en cuenta:** Fuentes leídas el 26-12-2026: tennis365 (calcetines, 20 meses), the42 (vídeo visto desde la pista), CNN (6-3-2019, cadera sin dolor), Boston.com/AP (Amberes, 20-10-2019, lágrimas). La operación fue un recubrimiento de la cabeza del fémur, no una prótesis completa. No se dice que su plazo sirva de ejemplo.
+
 ## Martes 29/12 · Manteo Mitchell: Le quedaban doscientos metros
 
 | Voz | Qué se ve |
@@ -1540,7 +1582,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 > Clutch no tiene relación con Carolina Marín.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** contradicción · imagínate · orilla
+- **Tipo de gancho, entrada a Clutch y cierre:** escena · imagínate · orilla
 - **Aspecto del vídeo:** Una pluma de bádminton que cae a cámara lenta y un podio con un hueco.
 - **Qué se enseña de Clutch:** fases con criterios
 - **Palabra y enlace:** VUELTA · https://clutch-herramientas.vercel.app/vuelta

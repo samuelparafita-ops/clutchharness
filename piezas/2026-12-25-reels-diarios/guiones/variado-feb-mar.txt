@@ -1,7 +1,7 @@
 # Segunda vuelta del 26-12 (Fabián, 9:04): el gancho no nombra siempre a fisios, preparadores y readaptadores. Cada reel lleva su tipo de gancho, su entrada a Clutch y su cierre, y no se repiten de un día al siguiente.
 # Sustituyen a las frases de febrero.txt y marzo.txt con ese número. Los nombres de fisios y médicos no se dicen nunca. Al montarlos: comprobar cada dato con su fuente y grabar con «voz.py relato».
 # @fecha | gancho | entrada a Clutch | cierre
-@2027-02-01 | contradicción | imagínate | orilla
+@2027-02-01 | escena | imagínate | orilla
 1: Su rival subió al podio olímpico con un pin de España en la mano. Y no era de su país.
 5: Tú no puedes prometer que no vuelva a pasar. Ni a ella, ni a tu paciente.
 6: Pero sí puedes saber qué había cumplido, antes de darle el sí.
