@@ -201,6 +201,6 @@
 1: No se lesionó en la pista. Se lesionó arreglándole la entrada a su madre.
 6: A tu atleta le mides la carga del gimnasio. ¿Y la del sábado en el jardín?
 7: Ojalá te lo dijera él, al día siguiente. Con un número.
-@2027-03-31 | cuenta atrás | imagínate | mañana
+@2027-03-31 | cuenta atrás | imagínate | novedades
 1: Minuto noventa y dos, con cuarenta y ocho segundos. Media Lisboa ya estaba celebrando.
 7: Tu paciente también va a tener su minuto noventa y dos. Imagínate tener guardado todo lo que hicisteis hasta entonces.

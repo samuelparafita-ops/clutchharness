@@ -5,7 +5,7 @@ import json,os,re,shutil,sys
 CAP='/mnt/project-files/reels/_metodo/capturas/'
 ST='Intriguing documentary science explainer instrumental, {}, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals'
 FIN=dict(ACCESO='¡Te damos *treinta días gratis* para probarlo!',VUELTA='¡Te damos *gratis* la herramienta con los criterios!',INFORME='¡Te damos *gratis* la plantilla!',DOLOR='¡Te damos *gratis* la herramienta para ver su evolución!',SESION='¡Te damos *gratis* la herramienta para montarla!',FUERZA='¡Te damos *gratis* la calculadora para ajustar sus kilos!',ASIMETRIA='¡Te damos *gratis* la calculadora!',PAPELEO='¡Te decimos *gratis* cuántas horas se te van en esto!',AVISO='¡Te damos *gratis* la herramienta!',CASA='¡Te damos *gratis* la herramienta!')
-def cta(p): return '¿Eres *fisio* o *entrenador*? *Síguenos*. ¡Cada día, *una historia* como esta!' if p=='SIGUENOS' else f'¿Eres *fisio* o *entrenador*? Síguenos y comenta *{p.lower()}*. '+FIN[p]
+def cta(p): return '*Síguenos* si quieres estar más al tanto de las *actualizaciones* de *la plataforma*.' if p=='SIGUENOS' else f'¿Eres *fisio* o *entrenador*? Síguenos y comenta *{p.lower()}*. '+FIN[p]
 def sub(s,p=''):
     # trozos de hasta 20 letras; corta en la puntuación y no parte lo destacado si cabe entero
     s=re.sub(r'\.\.\.','',s).replace('¡','').replace('!','.').replace('«','').replace('»','');s=re.sub(r'\.+','.',re.sub(r'([,.:?])\.',r'\1',s))

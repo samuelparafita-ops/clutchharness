@@ -60,8 +60,8 @@
   },
   {
    "k": "r8",
-   "voz": "Síguenos, que mañana hay otra historia como esta. Y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve.",
-   "sub": "*Síguenos*,|que mañana hay otra|historia como esta.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
+   "voz": "Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma. Y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve.",
+   "sub": "*Síguenos* si quieres|estar más al tanto de|las *actualizaciones*|de *la plataforma*.|Y comenta *VUELTA*:|te damos gratis los|*criterios* para|decidir cuándo|*vuelve*.",
    "pausa": 0.9
   }
  ],
@@ -462,5 +462,5 @@
  ],
  "gancho": "dato imposible",
  "entrada": "imagínate",
- "cierre": "mañana"
+ "cierre": "novedades"
 }

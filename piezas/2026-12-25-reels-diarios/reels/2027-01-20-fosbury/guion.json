@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Síguenos. Cada día, una historia para los que trabajamos con deportistas.",
-   "sub": "*Síguenos*.|Cada día,|*una historia* para los|que trabajamos con|deportistas.",
+   "voz": "Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma.",
+   "sub": "*Síguenos* si quieres|estar más al tanto de|las *actualizaciones*|de *la plataforma*.",
    "pausa": 0.9
   }
  ],
@@ -380,7 +380,7 @@
   [
    "golpe",
    "r9",
-   "una",
+   "actualizaciones",
    -0.03,
    [
     0.45
@@ -389,5 +389,5 @@
  ],
  "gancho": "burla",
  "entrada": "cuándo fue",
- "cierre": "historia"
+ "cierre": "novedades"
 }

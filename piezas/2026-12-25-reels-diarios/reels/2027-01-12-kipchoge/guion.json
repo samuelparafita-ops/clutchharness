@@ -29,8 +29,8 @@
   },
   {
    "k": "r3",
-   "voz": "Apunta los kilómetros, claro. Pero también los masajes, los ejercicios y hasta las zapatillas.",
-   "sub": "Apunta *los*|*kilómetros*,|claro. Pero también|*los masajes*,|*los ejercicios* y|hasta *las zapatillas*.",
+   "voz": "Apunta los kilómetros, claro. Pero también los masajes, los ejercicios y hasta el calzado.",
+   "sub": "Apunta *los*|*kilómetros*,|claro. Pero también|*los masajes*,|*los ejercicios* y|hasta *el calzado*.",
    "pausa": 0.4
   },
   {
@@ -154,7 +154,7 @@
   [
    "golpe",
    "r3",
-   "las",
+   "el",
    -0.03,
    [
     0.45

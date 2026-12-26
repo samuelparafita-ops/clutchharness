@@ -59,8 +59,8 @@
   },
   {
    "k": "r8",
-   "voz": "¿Te ha gustado? Síguenos. Cada día contamos una distinta.",
-   "sub": "¿Te ha gustado?|*Síguenos*.|Cada día contamos *una*|*distinta*.",
+   "voz": "Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma.",
+   "sub": "*Síguenos* si quieres|estar más al tanto de|las *actualizaciones*|de *la plataforma*.",
    "pausa": 0.9
   }
  ],
@@ -347,7 +347,7 @@
   [
    "golpe",
    "r8",
-   "una",
+   "actualizaciones",
    -0.03,
    [
     0.45
@@ -356,5 +356,5 @@
  ],
  "gancho": "contradicción",
  "entrada": "imagínate",
- "cierre": "historia"
+ "cierre": "novedades"
 }

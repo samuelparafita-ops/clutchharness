@@ -65,8 +65,8 @@
   },
   {
    "k": "r9",
-   "voz": "Síguenos si trabajas con lesiones. Cada día, una historia que puedes usar en consulta.",
-   "sub": "*Síguenos* si trabajas|con lesiones.|Cada día,|*una historia* que|puedes usar en|consulta.",
+   "voz": "Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma.",
+   "sub": "*Síguenos* si quieres|estar más al tanto de|las *actualizaciones*|de *la plataforma*.",
    "pausa": 0.9
   }
  ],
@@ -332,7 +332,7 @@
   [
    "golpe",
    "r9",
-   "una",
+   "actualizaciones",
    -0.03,
    [
     0.45
@@ -341,5 +341,5 @@
  ],
  "gancho": "dato imposible",
  "entrada": "directa",
- "cierre": "historia"
+ "cierre": "novedades"
 }

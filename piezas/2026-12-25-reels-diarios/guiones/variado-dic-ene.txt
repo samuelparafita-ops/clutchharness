@@ -1,7 +1,7 @@
 # Segunda vuelta del 26-12 (Fabián, 9:04): originalidad. El gancho NO nombra siempre a fisios, preparadores y readaptadores: atrae la historia y, dentro, el problema de su trabajo.
 # De un día al siguiente cambian el tipo de gancho, las palabras, la entrada a Clutch, la frase de Clutch y el cierre. Frases más largas y enlazadas, para que la voz suene hablada.
 # @fecha | gancho | entrada a Clutch | cierre | frase de Clutch (frases-clutch.json). Lo demás, como en pro.py. Los nombres de fisios y médicos no se dicen nunca.
-@2026-12-26 | dato imposible | imagínate | mañana | 1
+@2026-12-26 | dato imposible | imagínate | novedades | 1
 r1: Este futbolista jugó con un trozo de *su brazo* en *el tobillo*. Y es *literal*.
 r2: Se llama *Santi Cazorla*, y una infección se le había comido *[ocho~8] centímetros* del tendón de Aquiles.
 r3: Los médicos le dijeron que, si volvía a *pasear* con su hijo por el jardín, ya podía darse por *satisfecho*.
@@ -140,7 +140,7 @@ r7: Ojalá estuviera todo *en una sola ficha*, ¿no?
 @2027-01-12 | secreto | imagínate | perfil | 1
 r1: El *mejor maratoniano* de su época tiene un secreto. Y lo escribe *a mano*.
 r2: *Eliud Kipchoge* empezó en *dos mil tres*, y llegó a juntar *dieciocho cuadernos*.
-r3: Apunta *los kilómetros*, claro. Pero también *los masajes*, *los ejercicios* y hasta *las zapatillas*.
+r3: Apunta *los kilómetros*, claro. Pero también *los masajes*, *los ejercicios* y hasta *el calzado*.
 r4: No lo hace para *recordar* una carrera. Lo hace para poder *mirar atrás*.
 r5: Y él lleva *un* atleta. ¿Cuántos llevas tú? ¿*Veinte*? ¿*Cuarenta*?
 r6: *Imagínate* el cuaderno de *cada paciente*, ordenado *solo*. Y encontrar aquel test de *noviembre* en *dos toques*.

@@ -242,8 +242,8 @@ def _lee(ruta):
         fecha,titulo,mundo,app=[x.strip() for x in lineas[0].split(' | ')]
         voz=[tuple(l.split(' :: ')) for l in lineas[1:] if ' :: ' in l]
         c=_palabra[fecha]
-        solo=['Síguenos. Mañana, otra historia.','Síguenos. Contamos una historia así cada día.','Síguenos, y mándaselo a un fisio que la cuente mejor.']
-        voz+=[(CLUTCH,'Logo'),(solo[int(fecha[-2:])%3],'El botón de seguir y el logo')] if c=='SIGUENOS' else [(CLUTCH,'Logo'),(f'Síguenos y comenta {c}. '+('Te damos treinta días gratis para probarlo.' if c=='ACCESO' else f'Te damos gratis {CTA[c][0]}.'),'Seguir y el comentario' if c=='ACCESO' else 'Seguir, el comentario y la herramienta')]
+        solo=['Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma.']
+        voz+=[(CLUTCH,'Logo'),(solo[0],'El botón de seguir y el logo')] if c=='SIGUENOS' else [(CLUTCH,'Logo'),(f'Síguenos y comenta {c}. '+('Te damos treinta días gratis para probarlo.' if c=='ACCESO' else f'Te damos gratis {CTA[c][0]}.'),'Seguir y el comentario' if c=='ACCESO' else 'Seguir, el comentario y la herramienta')]
         assert all(len(v)==2 for v in voz),(fecha,voz)
         assert fecha not in G,fecha
         G[fecha]=g(titulo,mundo,voz,'\n\n'.join(l[2:] for l in lineas if l.startswith('> ')),' '.join(l[2:] for l in lineas if l.startswith('! ')),app)
