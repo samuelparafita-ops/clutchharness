@@ -15,7 +15,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Eso es lo que cuentan las noticias. Lo que nunca sale es ese martes en el que tu paciente te dice que no avanza. | Un calendario enorme; un martes gris en medio |
 | Imagínate abrir su ficha y enseñarle dónde estaba hace dos meses y dónde está hoy, en la misma pantalla. | Captura real: evolución de los tests en la ficha |
 | Deja de imaginártelo. Se llama Clutch. | Logo |
-| Síguenos, que mañana hay otra historia como esta. Y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve. | Seguir, el comentario y la herramienta |
+| Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma. Y comenta vuelta: te damos gratis los criterios para decidir cuándo vuelve. | Seguir, el comentario y la herramienta |
 
 **Pie de foto**
 
@@ -35,14 +35,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > Guárdalo para enseñárselo a tu próximo paciente.
 >
-> Síguenos, que mañana hay otra historia como esta. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve.
+> Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma. Y comenta VUELTA: te damos gratis los criterios para decidir cuándo vuelve.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #vueltaalacompeticion
 >
 > Clutch no tiene relación con Santi Cazorla.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** dato imposible · imagínate · mañana
+- **Tipo de gancho, entrada a Clutch y cierre:** dato imposible · imagínate · novedades
 - **Aspecto del vídeo:** Un jardín al amanecer que se convierte en estadio. Verde y luz baja.
 - **Qué se enseña de Clutch:** evolución de los tests en la ficha del atleta
 - **Palabra y enlace:** VUELTA · https://clutch-herramientas.vercel.app/vuelta
@@ -606,7 +606,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | No trabajó con lo que le faltaba. Trabajó con lo que tenía. | Las partes que sí responden se encienden en naranja |
 | Imagínate empezar así una valoración: medir lo que hay hoy, y ver cómo crece. | Captura real: tests con sus fechas |
 | Nos faltaba algo así. Y creamos Clutch. | Logo |
-| ¿Te ha gustado? Síguenos. Cada día contamos una distinta. | El botón de seguir y el logo |
+| Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -622,7 +622,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > ¿Tú qué habrías hecho? Te leemos.
 >
-> ¿Te ha gustado? Síguenos. Cada día contamos una distinta.
+> Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #fisioterapeutas
 >
@@ -726,7 +726,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 |---|---|
 | El mejor maratoniano de su época tiene un secreto. Y lo escribe a mano. | Un bolígrafo escribe; la línea se convierte en carretera |
 | Eliud Kipchoge empezó en dos mil tres, y llegó a juntar dieciocho cuadernos. | Los cuadernos caen y forman una estantería |
-| Apunta los kilómetros, claro. Pero también los masajes, los ejercicios y hasta las zapatillas. | Cada palabra se dibuja en el margen |
+| Apunta los kilómetros, claro. Pero también los masajes, los ejercicios y hasta el calzado. | Cada palabra se dibuja en el margen |
 | No lo hace para recordar una carrera. Lo hace para poder mirar atrás. | Un corredor pequeño corre hacia atrás por las páginas |
 | Y él lleva un atleta. ¿Cuántos llevas tú? ¿Veinte? ¿Cuarenta? | La estantería se multiplica hasta no caber en pantalla |
 | Imagínate el cuaderno de cada paciente, ordenado solo. Y encontrar aquel test de noviembre en dos toques. | Captura real: historial con fechas |
@@ -1059,7 +1059,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | No ganó por ser raro. Ganó porque iba midiendo lo que le funcionaba. | Todas las sombras se dan la vuelta |
 | Y tú, con cada paciente, ¿podrías decir ahora mismo qué le funciona, y desde cuándo? | Captura real: evolución de un test |
 | Nos faltaba algo así. Y creamos Clutch. | Logo |
-| Síguenos. Cada día, una historia para los que trabajamos con deportistas. | El botón de seguir y el logo |
+| Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -1075,7 +1075,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > Mándaselo a ese compañero con el que comentas los casos.
 >
-> Síguenos. Cada día, una historia para los que trabajamos con deportistas.
+> Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #fisioterapeutas
 >
@@ -1307,7 +1307,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Nadie le enderezó. Lo pusieron donde sus piernas eran una ventaja. | La inclinación del suelo se vuelve rampa |
 | Un libro te dice cómo es un cuerpo normal. Lo que nadie te da escrito es cómo es el de tu paciente. | Captura real: la ficha |
 | Para eso hemos creado Clutch. | Logo |
-| Síguenos si trabajas con lesiones. Cada día, una historia que puedes usar en consulta. | El botón de seguir y el logo |
+| Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -1323,7 +1323,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > Guárdalo para enseñárselo a tu próximo paciente.
 >
-> Síguenos si trabajas con lesiones. Cada día, una historia que puedes usar en consulta.
+> Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #fisioterapeutas
 >
@@ -1391,7 +1391,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Dijeron que su bota le daba ventaja. Y él contestó: prueba tú. Con dos segundos. | La bota sola, bajo un foco |
 | Nadie lo comparó con un pie normal. Imagínate medir así a tu paciente: contra sí mismo. | Captura real: un test y su marca anterior |
 | Nos faltaba algo así. Y creamos Clutch. | Logo |
-| Síguenos. Cada día, una historia para los que trabajamos con deportistas. | El botón de seguir y el logo |
+| Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -1405,7 +1405,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > En Clutch comparas a cada paciente consigo mismo, test a test.
 >
-> Síguenos. Cada día, una historia para los que trabajamos con deportistas.
+> Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #fisioterapeutas
 >
@@ -1809,7 +1809,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Y tú, ¿qué le habrías dicho? | La cámara entra en la consulta, sobre dos sillas |
 | A veces no decides tú. Pero sí depende de ti que decida con todo delante. Y que quede escrito. | Captura real: notas de la ficha |
 | Se llama Clutch. Y la hemos hecho para ti. | Logo |
-| Si tú también buscas lo que funciona, síguenos. Cada día, una historia nueva. | El botón de seguir y el logo |
+| Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -1825,7 +1825,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > ¿Te ha pasado algo parecido? Cuéntalo en comentarios.
 >
-> Si tú también buscas lo que funciona, síguenos. Cada día, una historia nueva.
+> Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #fisioterapeutas
 >
@@ -2099,7 +2099,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Oro y récord del mundo. Tenía una hija. La había llamado Jane. | La luz del principio se vuelve a encender |
 | Tu paciente también trae cosas que no se miden. Apúntalas. Cambian cómo le hablas. | Captura real: notas de la ficha |
 | Nos faltaba algo así. Y creamos Clutch. | Logo |
-| Síguenos si trabajas con lesiones. Cada día, una historia que puedes usar en consulta. | El botón de seguir y el logo |
+| Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -2115,7 +2115,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > ¿Tú qué habrías hecho? Te leemos.
 >
-> Síguenos si trabajas con lesiones. Cada día, una historia que puedes usar en consulta.
+> Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #fisioterapeutas
 >
@@ -2183,7 +2183,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Hizo lo que tenía que hacer. Y tuvo que demostrarlo. | El maletín, sobre una mesa |
 | Algún día te van a preguntar a ti: ¿por qué lo paraste? Piensa dónde tienes escrita la respuesta. | Captura real: notas con fecha |
 | Se llama Clutch. Y la hemos hecho para ti. | Logo |
-| Síguenos. Cada día, una historia para los que trabajamos con deportistas. | El botón de seguir y el logo |
+| Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -2199,7 +2199,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > Guárdalo para enseñárselo a tu próximo paciente.
 >
-> Síguenos. Cada día, una historia para los que trabajamos con deportistas.
+> Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #fisioterapeutas
 >
@@ -2597,7 +2597,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Fue un momento precioso. Como plan, es malísimo. | La luz se apaga; queda la cojera |
 | Tu paciente no juega una séptima final, juega el domingo con los amigos. Ojalá supieras cómo está, antes de que salga del túnel. | Captura real: dolor y wellness |
 | Se llama Clutch. Y la hemos hecho para ti. | Logo |
-| Síguenos si trabajas con lesiones. Cada día, una historia que puedes usar en consulta. | El botón de seguir y el logo |
+| Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -2613,7 +2613,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > Guárdalo para enseñárselo a tu próximo paciente.
 >
-> Síguenos si trabajas con lesiones. Cada día, una historia que puedes usar en consulta.
+> Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #fisioterapeutas
 >
@@ -2807,7 +2807,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Parecía raro. Era lo que a él le funcionaba. | Las gradas miran; él mira al techo |
 | Todo el mundo tiene su truco. ¿Te gustaría tenerlo apuntado, y no preguntárselo cada vez? | Captura real: notas de la ficha |
 | Por eso hemos creado Clutch. | Logo |
-| Si tú también buscas lo que funciona, síguenos. Cada día, una historia nueva. | El botón de seguir y el logo |
+| Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -2821,7 +2821,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > En Clutch lo tienes en la ficha: notas y rutina en la ficha.
 >
-> Si tú también buscas lo que funciona, síguenos. Cada día, una historia nueva.
+> Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #fisioterapeutas
 >
@@ -2973,7 +2973,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Durante años les dijeron que su cuerpo no servía para eso. Nadie lo había medido. | Una regla sin marcas |
 | Antes de decirle a alguien que no puede, mides qué puede. ¿Te imaginas verlo crecer, test a test? | Captura real: tests |
 | Nos faltaba algo así. Y creamos Clutch. | Logo |
-| Si tú también buscas lo que funciona, síguenos. Cada día, una historia nueva. | El botón de seguir y el logo |
+| Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -2987,7 +2987,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > En Clutch lo tienes en la ficha: tests con fecha y evolución.
 >
-> Si tú también buscas lo que funciona, síguenos. Cada día, una historia nueva.
+> Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #fisioterapeutas
 >
@@ -3095,7 +3095,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Años después contó que se arrepentía. | La sombra mira su propia mano |
 | El tuyo también elige con prisa. Imagínate que ve lo que elige. Y que queda apuntado. | Captura real: notas de la ficha |
 | Por eso hemos creado Clutch. | Logo |
-| Síguenos si trabajas con lesiones. Cada día, una historia que puedes usar en consulta. | El botón de seguir y el logo |
+| Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -3111,7 +3111,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > Mándaselo a ese compañero con el que comentas los casos.
 >
-> Síguenos si trabajas con lesiones. Cada día, una historia que puedes usar en consulta.
+> Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #fisioterapeutas
 >
@@ -3635,7 +3635,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Hay cosas que se curan y siguen contando. | Una cicatriz se enciende bajo el casco |
 | Imagínate que tu paciente no tiene que repetir su historia cada vez que cambia algo. | Captura real: antecedentes en la ficha |
 | Deja de imaginártelo. Se llama Clutch. | Logo |
-| Si tú también buscas lo que funciona, síguenos. Cada día, una historia nueva. | El botón de seguir y el logo |
+| Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -3649,7 +3649,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > En Clutch lo tienes en la ficha: notas y antecedentes en la ficha.
 >
-> Si tú también buscas lo que funciona, síguenos. Cada día, una historia nueva.
+> Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #fisioterapeutas
 >
@@ -3759,7 +3759,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Años de entrenamiento. Y se decide en un cuarto de baño. | El precinto se mueve con el aire |
 | La escalera, la mudanza, el perro. Ojalá te lo apuntaran, y tú lo vieras. | Captura real: notas de la ficha |
 | Se llama Clutch. Y la hemos hecho para ti. | Logo |
-| Síguenos si trabajas con lesiones. Cada día, una historia que puedes usar en consulta. | El botón de seguir y el logo |
+| Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma. | El botón de seguir y el logo |
 
 **Pie de foto**
 
@@ -3775,7 +3775,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > Guárdalo para enseñárselo a tu próximo paciente.
 >
-> Síguenos si trabajas con lesiones. Cada día, una historia que puedes usar en consulta.
+> Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #fisioterapeutas
 >
@@ -3967,7 +3967,7 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 | Todos recuerdan ese segundo. Nadie recuerda los miles de córners que hubo antes. | Mil hilos salen del balón y van hacia atrás |
 | Tu paciente también va a tener su minuto noventa y dos. Imagínate tener guardado todo lo que hicisteis hasta entonces. | Captura real: recorrido por la ficha |
 | Por eso hemos creado Clutch. | Logo |
-| Síguenos, que mañana hay otra historia como esta. Y comenta ACCESO: te damos treinta días gratis, para probarlo con tus pacientes. | Seguir y el comentario |
+| Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma. Y comenta ACCESO: te damos treinta días gratis, para probarlo con tus pacientes. | Seguir y el comentario |
 
 **Pie de foto**
 
@@ -3983,14 +3983,14 @@ Generado por `montar.py`. Los reels duran entre 45 y 55 segundos.
 >
 > Guárdalo para enseñárselo a tu próximo paciente.
 >
-> Síguenos, que mañana hay otra historia como esta. Y comenta ACCESO: te damos treinta días gratis, para probarlo con tus pacientes.
+> Síguenos si quieres estar más al tanto de las actualizaciones de la plataforma. Y comenta ACCESO: te damos treinta días gratis, para probarlo con tus pacientes.
 >
 > #fisioterapia #readaptaciondeportiva #preparacionfisica #lesionesdeportivas #fisioterapeutas
 >
 > Clutch no tiene relación con Sergio Ramos.
 >
 
-- **Tipo de gancho, entrada a Clutch y cierre:** cuenta atrás · imagínate · mañana
+- **Tipo de gancho, entrada a Clutch y cierre:** cuenta atrás · imagínate · novedades
 - **Aspecto del vídeo:** Un reloj de estadio y noventa y seis hilos que llegan hasta él.
 - **Qué se enseña de Clutch:** la app entera: ficha, sesiones, evolución
 - **Palabra y enlace:** ACCESO · WhatsApp
