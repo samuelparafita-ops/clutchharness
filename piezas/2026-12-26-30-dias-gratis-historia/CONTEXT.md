@@ -19,7 +19,7 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 - Objetivo (alcance, leads, autoridad): leads
 - Quién publica: la marca
 - CTA (síguenos · comenta PALABRA + recurso · acceso a la app): acceso a la app, con el sticker de enlace a https://clutch-acceso.vercel.app
-- Referencias: `_shared/marca/`, captura real de la app (22-12-2026, nombres ocultos)
+- Referencias: `_shared/marca/`, capturas reales de la app (22-12-2026, nombres ocultos)
 
 ## Texto
 Ver [texto.md](texto.md).
