@@ -27,6 +27,12 @@ CLAVES = {  # clave: (enlace, qué recibe, línea de la imagen, pregunta del men
     "NADA": (None, None, None, None, None),
 }
 FEM = {"VUELTA", "DOLOR", "INFORME", "SESION", "CASA", "AVISO", "PAPELEO", "FUERZA", "ASIMETRIA"}
+# Cierre de los posts de herramienta y app marcados «X: pendiente» (desde el 11-01).
+# El 11-01 se comparan los dos cierres: poner aquí el que gane («enlace» o «palabra») y volver a montar.
+CIERRE_GANADOR = "enlace"
+FOTOS = json.loads((AQUI / "imagenes" / "fotos.json").read_text())  # fecha: foto limpia de los posts de opinión
+PANTALLAS = {"2026-12-31": "app-atencion", "2027-01-07": "app-criterios", "2027-01-14": "app-dolor", "2027-01-21": "app-semana", "2027-01-28": "app-informe",
+             "2027-01-05": "asimetria", "2027-01-26": "asimetria"}
 DIAS = "lunes martes miércoles jueves viernes sábado domingo".split()
 MESES = {12: "Diciembre", 1: "Enero", 2: "Febrero", 3: "Marzo"}
 CAZORLA = AQUI.parent / "2026-12-26-cazorla-balon-linkedin"
@@ -63,10 +69,10 @@ def leer():
         for b in re.split(r"(?m)^### ", f.read_text())[1:]:
             cab, resto = b.split("\n", 1)
             fecha, tipo, tema, titulo, clave = [x.strip() for x in cab.split("|")]
-            campos = {k: "" for k in "ICFN"}
+            campos = {k: "" for k in "ICFNXP"}
             cuerpo = []
             for l in resto.strip().split("\n"):
-                m = re.match(r"([ICFN]): (.*)", l)
+                m = re.match(r"([ICFNXP]): (.*)", l)
                 if m:
                     campos[m[1]] = m[2].strip()
                 else:
@@ -76,38 +82,54 @@ def leer():
                 fallos.append(f"{fecha}: clave desconocida {clave}"); continue
             if (clave == "NADA") != (not campos["C"]):
                 fallos.append(f"{fecha}: la línea C no cuadra con la clave {clave}")
-            if campos["C"]:
+            enlace, que, linea, preg, panel = CLAVES[clave]
+            formato = next((f for f in ("Opinión", "Historia", "App", "Recurso", "Estudio") if tema.startswith(f)), "Lanzamiento" if tipo == "Marca" else "Historia")
+            cierre, otro = campos["X"], ""
+            if cierre:
+                if cierre not in ("enlace", "palabra", "pendiente") or not campos["P"] or clave == "NADA":
+                    fallos.append(f"{fecha}: revisa X, P y la clave"); continue
+                fin = "Comenta «ACCESO» y te envío el enlace 👇" if clave == "ACCESO" else f"Comenta «{clave}» y te {'la' if clave in FEM else 'lo'} envío por privado 👇"
+                c = campos["C"]
+                con = {"enlace": f"{texto}\n\n{c}\n👉 {enlace}\n\n{campos['P']}",
+                       "palabra": f"{texto}\n\n{re.sub(r' (aquí|Sin registro):$|:$', lambda m: ' sin registro.' if 'registro' in m[0] else '.', c)}\n\n{fin}"}
+                real = CIERRE_GANADOR if cierre == "pendiente" else cierre
+                if cierre == "pendiente":
+                    otro = con["palabra" if real == "enlace" else "enlace"]
+                texto = con[real]
+            elif campos["C"]:
                 pron = "la" if clave in FEM else "lo"
                 fin = f"Comenta «{clave}» y te envío el enlace 👇" if clave == "ACCESO" else f"Comenta «{clave}» y te {pron} envío por privado 👇"
                 c = campos["C"].replace("¿La quieres", "¿Lo quieres") if pron == "lo" and "Recurso" in tema and clave == "TEST" else campos["C"]
                 texto += f"\n\n{c}\n\n{fin}"
             fuente, nota = campos["F"], campos["N"]
-            if fuente == "IG":
-                if not ig.get(fecha, [""])[0]:
+            if fuente.startswith("IG"):  # «IG:fecha» si la historia es de otro día
+                fuente, n2 = ig.get(fuente[3:] or fecha, ["", ""])
+                if not fuente:
                     fallos.append(f"{fecha}: sin fuente en Instagram")
-                fuente, n2 = ig.get(fecha, ["", ""])
                 nota = " ".join(x for x in (nota, n2) if x)
+            if formato == "Opinión" and fecha in FOTOS:
+                f = FOTOS[fecha]; nota = f"{nota} Foto: {f['licencia']}, {f['pagina']}".strip()
             partes = [x.strip() for x in campos["I"].split("|")]
             if len(partes) != 3:
                 fallos.append(f"{fecha}: línea I incompleta"); continue
-            enlace, que, linea, preg, panel = CLAVES[clave]
             banda = None
-            if clave == "ACCESO":
+            if cierre in ("enlace", "pendiente"):  # sirve para los dos cierres
+                banda = "Prueba Clutch con los tuyos<br>30 días gratis" if clave == "ACCESO" else f"Gratis y sin registro:<br>{linea}"
+            elif clave == "ACCESO":
                 banda = "Comenta «ACCESO» y prueba Clutch<br>30 días gratis"
             elif clave != "NADA":
                 banda = f"Comenta «{clave}» y te envío gratis<br>{linea}"
-            formato = "Recurso" if tema.startswith("Recurso") else "Estudio" if tema.startswith("Estudio") else "Lanzamiento" if tipo == "Marca" else "Historia"
             n = len(posts)
             motivo = ["circulo", "area", "corner", "porteria"][n % 4] if tipo != "Otro" else "calles"
             posts.append(dict(
                 fecha=fecha, dia=DIAS[dt.date.fromisoformat(fecha).weekday()], tipo=tipo, tema=tema, titulo=titulo, clave=clave,
-                formato=formato, texto=texto, fuente=fuente, nota=nota, archivo=f"{fecha}-{slug(tema.split(':')[-1])}.png",
+                formato=formato, cierre=cierre, texto=texto, otro=otro, foto=FOTOS.get(fecha) if formato == "Opinión" else None, fuente=fuente, nota=nota, archivo=f"{fecha}-{slug(tema.split(':')[-1])}.{'jpg' if formato == 'Opinión' else 'png'}",
                 privado="" if clave == "NADA" else (
                     f"Aquí tienes el acceso: {enlace}\nSon 30 días gratis.\n{preg}" if clave == "ACCESO"
                     else f"Aquí la tienes: {enlace}\nEs gratis y sin registro.\n{preg}" if clave in FEM
                     else f"Aquí lo tienes: {enlace}\nEs gratis y sin registro.\n{preg}"),
                 imagen=dict(titular=re.sub(r"\*(.+?)\*", r'<span class="g">\1</span>', html.escape(partes[0], quote=False)).replace(' %', '\u00a0%'),
-                            numero=partes[1], pie=partes[2], banda=banda, motivo=motivo, panel=panel if formato == "Recurso" else None)))
+                            numero=partes[1], pie=partes[2], banda=banda, motivo=motivo, panel=PANTALLAS.get(fecha, panel if formato == "Recurso" else None))))
     return posts, fallos
 
 
@@ -124,14 +146,23 @@ def comprobar(posts, fallos):
         if re.search(r"(?<!\w)#\w|—|ÚLTIMA HORA", t): fallos.append(f"{p['fecha']}: hashtag, raya o «última hora»")
         if re.search(r"(?<!no )evita(r|n)? (las )?lesion|tu staff|el míster", t, re.I): fallos.append(f"{p['fecha']}: frase prohibida")
         if re.search(r"\b(su|sus|un|unos|el|los|otros?) (fisio|fisios|readaptador|preparador)\b", t, re.I): fallos.append(f"{p['fecha']}: habla de otros fisios (Fabián pidió que no)")
-        if re.search(r"\bapp\b", t): avisos.append(f"{p['fecha']}: dice «app»")
+        if re.search(r"(?<!\.)\bapp\b", t): avisos.append(f"{p['fecha']}: dice «app»")
+        if p["formato"] == "Opinión":
+            if re.search(r"clutch|comenta «|vercel", t, re.I) or not t.rstrip().endswith("?"): fallos.append(f"{p['fecha']}: los de opinión van sin Clutch ni enlace y acaban en pregunta")
+            if not p["foto"]: avisos.append(f"{p['fecha']}: falta la foto (imagenes/fotos.json)")
         if not p["fuente"]: fallos.append(f"{p['fecha']}: sin fuente")
     futbol = 1 + sum(p["tipo"] == "Fútbol" for p in posts)
     pct = futbol / (len(posts) + 1) * 100
     if pct < 80: fallos.append(f"fútbol: {pct:.0f} %")
     for a, b in zip(posts, posts[1:]):
-        if a["clave"] == b["clave"] and a["clave"] != "ACCESO": avisos.append(f"{a['fecha']} y {b['fecha']}: misma clave {a['clave']}")
+        if a["clave"] == b["clave"] and a["clave"] not in ("ACCESO", "NADA"): avisos.append(f"{a['fecha']} y {b['fecha']}: misma clave {a['clave']}")
     return avisos, futbol, pct
+
+
+def cierre(p):
+    if p["clave"] == "NADA": return "Pregunta" if p["texto"].rstrip().endswith("?") else "Nada"
+    c = p.get("cierre") or "palabra"
+    return {"enlace": f"Enlace ({p['clave']})", "palabra": f"Comenta {p['clave']}", "pendiente": f"Según la prueba ({p['clave']})"}[c]
 
 
 def calendario(posts, futbol, pct):
@@ -143,8 +174,8 @@ def calendario(posts, futbol, pct):
         d = dt.date.fromisoformat(p["fecha"])
         if d.month != mes:
             mes = d.month
-            r += ["", f"## {MESES[mes]}", "", "| Día | Tema | Título | Formato | Deporte | Palabra |", "|---|---|---|---|---|---|"]
-        r.append(f"| {p['dia'][:3]} {d.day} | {p['tema']} | {p['titulo']} | {p['formato']} | {p['tipo']} | {'(sin palabra)' if p['clave'] == 'NADA' else p['clave']} |")
+            r += ["", f"## {MESES[mes]}", "", "| Día | Tema | Título | Formato | Deporte | Cierre |", "|---|---|---|---|---|---|"]
+        r.append(f"| {p['dia'][:3]} {d.day} | {p['tema']} | {p['titulo']} | {p['formato']} | {p['tipo']} | {cierre(p)} |")
     return "\n".join(r) + "\n"
 
 
@@ -163,11 +194,11 @@ def entrega(posts, d, futbol, pct):
     todos = [cazorla()] + posts
     d.mkdir(parents=True, exist_ok=True)
     wb = Workbook(); ws = wb.active; ws.title = "Calendario"
-    cab = ["Fecha", "Día", "Tema", "Título", "Formato", "Deporte", "Palabra", "Texto del post", "Mensaje privado", "Imagen", "Fuente", "A tener en cuenta", "Publicado (enlace)", "Impresiones", "Comentarios"]
+    cab = ["Fecha", "Día", "Tema", "Título", "Formato", "Deporte", "Cierre", "Texto del post", "El otro cierre", "Mensaje privado", "Imagen", "Fuente", "A tener en cuenta", "Publicado (enlace)", "Impresiones a las 72 h", "Comentarios a las 72 h", "Peticiones o clics a las 72 h"]
     ws.append(cab)
     for p in todos:
-        ws.append([dt.date.fromisoformat(p["fecha"]), p["dia"], p["tema"], p["titulo"], p["formato"], p["tipo"], "" if p["clave"] == "NADA" else p["clave"], p["texto"], p["privado"], p["archivo"], p["fuente"], p["nota"]])
-    for c, w in zip("ABCDEFGHIJKLMNO", [12, 11, 30, 28, 12, 10, 12, 70, 40, 34, 40, 50, 24, 13, 13]):
+        ws.append([dt.date.fromisoformat(p["fecha"]), p["dia"], p["tema"], p["titulo"], p["formato"], p["tipo"], cierre(p), p["texto"], p.get("otro", ""), p["privado"], p["archivo"], p["fuente"], p["nota"]])
+    for c, w in zip("ABCDEFGHIJKLMNOPQ", [12, 11, 34, 28, 12, 10, 24, 70, 50, 40, 34, 40, 50, 24, 14, 14, 16]):
         ws.column_dimensions[c].width = w
     for c in ws[1]:
         c.font = Font(bold=True, color="FFFFFF"); c.fill = PatternFill("solid", fgColor="222222")
@@ -183,11 +214,11 @@ def entrega(posts, d, futbol, pct):
         f = d / "imagenes" / p["archivo"]
         p["img"] = ""
         if f.exists():
-            b = io.BytesIO(); Image.open(f).convert("RGB").resize((1080, 1350), Image.LANCZOS).save(b, "JPEG", quality=88)
+            b = io.BytesIO(); im = Image.open(f).convert("RGB"); im.resize((1080, round(1080 * im.height / im.width)), Image.LANCZOS).save(b, "JPEG", quality=86)
             p["img"] = "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
         else:
             print("aviso · falta la imagen", p["archivo"])
-    datos = json.dumps([{k: p[k] for k in ("img", "fecha", "dia", "tipo", "tema", "titulo", "clave", "formato", "texto", "privado", "archivo", "fuente", "nota")} for p in todos], ensure_ascii=False).replace("</", "<\\/")
+    datos = json.dumps([{**{k: p[k] for k in ("img", "fecha", "dia", "tipo", "tema", "titulo", "clave", "formato", "texto", "privado", "archivo", "fuente", "nota")}, "cierre": cierre(p), "otro": p.get("otro", "")} for p in todos], ensure_ascii=False).replace("</", "<\\/")
     (d / "linkedin-diario.html").write_text(pl.replace("/*DATOS*/[]", datos))
 
 

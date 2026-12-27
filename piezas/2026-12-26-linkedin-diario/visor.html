@@ -12,17 +12,17 @@ details{color:#ccc;font-size:14px}details a{color:#FF8F4C;word-break:break-all}.
 @media(max-width:760px){article{grid-template-columns:1fr}article img{max-width:260px}}
 </style></head><body>
 <header><h1>LinkedIn, un post al día</h1><select id="m" aria-label="Mes"><option value="">Todos los meses</option><option value="2026-12">Diciembre</option><option value="2027-01">Enero</option><option value="2027-02">Febrero</option><option value="2027-03">Marzo</option></select>
-<input id="q" type="search" placeholder="Buscar" aria-label="Buscar"><button id="h">Ir a hoy</button></header><main id="l"></main>
+<select id="fo" aria-label="Formato"><option value="">Todos los formatos</option><option>Opinión</option><option>Recurso</option><option>App</option><option>Historia</option><option>Estudio</option><option>Lanzamiento</option></select><input id="q" type="search" placeholder="Buscar" aria-label="Buscar"><button id="h">Ir a hoy</button></header><main id="l"></main>
 <script>
 const D=/*DATOS*/[],L=document.getElementById('l'),n=new Date(),H=`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`;
 const e=(t,x,c)=>{const o=document.createElement(t);if(x)o.textContent=x;if(c)o.className=c;return o};
 function copia(b,t){const v=b.textContent,ok=()=>{b.textContent='Copiado';setTimeout(()=>b.textContent=v,1500)},viejo=()=>{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy')&&ok();a.remove()};navigator.clipboard?navigator.clipboard.writeText(t).then(ok,viejo):viejo()}
-D.forEach(p=>{const a=e('article');a.id=p.fecha;a.dataset.t=(p.tema+' '+p.titulo+' '+p.texto+' '+p.clave).toLowerCase();if(p.fecha===H)a.className='hoy';
+D.forEach(p=>{const a=e('article');a.id=p.fecha;a.dataset.f=p.formato;a.dataset.t=(p.tema+' '+p.titulo+' '+p.texto+' '+p.clave).toLowerCase();if(p.fecha===H)a.className='hoy';
  const i=e('img');i.loading='lazy';i.src=p.img||'imagenes/'+p.archivo;i.alt='Imagen del post: '+p.titulo;const d=e('div');
- d.append(e('h2',p.tema),e('p',`${p.dia} ${p.fecha.slice(8)}/${p.fecha.slice(5,7)} · ${p.titulo} · ${p.formato} · ${p.tipo} · ${p.clave==='NADA'?'sin palabra clave':p.clave}`,'k'),e('div',p.texto,'t'));
+ d.append(e('h2',p.tema),e('p',`${p.dia} ${p.fecha.slice(8)}/${p.fecha.slice(5,7)} · ${p.titulo} · ${p.formato} · ${p.tipo} · ${'cierre: '+p.cierre}`,'k'),e('div',p.texto,'t'));
  const b=e('div','','b'),c=e('button','Copiar post','p');c.onclick=()=>copia(c,p.texto);b.append(c);
- if(p.privado){const v=e('button','Copiar mensaje privado');v.onclick=()=>copia(v,p.privado);b.append(v)}const g=e('a','Descargar imagen','btn');g.href=i.src;g.download=p.archivo.replace('.png',p.img?'.jpg':'.png');b.append(g);d.append(b);
+ if(p.otro){const w=e('button',p.otro.includes('Comenta «')?'Copiar con «Comenta…»':'Copiar con enlace');w.onclick=()=>copia(w,p.otro);b.append(w)}if(p.privado){const v=e('button','Copiar mensaje privado');v.onclick=()=>copia(v,p.privado);b.append(v)}const g=e('a','Descargar imagen','btn');g.href=i.src;g.download=p.archivo.replace(/\.\w+$/,p.img?'.jpg':'$&');b.append(g);d.append(b);
  const x=e('details');x.append(e('summary','Fuentes y avisos'));if(p.nota)x.append(e('p',p.nota));p.fuente.split(' · ').forEach(u=>{const q=e('p'),k=e('a',u);k.href=u;k.target='_blank';k.rel='noopener';q.append(k);x.append(q)});d.append(x);a.append(i,d);L.append(a)});
-const f=()=>{const m=document.getElementById('m').value,q=document.getElementById('q').value.toLowerCase();for(const a of L.children)a.hidden=!(a.id.startsWith(m)&&a.dataset.t.includes(q)),a.style.display=a.hidden?'none':''};
-document.getElementById('m').onchange=f;document.getElementById('q').oninput=f;document.getElementById('h').onclick=()=>{document.getElementById('m').value='';document.getElementById('q').value='';f();document.getElementById(H)?.scrollIntoView()};
+const f=()=>{const m=document.getElementById('m').value,q=document.getElementById('q').value.toLowerCase(),fo=document.getElementById('fo').value;for(const a of L.children)a.hidden=!(a.id.startsWith(m)&&a.dataset.t.includes(q)&&(!fo||a.dataset.f===fo)),a.style.display=a.hidden?'none':''};
+document.getElementById('m').onchange=document.getElementById('fo').onchange=f;document.getElementById('q').oninput=f;document.getElementById('h').onclick=()=>{document.getElementById('m').value=document.getElementById('fo').value='';document.getElementById('q').value='';f();document.getElementById(H)?.scrollIntoView()};
 </script></body></html>

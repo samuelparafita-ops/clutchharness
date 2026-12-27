@@ -1,8 +1,8 @@
-// PNG de cada post (2160×2700). Uso: node exportar.js CARPETA_SALIDA [fecha ...]   (antes: python3 ../montar.py)
+// PNG de cada post (2160×2700), menos los de opinión, que llevan foto (los copia montar.py). Uso: node exportar.js CARPETA_SALIDA [fecha ...]   (antes: python3 ../montar.py)
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
 const [out, ...solo] = process.argv.slice(2);
 (async () => {
-  const P = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'posts.json'), 'utf8')).filter(p => !solo.length || solo.includes(p.fecha));
+  const P = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'posts.json'), 'utf8')).filter(p => p.formato !== "Opinión" && (!solo.length || solo.includes(p.fecha)));
   const b = await chromium.launch(), g = await b.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 2 });
   await g.goto('file://' + path.join(__dirname, 'plantilla.html'));
   fs.mkdirSync(out, { recursive: true });

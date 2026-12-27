@@ -23,6 +23,8 @@ h1{position:absolute;left:48px;top:48px;width:984px;font:400 112px/1.02 ID;lette
 .dots{position:absolute;right:48px;display:grid;grid-template-columns:repeat(10,1fr);gap:12px;width:500px;z-index:2}
 .dots i{aspect-ratio:1;border-radius:50%;background:#333}.dots i.x{background:#FF6049}
 .pct .n{width:440px}.pct .n b{font-size:190px}.pct .n small{max-width:420px}
+.app .p{left:48px;right:48px;width:auto;bottom:auto;border-radius:28px}
+.app .n{bottom:auto}.app .n b{display:none}.app .n small{font-size:44px;max-width:none;margin:0}
 </style></head><body><section class="s"></section>
 <script>
 const M={
@@ -35,7 +37,7 @@ const M={
 function pinta(d){
  const s=document.querySelector('.s'),q=x=>s.querySelector(x);
  const pct=/^\+?(\d+) %$/.exec(d.numero),dots=pct&&!d.panel&&d.numero[0]!='+';
- s.className='s'+(d.banda?'':' sin')+(d.panel?' rec':'')+(dots?' pct':'');
+ s.className='s'+(d.banda?'':' sin')+(d.panel?(d.panel.startsWith('app-')?' app':' rec'):'')+(dots?' pct':'');
  s.innerHTML=(d.panel||dots?'':`<svg class="m" viewBox="0 0 1080 1350">${M[d.motivo]}</svg>`)+
  `<h1>${d.titular}</h1>`+(d.panel?`<div class="p"><img src="paneles/${d.panel}.jpg"></div>`:'')+
  (dots?`<div class="dots">${Array.from({length:100},(_,i)=>`<i class="${i<+pct[1]?'x':''}"></i>`).join('')}</div>`:'')+
@@ -48,7 +50,8 @@ function ajusta(){
  do{f-=2;h.style.fontSize=f+'px'}while((h.scrollHeight>max||h.scrollWidth>984)&&f>54);
  let k=parseFloat(getComputedStyle(b).fontSize);while(b.offsetWidth>n.clientWidth&&k>60){k-=4;b.style.fontSize=k+'px'}
  const y=48+h.offsetHeight;
- const p=s.querySelector('.p');if(p){p.style.top=(y+48)+'px';n.style.top=(y+60)+'px'}
+ const p=s.querySelector('.p');if(p&&s.classList.contains('app')){const alto=1350-184-150-y-48-90,h=Math.min(p.offsetHeight,alto);p.style.height=h+'px';p.style.top=(y+48+(alto-h)/2)+'px';n.style.top=(y+48+(alto+h)/2+24)+'px'}
+ else if(p){p.style.top=(y+48)+'px';n.style.top=(y+60)+'px'}
  const d=s.querySelector('.dots');if(d){const w=Math.min(520,(s.classList.contains('sin')?1300:1140)-y-70);d.style.width=w+'px';d.style.bottom=(s.classList.contains('sin')?60:230)+'px'}
  return {f,y,num:n.offsetTop,over:h.scrollWidth>984};
 }
