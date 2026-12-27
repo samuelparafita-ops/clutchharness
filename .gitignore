@@ -20,3 +20,7 @@ render/
 
 # Fotos de terceros: no van al repo público
 piezas/*/diseno/fotos/
+
+# Fotos y clips de prensa o de terceros de los carruseles
+piezas/*/img/_fotos/
+piezas/*/img/_prensa/

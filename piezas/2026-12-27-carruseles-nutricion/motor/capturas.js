@@ -1,0 +1,9 @@
+// Capturas de las herramientas gratis con un ejemplo propio. node motor/capturas.js <carpeta web/ de la PR 31>
+const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path'),root=path.resolve(process.argv[2]),out=path.join(__dirname,'../img');
+const srv=http.createServer((q,r)=>{let f=path.join(root,decodeURIComponent(q.url.split('?')[0]));if(fs.existsSync(f)&&fs.statSync(f).isDirectory())f=path.join(f,'index.html');if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':{html:'text/html',css:'text/css',js:'text/javascript',webp:'image/webp',png:'image/png'}[f.split('.').pop()]||''});fs.createReadStream(f).pipe(r)});
+const H={rm:async p=>{for(const [k,v] of Object.entries({ej:'Sentadilla',p:'60',r:'5',r2:'6',s2:'3'}))await p.fill('#'+k,v);for(const [k,v] of Object.entries({e:'8',e2:'7'}))await p.selectOption('#'+k,v)},
+ test:async p=>{const q=await p.$$('section.c button');let n=0;for(const b of q){const t=(await b.textContent()).trim();if(['Siempre','A veces','No'].includes(t)){const i=Math.floor(n/3),k=n%3;n++;if([0,2,1,0,0,2,1,0,1,2][i]==k)await b.click()}}},
+ tobillo:async p=>{await p.click('button[data-z="Tobillo"]');for(const [i,v] of [...'ssssxsnsxnssn'].entries())await p.click(`#b${i}${v}`);for(const i of [13,14,15])await p.click(`#b${i}n`)}};
+(async()=>{await new Promise(r=>srv.listen(0,r));const b=await chromium.launch(),p=await b.newPage({viewport:{width:560,height:900},deviceScaleFactor:3});
+for(const h of (process.argv[3]||Object.keys(H).join()).split(',')){await p.goto(`http://localhost:${srv.address().port}/${h=='tobillo'?'vuelta':h}/`);H[h]&&await H[h](p);const s=await p.$$('section.c,section');for(let i=0;i<s.length;i++){await s[i].screenshot({path:`${out}/h-${h}-${i+1}.png`});const z=await s[i].boundingBox();console.log(h,i+1,Math.round(z.width*3),Math.round(z.height*3))}}
+await b.close();srv.close()})();
