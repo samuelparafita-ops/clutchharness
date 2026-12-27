@@ -32,7 +32,7 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 - `montar.py`: comprueba fechas, claves, fuentes, frases prohibidas y porcentaje de fútbol, y genera lo demás.
 - `imagenes/`: plantilla y exportador. `paneles/` son capturas de las herramientas gratis.
 - El de hoy, Cazorla, tiene su [propia pieza](../2026-12-26-cazorla-balon-linkedin/CONTEXT.md).
-- Entrega (visor, Excel e imágenes): carpeta del proyecto, `linkedin/diario/`.
+- Entrega (visor, Excel e imágenes): carpeta del proyecto, `linkedin/diario/`. Hasta el 31-01 hay además una carpeta por día en `dias/AAAA-MM-DD/`, con `post.txt` e imagen.
 
 ## Cómo se cambia un post
 1. Editar el bloque del día en `posts/`.

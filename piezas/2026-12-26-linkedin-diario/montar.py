@@ -207,6 +207,15 @@ def entrega(posts, d, futbol, pct):
         for c in fila: c.alignment = Alignment(vertical="top", wrap_text=True)
     ws.freeze_panes = "E2"; ws.auto_filter.ref = ws.dimensions
     wb.save(d / "linkedin-diario.xlsx")
+    import shutil
+    for p in todos:  # dias/AAAA-MM-DD/: el post para copiar y su imagen
+        if p["fecha"] >= "2027-02": continue
+        c = d / "dias" / p["fecha"]; c.mkdir(parents=True, exist_ok=True)
+        (c / "post.txt").write_text(p["texto"] + "\n")
+        if p.get("otro"): (c / "post-otro-cierre.txt").write_text(p["otro"] + "\n")
+        if p["privado"]: (c / "mensaje-privado.txt").write_text(p["privado"] + "\n")
+        f = d / "imagenes" / p["archivo"]
+        if f.exists(): shutil.copyfile(f, c / f"imagen{f.suffix}")
     pl = (AQUI / "visor.html").read_text()
     from PIL import Image
     import base64, io

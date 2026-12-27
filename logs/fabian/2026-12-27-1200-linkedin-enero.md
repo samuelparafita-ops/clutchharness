@@ -25,6 +25,6 @@ Rehacer los posts del 27-12 al 31-01 con el reparto que aprobó Fabián: opinió
 Entregado, pendiente de que Fabián revise el tono. Sin métricas.
 
 ## Pendiente / para el otro socio
-- Fotos libres de derechos de los posts de opinión desde el 4-01.
+- Las fotos de los posts de opinión son de Wikimedia Commons (origen en `imagenes/fotos.json`). En algunas se lee «Army»: cambiarlas si molesta.
 - Apuntar los resultados a las 72 h y elegir cierre el 11-01.
 - Confirmar la fecha de lanzamiento: el post del 21-01 ya no la afirma.
