@@ -1,0 +1,8 @@
+// Dos carriles: la misma carrera, uno fresco y otro fundido
+const cielo=(y,h,a,b)=>{g.fillStyle=lin(0,y,0,y+h,[0,a],[1,b]);g.fillRect(-100,y,1300,h)};
+const P={dur:8,tit:['Corrió 30 minutos','los dos días.'],caja:'¿Cargó lo mismo?',tc:0,tinte:'#0d1826',alto:460,
+escena(t){sala('#223','#112',1590);
+ const carril=(y0,h,a,b,s,et,col,f)=>{g.save();g.beginPath();g.rect(0,y0,1080,h);g.clip();cielo(y0,h,a,b);for(let i=0;i<9;i++){const x=((i*190-t*170)%1520+1520)%1520-200;g.fillStyle='rgba(0,0,0,.18)';g.beginPath();g.moveTo(x-120,y0+h-60);g.lineTo(x,y0+h-60-120-60*rnd(i));g.lineTo(x+120,y0+h-60);g.fill()}g.fillStyle=mc(s,'#000000',.1);g.fillRect(0,y0+h-62,1080,62);for(let i=0;i<8;i++){const x=((i*170-t*620)%1360+1360)%1360-120;g.fillStyle='rgba(255,255,255,.35)';g.fillRect(x,y0+h-34,80,8)}f();g.restore();chapa(et,250,y0+h-150,44,col)};
+ carril(800,390,'#7fc0d8','#cfeaf0','#5b8a6a','Lunes','#fff',()=>{luz(900,880,160,'#FFE9A8',.7);persona(560,1010,.46*1.05,{r:{top:'#2E7D6B',pan:'#26323a',zap:'#fff',corto:1},cara:{piel:'#C98F6C',pelo:'#2b1d14'},piel:'#C98F6C',...POSE.corre(t*8)})});
+ carril(1200,400,'#5a2b3a','#d9704a','#4a2f2f','Jueves','#fff',()=>{luz(560,1400,330,'#FF5A36',.35+.1*Math.sin(t*6));const p=POSE.corre(t*8);p.cuello=[p.cuello[0]+34,p.cuello[1]+16];p.cab=[p.cab[0]+66,p.cab[1]+40];persona(560,1410,.46*1.05,{r:{top:'#E2543A',pan:'#26323a',zap:'#fff',corto:1},cara:{piel:'#D08060',pelo:'#2b1d14',boca:8,rot:.3},piel:'#D08060',...p});for(let i=0;i<4;i++){const v=(t*1.6+i/4)%1;g.fillStyle=`rgba(190,230,255,${1-v})`;gota(585-v*110-i*6,1262+v*60+i*8,9)}});
+ g.fillStyle='#0b1118';g.fillRect(0,1190,1080,10)}};
