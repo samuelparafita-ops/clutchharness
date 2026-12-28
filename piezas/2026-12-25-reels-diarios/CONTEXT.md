@@ -45,3 +45,5 @@ lleva_video: sí
 ## Publicación
 - Fecha y enlace: uno al día, desde el 26-12-2026.
 - Métricas: revisión cada lunes.
+
+Métricas de Instagram, una foto por semana (lunes): [metricas.csv](metricas.csv).
