@@ -10,7 +10,7 @@
 | sáb 26 | Santi Cazorla | El balón | Historia | Fútbol | Comenta VUELTA |
 | dom 27 | Opinión: la resonancia sin dolor | Rodillas de profesional | Opinión | Fútbol | Pregunta |
 | lun 28 | Opinión: hielo después de la fuerza | La bañera | Opinión | Fútbol | Pregunta |
-| mar 29 | Recurso: gráfica del dolor | «Igual» | Recurso | Fútbol | Enlace (DOLOR) |
+| mar 29 | Opinión: los tests que predicen lesiones | La bola de cristal | Opinión | Fútbol | Pregunta |
 | mié 30 | Opinión: el orden de los ejercicios en el isquio | 28 o 51 | Opinión | Fútbol | Pregunta |
 | jue 31 | App: quién llega cargado | La pantalla del jueves | App | Fútbol | Comenta ACCESO |
 
@@ -28,7 +28,7 @@
 | vie 8 | Opinión: el PRP en el isquio | La jeringuilla | Opinión | Fútbol | Pregunta |
 | sáb 9 | Historia: Éric Abidal | El brazalete | Historia | Fútbol | Pregunta |
 | dom 10 | Recurso: calculadora de adherencia | «Casi todos los días» | Recurso | Fútbol | Comenta CASA |
-| lun 11 | Opinión: los tests que predicen lesiones | La bola de cristal | Opinión | Fútbol | Pregunta |
+| lun 11 | Recurso: gráfica del dolor | «Igual» | Recurso | Fútbol | Según la prueba (DOLOR) |
 | mar 12 | Recurso: horas de papeleo | El segundo partido | Recurso | Fútbol | Según la prueba (PAPELEO) |
 | mié 13 | Opinión: empezar el segundo día | Siete días de diferencia | Opinión | Fútbol | Pregunta |
 | jue 14 | App: el dolor que vuelve | Del cero al seis | App | Fútbol | Según la prueba (ACCESO) |
