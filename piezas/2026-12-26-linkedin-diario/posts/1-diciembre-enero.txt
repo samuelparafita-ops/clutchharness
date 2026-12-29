@@ -80,45 +80,48 @@ La recuperación también se programa.
 F: https://pmc.ncbi.nlm.nih.gov/articles/PMC4594298
 N: 309 g frente a 103 g de media; prensa de piernas, 201 kg frente a 133 kg de mejora. Es un estudio pequeño (11 y 10 personas). Lo de los partidos seguidos es criterio, no sale de este estudio.
 
-### 2026-12-29 | Fútbol | Opinión: los tests que predicen lesiones | La bola de cristal | NADA
-I: NINGÚN TEST TE DICE *QUIÉN SE VA A LESIONAR* | 0 | tests validados para predecirlo
-Ningún test te dice quién se va a lesionar.
-Ninguno.
-Y seguimos vendiéndolos como si lo hicieran.
+### 2026-12-29 | Fútbol | Opinión: la rotura de isquios en la T | 54 o 6 | NADA
+I: LA ROTURA QUE *TODOS TEMEN* | 6,3 % | recayó en el primer año
+Hay una rotura de isquios que asusta solo con leer el informe.
+Se decía que recaía más de la mitad.
+En Aspetar siguieron 333. En un año recayó el 6 %.
 
-Lo revisó Roald Bahr en 2016, con un título que ya avisa: por qué los tests para predecir lesiones no funcionan, y probablemente nunca lo harán.
+Es la lesión de la «T»: la zona baja del bíceps femoral, donde se juntan sus dos cabezas.
+Un trabajo anterior hablaba de un 54 % de recaídas.
+Con ese número, hay quien propone operar.
 
-La respuesta fácil: «Pero si hay estudios que relacionan la fuerza con las lesiones».
-Es verdad.
-Y no es lo mismo.
+El hospital de Doha acaba de publicar sus datos (Whiteley et al., 2026).
+333 lesiones en 308 deportistas. Casi 8 de cada 10, futbolistas.
+Ninguna se operó de entrada.
 
-→ Que un grupo con menos fuerza se lesione más te ayuda a entender por qué pasa.
-→ Para señalar a un jugador concreto, los resultados de los que se lesionan y los que no se mezclan demasiado.
-→ Pones el corte donde lo pongas, se te escapan muchos y asustas a otros tantos.
+→ A los 2 meses había recaído el 3,3 %.
+→ Al año, el 6,3 %.
+→ A los 5 años, el 13,9 %.
 
-Asociar no es predecir.
+La respuesta fácil: «Es que Aspetar tiene un tratamiento especial para esa zona».
+No es así.
 
-Entonces, ¿dejo de medir?
-Yo no.
+Hicieron la rehabilitación de siempre: por criterios, de isométricos suaves a excéntricos rápidos y pesados, con carrera y trabajo de campo.
+Y la mayoría de los que trataban al jugador ni sabían que la lesión tocaba la T.
 
-Mido por otras razones:
-→ Para saber de dónde parte.
-→ Para decidir qué entrena.
-→ Para tener con qué compararlo el día que se lesione.
+Criterios. Carga. Carrera. Supervisión.
+Y una etiqueta que casi nadie había leído.
 
-Ahora bien, tengo cuidado con lo que digo después.
-«Has salido en rojo, tienes riesgo de romperte» es una frase que un jugador no olvida.
-Y con los datos que hay, no la puedo defender.
+Ahora bien, cuidado con el titular.
+Aquí no se comparó operar con no operar.
+Los estudios no miden la recaída igual, así que 54 y 6 no se pueden restar.
+Y no todo el mundo trabaja con los medios de Aspetar.
 
-«Aquí tienes margen y vamos a trabajarlo» habla del mismo número.
-Y le deja en otro sitio.
+Pero me deja una pregunta incómoda.
+Si lo hubieran sabido desde el primer día, ¿habrían cargado igual a ese jugador?
+Yo creo que muchos habríamos ido con miedo.
 
-Un test no es una bola de cristal.
-Es un punto de partida.
+A veces el informe no cambia la lesión.
+Nos cambia a nosotros.
 
-¿Qué haces tú con un jugador que sale «en rojo» y se encuentra perfectamente?
-F: https://nih.brage.unit.no/nih-xmlui/handle/11250/2394569
-N: Es una revisión crítica de 2016: «0 tests validados» es lo que concluye el autor entonces. Coherente con Clutch, que no promete predecir lesiones.
+¿Cambias tu plan cuando la resonancia dice que un isquio afecta a la T?
+F: https://pmc.ncbi.nlm.nih.gov/articles/PMC13896635
+N: Estimaciones Kaplan-Meier: 3,3 % a 60 días, 6,3 % al año (4,2 a 9,5), 13,9 % a 5 años. 260 de 333 casos eran de fútbol (78 %). El 54 % es de trabajos anteriores que el propio artículo cita (Entwisle, Kayani), con otras definiciones. Estudio retrospectivo de un solo centro, con fecha de vuelta solo en el 39 % de los casos. Tema médico: no aconsejar operar ni no operar.
 
 ### 2026-12-30 | Fútbol | Opinión: el orden de los ejercicios en el isquio | 28 o 51 | NADA
 I: LA MISMA LESIÓN. *28 DÍAS O 51* | 28 vs 51 | días para volver
@@ -584,38 +587,45 @@ P: ¿Cómo compruebas tú que hace en casa lo que le mandas?
 F: https://clutch-herramientas.vercel.app/adherencia
 N: El lateral es un ejemplo inventado y así se lee («Piensa en»). No contarlo como un caso real.
 
-### 2027-01-11 | Fútbol | Recurso: gráfica del dolor | «Igual» | DOLOR
-X: pendiente
-I: «¿CÓMO VAS?» *«IGUAL»* | 7 → 3 | y él dice que va igual
-«¿Cómo vas?»
-«Igual».
+### 2027-01-11 | Fútbol | Opinión: los tests que predicen lesiones | La bola de cristal | NADA
+I: NINGÚN TEST TE DICE *QUIÉN SE VA A LESIONAR* | 0 | tests validados para predecirlo
+Ningún test te dice quién se va a lesionar.
+Ninguno.
+Y seguimos vendiéndolos como si lo hicieran.
 
-Empezó en un 7. Hoy está en un 3.
-Y te dice que igual.
+Lo revisó Roald Bahr en 2016, con un título que ya avisa: por qué los tests para predecir lesiones no funcionan, y probablemente nunca lo harán.
 
-No te miente.
-Nadie se acuerda de cuánto le dolía hace seis semanas.
+La respuesta fácil: «Pero si hay estudios que relacionan la fuerza con las lesiones».
+Es verdad.
+Y no es lo mismo.
 
-El problema es lo que hace después, si se cree que no avanza:
+→ Que un grupo con menos fuerza se lesione más te ayuda a entender por qué pasa.
+→ Para señalar a un jugador concreto, los resultados de los que se lesionan y los que no se mezclan demasiado.
+→ Pones el corte donde lo pongas, se te escapan muchos y asustas a otros tantos.
 
-❌ Deja los ejercicios
-❌ Se busca un vídeo
-❌ O fuerza el domingo, total
+Asociar no es predecir.
 
-«Estoy igual» es una sensación.
-Para decidir necesitas algo más.
+Entonces, ¿dejo de medir?
+Yo no.
 
-→ Le preguntas su dolor una vez por semana, de 0 a 10
-→ Siempre en la misma situación: al esprintar, al bajar escaleras, la que elijas
-→ Lo miráis juntos
+Mido por otras razones:
+→ Para saber de dónde parte.
+→ Para decidir qué entrena.
+→ Para tener con qué compararlo el día que se lesione.
 
-Si la línea baja, se queda.
-Si sube, también se la enseñas. Ahí se gana la confianza.
+Ahora bien, tengo cuidado con lo que digo después.
+«Has salido en rojo, tienes riesgo de romperte» es una frase que un jugador no olvida.
+Y con los datos que hay, no la puedo defender.
 
-C: He hecho una herramienta gratis que dibuja esa línea y te escribe el mensaje para mandársela. Sin registro:
-P: ¿Qué le preguntas tú para saber si de verdad está mejor?
-F: https://clutch-herramientas.vercel.app/dolor
-N: Ejemplo inventado, no un caso real. Es el recurso que estaba previsto para el 28-01.
+«Aquí tienes margen y vamos a trabajarlo» habla del mismo número.
+Y le deja en otro sitio.
+
+Un test no es una bola de cristal.
+Es un punto de partida.
+
+¿Qué haces tú con un jugador que sale «en rojo» y se encuentra perfectamente?
+F: https://nih.brage.unit.no/nih-xmlui/handle/11250/2394569
+N: Es una revisión crítica de 2016: «0 tests validados» es lo que concluye el autor entonces. Coherente con Clutch, que no promete predecir lesiones.
 
 ### 2027-01-12 | Fútbol | Recurso: horas de papeleo | El segundo partido | PAPELEO
 X: pendiente

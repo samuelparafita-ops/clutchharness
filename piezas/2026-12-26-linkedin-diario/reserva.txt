@@ -1301,3 +1301,37 @@ Lo arregla que sea tan fácil que salga solo.
 C: He creado un test de 10 preguntas que te lo encuentra. Dos minutos y gratis.
 F: https://read.qxmd.com/read/25995308/evidence-based-hamstring-injury-prevention-is-not-adopted-by-the-majority-of-champions-league-or-norwegian-premier-league-football-teams-the-nordic-hamstring-survey
 N: Bahr y cols., 2015. Temporadas 2012 a 2014: no decir que ahora sea igual. El 83 % es de temporadas de equipo, no de equipos. «Todos sabían» es forma de contarlo: si se quiere ser estricto, «Había estudios de sobra».
+
+
+### 2027-01-11 | Fútbol | Recurso: gráfica del dolor | «Igual» | DOLOR
+X: pendiente
+I: «¿CÓMO VAS?» *«IGUAL»* | 7 → 3 | y él dice que va igual
+«¿Cómo vas?»
+«Igual».
+
+Empezó en un 7. Hoy está en un 3.
+Y te dice que igual.
+
+No te miente.
+Nadie se acuerda de cuánto le dolía hace seis semanas.
+
+El problema es lo que hace después, si se cree que no avanza:
+
+❌ Deja los ejercicios
+❌ Se busca un vídeo
+❌ O fuerza el domingo, total
+
+«Estoy igual» es una sensación.
+Para decidir necesitas algo más.
+
+→ Le preguntas su dolor una vez por semana, de 0 a 10
+→ Siempre en la misma situación: al esprintar, al bajar escaleras, la que elijas
+→ Lo miráis juntos
+
+Si la línea baja, se queda.
+Si sube, también se la enseñas. Ahí se gana la confianza.
+
+C: He hecho una herramienta gratis que dibuja esa línea y te escribe el mensaje para mandársela. Sin registro:
+P: ¿Qué le preguntas tú para saber si de verdad está mejor?
+F: https://clutch-herramientas.vercel.app/dolor
+N: Ejemplo inventado, no un caso real. Es el recurso que estaba previsto para el 28-01.
