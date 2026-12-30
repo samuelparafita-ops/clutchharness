@@ -78,6 +78,13 @@ R2={
  "No fue *descuido*. Fue *copiar y pegar*, a las once de la noche, *por sexta vez*.",
  "Imagínate que la sesión fuera *la suya*. Con *su nombre*, sus series y *su carga*."],
  "¿Te ha pasado? *Síguenos*, y comenta *sesion*: te damos gratis la herramienta para *montarla*."),
+'2027-01-21-todoesto':('ACCESO',{'inicio':'inicio','ficha':'ficha','informe':'app-informe'},'0','anthemic electronic build, driving four on the floor kick, bright synth stabs, uplifting strings',122,'D major',[
+ "El Excel que *no cuadra*. El mensaje que leíste *tarde*. El informe *del domingo*. ¿Cuántas te han pasado *a ti*?",
+ "Llevamos *tres semanas* contándotelas. Y todas acaban *en lo mismo*. El dato *existía*. Pero no lo tenías *delante*.",
+ "Así que hemos hecho *esto*. Cada paciente con *su ficha*. Su dolor, *su carga* y sus tests.",
+ "Al abrir, *a quién mirar*. Y si te piden *un informe*, lo sacas *de ahí*.",
+ "No viene a hacer *tu trabajo*. Viene a que dejes *de buscar*."],
+ "*Síguenos*, y comenta *acceso*: te damos *treinta días gratis*, con *tus pacientes*."),
 '2027-01-22-suprimo':('VUELTA',{'criterios':'criterios','tool':'t-vuelta'},'8','gossipy bossa nova guitar, shaker, playful flute',104,'A minor',[
  "Tú le dices *ocho semanas*. Su primo le dice que *cuatro*.",
  "Su primo tuvo *lo mismo*. Bueno, en *la otra pierna*. Bueno, era *el tobillo*.",

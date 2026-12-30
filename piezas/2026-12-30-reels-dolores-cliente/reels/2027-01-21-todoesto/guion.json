@@ -1,0 +1,283 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "ACCESO",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "inicio": "inicio.png",
+  "ficha": "ficha.png",
+  "informe": "app-informe.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, anthemic electronic build, driving four on the floor kick, bright synth stabs, uplifting strings, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 122,
+  "tono": "D major",
+  "segundos": 52
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "El Excel que no cuadra. El mensaje que leíste tarde. El informe del domingo. ¿Cuántas te han pasado a ti?",
+   "sub": "El Excel|que *no cuadra*.|El mensaje|que leíste *tarde*.|El informe|*del domingo*.|¿Cuántas te han|pasado *a ti*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Llevamos tres semanas contándotelas. Y todas acaban en lo mismo. El dato existía. Pero no lo tenías delante.",
+   "sub": "Llevamos|*tres semanas*|contándotelas.|Y todas acaban|*en lo mismo*.|El dato *existía*.|Pero no lo tenías|*delante*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Así que hemos hecho esto. Cada paciente con su ficha. Su dolor, su carga y sus tests.",
+   "sub": "Así que hemos hecho|*esto*.|Cada paciente|con *su ficha*.|Su dolor,|*su carga* y sus|tests.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Al abrir, a quién mirar. Y si te piden un informe, lo sacas de ahí.",
+   "sub": "Al abrir,|*a quién mirar*.|Y si te piden|*un informe*,|lo sacas *de ahí*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "No viene a hacer tu trabajo. Viene a que dejes de buscar.",
+   "sub": "No viene a hacer|*tu trabajo*.|Viene a que dejes|*de buscar*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:0",
+   "sub": "Por eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "Síguenos, y comenta acceso: te damos treinta días gratis, con tus pacientes.",
+   "sub": "*Síguenos*,|y comenta *ACCESO*:|te damos|*treinta días gratis*,|con *tus pacientes*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "tarde",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "del",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "tres",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "existía",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "delante",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "esto",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "Síguenos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "ACCESO",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "treinta",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "tus",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}
