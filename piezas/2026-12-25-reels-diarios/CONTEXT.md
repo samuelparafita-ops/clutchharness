@@ -47,3 +47,5 @@ lleva_video: sí
 - Métricas: revisión cada lunes.
 
 Métricas de Instagram, una foto por semana (lunes): [metricas.csv](metricas.csv).
+
+**Para Samu (30-12):** Fabián ha pedido rehacer el contenido hasta el 31-01 sobre los puntos de dolor del cliente (PR 42). Los reels de deportistas de esas fechas quedan sustituidos y sus vídeos se conservan en Drive. Febrero y marzo no cambian por ahora.
