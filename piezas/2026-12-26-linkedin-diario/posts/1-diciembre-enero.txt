@@ -130,14 +130,13 @@ Antes de que vuelva a jugar, apriétale con el dedo donde se rompió el isquio.
 
 Parece poca cosa, con todo lo que se puede medir hoy. Pero en un estudio con 64 deportistas que acababan de volver, los que todavía notaban molestia al palpar un punto concreto tuvieron casi 4 veces más probabilidades de recaer (De Vos et al., 2014).
 
-En ese trabajo salieron otras dos señales: que la rodilla no se estirase igual que la otra en el test activo y que faltara fuerza con la pierna casi estirada.
+Ese es uno de los 83 criterios de vuelta a jugar que he reunido en una herramienta gratis, repartidos en 8 lesiones: isquio, cruzado, aductor, cuádriceps, gemelo, Aquiles, tobillo y hombro.
 
-Con esas tres, y cinco más que acordaron 58 expertos, he preparado una lista de 8 criterios para el isquio. Entran, por ejemplo, esprintar y frenar varias veces sin dolor, o que él mismo se sienta preparado. Ninguno decide por sí solo, y al lado de cada uno pone de dónde sale.
-
-C: Eliges «Isquio» y marcas lo que cumple, lo que no y lo que aún no has medido. Es gratis y sin registro:
-P: La lista te resuelve un jugador y un día. Lo difícil llega cuando llevas a quince, cada uno en una fase, y alguien te pregunta quién dijo que ese isquio ya podía esprintar.\n\nPor eso estoy construyendo Clutch. Ahí los criterios están en la ficha de cada deportista, con quién los marcó y qué día.\n\n¿Cuál de los 8 se te suele quedar sin medir?
+C: Aquí la tienes, sin registro:
+P: Eliges la lesión y marcas lo que cumple, lo que no y lo que aún no has medido. En el isquio son 8, y entran también esprintar y frenar varias veces sin dolor o que él mismo se sienta preparado. Ninguno decide por sí solo, y al lado de cada uno pone de dónde sale.\n\nLa lista te resuelve un jugador y un día. Lo difícil llega cuando llevas a quince, cada uno en una fase, y alguien te pregunta quién dijo que ese isquio ya podía esprintar.\n\nPor eso estoy construyendo Clutch: los criterios, en la ficha de cada deportista, junto a sus tests, su dolor y su carga.\n\n¿Quieres probarlo con los tuyos? Escribe «ISQUIOS» en comentarios y te envío 30 días gratis 👇
+M: ¡Hola! 👋 Gracias por comentar. Aquí tienes tus 30 días gratis de Clutch: https://clutch-acceso.vercel.app\n\n¿Tienes ahora a alguien con el isquio? Empieza por su ficha y me cuentas qué tal 💪
 F: https://repub.eur.nl/pub/57440 · https://bjsm.bmj.com/content/51/22/1583 · https://clutch-herramientas.vercel.app/vuelta
-N: Pedido por Fabián el 30-12: isquios, con herramienta e hilando con Clutch. «Casi 4 veces» son probabilidades (odds) y se midió justo después de volver. Una revisión de 2016 no encontró ningún criterio validado. El 4 de 8 de la imagen es un ejemplo.
+N: Pedido por Fabián el 30-12: isquios, con herramienta e hilando con Clutch. «Casi 4 veces» son probabilidades (odds) y se midió justo después de volver. Una revisión de 2016 no encontró ningún criterio validado. Imagen propia con la captura de Fabián: imagenes/isquios/isquios.html (no usar exportar.js ese día).
 
 ### 2026-12-31 | Fútbol | App: quién llega cargado | La pantalla del jueves | ACCESO
 X: palabra

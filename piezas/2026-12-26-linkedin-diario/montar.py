@@ -69,10 +69,10 @@ def leer():
         for b in re.split(r"(?m)^### ", f.read_text())[1:]:
             cab, resto = b.split("\n", 1)
             fecha, tipo, tema, titulo, clave = [x.strip() for x in cab.split("|")]
-            campos = {k: "" for k in "ICFNXP"}
+            campos = {k: "" for k in "ICFNXPM"}
             cuerpo = []
             for l in resto.strip().split("\n"):
-                m = re.match(r"([ICFNXP]): (.*)", l)
+                m = re.match(r"([ICFNXPM]): (.*)", l)
                 if m:
                     campos[m[1]] = m[2].strip().replace("\\n", "\n")
                 else:
@@ -124,7 +124,7 @@ def leer():
             posts.append(dict(
                 fecha=fecha, dia=DIAS[dt.date.fromisoformat(fecha).weekday()], tipo=tipo, tema=tema, titulo=titulo, clave=clave,
                 formato=formato, cierre=cierre, texto=texto, otro=otro, foto=FOTOS.get(fecha) if formato == "Opinión" else None, fuente=fuente, nota=nota, archivo=f"{fecha}-{slug(tema.split(':')[-1])}.{'jpg' if formato == 'Opinión' else 'png'}",
-                privado="" if clave == "NADA" else (
+                privado=campos["M"] or "" if clave == "NADA" or campos["M"] else (
                     f"Aquí tienes el acceso: {enlace}\nSon 30 días gratis.\n{preg}" if clave == "ACCESO"
                     else f"Aquí la tienes: {enlace}\nEs gratis y sin registro.\n{preg}" if clave in FEM
                     else f"Aquí lo tienes: {enlace}\nEs gratis y sin registro.\n{preg}"),

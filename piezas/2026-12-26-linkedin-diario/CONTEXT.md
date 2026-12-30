@@ -47,6 +47,7 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 - Cuerpo del post.
 - `C:` frase que ofrece la herramienta. La línea «Comenta…» la pone `montar.py`.
 - `X:` cierre en herramienta y app: `enlace`, `palabra` o `pendiente` (el que gane). `P:` lo que va detrás del enlace (opcional; `\n` salta de línea).
+- `M:` mensaje privado propio de ese día (opcional; si falta, sale el de la clave).
 - `F:` fuentes, o `IG` para usar la del reel de ese día (`IG:fecha` si es de otro).
 - `N:` avisos para quien revise.
 
