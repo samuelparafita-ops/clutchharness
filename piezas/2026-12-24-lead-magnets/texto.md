@@ -26,9 +26,9 @@ Viene con un ejemplo; escribe encima tus datos. No se guarda nada.
 
 ## Fuentes
 - Cuadrante: [Samozino 2008](https://pubmed.ncbi.nlm.nih.gov/18789803/) y [2012](https://pubmed.ncbi.nlm.nih.gov/21775909/) para el cálculo; [Jiménez-Reyes 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5220048) para los cortes de 90 y 110 %; límites en [fiabilidad, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7850492) y [40 deportistas de equipo](https://nih.brage.unit.no/nih-xmlui/handle/11250/2833742).
-- Vuelta al deporte (8 lesiones, 83 criterios; el respaldo de cada uno sale en la propia herramienta):
+- Vuelta al deporte (8 lesiones, 86 criterios; el respaldo de cada uno sale en la propia herramienta):
   - Cruzado, 14: [Grindem 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4912389) y [guía Aspetar 2023](https://pubmed.ncbi.nlm.nih.gov/36731908/); el 56 de ACL-RSI, de [Gokeler 2017](https://pubmed.ncbi.nlm.nih.gov/27423208/). Pasar los tests y nueva lesión: [metaanálisis 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11064852/).
-  - Isquio, 8: [De Vos 2014](https://repub.eur.nl/pub/57440), [Delphi 2017](https://bjsm.bmj.com/content/51/22/1583), [Londres 2023](https://pubmed.ncbi.nlm.nih.gov/36650032/) (solo el resumen), [van der Horst 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4887544).
+  - Isquio, 11: [De Vos 2014](https://repub.eur.nl/pub/57440), [Delphi 2017](https://bjsm.bmj.com/content/51/22/1583), [Londres 2023](https://pubmed.ncbi.nlm.nih.gov/36650032/) (solo el resumen), [van der Horst 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4887544). El 2026-12-30 Fabián añadió tres: entrenar al 100 % (criterio de Clutch, sin estudio), velocidad máxima y volumen de HSR ([consenso italiano 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6797382)).
   - Aductor, 10: [Serner 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC6990618). Tobillo, 16: [PAASS 2021](https://pubmed.ncbi.nlm.nih.gov/34158354/).
   - Gemelo, 11: [Green 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC8761182). Cuádriceps, 9: [consenso italiano 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6797382).
   - Aquiles, 6: [Habets 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5808052). Hombro, 9: [Matache 2022](https://pesquisa.bvsalud.org/paraguay/resource/es/mdl-34332051) (solo el resumen) y [revisión de 11 estudios](https://pmc.ncbi.nlm.nih.gov/articles/PMC12747614/).
