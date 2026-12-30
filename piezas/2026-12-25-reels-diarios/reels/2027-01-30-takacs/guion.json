@@ -1,0 +1,393 @@
+{
+ "nombres": "Károly Takács. Londres. Helsinki. Hungría.",
+ "palabra": "ASIMETRIA",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "tool": "t-simetria.png",
+  "criterios": "criterios.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, sparse cimbalom, suspense strings and slow heartbeat, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 100,
+  "tono": "D minor",
+  "segundos": 53
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Una granada le destrozó la mano con la que disparaba. Así que ganó el oro con la otra.",
+   "sub": "Una granada le|destrozó *la mano* con|la que disparaba.|Así que ganó *el oro*|con *la otra*.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Era Károly Takács, en mil novecientos treinta y ocho, tirador del ejército húngaro.",
+   "sub": "Era *Károly Takács*,|en mil novecientos|*treinta y ocho*,|tirador del *ejército*|*húngaro*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Nadie supo que estaba entrenando la izquierda.",
+   "sub": "*Nadie supo* que estaba|entrenando *la*|*izquierda*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Un año después apareció en el campeonato de Hungría, y lo ganó.",
+   "sub": "*Un año* después|apareció en el|campeonato de|Hungría,|y *lo ganó*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Londres, cuarenta y ocho: oro. Helsinki, cincuenta y dos: otra vez.",
+   "sub": "Londres,|*cuarenta y ocho*:|*oro*. Helsinki,|*cincuenta y dos*:|*otra vez*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Todo lesionado tiene un lado bueno. Y cuando el otro se para, ese sigue trabajando.",
+   "sub": "Todo lesionado tiene|*un lado bueno*.|Y cuando el otro *se*|*para*, ese *sigue*|*trabajando*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Imagínate ver los dos lados en cada test, y no solo el que duele.",
+   "sub": "*Imagínate* ver *los dos*|*lados* en cada test,|y no solo *el que*|*duele*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH:1",
+   "sub": "*Deja* de imaginártelo.|Se llama *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "Síguenos, y no lo guardes en secreto. Y comenta asimetria: te damos gratis la calculadora de asimetría.",
+   "sub": "*Síguenos*,|y no lo guardes en|secreto.|Y comenta *ASIMETRIA*:|te damos gratis la|calculadora de|*asimetría*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "con",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Károly",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "ejército",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "Nadie",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "cuarenta",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "oro",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "cincuenta",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "otra",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "sigue",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "Imagínate",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "los",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "síguenos",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "ASIMETRIA",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ],
+ "gancho": "titular extremo",
+ "entrada": "imagínate",
+ "cierre": "secreto"
+}

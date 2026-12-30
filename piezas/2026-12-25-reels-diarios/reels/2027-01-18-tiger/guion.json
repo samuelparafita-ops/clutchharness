@@ -1,0 +1,332 @@
+{
+ "nombres": "Tiger Woods.",
+ "palabra": "DOLOR",
+ "anchoHerramienta": 850,
+ "silencio": "r6",
+ "capturas": {
+  "tool": "t-dolor.png",
+  "escala": "escala.png",
+  "aviso": "aviso.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, dark ambient guitar, deep sub pulse and glassy bells, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 94,
+  "tono": "C minor",
+  "segundos": 50
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Le mandan tres semanas de muletas. ¿Y qué hace? Se va a jugar el US Open.",
+   "sub": "Le mandan *tres*|*semanas* de muletas.|¿Y qué hace?|Se va a jugar el *US*|*Open*.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Tiger Woods, en dos mil ocho, tenía dos fracturas por estrés en la tibia, y el cruzado roto.",
+   "sub": "*Tiger Woods*,|en dos mil ocho,|tenía *dos fracturas*|por estrés en la|tibia, y *el cruzado*|roto.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Jugó noventa y un hoyos, y se doblaba de dolor.",
+   "sub": "Jugó *noventa y un*|*hoyos*, y se doblaba|*de dolor*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Ganó. Y ocho días después, al quirófano.",
+   "sub": "*Ganó*. Y ocho días|después,|*al quirófano*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "¿Su equipo lo sabía? Sí. ¿Y tú? ¿Sabes lo que se está callando tu paciente?",
+   "sub": "¿Su equipo *lo sabía*?|*Sí*. ¿Y tú?|¿Sabes lo que *se está*|*callando* tu paciente?",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "¿Te imaginas que lo marca después de cada sesión, y te salta un aviso si se pasa?",
+   "sub": "¿Te imaginas que lo|marca *después de cada*|*sesión*,|y te salta *un aviso*|si se pasa?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "CLUTCH:2",
+   "sub": "Eso es *justo*|lo que hace *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "¿Llevas a alguien así? Síguenos, y comenta dolor: te damos gratis la herramienta para seguir el dolor de tus pacientes.",
+   "sub": "¿Llevas a alguien|así? *Síguenos*,|y comenta *DOLOR*:|te damos gratis la|herramienta para|*seguir el dolor* de|tus pacientes.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "tres",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Tiger",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "Dos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "noventa",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "Ganó",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r6",
+   "",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r6",
+   "después",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r6",
+   "cada",
+   -0.05,
+   [
+    880,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r8",
+   "síguenos",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r8",
+   "DOLOR",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ],
+ "gancho": "pregunta",
+ "entrada": "te imaginas",
+ "cierre": "ficha"
+}

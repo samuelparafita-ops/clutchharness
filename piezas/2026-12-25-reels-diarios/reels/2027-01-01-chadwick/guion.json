@@ -1,0 +1,394 @@
+{
+ "nombres": "Florence Chadwick. California.",
+ "palabra": "ACCESO",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "evolucion": "evolucion.png",
+  "criterios": "criterios.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, foggy ambient pads, distant bell and soft wooden mallets, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 88,
+  "tono": "B minor",
+  "segundos": 58
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Se rindió a un paso de conseguirlo, porque no veía la orilla.",
+   "sub": "Se rindió a *un paso*|de conseguirlo,|porque *no veía* la|orilla.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Es California, en mil novecientos cincuenta y dos, y Florence Chadwick lleva casi dieciséis horas nadando.",
+   "sub": "Es California,|en mil novecientos|*cincuenta y dos*,|y *Florence Chadwick*|lleva *casi dieciséis*|*horas* nadando.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Hay niebla, hay frío, hay tiburones. Y delante, nada. Pide que la saquen.",
+   "sub": "Hay niebla,|hay frío,|hay *tiburones*.|Y delante,|*nada*. Pide que *la*|*saquen*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Y ya en la barca se entera de que le faltaba una milla, como mucho.",
+   "sub": "Y ya en la barca se|entera de que le|faltaba *una milla*,|como mucho.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Lo dijo ella: si hubiera visto tierra, quizá lo habría conseguido. Dos meses después volvió, y llegó.",
+   "sub": "Lo dijo ella:|si hubiera visto|*tierra*,|quizá lo habría|*conseguido*.|Dos meses después|volvió, y *llegó*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Así se abandona también un tratamiento. En la semana diez le sigue molestando, y no sabe cuánto le queda.",
+   "sub": "Así se abandona|también *un*|*tratamiento*.|En la *semana diez* le|sigue molestando,|y no sabe *cuánto le*|*queda*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Imagínate enseñarle la orilla: de dónde salió, dónde está hoy y qué le falta.",
+   "sub": "*Imagínate* enseñarle|*la orilla*:|de dónde salió,|dónde está *hoy* y *qué*|*le falta*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH:6",
+   "sub": "Se llama *Clutch*.|Y la hemos hecho|*para ti*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "Si acompañas a alguien en su recuperación, síguenos. Y comenta acceso: te damos treinta días gratis, para probarlo con tus pacientes.",
+   "sub": "Si acompañas a|alguien en su|recuperación,|*síguenos*.|Y comenta *ACCESO*:|te damos *treinta días*|gratis, para probarlo|*con tus pacientes*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "cincuenta",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "Florence",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "casi",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "tiburones",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "nada",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "una",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "tierra",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "conseguido",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "llegó",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "Imagínate",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "hoy",
+   -0.05,
+   [
+    880,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "qué",
+   -0.05,
+   [
+    1046,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "síguenos",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "ACCESO",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ],
+ "gancho": "misterio",
+ "entrada": "imagínate",
+ "cierre": "orilla"
+}

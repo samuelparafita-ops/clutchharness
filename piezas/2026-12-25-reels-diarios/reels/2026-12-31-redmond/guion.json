@@ -1,0 +1,383 @@
+{
+ "nombres": "Derek Redmond. Barcelona.",
+ "palabra": "INFORME",
+ "anchoHerramienta": 790,
+ "silencio": "r7",
+ "capturas": {
+  "ficha": "ficha.png",
+  "tool": "hoja.png",
+  "generar": "generar.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, melancholic felt piano and soft plucked harp, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 92,
+  "tono": "F minor",
+  "segundos": 52
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "En los resultados pone que no terminó. Y fue la carrera que puso a todo el estadio de pie.",
+   "sub": "En los resultados|pone que *no terminó*.|Y fue la carrera que|puso a *todo* el|estadio *de pie*.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "En Barcelona, en el noventa y dos, en la semifinal de cuatrocientos metros, a Derek Redmond se le rompe el isquio.",
+   "sub": "En Barcelona,|en el *noventa y dos*,|en la semifinal de|cuatrocientos metros,|a *Derek Redmond* se le|rompe *el isquio*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Se levanta y sigue, a la pata coja. Y entonces un hombre salta de la grada y aparta a los jueces.",
+   "sub": "Se levanta y sigue,|a la *pata coja*.|Y entonces *un hombre*|salta de la grada y|aparta a los jueces.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Era su padre. Llegaron juntos.",
+   "sub": "Era *su padre*.|Llegaron *juntos*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r5",
+   "voz": "Pero había mucho antes de esa carrera: ocho operaciones, y unos Juegos perdidos minuto y medio antes de salir.",
+   "sub": "Pero había mucho|antes de esa carrera:|*ocho operaciones*,|y unos Juegos|perdidos *minuto y*|*medio* antes de salir.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Todo eso también lo trae quien entra en tu consulta. Y muchas veces te lo cuenta en un minuto, mientras preparas la camilla.",
+   "sub": "*Todo eso* también lo|trae quien entra en|tu consulta.|Y muchas veces te lo|cuenta en *un minuto*,|mientras preparas la|camilla.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "¿Te gustaría tener su historia entera en la ficha? Y poder mandarla ordenada a quien la necesite: el médico, el club, o el siguiente compañero.",
+   "sub": "¿Te gustaría tener *su*|*historia entera* en la|ficha? Y poder|mandarla *ordenada* a|quien la necesite:|el médico,|el club,|o el siguiente|compañero.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH:9",
+   "sub": "Hartos de *Excel*|y *libretas*,|creamos *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "Síguenos si trabajas con deportistas. Y comenta informe: te damos gratis la plantilla de informe.",
+   "sub": "*Síguenos* si trabajas|con deportistas.|Y comenta *INFORME*:|te damos gratis la|*plantilla de informe*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "todo",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "noventa",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "Derek",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "pata",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "juntos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "ocho",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "minuto",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "todo",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "historia",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "ordenada",
+   -0.05,
+   [
+    880,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "síguenos",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "INFORME",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ],
+ "gancho": "contradicción",
+ "entrada": "te gustaría",
+ "cierre": "equipo"
+}

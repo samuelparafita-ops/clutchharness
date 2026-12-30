@@ -1,0 +1,394 @@
+{
+ "nombres": "Wilma Rudolph. Roma.",
+ "palabra": "CASA",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "tool": "t-adherencia.png",
+  "ses": "ses.png",
+  "prog": "prog.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, gospel soul organ, finger snaps and joyful bass, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 112,
+  "tono": "A major",
+  "segundos": 54
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Llevó un aparato en la pierna hasta los doce años. Con veinte, era la mujer más rápida del mundo.",
+   "sub": "Llevó *un aparato* en|la pierna hasta los|*doce años*.|Con *veinte*,|era la mujer *más*|*rápida* del mundo.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Wilma Rudolph había tenido la polio de niña.",
+   "sub": "*Wilma Rudolph* había|tenido *la polio* de|niña.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Cada semana, su madre la llevaba en autobús al hospital. Así durante dos años.",
+   "sub": "*Cada semana*,|su madre la llevaba|*en autobús* al|hospital.|Así durante *dos años*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Pero había más. En casa, su familia le daba masajes en la pierna cuatro veces al día.",
+   "sub": "Pero había más.|*En casa*,|su familia le daba|masajes en la pierna|*cuatro veces* al día.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Roma, mil novecientos sesenta: tres oros.",
+   "sub": "*Roma*, mil novecientos|*sesenta*:|*tres oros*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "Tú ves a tu paciente una hora a la semana. ¿Y las otras ciento sesenta y siete?",
+   "sub": "Tú ves a tu paciente|*una hora* a la semana.|¿Y las otras *ciento*|*sesenta y siete*?",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Ojalá supieras qué hace, y qué no, cuando no está contigo.",
+   "sub": "Ojalá supieras *qué*|*hace*, y *qué no*,|cuando *no está*|*contigo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH:10",
+   "sub": "Que *no se te escape*|nada.|Por eso existe *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta casa: te damos gratis la calculadora de adherencia.",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *CASA*:|te damos gratis la|calculadora de|*adherencia*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "doce",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Wilma",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "Cada",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "dos",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "Cuatro",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "Roma",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "sesenta",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "Tres",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "una",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "ciento",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "qué",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "síguenos",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "CASA",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ],
+ "gancho": "contradicción",
+ "entrada": "ojalá",
+ "cierre": "perfil"
+}

@@ -1,0 +1,385 @@
+{
+ "nombres": "Manteo Mitchell. Londres. Estados Unidos. Peroné.",
+ "palabra": "DOLOR",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "tool": "t-dolor.png",
+  "escala": "escala.png",
+  "aviso": "aviso.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, driving low toms and staccato synth bass, stadium tension, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 118,
+  "tono": "G minor",
+  "segundos": 64
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "En plena carrera oyó cómo se le rompía la pierna. Le quedaban doscientos metros. Y siguió.",
+   "sub": "En plena carrera oyó|cómo se le *rompía la*|*pierna*.|Le quedaban|*doscientos metros*.|Y *siguió*.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Era Londres, en dos mil doce. Manteo Mitchell corría el relevo de Estados Unidos, y a mitad de su vuelta se le parte el peroné.",
+   "sub": "Era Londres,|en dos mil doce.|*Manteo Mitchell*|corría el relevo de|*Estados Unidos*,|y a mitad de su|vuelta se le parte *el*|*peroné*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Si se para, su equipo está fuera. Así que aprieta los dientes y acaba la vuelta.",
+   "sub": "Si se para,|su equipo está *fuera*.|Así que aprieta los|dientes y *acaba la*|*vuelta*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Se clasifican, y al día siguiente el equipo gana la plata.",
+   "sub": "Se clasifican,|y al día siguiente el|equipo gana *la plata*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Lo que casi nadie cuenta es lo de antes. Unos días antes se había resbalado en unas escaleras, y no le dio importancia.",
+   "sub": "Lo que casi nadie|cuenta es lo de|antes. Unos días|antes se había|*resbalado* en unas|escaleras,|y no le dio|*importancia*.",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "¿Te suena? Eso que un atleta se calla porque es solo un golpe, y del que tú te enteras tarde.",
+   "sub": "¿Te suena?|Eso que un atleta *se*|*calla* porque es solo|*un golpe*,|y del que tú te|enteras *tarde*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "Ojalá te lo marcara ese mismo día, y a ti te saltara el aviso.",
+   "sub": "Ojalá te lo marcara|*ese mismo día*,|y a ti te saltara *el*|*aviso*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH:10",
+   "sub": "Que *no se te escape*|nada.|Por eso existe *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "Si eres fisio, preparador o readaptador, síguenos. Y comenta dolor: te damos gratis la herramienta para seguir el dolor de tus pacientes.",
+   "sub": "Si eres *fisio*,|*preparador* o|*readaptador*,|síguenos.|Y comenta *DOLOR*:|te damos gratis la|herramienta para|*seguir el dolor* de|tus pacientes.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "doscientos",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Manteo",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "Estados",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "fuera",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "acaba",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "Unos",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "unas",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "importancia",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "tarde",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "ese",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "síguenos",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "DOLOR",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ],
+ "gancho": "en plena acción",
+ "entrada": "ojalá",
+ "cierre": "perfil"
+}

@@ -1,0 +1,395 @@
+{
+ "nombres": "Nicolò Zaniolo. La Juventus. Italia.",
+ "palabra": "ASIMETRIA",
+ "anchoHerramienta": 850,
+ "silencio": "r7",
+ "capturas": {
+  "tool": "t-simetria.png",
+  "criterios": "criterios.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, moody trip hop drums, moonlit rhodes and low strings, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 98,
+  "tono": "F minor",
+  "segundos": 49
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "En enero se rompe la rodilla derecha. Se recupera, vuelve, y en septiembre, la izquierda.",
+   "sub": "En enero se rompe la|rodilla *derecha*.|Se recupera,|vuelve, y en|septiembre,|*la izquierda*.",
+   "pausa": 0.35
+  },
+  {
+   "k": "r2",
+   "voz": "Nicolò Zaniolo tenía veinte años cuando se rompió el cruzado, contra la Juventus.",
+   "sub": "*Nicolò Zaniolo* tenía|*veinte años* cuando se|rompió *el cruzado*,|contra la Juventus.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r3",
+   "voz": "Seis meses después ya estaba jugando.",
+   "sub": "*Seis meses* después ya|estaba *jugando*.",
+   "pausa": 0.4
+  },
+  {
+   "k": "r4",
+   "voz": "Dos meses más, partido con Italia, y la otra.",
+   "sub": "Dos meses más,|partido con *Italia*,|y *la otra*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "¿Por qué? Nadie lo sabe seguro. Pero la pregunta es buena: ¿quién miraba la sana?",
+   "sub": "¿Por qué?|*Nadie* lo sabe seguro.|Pero la pregunta es|buena: ¿quién miraba|*la sana*?",
+   "pausa": 0.45
+  },
+  {
+   "k": "r6",
+   "voz": "En una readaptación, la pierna sana trabaja, se cansa y también cambia.",
+   "sub": "En una readaptación,|la pierna sana|*trabaja*,|*se cansa* y *también*|*cambia*.",
+   "pausa": 0.5
+  },
+  {
+   "k": "r7",
+   "voz": "¿Te gustaría medir las dos cada vez, y tenerlas una al lado de la otra?",
+   "sub": "¿Te gustaría medir|*las dos* cada vez,|y tenerlas *una al*|*lado* de la otra?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "CLUTCH:2",
+   "sub": "Eso es *justo*|lo que hace *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r9",
+   "voz": "Si eres de los que miden, síguenos. Y comenta asimetria: te damos gratis la calculadora de asimetría.",
+   "sub": "Si eres de los que|miden, *síguenos*.|Y comenta *ASIMETRIA*:|te damos gratis la|calculadora de|*asimetría*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "derecha",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Nicolò",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "veinte",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "Seis",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "jugando",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "Italia",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "Nadie",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "trabaja",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "también",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "las",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r7",
+   "una",
+   -0.05,
+   [
+    880,
+    0.08
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.35,
+   [
+    0.5,
+    0.16
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.05,
+   [
+    0.6
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r9",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "síguenos",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r9",
+   "ASIMETRIA",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r9",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ],
+ "gancho": "cuenta atrás",
+ "entrada": "te gustaría",
+ "cierre": "prueba"
+}
