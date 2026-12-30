@@ -1,0 +1,8 @@
+// La silla vacía, el paciente esperando en la camilla y una nota que no ayuda
+const P={dur:8,tit:['Mañana tienes fiebre.'],caja:'¿Quién sigue con él?',tc:0,zc:100,tinte:'#2a0f14',alto:390,z:96,
+escena(t){sala('#c96a5e','#4a1c24',1600,'#6a2c33');plano(1.02);ventana(60,840,240,270,'#f3b8a0');
+ g.save();g.translate(860,880);g.fillStyle='#F6EEE8';g.beginPath();g.arc(0,0,80,0,7);g.fill();g.strokeStyle='#2a0f14';g.lineWidth=11;g.stroke();g.lineCap='round';g.lineWidth=9;g.beginPath();g.moveTo(0,0);g.lineTo(36*Math.sin(t*.4),-36*Math.cos(t*.4));g.stroke();g.lineWidth=6;g.beginPath();g.moveTo(0,0);g.lineTo(58*Math.sin(t*4.8),-58*Math.cos(t*4.8));g.stroke();g.restore();
+ camilla(300,1436,440,'#2E7D6B');const s=Math.sin(t*3);persona(270,1376,1,{r:{top:'#F2B544',pan:'#26323a',zap:'#fff',corto:1},piel:'#8A5A3E',cara:{piel:'#8A5A3E',pelo:'#17110E',pest:(t%2.4)<.14?1:0},...POSE.sentado(t),cab:[40+10*Math.sin(t*1.2),-297],pF:[[4,8],[150,14],[150+26*s,150]],pB:[[4,8],[138,22],[134-26*s,154]]});
+ // silla del fisio, girando sola
+ const gi=.5+.5*Math.sin(t*.9);g.fillStyle='#1c1216';g.fill(caja(738,1420,20,130,4));g.fill(caja(660,1545,176,20,10));forma(caja(652,1385,196,46,20),'#38434f',{tinta:6});g.save();g.translate(750,1290);g.scale(.45+.55*gi,1);forma(caja(-84,-96,168,170,34),'#46535f',{tinta:6});g.restore();
+ g.save();g.translate(800,1095+6*Math.sin(t*2));g.rotate(.06+.03*Math.sin(t*2.4));g.shadowColor='rgba(0,0,0,.45)';g.shadowBlur=30;g.shadowOffsetY=14;g.fillStyle='#FFE27A';g.fillRect(-180,-120,360,230);g.shadowColor='transparent';letra('Va bien.',-150,-34,TIT(62),'#4a3a08',1,'left');letra('Seguir igual.',-150,42,TIT(50),'#4a3a08',1,'left');g.restore()}};

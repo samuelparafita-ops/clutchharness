@@ -1,0 +1,282 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "ACCESO",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "ej0": "ej0.png",
+  "ej": "ej1.png",
+  "sesion": "app-sesion.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, frantic slot machine blips, breakbeat drums, squelchy bass, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 120,
+  "tono": "E minor",
+  "segundos": 45
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Tienes doscientos vídeos de ejercicios. Y nunca encuentras el que buscas.",
+   "sub": "Tienes|*doscientos vídeos*|de ejercicios.|Y nunca encuentras|*el que buscas*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Está en guardados. O en el carrete. O se lo mandaste a otro paciente, en marzo.",
+   "sub": "Está en *guardados*.|O en el carrete.|O se lo mandaste|a *otro paciente*,|en *marzo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Pasas tu cumpleaños, pasas una paella, y sale el vídeo. Pero es la otra pierna.",
+   "sub": "Pasas *tu cumpleaños*,|pasas *una paella*,|y sale el vídeo.|Pero|es *la otra pierna*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Y al final lo grabas otra vez. Ya son doscientos uno.",
+   "sub": "Y al final|*lo grabas otra vez*.|Ya son|*doscientos uno*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Imagínate escribir el nombre, que aparezca, y meterlo en la sesión.",
+   "sub": "Imagínate|*escribir el nombre*,|que aparezca,|y meterlo|en *la sesión*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:5",
+   "sub": "Lo queríamos|a *nuestra manera*.|Así nació *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "¿Cuántos tienes tú? Síguenos, y comenta acceso: te damos treinta días gratis.",
+   "sub": "¿Cuántos tienes *tú*?|*Síguenos*,|y comenta *ACCESO*:|te damos|*treinta días gratis*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "doscientos",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "guardados",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "otro",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "marzo",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "una",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "doscientos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "escribir",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "Síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "ACCESO",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

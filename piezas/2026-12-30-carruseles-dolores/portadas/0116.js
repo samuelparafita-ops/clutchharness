@@ -1,0 +1,8 @@
+// Llega vestido de partido y botando el balón; el fisio tiene la carpeta y una mala noticia
+const P={dur:8,tit:['«El sábado juego,','¿no?»'],caja:'Y le dices que no.',tc:0,tinte:'#0c2410',alto:470,
+escena(t){sala('#4d9a4f','#173f20',1600,'#235a2c');plano(1.02);for(let i=0;i<4;i++){forma(caja(40+i*260,850,225,520,14),i%2?'#2f7a49':'#37874f',{tinta:5});g.fillStyle='rgba(0,0,0,.25)';for(let j=0;j<4;j++)g.fillRect(90+i*260,890+j*20,120,7);g.beginPath();g.arc(235+i*260,1110,10,0,7);g.fill()}
+ const b=Math.abs(Math.sin(t*3.4)),y=1560-b*230,q=POSE.quieto(t*2);
+ persona(330,1240+6*Math.sin(t*6.8),1.02,{r:{top:'#FF5A3C',pan:'#fff',zap:'#FFD23F',corto:1},piel:'#8A5A3E',cara:{piel:'#8A5A3E',pelo:'#17110E',rizos:1,boca:2},...q,bF:[[4,-200],[70,-140],[128,-60+34*(1-b)]]});letra('9',318,1140,TIT(74),'#fff',.95);
+ g.save();g.translate(470,y);g.rotate(t*3);g.fillStyle='#fff';g.strokeStyle='#0c140e';g.lineWidth=7;g.beginPath();g.arc(0,0,44,0,7);g.fill();g.stroke();g.fillStyle='#1b211d';for(let i=0;i<5;i++){g.beginPath();g.arc(30*Math.cos(i*1.257),30*Math.sin(i*1.257),9,0,7);g.fill()}g.beginPath();g.arc(0,0,12,0,7);g.fill();g.restore();
+ persona(810,1240,1.05,{esp:1,r:{...FIS,top:'#22566b',raya:'#9fd6ea'},cara:{...CF,pest:(t%2.6)<.16?1:0},...q,cab:[22+7*Math.sin(t*2.4),-298],bF:[[4,-200],[40,-96],[104,-120]],bB:[[16,-200],[60,-96],[120,-120]]});
+ g.save();g.translate(692,1105);g.rotate(.1);forma(caja(-62,-90,124,170,8),'#FBF7EC',{tinta:5});g.fillStyle='#8d9aa5';g.fill(caja(-26,-102,52,22,6));tic(-36,-48,24,'#2E9E5B');tic(-36,-6,24,'#2E9E5B');equis(-36,40,26,'#E5311F',.8+.25*Math.sin(t*5));g.fillStyle='#9aa5b0';for(let i=0;i<3;i++)g.fillRect(-10,-52+i*43,58,9);g.restore()}};

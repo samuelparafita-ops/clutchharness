@@ -1,0 +1,274 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "INFORME",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "informe": "app-informe.png",
+  "ficha": "ficha.png",
+  "tool": "t-informe.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, urgent ticking hi-hats, nervous staccato cello, low brass hits, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 114,
+  "tono": "C minor",
+  "segundos": 49
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "El médico quiere un informe para mañana. Y tú tienes cuatro meses en una libreta.",
+   "sub": "El médico quiere|*un informe*|para mañana.|Y tú tienes|*cuatro meses*|en una libreta.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Pasas páginas. Aquí pone sesenta grados. ¿Sesenta de qué? ¿Y de qué pierna?",
+   "sub": "Pasas páginas.|Aquí pone|*sesenta grados*.|¿Sesenta *de qué*?|¿Y *de qué pierna*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Encuentras el test de noviembre. El de diciembre, no. Juras que lo hiciste.",
+   "sub": "Encuentras el test|de *noviembre*.|El de *diciembre*,|no. Juras|que *lo hiciste*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Y a las once de la noche escribes: evolución favorable. Que es lo que se pone cuando no encuentras el dato.",
+   "sub": "Y a las once|de la noche|escribes:|*evolución favorable*.|Que|es lo que se pone|cuando|*no encuentras el dato*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Lo suyo sería elegir las gráficas, añadir tu comentario y tenerlo hecho.",
+   "sub": "Lo suyo sería elegir|*las gráficas*,|añadir *tu comentario*|y *tenerlo hecho*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:9",
+   "sub": "Hartos de *Excel*|y *libretas*,|creamos *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "Síguenos, y comenta informe: te damos gratis la plantilla que lee un médico.",
+   "sub": "*Síguenos*,|y comenta *INFORME*:|te damos gratis|*la plantilla* que lee|un médico.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "cuatro",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "sesenta",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "noviembre",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "diciembre",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "evolución",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "las",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "tenerlo",
+   -0.05,
+   [
+    880,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "Síguenos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "INFORME",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

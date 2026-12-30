@@ -1,0 +1,253 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "DOLOR",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "evolucion": "app-dolor.png",
+  "tool": "t-dolor.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, warm lo-fi guitar, soft shaker, hopeful glockenspiel, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 90,
+  "tono": "G major",
+  "segundos": 50
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "No noto cambios. Te lo dice atándose los cordones. Hace un mes, no podía agacharse.",
+   "sub": "*No noto cambios*.|Te lo dice atándose|*los cordones*.|Hace un mes,|no podía *agacharse*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "No te está mintiendo. Es que mejorar poco a poco no se nota. Se nota lo que duele hoy.",
+   "sub": "No te está|mintiendo.|Es que mejorar|*poco a poco*|no se nota.|Se nota|*lo que duele hoy*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Llegó con un siete. Hoy está en un tres. Y eso lo sabes tú solo.",
+   "sub": "Llegó con *un siete*.|Hoy está en *un tres*.|Y eso lo sabes|*tú solo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Así que se va a casa pensando que esto no funciona.",
+   "sub": "Así que se va a casa|pensando que esto|*no funciona*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Gírale la pantalla. Que vea de dónde venía, y por dónde va.",
+   "sub": "Gírale *la pantalla*.|Que vea de dónde|*venía*,|y por dónde *va*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:7",
+   "sub": "Con *Clutch*,|lo ves|*de un vistazo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "¿Cuándo fue la última vez que se lo enseñaste? Síguenos, y comenta dolor: la herramienta es gratis.",
+   "sub": "¿Cuándo fue|la última vez|que *se lo enseñaste*?|*Síguenos*,|y comenta *DOLOR*:|la herramienta|es *gratis*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "los",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "agacharse",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "poco",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "venía",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "Síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "DOLOR",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "gratis",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "PAPELEO",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "inicio": "inicio.png",
+  "prog": "prog.png",
+  "tool": "t-papeleo.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, melancholic rhodes piano, night city ambience, slow trip hop beat, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 86,
+  "tono": "D minor",
+  "segundos": 49
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "La última hora de tu día no te la paga nadie.",
+   "sub": "*La última hora*|de tu día no te|la paga *nadie*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Se va el último paciente. Apagas la sala, y enciendes el portátil.",
+   "sub": "Se va el último|paciente.|*Apagas* la sala,|y enciendes|*el portátil*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Una sesión para mañana. Cuatro mensajes. Un informe. Y pasar al Excel lo que apuntaste en la mano.",
+   "sub": "Una sesión|para mañana.|Cuatro mensajes.|*Un informe*.|Y pasar al Excel|lo que apuntaste|*en la mano*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Una hora al día son veinte al mes. Eso son dos jornadas y media que nadie ve.",
+   "sub": "Una hora al día son|*veinte al mes*.|Eso son|*dos jornadas y media*|que nadie ve.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Lo suyo sería apuntarlo una vez, mientras lo tienes delante, y cerrar cuando cierras.",
+   "sub": "Lo suyo sería|apuntarlo *una vez*,|mientras lo tienes|delante,|y *cerrar* cuando|cierras.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:9",
+   "sub": "Hartos de *Excel*|y *libretas*,|creamos *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "¿A qué hora acabas de verdad? Síguenos, y comenta papeleo: te damos gratis la calculadora.",
+   "sub": "¿A qué hora acabas|*de verdad*?|*Síguenos*,|y comenta *PAPELEO*:|te damos gratis|*la calculadora*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "nadie",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Apagas",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "veinte",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "dos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "una",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "cerrar",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "Síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "PAPELEO",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ]
+ ]
+}

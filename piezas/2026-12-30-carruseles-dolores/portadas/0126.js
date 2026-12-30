@@ -1,0 +1,6 @@
+// Veinte caras en una pared y un foco que las recorre: una está en rojo
+const PI_=['#C98F6C','#8A5A3E','#E0AE8B','#A8694A','#F0C7A6'],PE=['#2b1d14','#17110E','#6b3a1e','#3b2b22','#a8683a'],TO=['#35B6A6','#F2B544','#5468B8','#D9739B','#6FA84F'];
+const P={dur:8,tit:['Tienes 20 pacientes','y diez minutos.'],caja:'¿A quién miras?',tc:0,tinte:'#0a0c12',alto:450,
+escena(t){tela('#262b38','#0c0e15');plano(1.0);const K=[[2,0],[4,2],[0,2],[3,1],[1,3],[3,1]],f=t/8*5.999,k=Math.min(5,Math.floor(f)),a=K[k],b=K[Math.min(5,k+1)],u=ss((f%1-.35)/.6),X=c=>140+c*200,Y=r=>930+r*195,fx=mix(X(a[0]),X(b[0]),u),fy=mix(Y(a[1]),Y(b[1]),u);
+ for(let r=0;r<4;r++)for(let c=0;c<5;c++){const i=r*5+c,x=X(c),y=Y(r),d=Math.hypot(x-fx,y-fy),malo=c==3&&r==1,l=cl(1.25-d/190),on=malo?Math.max(l,.45+.35*Math.sin(t*5)):l;g.save();g.fillStyle=malo?mc('#5a1a18','#E5311F',on):mc('#1a1e29','#4a5570',l);g.fill(caja(x-88,y-86,176,176,26));g.clip(caja(x-88,y-86,176,176,26));forma(caja(x-70,y+58,140,90,44),mc(TO[i%5],'#0c0e15',.6-.6*Math.max(l,malo?.7:0)),{tinta:4});cabeza(x-6,y+8,1.02,{piel:mc(PI_[(i*3+r)%5],'#0c0e15',.6-.6*Math.max(l,malo?.7:0)),pelo:PE[(i*2+r)%5],rizos:i%4==1,barba:i%5==3,pest:((t+i*.7)%3.1)<.14?1:0});g.restore();if(malo){g.strokeStyle='#FF6049';g.lineWidth=8;g.stroke(caja(x-88,y-86,176,176,26))}}
+ luz(fx,fy,230,'#FFF1CF',.34)}};

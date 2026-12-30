@@ -1,0 +1,284 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "CASA",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "wellness": "wellness.png",
+  "aviso": "app-atencion.png",
+  "tool": "t-adherencia.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, needy ringtone melody, plucky synth, romantic comedy piano, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 102,
+  "tono": "D major",
+  "segundos": 46
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Le escribes tú. Le recuerdas tú. Le insistes tú.",
+   "sub": "*Le escribes tú*.|Le recuerdas *tú*.|Le insistes *tú*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Parece una relación que va mal. Pero es tu paciente, y son tres series.",
+   "sub": "Parece *una relación*|que va mal.|Pero es *tu paciente*,|y son *tres series*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Lunes, ¿pudiste entrenar? Visto. Miércoles, ¿qué tal? Visto. Viernes: perdona, qué semana llevo.",
+   "sub": "Lunes,|¿pudiste entrenar?|*Visto*.|Miércoles,|¿qué tal?|*Visto*.|Viernes:|*perdona, qué*|*semana llevo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Multiplícalo por veinte. Y ese es tu segundo trabajo.",
+   "sub": "Multiplícalo|*por veinte*.|Y ese es|tu *segundo trabajo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "¿Y si tuviera un enlace suyo, contestara en un momento, y tú solo escribieras al que falta?",
+   "sub": "¿Y si tuviera|*un enlace* suyo,|contestara|en un momento,|y tú solo|escribieras|*al que falta*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:2",
+   "sub": "Eso es *justo*|lo que hace *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "Síguenos, y comenta casa: te damos gratis la calculadora para ver quién cumple, y quién no.",
+   "sub": "*Síguenos*,|y comenta *CASA*:|te damos gratis|la calculadora|para ver|*quién cumple*,|y quién no.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "una",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "tres",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "Visto",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "perdona",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "semana",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "por",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "segundo",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "Síguenos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "CASA",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "quién",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ]
+ ]
+}

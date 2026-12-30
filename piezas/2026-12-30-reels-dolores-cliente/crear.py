@@ -1,6 +1,6 @@
 # Crea la carpeta de cada reel (guion.json, reel.html y capturas). Desde esta carpeta: python3 crear.py [fecha-nombre ...] · no pisa un guion.json que ya exista
 import json,os,shutil,sys
-sys.path.insert(0,'motor')
+sys.path[:0]=['motor','.']
 from nueva import sub,efectos,ST,CAP
 FC=json.load(open('../2026-12-25-reels-diarios/frases-clutch.json'))['frases']
 # carpeta: palabra, capturas, frase de Clutch, instrumentos, bpm, tono, frases (la última, la de la app), cierre
@@ -76,6 +76,7 @@ R={
  "Imagínate que, al empezar el día, lo primero que vieras fuera *quién falta por contestar*."],
  "¿Quién lleva días *sin escribirte*? *Síguenos*, y comenta *acceso*: te damos *treinta días gratis*."),
 }
+from guiones import R2;R.update(R2)
 for d,(pal,cap,n,ins,bpm,tono,V,c) in R.items():
     D=f'reels/{d}/'
     if (sys.argv[1:] and d not in sys.argv[1:]) or os.path.exists(D+'guion.json'): continue

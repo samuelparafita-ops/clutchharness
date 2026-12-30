@@ -1,0 +1,261 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "ACCESO",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "inicio": "inicio.png",
+  "ficha": "ficha.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, horror movie strings turning into funky bass, dramatic hits, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 116,
+  "tono": "C minor",
+  "segundos": 46
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Alguien ha abierto tu Excel. Y le ha dado a guardar.",
+   "sub": "Alguien ha abierto|*tu Excel*.|Y le ha dado|a *guardar*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Solo quería mirar un teléfono. Pero ha escrito una ele en la fila doce.",
+   "sub": "Solo quería|*mirar un teléfono*.|Pero ha escrito|*una ele* en la fila|doce.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Y ahora la mitad de las celdas dicen almohadilla, almohadilla, almohadilla.",
+   "sub": "Y ahora la mitad|de las celdas dicen|*almohadilla*,|*almohadilla, almohadilla*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Preguntas en el grupo. Y nadie ha sido. Nunca ha sido nadie.",
+   "sub": "Preguntas|*en el grupo*.|Y *nadie ha sido*.|Nunca *ha sido nadie*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "¿Y si cada uno entrara con su usuario, y los datos no colgaran de una fórmula?",
+   "sub": "¿Y si cada uno|entrara|con *su usuario*,|y los datos|*no colgaran*|de una fórmula?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:3",
+   "sub": "Para eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "¿Quién fue en tu clínica? Síguenos, y etiquétalo. Comenta acceso, y tienes treinta días gratis.",
+   "sub": "¿Quién fue|*en tu clínica*?|*Síguenos*,|y etiquétalo.|Comenta *ACCESO*,|y tienes|*treinta días gratis*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "guardar",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "mirar",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "una",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "almohadilla",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "nadie",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "Síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "ACCESO",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

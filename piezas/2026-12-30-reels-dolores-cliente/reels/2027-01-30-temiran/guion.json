@@ -1,0 +1,265 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "VUELTA",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "criterios": "criterios.png",
+  "informe": "app-informe.png",
+  "tool": "t-vuelta.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, solemn low piano, courtroom tension strings, slow heavy drums, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 88,
+  "tono": "C minor",
+  "segundos": 48
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Se ha vuelto a lesionar. Y todos te miran a ti.",
+   "sub": "*Se ha vuelto*|*a lesionar*.|Y todos te miran|*a ti*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "El míster, la familia y él. Y la pregunta es la misma. ¿Pero no estaba bien?",
+   "sub": "El míster,|*la familia* y él.|Y la pregunta|es la misma.|¿Pero|*no estaba bien*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Tú hiciste los tests. Los pasó. Pero no apuntaste ni el día, ni el número.",
+   "sub": "Tú hiciste|*los tests*.|Los pasó.|Pero no apuntaste|*ni el día*,|ni *el número*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Una recaída puede pasar haciéndolo todo bien. Lo que duele es no poder enseñarlo.",
+   "sub": "Una recaída puede|pasar|*haciéndolo todo bien*.|Lo que duele es|*no poder enseñarlo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "¿Y si quedara escrito qué cumplía, quién lo marcó y qué día?",
+   "sub": "¿Y si quedara|escrito *qué cumplía*,|*quién* lo marcó|y *qué día*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:8",
+   "sub": "*Tú* pones el criterio.|*Clutch* te pone|los datos *delante*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "Síguenos, y comenta vuelta: te damos gratis la lista de criterios, para que lo tengas por escrito.",
+   "sub": "*Síguenos*,|y comenta *VUELTA*:|te damos gratis|la lista|de *criterios*,|para que lo tengas|*por escrito*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "los",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "haciéndolo",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "qué",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "quién",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "Síguenos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "VUELTA",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "criterios",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "por",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

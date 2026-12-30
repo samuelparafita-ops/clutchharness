@@ -1,0 +1,8 @@
+// Una hoja de cálculo que baja y baja, con el dolor escrito de cuatro maneras y una lupa buscando
+const F=[['Marta','7','rodilla'],['Luis','mejor','hombro'],['Aitor','3/10','isquio'],['Nuria','','tobillo'],['Pablo','igual','lumbar'],['Sara','5 (?)','cruzado'],['Iván','ver nota','rodilla'],['Elena','bien','cadera'],['Hugo','4-5','gemelo'],['Lucía','','hombro']];
+const P={dur:8,tit:['Tienes 23 pacientes','en un Excel.'],caja:'¿Quién va peor?',tc:0,tinte:'#0b2417',alto:450,
+escena(t){tela('#eef3f0','#d5e0da');plano(1.12,540,1100,-.035);const h=108,off=(t*150+60*Math.sin(t*1.6))%(h*10),X=[-60,70,430,760,1140];
+ for(let i=-2;i<24;i++){const y=760+i*h-off%(h*10),k=((i%10)+10)%10,f=F[k];if(y<560||y>1800)continue;g.fillStyle=i%2?'#ffffff':'#f3f7f5';g.fillRect(-60,y,1260,h);g.fillStyle='#dfe8e3';g.fillRect(-60,y,130,h);letra(String(k+2),5,y+68,MONO(34),'#7c8d84');f.forEach((s,j)=>letra(s,X[j+1]+26,y+70,j==1?TIT(46):SEMI(42),j==1?'#D5301F':'#22332a',1,'left'));g.fillStyle='#b9c9c0';g.fillRect(-60,y,1260,3)}
+ for(const x of X){g.fillStyle='#b9c9c0';g.fillRect(x,500,3,1400)}
+ const lx=600+150*Math.sin(t*1.1),ly=1230+170*Math.sin(t*1.7+1);g.save();g.strokeStyle='#1F7244';g.lineWidth=9;g.strokeRect(433,1190+h*Math.round(Math.sin(t*1.7)*1.4)-off%h,327,h);g.restore();
+ g.save();g.shadowColor='rgba(0,0,0,.45)';g.shadowBlur=40;g.shadowOffsetY=20;g.lineCap='round';g.strokeStyle='#2b2f33';g.lineWidth=44;g.beginPath();g.moveTo(lx+120,ly+120);g.lineTo(lx+250,ly+250);g.stroke();g.strokeStyle='#FF6049';g.lineWidth=26;g.beginPath();g.arc(lx,ly,160,0,7);g.stroke();g.restore();g.fillStyle='rgba(255,255,255,.22)';g.beginPath();g.arc(lx,ly,148,0,7);g.fill()}};
