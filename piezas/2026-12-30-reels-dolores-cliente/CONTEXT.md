@@ -30,5 +30,6 @@ lleva_video: sí
 
 ## Para Samu
 - Estado: borrador, para tu revisión cuando Fabián dé su ok.
-- Falta decidir si estos reels sustituyen a los diarios de deportistas o se suman.
+- Decidido por Fabián (30-12): el contenido de Instagram hasta el 31-01 se rehace sobre estos dolores y sustituye al de deportistas.
+- El primer gancho («Has ordenado una columna del Excel») no le gustó. El publicado abre con «A este paciente le duele la rodilla un ocho. Y tu Excel dice que no le duele nada».
 - El vídeo no lleva el rótulo de IA: hay que activar la etiqueta al subirlo.

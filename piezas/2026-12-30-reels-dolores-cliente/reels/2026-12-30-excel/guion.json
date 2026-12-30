@@ -15,14 +15,14 @@
  "frases": [
   {
    "k": "r1",
-   "voz": "Has ordenado una columna del Excel. Y ahora el dolor de un paciente lo tiene otro.",
-   "sub": "Has ordenado|*una columna*|del Excel.|Y ahora *el dolor*|de un paciente|lo tiene *otro*.",
+   "voz": "A este paciente le duele la rodilla un ocho. Y tu Excel dice que no le duele nada.",
+   "sub": "A este paciente|le duele *la rodilla*|*un ocho*.|Y tu *Excel* dice|que no le duele|*nada*.",
    "pausa": 0.42
   },
   {
    "k": "r2",
-   "voz": "El de la rodilla sale con un cero. Y el que ya estaba de alta, con un ocho.",
-   "sub": "El de la rodilla|sale con *un cero*.|Y el que ya estaba|de alta,|con *un ocho*.",
+   "voz": "Has ordenado una columna, y ahora el dolor de cada uno lo tiene otro.",
+   "sub": "Has ordenado|*una columna*,|y ahora *el dolor*|de cada uno|lo tiene *otro*.",
    "pausa": 0.42
   },
   {
@@ -70,26 +70,6 @@
    -0.12,
    [
     0.5
-   ]
-  ],
-  [
-   "pop",
-   "r1",
-   "una",
-   -0.04,
-   [
-    300,
-    0.13
-   ]
-  ],
-  [
-   "pop",
-   "r1",
-   "otro",
-   -0.04,
-   [
-    420,
-    0.13
    ]
   ],
   [
@@ -352,17 +332,6 @@
   ],
   [
    "tic",
-   "r1",
-   "ordenado",
-   0,
-   [
-    0.1
-   ],
-   6,
-   0.09
-  ],
-  [
-   "tic",
    "r3",
    "deshacer",
    0.1,
@@ -371,6 +340,56 @@
    ],
    5,
    0.16
+  ],
+  [
+   "pop",
+   "r1",
+   "ocho",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "Excel",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "nada",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "otro",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "tic",
+   "r2",
+   "ordenado",
+   0,
+   [
+    0.1
+   ],
+   6,
+   0.09
   ]
  ]
 }
