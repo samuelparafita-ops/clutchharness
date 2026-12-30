@@ -125,18 +125,21 @@ N: Estimaciones Kaplan-Meier: 3,3 % a 60 días, 6,3 % al año (4,2 a 9,5), 13,9 
 
 ### 2026-12-30 | Fútbol | Recurso: los 8 criterios del isquio | El dedo | VUELTA
 X: enlace
-I: ANTES DE DEJARLE VOLVER, *APRIETA EL ISQUIO CON EL DEDO* | 8 | criterios de vuelta para un isquio
-Antes de que vuelva a jugar, apriétale con el dedo donde se rompió el isquio.
+I: YA JUEGA. PERO, *¿ESPRINTA COMO ANTES?* | 8 | criterios de vuelta para un isquio
+Ha vuelto del isquio, ya juega y en los datos del partido corre lo de siempre. Yo todavía no lo daría por recuperado.
 
-Parece poca cosa, con todo lo que se puede medir hoy. Pero en un estudio con 64 deportistas que acababan de volver, los que todavía notaban molestia al palpar un punto concreto tuvieron casi 4 veces más probabilidades de recaer (De Vos et al., 2014).
+En septiembre se publicó un trabajo con 87 futbolistas de tres equipos de LaLiga que se habían lesionado el isquio. Compararon sus partidos de antes y de después (Moreno-Pérez et al.).
 
-Ese es uno de los 83 criterios de vuelta a jugar que he reunido en una herramienta gratis, repartidos en 8 lesiones: isquio, cruzado, aductor, cuádriceps, gemelo, Aquiles, tobillo y hombro.
+Con los umbrales de velocidad de siempre, los mismos para todos, parecían recuperarse pronto. Cuando midieron a cada uno contra su propia velocidad máxima, la cosa cambió: en los cinco primeros partidos hacían entre un 20 y un 50 % menos de carrera rápida que antes de lesionarse. Entre el sexto y el décimo todavía les faltaba entre un 10 y un 30 %.
 
+No sabemos si no podían, no se atrevían o el partido no se lo pidió, y el estudio tampoco miró las recaídas. Pero a mí me basta para no quedarme solo con los metros totales.
+
+Esprintar varias veces sin dolor es uno de los 83 criterios de vuelta a jugar que he reunido en una herramienta gratis, para 8 lesiones: isquio, cruzado, aductor, cuádriceps, gemelo, Aquiles, tobillo y hombro.
 C: Aquí la tienes, sin registro:
-P: Eliges la lesión y marcas lo que cumple, lo que no y lo que aún no has medido. En el isquio son 8, y entran también esprintar y frenar varias veces sin dolor o que él mismo se sienta preparado. Ninguno decide por sí solo, y al lado de cada uno pone de dónde sale.\n\nLa lista te resuelve un jugador y un día. Lo difícil llega cuando llevas a quince, cada uno en una fase, y alguien te pregunta quién dijo que ese isquio ya podía esprintar.\n\nPor eso estoy construyendo Clutch: los criterios, en la ficha de cada deportista, junto a sus tests, su dolor y su carga.\n\n¿Quieres probarlo con los tuyos? Escribe «ISQUIOS» en comentarios y te envío 30 días gratis 👇
+P: Eliges la lesión y marcas lo que cumple, lo que no y lo que aún no has medido. Ninguno decide por sí solo, y al lado de cada uno pone de dónde sale.\n\nLa lista te resuelve un jugador y un día. Lo difícil llega cuando llevas a quince, cada uno en una fase, y alguien te pregunta quién dijo que ese isquio ya podía esprintar.\n\nPor eso estoy construyendo Clutch: los criterios, en la ficha de cada deportista, junto a sus tests, su dolor y su carga.\n\n¿Quieres probarlo con los tuyos? Escribe «ISQUIOS» en comentarios y te envío 30 días gratis 👇
 M: ¡Hola! 👋 Gracias por comentar. Aquí tienes tus 30 días gratis de Clutch: https://clutch-acceso.vercel.app\n\n¿Tienes ahora a alguien con el isquio? Empieza por su ficha y me cuentas qué tal 💪
-F: https://repub.eur.nl/pub/57440 · https://bjsm.bmj.com/content/51/22/1583 · https://clutch-herramientas.vercel.app/vuelta
-N: Pedido por Fabián el 30-12: isquios, con herramienta e hilando con Clutch. «Casi 4 veces» son probabilidades (odds) y se midió justo después de volver. Una revisión de 2016 no encontró ningún criterio validado. Imagen propia con la captura de Fabián: imagenes/isquios/isquios.html (no usar exportar.js ese día).
+F: https://doi.org/10.5114/biolsport.2027.164649 · https://clutch-herramientas.vercel.app/vuelta
+N: Fabián pidió un estudio más reciente que De Vos 2014. Moreno-Pérez et al., Biology of Sport, publicado en línea el 15-09-2026 (número de enero de 2027). 87 jugadores de tres equipos de LaLiga, cinco temporadas; 67 lesiones (77 %) del bíceps femoral. Los porcentajes son de distancia por encima de umbrales relativos a la velocidad máxima, ajustada al tiempo jugado. No midió recaídas ni la causa. Imagen propia con la captura de Fabián: imagenes/isquios/isquios.html (no usar exportar.js ese día).
 
 ### 2026-12-31 | Fútbol | App: quién llega cargado | La pantalla del jueves | ACCESO
 X: palabra
