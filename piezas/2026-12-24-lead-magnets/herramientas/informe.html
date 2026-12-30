@@ -1,0 +1,58 @@
+<!--{"nombre":"Informe para el médico",
+"desc":"Rellena los tests, el dolor y la fase de tu paciente y descarga un informe de una página en PDF. Gratis y sin registro.",
+"h1":"El médico no lee tu Excel",
+"intro":"Rellena los datos de tu paciente y sale un informe de una página, claro y listo para guardar en PDF.",
+"cta":"El informe, con las gráficas ya hechas.",
+"cta_p":"En Clutch eliges al atleta, marcas las gráficas que quieres incluir y añades tu comentario. Los datos ya están en su ficha.",
+"img":"app-informe","alt":"Pantalla para generar un informe en Clutch: se elige el atleta y las gráficas","pie_img":"La pantalla para generar un informe en la app."}-->
+<section class="c" aria-label="Datos del informe">
+<h2>Datos del informe</h2>
+<p class="s m" id="aviso">Datos de ejemplo. Escribe encima los de tu paciente.</p>
+<div class="k2"><label>Paciente (iniciales o código)<input data-k="pac" maxlength="40" autocomplete="off"></label><label>Lesión u operación<input data-k="les" maxlength="60" autocomplete="off"></label></div>
+<div class="k2"><label>Fecha de la lesión u operación<input data-k="fec" type="date"></label><label>Fase actual<input data-k="fase" maxlength="60" autocomplete="off"></label></div>
+<div class="k2"><label>Dolor al empezar (0-10)<input class="num" data-k="d0" inputmode="decimal"></label><label>Dolor ahora (0-10)<input class="num" data-k="d1" inputmode="decimal"></label></div>
+<h3 style="margin-top:20px">Tests</h3><div id="tests"></div><button id="mas">Añadir test</button>
+<div style="margin-top:20px"><label>Qué hace ya<textarea data-k="ya" maxlength="400"></textarea></label></div>
+<div style="margin-top:12px"><label>Qué le falta<textarea data-k="falta" maxlength="400"></textarea></label></div>
+<div style="margin-top:12px"><label>Tu pregunta para el médico<textarea data-k="preg" maxlength="300"></textarea></label></div>
+<div class="k2" style="margin-top:12px"><label>Tu nombre<input data-k="yo" maxlength="60" autocomplete="name"></label><label>Nº de colegiado o contacto<input data-k="col" maxlength="60" autocomplete="off" placeholder="Opcional"></label></div>
+<div class="f"><button id="vaciar"></button><a class="b" id="ver" href="#resultado">Ver informe</a></div></section>
+<!--RESULTADO-->
+<section class="c" aria-label="Informe"><div class="f" style="margin-bottom:14px"><button class="b" id="pdf">Guardar en PDF</button><button id="copiar">Copiar como texto</button><span class="s" id="cop" role="status"></span></div>
+<div id="hoja" class="hoja"></div>
+<p class="s m" style="margin:14px 0 0">«Guardar en PDF» abre la ventana de imprimir: elige «Guardar como PDF». Los datos no salen de tu navegador y se borran al cerrar la página.</p></section>
+<style>.hoja{background:#fff;color:#111;border-radius:6px;padding:clamp(18px,3vw,30px);font-size:14px;line-height:1.45;overflow-wrap:anywhere}.hoja h2{font-size:22px;margin:0 0 2px}.hoja h3{font-size:14px;margin:16px 0 4px;border-bottom:1px solid #bbb;padding-bottom:3px}.hoja p{margin:0;white-space:pre-line;max-width:none}.hoja table{font-size:14px}.hoja th,.hoja td{padding:5px 4px;border-color:#ddd;color:#111}.hoja .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}.hoja .g3 b{display:block;font-size:20px;line-height:1.2}.hoja small{color:#555;font-size:12px}.papel{display:none}
+@media print{@page{size:A4;margin:16mm}.papel{display:block!important;padding:0;border-radius:0;font-size:12pt}}</style>
+<!--PIE-->
+<p class="s m"><b style="color:#fff">El porcentaje.</b> Lado lesionado ÷ lado sano × 100. En los tests donde menos es mejor, como los de tiempo, se invierte.</p>
+<p class="s m"><b style="color:#fff">Que se lea entero.</b> Una página, tres o cuatro tests y una sola pregunta concreta. Lo demás, si te lo pide.</p>
+<p class="s m"><b style="color:#fff">Datos de salud.</b> Usa iniciales o un código y envíalo por un canal seguro, con el permiso de tu paciente. Aquí no guardamos nada.</p>
+<!--PAPEL--><div class="hoja papel" id="papel"></div>
+<script>
+const Tt=(n='',l='',s='',u='',i=false)=>({n,l,s,u,i});
+const ejemplo=()=>{const d=new Date();d.setDate(d.getDate()-168);return{pac:'M. G.',les:'Reconstrucción de LCA, rodilla derecha',fec:d.toLocaleDateString('sv-SE'),fase:'Fase 4 de 6: vuelta al campo',d0:'6',d1:'1',t:[Tt('Fuerza de cuádriceps','182','210','N·m'),Tt('Fuerza de isquios','118','124','N·m'),Tt('Salto a una pierna','141','158','cm')],
+ ya:'Carrera continua de 30 minutos sin dolor. Cambios de dirección al 70 %.',falta:'Fuerza de cuádriceps y salto a una pierna por encima del 90 %. Entrenamiento con contacto.',preg:'¿Ves algún motivo para no empezar el trabajo con contacto cuando llegue al 90 %?',yo:'Tu nombre, fisioterapeuta',col:''}};
+const vacio=()=>({pac:'',les:'',fec:'',fase:'',d0:'',d1:'',t:[Tt(),Tt()],ya:'',falta:'',preg:'',yo:S.yo==='Tu nombre, fisioterapeuta'?'':S.yo,col:S.col});
+let txt='';const pcT=t=>{const l=num(t.l),s=num(t.s);return l>0&&s>0?Math.floor((t.i?s/l:l/s)*100+1e-9):null};
+const fe=s=>s.split('-').reverse().join('/');
+function out(){document.querySelectorAll('[data-k=d0],[data-k=d1]').forEach(x=>revisa(x,v=>v!==null&&v<=10));document.querySelectorAll('[data-t=l],[data-t=s]').forEach(x=>revisa(x,v=>v>0));
+ const q=k=>S[k].trim(),dl=k=>{const v=num(S[k]);return v!==null&&v<=10?v:null},d0=dl('d0'),d1=dl('d1'),T=S.t.filter(t=>t.n.trim()&&(t.l||t.s));
+ const sem=S.fec?Math.floor((Date.now()-new Date(S.fec+'T00:00'))/6048e5):null,okS=sem!==null&&sem>=0&&sem<2000;
+ const algo=T.length||['pac','les','fase','ya','falta','preg'].some(q)||d1!==null;$('pdf').disabled=$('copiar').disabled=!algo;
+ const sec=(h,v)=>v?`<h3>${h}</h3><p>${esc(v)}</p>`:'';
+ const H=algo?`<h2>${esc(q('pac')||'Paciente')}</h2><p>${esc(q('les'))}</p><small>Informe de seguimiento · ${hoy()}</small>
+ <div class="g3">${okS?`<div><small>Tiempo</small><b>${sem} ${sem===1?'semana':'semanas'}</b><small>desde el ${fe(S.fec)}</small></div>`:''}${d1!==null?`<div><small>Dolor</small><b>${d0!==null?es(d0)+' → ':''}${es(d1)}</b><small>de 0 a 10</small></div>`:''}${q('fase')?`<div><small>Fase</small><b style="font-size:15px">${esc(q('fase'))}</b></div>`:''}</div>
+ ${T.length?`<h3>Tests</h3><table><tr><th scope="col">Test</th><th scope="col">Lesionado</th><th scope="col">Sano</th><th scope="col">%</th></tr>${T.map(t=>{const p=pcT(t);return`<tr><td>${esc(t.n)}</td><td>${esc(t.l||'–')} ${esc(t.u)}</td><td>${esc(t.s||'–')} ${esc(t.u)}</td><td><b>${p===null?'–':p+'\u202f%'}</b></td></tr>`}).join('')}</table>`:''}
+ ${sec('Qué hace ya',q('ya'))}${sec('Qué le falta',q('falta'))}${sec('Pregunta',q('preg'))}
+ ${q('yo')||q('col')?`<p style="margin-top:20px"><b>${esc(q('yo'))}</b>${q('col')?`\n${esc(q('col'))}`:''}</p>`:''}`:'<p>Aquí saldrá el informe a medida que escribas.</p>';
+ $('hoja').innerHTML=H;$('papel').innerHTML=H;
+ txt=[`Informe de seguimiento · ${q('pac')||'Paciente'} · ${hoy()}`,q('les'),okS?`${sem} ${sem===1?'semana':'semanas'} desde el ${fe(S.fec)}.`:'',q('fase')?`Fase: ${q('fase')}.`:'',d1!==null?`Dolor: ${d0!==null?`de ${es(d0)} a ${es(d1)}`:es(d1)}, sobre 10.`:'',T.length?'\nTests (lesionado / sano):\n'+T.map(t=>`- ${t.n}: ${t.l||'–'} / ${t.s||'–'} ${t.u}${pcT(t)===null?'':` (${pcT(t)} %)`}`).join('\n'):'',q('ya')?`\nQué hace ya:\n${q('ya')}`:'',q('falta')?`\nQué le falta:\n${q('falta')}`:'',q('preg')?`\nPregunta:\n${q('preg')}`:'',q('yo')?`\n${q('yo')}${q('col')?' · '+q('col'):''}`:''].filter(Boolean).join('\n')}
+function draw(){document.querySelectorAll('[data-k]').forEach(x=>x.value=S[x.dataset.k]);$('mas').disabled=S.t.length>=8;
+ $('tests').innerHTML=S.t.map((t,i)=>`<div class="t"><label>Test ${i+1}<input id="n${i}" data-i="${i}" data-t="n" maxlength="50" autocomplete="off" value="${esc(t.n)}" placeholder="Nombre del test"></label><div class="k3" style="margin:10px 0 0"><label>Lesionado<input class="num" data-i="${i}" data-t="l" inputmode="decimal" value="${esc(t.l)}"></label><label>Sano<input class="num" data-i="${i}" data-t="s" inputmode="decimal" value="${esc(t.s)}"></label><label>Unidad<input data-i="${i}" data-t="u" maxlength="8" value="${esc(t.u)}"></label></div><div class="f" style="margin-top:10px"><label class="f" style="flex-wrap:nowrap"><input type="checkbox" data-i="${i}" data-t="i" ${t.i?'checked':''} style="width:20px;min-height:20px;margin:0;accent-color:var(--a)">Menos es mejor</label><button class="x" data-q="${i}" style="margin-left:auto">Quitar</button></div></div>`).join('');out()}
+$('tests').oninput=e=>{const d=e.target.dataset;S.t[d.i][d.t]=d.t==='i'?e.target.checked:e.target.value;out()};
+$('tests').onclick=e=>{const q=e.target.dataset.q;if(q!==undefined){S.t.splice(+q,1);draw()}};
+document.querySelectorAll('[data-k]').forEach(x=>x.oninput=()=>{S[x.dataset.k]=x.value;out()});
+$('mas').onclick=()=>{S.t.push(Tt());draw();$('n'+(S.t.length-1)).focus()};
+$('pdf').onclick=()=>{const t=document.title;document.title='Informe '+(S.pac.trim()||'paciente');print();document.title=t};
+copiar('copiar',()=>txt,'cop');ini(ejemplo,vacio,draw);
+</script>

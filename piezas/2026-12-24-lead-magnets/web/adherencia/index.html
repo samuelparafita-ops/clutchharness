@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Calculadora de adherencia · Clutch</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Marca las sesiones que tu paciente ha hecho y las que no. Verás su porcentaje y qué día falla. Gratis y sin registro.">
+<link rel="icon" href="/icono.png"><link rel="apple-touch-icon" href="/icono.png"><link rel="canonical" href="https://clutch-herramientas.vercel.app/adherencia">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Clutch">
+<meta property="og:title" content="Calculadora de adherencia"><meta property="og:description" content="Marca las sesiones que tu paciente ha hecho y las que no. Verás su porcentaje y qué día falla. Gratis y sin registro."><meta property="og:url" content="https://clutch-herramientas.vercel.app/adherencia">
+<meta property="og:image" content="https://clutch-herramientas.vercel.app/previas/adherencia.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,800&family=JetBrains+Mono:wght@700&display=swap">
+<link rel="stylesheet" href="/base.css"></head><body>
+<header><a href="/" aria-label="Todas las herramientas de Clutch"><img src="/logo.webp" alt="Clutch"></a>
+<h1>El plan es bueno. ¿Lo está haciendo?</h1><p class="m">Marca en el calendario las sesiones hechas y las que se saltó. Verás el porcentaje, si va a más o a menos y qué día falla.</p></header>
+<main><div class="g"><div>
+<section class="c" aria-label="Calendario">
+<h2>Sus últimas semanas</h2>
+<p class="s m" id="aviso">Datos de ejemplo. Vacíalos y marca los de tu paciente.</p>
+<div class="k2"><label>Iniciales o código<input id="quien" maxlength="30" autocomplete="off" placeholder="Opcional"></label><label>Tu objetivo (%)<input class="num" id="obj" inputmode="numeric"></label></div>
+<p class="s">Toca un día para cambiarlo: <b class="ok">✓ hecha</b>, <b class="no">✕ saltada</b> o vacío, sin sesión.</p>
+<div id="cal"></div>
+<div class="f" style="margin-top:14px"><button id="mas">Añadir semana</button><button id="menos" class="x">Quitar la última</button><button id="vaciar"></button><a class="b" id="ver" href="#resultado">Ver resultado</a></div></section>
+</div><div class="r" id="resultado">
+<section class="c" aria-label="Resultado"><div id="res" aria-live="polite"></div></section>
+<section class="c"><h2>Mensaje para tu paciente</h2><pre id="msg" tabindex="0"></pre><button class="b" id="copiar">Copiar mensaje</button> <span class="s" id="cop" role="status"></span>
+<p class="s m" style="margin:12px 0 0">Los datos no salen de tu navegador. Al cerrar la página, se borran.</p></section>
+</div></div>
+<section class="c cta"><div><h2>Sin preguntarle «¿lo has hecho?».</h2><p>En Clutch el paciente contesta desde un enlace al acabar cada sesión: esfuerzo, minutos y dolor. Si la adherencia baja, te avisa.</p>
+<a class="b prueba" href="https://wa.link/xaqfqd" target="_blank" rel="noopener">Pide tu prueba gratis</a>
+<p class="s" style="margin:12px 0 0">Lanzamiento esperado: 21 de enero de 2027. Te contestamos por WhatsApp.</p></div>
+<figure><img src="/app-atencion.webp" alt="Avisos de Clutch, con un aviso de adherencia baja en tres atletas" loading="lazy"><figcaption>Los avisos de la app, con datos de ejemplo.</figcaption></figure></section></main>
+<footer><h2>Cómo leer el resultado</h2><div class="e3">
+<p class="s m"><b style="color:#fff">El cálculo.</b> Sesiones hechas ÷ sesiones previstas × 100. Los días vacíos no cuentan.</p>
+<p class="s m"><b style="color:#fff">El objetivo.</b> El 80 % es un punto de partida nuestro, no un corte de un estudio. Cámbialo según el paciente y la fase.</p>
+<p class="s m"><b style="color:#fff">Lo que no te dice.</b> Cuenta sesiones, no cómo las hizo. Si falla siempre el mismo día, prueba a mover la sesión antes de insistirle.</p>
+</div>
+<div class="mas"><a class="b" href="/">Ver otras herramientas</a></div></footer>
+<script src="/base.js"></script><script>{
+const D=['L','M','X','J','V','S','D'],DN=['los lunes','los martes','los miércoles','los jueves','los viernes','los sábados','los domingos'],DL=['lunes','martes','miércoles','jueves','viernes','sábado','domingo'];
+const w=s=>[...s];// h = hecha, f = saltada, . = sin sesión
+const ejemplo=()=>({quien:'',obj:'80',t:[w('h.h.h..'),w('h.h.f..'),w('h.h.f..'),w('h.f.f..')]}),vacio=()=>({quien:'',obj:S.obj,t:Array.from({length:4},()=>w('.......'))});
+const ct=A=>{const h=A.filter(x=>x==='h').length,p=h+A.filter(x=>x==='f').length;return{h,p,v:p?h/p*100:null}};
+function out(){revisa($('obj'),v=>v>0&&v<=100);const o=num(S.obj),O=o>0&&o<=100?o:80,T=ct(S.t.flat());$('copiar').disabled=!T.p;
+ if(!T.p){$('res').innerHTML='<h2>Aún no hay resultado</h2><p class="m">Toca los días que tenía sesión. Una vez, hecha. Otra vez, saltada.</p>';$('msg').textContent='Marca sus sesiones para ver el mensaje.';return}
+ const X=S.t.map(ct),B=D.map((_,i)=>({i,...ct(S.t.map(s=>s[i]))})),f=T.p-T.h,peor=B.filter(b=>b.p-b.h>=2).sort((a,b)=>(b.p-b.h)-(a.p-a.h)||a.v-b.v)[0];
+ const C=X.filter(x=>x.p),m=Math.floor(C.length/2),su=A=>{const p=A.reduce((s,x)=>s+x.p,0);return A.reduce((s,x)=>s+x.h,0)/p*100},ten=m?su(C.slice(-m))-su(C.slice(0,m)):0;
+ const k=T.v>=O?'ok':T.v>=O-20?'mid':'no',col=v=>v>=O?'ok':v>=O-20?'mid':'no';
+ $('res').innerHTML=`<h2>${T.v>=O?'Cumple tu objetivo':'Por debajo de tu objetivo'}</h2><div class="n big ${k}">${es(Math.floor(T.v),0)} %</div><p>Ha hecho ${T.h} de ${T.p} sesiones.${ten<=-10?' Y va a menos.':ten>=10?' Y va a más.':''}</p>
+ <h3 style="margin-top:18px">Semana a semana</h3>${X.map((x,i)=>x.p?`<div class="row"><div class="f"><span>Semana ${i+1}</span><b class="n ${col(x.v)}">${x.h}/${x.p}</b></div><div class="bar"><i style="width:${x.v}%;background:var(--${col(x.v)})"></i></div></div>`:'').join('')}
+ ${peor?`<div class="al"><b>Falla ${DN[peor.i]}</b>Se ha saltado ${peor.p-peor.h} de ${peor.p}. Prueba a mover esa sesión a otro día.</div>`:f?`<p class="s m" style="margin-top:12px">Los fallos están repartidos, no hay un día claro.</p>`:''}`;
+ $('msg').textContent=`Hola${S.quien.trim()?', '+S.quien.trim():''}. He mirado tus últimas semanas: has hecho ${T.h} de ${T.p} sesiones.
+
+${!f?'No has fallado ni una. Así se nota el trabajo.':T.v>=O?'Muy bien, estás cumpliendo.':'Sé que no siempre es fácil encontrar el hueco.'}${peor?`\n\nVeo que la del ${DL[peor.i]} es la que más se te escapa. ¿La movemos a otro día o la hacemos más corta?`:f&&T.v<O?'\n\n¿Qué te lo está poniendo difícil: el tiempo, el dolor o los ejercicios? Lo ajustamos.':''}`}
+const sig={'.':'h',h:'f',f:'.'},tx={'.':'',h:'✓',f:'✕'},nm={'.':'sin sesión',h:'hecha',f:'saltada'};
+const pinta=(b,i,j)=>{const v=S.t[i][j];b.textContent=tx[v];b.style.cssText=v==='h'?'background:var(--ok);border-color:var(--ok);color:#000':v==='f'?'background:#3a1517;border-color:var(--no);color:var(--no)':'border-color:var(--l)';b.setAttribute('aria-label',`Semana ${i+1}, ${DL[j]}: ${nm[v]}`)};
+function draw(){$('quien').value=S.quien;$('obj').value=S.obj;$('menos').disabled=S.t.length<2;$('mas').disabled=S.t.length>=12;
+ $('cal').innerHTML=`<style>.cal{display:grid;grid-template-columns:34px repeat(7,minmax(0,1fr));gap:6px;margin-bottom:6px;text-align:center;align-items:center}.cal button{padding:0;font-weight:800;font-size:18px}</style><div class="cal s m" aria-hidden="true"><span></span>${D.map(d=>`<span>${d}</span>`).join('')}</div>`+S.t.map((s,i)=>`<div class="cal"><span class="s m">S${i+1}</span>${s.map((_,j)=>`<button data-i="${i}" data-j="${j}"></button>`).join('')}</div>`).join('');
+ $('cal').querySelectorAll('button').forEach(b=>pinta(b,b.dataset.i*1,b.dataset.j*1));out()}
+$('cal').onclick=e=>{const{i,j}=e.target.dataset;if(i===undefined)return;S.t[i][j]=sig[S.t[i][j]];pinta(e.target,+i,+j);out()};
+$('quien').oninput=e=>{S.quien=e.target.value;out()};$('obj').oninput=e=>{S.obj=e.target.value;out()};
+$('mas').onclick=()=>{const u=S.t[S.t.length-1];S.t.push(u.map(()=>'.'));draw()};$('menos').onclick=()=>{S.t.pop();draw()};
+copiar('copiar',()=>$('msg').textContent,'cop');ini(ejemplo,vacio,draw);
+}</script>
+</body></html>

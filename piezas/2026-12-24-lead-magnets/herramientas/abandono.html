@@ -1,0 +1,41 @@
+<!--{"nombre":"¿Cuánto te cuesta un paciente que abandona?",
+"desc":"Pon tu precio y los pacientes que lo dejan cada mes, y mira cuánto pierdes al año. Gratis y sin registro.",
+"h1":"¿Cuánto te cuesta un paciente que abandona?",
+"intro":"Pon tu precio, las sesiones que les quedaban y cuántos lo dejan al mes. Verás lo que pierdes al año.",
+"cta":"Entérate antes de que lo deje.",
+"cta_p":"Clutch te avisa cuando un paciente baja su adherencia, no contesta el cuestionario o le sube el dolor. Así le escribes tú primero.",
+"img":"app-atencion","alt":"Avisos de Clutch: carga, adherencia, wellness, formularios y dolor","pie_img":"Los avisos de la app, con datos de ejemplo."}-->
+<section class="c" aria-label="Tu consulta">
+<h2>Tu consulta</h2>
+<p class="s m" id="aviso">Las cifras son un ejemplo inventado. Pon las tuyas.</p>
+<div class="k2"><label>Precio por sesión (€)<input class="num" id="pre" inputmode="decimal"></label><label>Pacientes que lo dejan al mes<input class="num" id="ab" inputmode="decimal"></label></div>
+<div class="k2"><label>Sesiones previstas por paciente<input class="num" id="tot" inputmode="numeric"></label><label>Sesiones que hacen antes de dejarlo<input class="num" id="he" inputmode="decimal"></label></div>
+<div class="k2"><label>Pacientes nuevos al mes<input class="num" id="nu" inputmode="numeric" placeholder="Opcional"></label></div>
+<label style="margin:14px 0 18px">De cada 10 que lo dejan, ¿a cuántos podrías retener? <b class="n" id="rt" style="color:#fff"></b><input type="range" id="ret" min="0" max="10" step="1"></label>
+<div class="f"><button id="vaciar"></button><a class="b" id="ver" href="#resultado">Ver resultado</a></div></section>
+<!--RESULTADO-->
+<section class="c" aria-label="Resultado"><div id="res" aria-live="polite"></div><div style="margin-top:16px"><button class="b" id="copiar">Copiar resultado</button> <span class="s" id="cop" role="status"></span></div>
+<p class="s m" style="margin:12px 0 0">Los datos no salen de tu navegador. Al cerrar la página, se borran.</p></section>
+<!--PIE-->
+<p class="s m"><b style="color:#fff">El cálculo.</b> Sesiones que se quedan sin hacer × tu precio × pacientes que lo dejan. El año son 12 meses iguales.</p>
+<p class="s m"><b style="color:#fff">Qué cuenta como abandono.</b> El que deja de venir antes de tiempo sin haberlo acordado contigo. Quien termina antes porque ya está bien no cuenta.</p>
+<p class="s m"><b style="color:#fff">Lo que no te dice.</b> Son ingresos, no beneficio: no resta tus gastos. Y si otro paciente ocupa ese hueco, pierdes menos.</p>
+<script>
+const K=['pre','ab','tot','he','nu'];let txt='';
+const ejemplo=()=>({pre:'45',ab:'3',tot:'12',he:'4',nu:'8',ret:3}),vacio=()=>({pre:'',ab:'',tot:'',he:'',nu:'',ret:3});
+function out(){K.forEach(k=>revisa($(k)));$('rt').textContent=S.ret;
+ const[pre,ab,tot,he,nu]=K.map(k=>num(S[k])),f=tot-he;$('copiar').disabled=true;
+ if([pre,ab,tot,he].includes(null)||!pre||!ab){$('res').innerHTML='<h2>Aún no hay resultado</h2><p class="m">Rellena el precio, los abandonos y las sesiones.</p>';return}
+ if(f<=0){$('res').innerHTML='<h2>Revisa las sesiones</h2><p class="m">Las que hacen antes de dejarlo tienen que ser menos que las previstas.</p>';return}
+ $('copiar').disabled=false;const uno=f*pre,mes=uno*ab,ano=mes*12,g=ano*S.ret/10,sg=he*pre;
+ $('res').innerHTML=`<h2>Dejas de ingresar al año</h2><div class="n big ac">${eur(ano)}</div><p>Son ${eur(mes)} al mes, por ${es(ab)} ${ab===1?'paciente que lo deja':'pacientes que lo dejan'}.</p>
+ <h3 style="margin-top:18px">Cada paciente que abandona</h3>
+ <div class="bar" style="height:36px;display:flex;gap:3px;background:none" role="img" aria-label="Ingresas ${eur(sg)} y dejas de ingresar ${eur(uno)}"><i style="flex:${sg};background:#8a8a8a"></i><i style="flex:${uno}"></i></div>
+ <div class="f s" style="justify-content:space-between;margin-top:6px"><span class="m">Ingresas ${eur(sg)}</span><b class="ac">Se quedan sin hacer ${eur(uno)}</b></div>
+ ${S.ret?`<div class="al"><b>Si retienes a ${S.ret} de cada 10, son ${eur(g)} más al año</b>Sin captar a ningún paciente nuevo.</div>`:''}
+ ${nu?`<p class="s">${ab>=nu?`Te entran ${es(nu)} al mes y lo dejan ${es(ab)}: estás llenando un cubo con un agujero.`:`De cada 10 pacientes que te entran, lo dejan ${es(ab/nu*10)}.`}</p>`:''}`;
+ txt=`Cada paciente que abandona me cuesta ${eur(uno)}.\nAl año, ${eur(ano)}.${S.ret?`\nSi retengo a ${S.ret} de cada 10, son ${eur(g)} más.`:''}\n\nHecho con la calculadora de abandono de Clutch`}
+function draw(){[...K,'ret'].forEach(k=>$(k).value=S[k]);out()}
+K.forEach(k=>$(k).oninput=e=>{S[k]=e.target.value;out()});$('ret').oninput=e=>{S.ret=+e.target.value;out()};
+copiar('copiar',()=>txt,'cop');ini(ejemplo,vacio,draw);
+</script>
