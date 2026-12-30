@@ -11,7 +11,7 @@
 | dom 27 | Opinión: la resonancia sin dolor | Rodillas de profesional | Opinión | Fútbol | Pregunta |
 | lun 28 | Opinión: hielo después de la fuerza | La bañera | Opinión | Fútbol | Pregunta |
 | mar 29 | Opinión: la rotura de isquios en la T | 54 o 6 | Opinión | Fútbol | Pregunta |
-| mié 30 | Recurso: los criterios del isquio | El dedo | Recurso | Fútbol | Enlace (VUELTA) |
+| mié 30 | Recurso: los criterios del isquio | El dedo | Recurso | Fútbol | Enlace en el primer comentario (VUELTA) |
 | jue 31 | App: quién llega cargado | La pantalla del jueves | App | Fútbol | Comenta ACCESO |
 
 ## Enero

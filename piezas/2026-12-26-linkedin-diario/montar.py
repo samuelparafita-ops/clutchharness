@@ -69,10 +69,10 @@ def leer():
         for b in re.split(r"(?m)^### ", f.read_text())[1:]:
             cab, resto = b.split("\n", 1)
             fecha, tipo, tema, titulo, clave = [x.strip() for x in cab.split("|")]
-            campos = {k: "" for k in "ICFNXPM"}
+            campos = {k: "" for k in "ICFNXPMK"}
             cuerpo = []
             for l in resto.strip().split("\n"):
-                m = re.match(r"([ICFNXPM]): (.*)", l)
+                m = re.match(r"([ICFNXPMK]): (.*)", l)
                 if m:
                     campos[m[1]] = m[2].strip().replace("\\n", "\n")
                 else:
@@ -86,11 +86,12 @@ def leer():
             formato = next((f for f in ("Opinión", "Historia", "App", "Recurso", "Estudio") if tema.startswith(f)), "Lanzamiento" if tipo == "Marca" else "Historia")
             cierre, otro = campos["X"], ""
             if cierre:
-                if cierre not in ("enlace", "palabra", "pendiente") or clave == "NADA":
+                if cierre not in ("enlace", "palabra", "pendiente", "comentario") or (cierre == "comentario") != bool(campos["K"]) or clave == "NADA":
                     fallos.append(f"{fecha}: revisa X y la clave"); continue
                 fin = "Comenta «ACCESO» y te envío el enlace 👇" if clave == "ACCESO" else f"Comenta «{clave}» y te {'la' if clave in FEM else 'lo'} envío por privado 👇"
                 c = campos["C"]
-                con = {"enlace": f"{texto}\n\n{c}\n👉 {enlace}\n\n{campos['P']}".rstrip(),
+                con = {"comentario": f"{texto}\n\n{c}\n\n{campos['P']}".rstrip(),
+                       "enlace": f"{texto}\n\n{c}\n👉 {enlace}\n\n{campos['P']}".rstrip(),
                        "palabra": f"{texto}\n\n{re.sub(r' (aquí|Sin registro):$|:$', lambda m: ' sin registro.' if 'registro' in m[0] else '.', c)}\n\n{fin}"}
                 real = CIERRE_GANADOR if cierre == "pendiente" else cierre
                 if cierre == "pendiente":
@@ -113,7 +114,7 @@ def leer():
             if len(partes) != 3:
                 fallos.append(f"{fecha}: línea I incompleta"); continue
             banda = None
-            if cierre in ("enlace", "pendiente"):  # sirve para los dos cierres
+            if cierre in ("enlace", "pendiente", "comentario"):  # sirve para los dos cierres
                 banda = "Prueba Clutch con los tuyos<br>30 días gratis" if clave == "ACCESO" else f"Gratis y sin registro:<br>{linea}"
             elif clave == "ACCESO":
                 banda = "Comenta «ACCESO» y prueba Clutch<br>30 días gratis"
@@ -123,7 +124,7 @@ def leer():
             motivo = ["circulo", "area", "corner", "porteria"][n % 4] if tipo != "Otro" else "calles"
             posts.append(dict(
                 fecha=fecha, dia=DIAS[dt.date.fromisoformat(fecha).weekday()], tipo=tipo, tema=tema, titulo=titulo, clave=clave,
-                formato=formato, cierre=cierre, texto=texto, otro=otro, foto=FOTOS.get(fecha) if formato == "Opinión" else None, fuente=fuente, nota=nota, archivo=f"{fecha}-{slug(tema.split(':')[-1])}.{'jpg' if formato == 'Opinión' else 'png'}",
+                formato=formato, cierre=cierre, comentario=campos["K"], texto=texto, otro=otro, foto=FOTOS.get(fecha) if formato == "Opinión" else None, fuente=fuente, nota=nota, archivo=f"{fecha}-{slug(tema.split(':')[-1])}.{'jpg' if formato == 'Opinión' else 'png'}",
                 privado=campos["M"] or "" if clave == "NADA" or campos["M"] else (
                     f"Aquí tienes el acceso: {enlace}\nSon 30 días gratis.\n{preg}" if clave == "ACCESO"
                     else f"Aquí la tienes: {enlace}\nEs gratis y sin registro.\n{preg}" if clave in FEM
@@ -167,7 +168,7 @@ def comprobar(posts, fallos):
 def cierre(p):
     if p["clave"] == "NADA": return "Pregunta" if p["texto"].rstrip().endswith("?") else "Nada"
     c = p.get("cierre") or "palabra"
-    return {"enlace": f"Enlace ({p['clave']})", "palabra": f"Comenta {p['clave']}", "pendiente": f"Según la prueba ({p['clave']})"}[c]
+    return {"comentario": f"Enlace en el primer comentario ({p['clave']})", "enlace": f"Enlace ({p['clave']})", "palabra": f"Comenta {p['clave']}", "pendiente": f"Según la prueba ({p['clave']})"}[c]
 
 
 def calendario(posts, futbol, pct):
@@ -218,6 +219,7 @@ def entrega(posts, d, futbol, pct):
         c = d / "dias" / p["fecha"]; c.mkdir(parents=True, exist_ok=True)
         (c / "post.txt").write_text(p["texto"] + "\n")
         if p.get("otro"): (c / "post-otro-cierre.txt").write_text(p["otro"] + "\n")
+        if p.get("comentario"): (c / "primer-comentario.txt").write_text(p["comentario"] + "\n")
         if p["privado"]: (c / "mensaje-privado.txt").write_text(p["privado"] + "\n")
         f = d / "imagenes" / p["archivo"]
         if f.exists(): shutil.copyfile(f, c / f"imagen{f.suffix}")

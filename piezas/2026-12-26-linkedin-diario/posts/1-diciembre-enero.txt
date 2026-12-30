@@ -124,7 +124,7 @@ F: https://pmc.ncbi.nlm.nih.gov/articles/PMC13896635
 N: Estimaciones Kaplan-Meier: 3,3 % a 60 días, 6,3 % al año (4,2 a 9,5), 13,9 % a 5 años. 260 de 333 casos eran de fútbol (78 %). El 54 % es de trabajos anteriores que el propio artículo cita (Entwisle, Kayani), con otras definiciones. Estudio retrospectivo de un solo centro, con fecha de vuelta solo en el 39 % de los casos. Tema médico: no aconsejar operar ni no operar.
 
 ### 2026-12-30 | Fútbol | Recurso: los criterios del isquio | El dedo | VUELTA
-X: enlace
+X: comentario
 I: YA JUEGA. PERO, *¿ESPRINTA COMO ANTES?* | 11 | criterios de vuelta para un isquio
 Ha vuelto del isquio, ya juega y en los datos del partido corre lo de siempre. Yo todavía no lo daría por recuperado.
 
@@ -135,7 +135,8 @@ Con los umbrales de velocidad de siempre, los mismos para todos, parecían recup
 No sabemos si no podían, no se atrevían o el partido no se lo pidió, y el estudio tampoco miró las recaídas. Pero a mí me basta para no quedarme solo con los metros totales.
 
 Por eso en mi lista de vuelta a jugar he añadido tres puntos para el isquio: que haya entrenado al 100 %, que haya recuperado su velocidad máxima y que haya recuperado su volumen de carrera a alta velocidad (HSR). Con esos son 11 criterios de isquio, y 86 en total para 8 lesiones.
-C: Aquí la tienes, sin registro:
+C: La tienes gratis y sin registro en el primer comentario.
+K: Aquí tienes la lista de vuelta a jugar, gratis y sin registro 👇\nhttps://clutch-herramientas.vercel.app/vuelta\n\nElige «Isquio» y marca lo que cumple tu jugador. Y si quieres los 30 días de Clutch, escribe «ISQUIOS» aquí abajo.
 P: Eliges la lesión y marcas lo que cumple, lo que no y lo que aún no has medido. Ninguno decide por sí solo, y al lado de cada uno pone de dónde sale.\n\nLa lista te resuelve un jugador y un día. Lo difícil llega cuando llevas a quince, cada uno en una fase, y alguien te pregunta quién dijo que ese isquio ya podía esprintar.\n\nPor eso estoy construyendo Clutch: los criterios, en la ficha de cada deportista, junto a sus tests, su dolor y su carga.\n\n¿Quieres probarlo con los tuyos? Escribe «ISQUIOS» en comentarios y te envío 30 días gratis 👇
 M: ¡Hola! 👋 Gracias por comentar. Aquí tienes tus 30 días gratis de Clutch: https://clutch-acceso.vercel.app\n\n¿Tienes ahora a alguien con el isquio? Empieza por su ficha y me cuentas qué tal 💪
 F: https://doi.org/10.5114/biolsport.2027.164649 · https://clutch-herramientas.vercel.app/vuelta
