@@ -1,5 +1,5 @@
 // Le faltaba la mitad · azul hielo y coral: un puente a medio hacer y un iceberg
-const HI='#6fb7d6',HI2='#0d3047',CO='#ff7a5c',PA={r:{...JUG,top:'#ff7a5c',pan:'#22405a',raya:'#fff',zap:'#fff'},piel:'#C98F6C',cara:{piel:'#C98F6C',pelo:'#2b1a12',melena:1}},FI={r:{...FIS,top:'#f4f8fa',raya:'#2f7fa8',pan:'#1b3448'},cara:{...CF}};
+const HI='#6fb7d6',HI2='#0d3047',CO='#ff7a5c',PA={r:{...JUG,top:'#ff7a5c',pan:'#22405a',raya:'#fff',zap:'#fff'},piel:'#C98F6C',cara:{piel:'#C98F6C',pelo:'#2b1a12'}},FI={r:{...FIS,top:'#f4f8fa',raya:'#2f7fa8',pan:'#1b3448'},cara:{...CF}};
 const mar_=(y,t)=>{for(let k=0;k<3;k++){g.fillStyle=['#2f7fa8','#225f84','#143f5c'][k];g.beginPath();g.moveTo(-900,y+k*70);for(let x=-900;x<=2000;x+=40)g.lineTo(x,y+k*70+12*Math.sin(x*.012+t*(1.4+k*.4)+k));g.lineTo(2000,2300);g.lineTo(-900,2300);g.fill()}};
 const puente=(n)=>{for(let i=0;i<n;i++)forma(caja(-60+i*96,1290,88,44,6),i%2?'#b9774a':'#c98a5a',{tinta:5});g.strokeStyle='#7a4a2a';g.lineWidth=12;g.beginPath();g.moveTo(-80,1150);g.quadraticCurveTo(-60+n*48,1190,-60+n*96,1150);g.stroke();for(let i=0;i<=n;i+=2){g.fillStyle='#7a4a2a';g.fillRect(-66+i*96,1140,14,160)}};
 var FONDO_FIN=t=>{cielo(HI,HI2);g.save();g.globalAlpha*=.6;mar_(1250,t);g.restore()};
