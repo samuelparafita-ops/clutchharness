@@ -6,7 +6,9 @@
  "capturas": {
   "ficha": "ficha.png",
   "informe": "app-informe.png",
-  "tool": "t-informe.png"
+  "tool": "t-informe.png",
+  "evolucion": "evolucion.png",
+  "carga": "carga.png"
  },
  "musica": {
   "estilo": "Intriguing documentary science explainer instrumental, slow swing brushes and sleepy upright piano, comic bassoon and pizzicato, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",

@@ -27,7 +27,7 @@ R={
  "Imagínate mandarles *un enlace*. Lo abren *sin crearse una cuenta*, tocan cinco respuestas y a ti te llega *ordenado*."],
  "*Síguenos*, y mándaselo al que pregunta esto *cada mañana*. Y comenta *acceso*: te damos *treinta días gratis*."),
 # desde el 3 de enero: «tool» es la herramienta que se regala en el cierre
-'2027-01-03-domingo':('INFORME',{'ficha':'ficha','informe':'app-informe','tool':'t-informe'},'4','slow swing brushes and sleepy upright piano, comic bassoon and pizzicato',98,'G minor',[
+'2027-01-03-domingo':('INFORME',{'ficha':'ficha','informe':'app-informe','evolucion':'evolucion','carga':'carga','tool':'t-informe'},'4','slow swing brushes and sleepy upright piano, comic bassoon and pizzicato',98,'G minor',[
  "*Domingo*, nueve y media de la noche. En tu casa están viendo *una serie*. Y tú, pegando *una gráfica* en un Word.",
  "La mueves *un milímetro*, y el texto entero se te va a *la página cuatro*.",
  "La vuelves a poner. Y ahora ha desaparecido *el logo*.",
