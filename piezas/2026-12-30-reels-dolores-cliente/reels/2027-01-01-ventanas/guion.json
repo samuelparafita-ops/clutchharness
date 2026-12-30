@@ -1,0 +1,282 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "ACCESO",
+ "silencio": "r5",
+ "capturas": {
+  "evolucion": "evolucion.png",
+  "carga": "carga.png",
+  "ficha": "ficha.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, plucky marimba and bouncing upright bass, light percussion, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 108,
+  "tono": "C minor",
+  "segundos": 51
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Tu paciente te pregunta cómo va. Y tú abres cuatro ventanas.",
+   "sub": "Tu paciente te|pregunta *cómo va*.|Y tú abres|*cuatro ventanas*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "El historial, en una libreta. La fuerza, en la app del aparato. El dolor, en un WhatsApp. Y el programa, en un PDF que ya no sabes si es el último.",
+   "sub": "El historial,|en *una libreta*.|La fuerza,|en la *app del aparato*.|El dolor,|en *un WhatsApp*.|Y el programa,|en *un PDF* que ya|no sabes si|es *el último*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Él te mira. Tú buscas. Y al final le dices que bien, que va bien.",
+   "sub": "Él te mira.|*Tú buscas*.|Y al final le dices|que bien,|que *va bien*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Lo sabías todo. Pero lo tenías repartido.",
+   "sub": "Lo sabías *todo*.|Pero lo tenías|*repartido*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "¿Y si estuviera en la misma pantalla? Su dolor, su carga y sus tests, uno al lado del otro.",
+   "sub": "¿Y si estuviera|en *la misma pantalla*?|*Su dolor*,|*su carga*|y *sus tests*,|uno al lado|del otro.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:7",
+   "sub": "Con *Clutch*,|lo ves|*de un vistazo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "Síguenos, y comenta acceso: te damos treinta días gratis.",
+   "sub": "*Síguenos*,|y comenta *ACCESO*:|te damos|*treinta días gratis*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "cómo",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "cuatro",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "una",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "app",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "todo",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "repartido",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "sus",
+   -0.05,
+   [
+    1046,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "Síguenos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "ACCESO",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "treinta",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ]
+ ]
+}

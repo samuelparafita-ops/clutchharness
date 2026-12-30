@@ -1,0 +1,250 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "SESION",
+ "anchoHerramienta": 850,
+ "silencio": "r4",
+ "capturas": {
+  "sesion": "app-sesion.png",
+  "ej": "ej1.png",
+  "tool": "t-sesion.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, heavy stomp and claps, gritty bass guitar riff, cowbell, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 116,
+  "tono": "A minor",
+  "segundos": 44
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Has escrito sentadilla búlgara, tres por ocho, más veces que tu propio nombre.",
+   "sub": "Has escrito|*sentadilla búlgara*,|tres por ocho,|más veces|que *tu propio nombre*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Así que copias la sesión de uno, y la pegas en la de otro. Y se te olvida cambiar los kilos.",
+   "sub": "Así que *copias*|la sesión de uno,|y *la pegas*|en la de otro.|Y se te olvida|cambiar *los kilos*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Y la que levanta cuarenta, se encuentra la barra del que levanta noventa.",
+   "sub": "Y la que levanta|*cuarenta*,|se encuentra|la barra|del que levanta|*noventa*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "¿Te gustaría partir de tu propia plantilla, con tus ejercicios guardados, y tocar solo lo que cambia?",
+   "sub": "¿Te gustaría partir|de *tu propia plantilla*,|con tus|*ejercicios guardados*,|y tocar solo|*lo que cambia*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "CLUTCH:2",
+   "sub": "Eso es *justo*|lo que hace *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "Síguenos, y comenta sesion: te damos gratis la herramienta para montarla.",
+   "sub": "*Síguenos*,|y comenta *SESION*:|te damos gratis|la herramienta|para *montarla*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "sentadilla",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "copias",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "los",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "cuarenta",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "noventa",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r4",
+   "ejercicios",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "Síguenos",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "SESION",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r6",
+   "montarla",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ]
+ ]
+}

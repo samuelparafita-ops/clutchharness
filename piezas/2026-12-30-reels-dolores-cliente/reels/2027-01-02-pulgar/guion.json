@@ -1,0 +1,301 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "ACCESO",
+ "silencio": "r5",
+ "capturas": {
+  "wellness": "wellness.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, funky muted guitar plucks, hand claps, playful clavinet, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 110,
+  "tono": "E minor",
+  "segundos": 49
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Le preguntas cómo ha dormido, del uno al diez. Y te contesta con un pulgar.",
+   "sub": "Le preguntas cómo ha|dormido,|*del uno al diez*.|Y te contesta|con *un pulgar*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Y eso, si contesta. Porque cada mañana preguntas a veinte, y te responden tres.",
+   "sub": "Y eso,|si contesta.|Porque *cada mañana*|preguntas a *veinte*,|y te responden *tres*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "¿El pulgar es un siete, o es un nueve?",
+   "sub": "¿El pulgar|es *un siete*,|o es *un nueve*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Pues decídelo rápido, y pásalo a mano, antes de que entre el primero.",
+   "sub": "Pues decídelo|rápido,|y *pásalo a mano*,|antes de que entre|*el primero*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Imagínate mandarles un enlace. Lo abren sin crearse una cuenta, tocan cinco respuestas y a ti te llega ordenado.",
+   "sub": "Imagínate mandarles|*un enlace*.|Lo abren *sin crearse*|*una cuenta*,|tocan cinco|respuestas y a ti te|llega *ordenado*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:3",
+   "sub": "Para eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "Síguenos, y mándaselo al que pregunta esto cada mañana. Y comenta acceso: te damos treinta días gratis.",
+   "sub": "*Síguenos*,|y mándaselo|al que pregunta esto|*cada mañana*.|Y comenta *ACCESO*:|te damos|*treinta días gratis*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "del",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "cada",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "veinte",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "tres",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "pásalo",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "sin",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "una",
+   -0.05,
+   [
+    880,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "ordenado",
+   -0.05,
+   [
+    1046,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "Síguenos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "cada",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "ACCESO",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

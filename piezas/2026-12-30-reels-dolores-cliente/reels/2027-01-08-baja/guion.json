@@ -1,0 +1,263 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "ACCESO",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "ficha": "ficha.png",
+  "sesion": "app-sesion.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, quirky detective walking bass, finger snaps, muted trumpet stabs, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 106,
+  "tono": "C minor",
+  "segundos": 49
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Tu compañero está de baja. Y sus pacientes entran en diez minutos.",
+   "sub": "Tu compañero está|*de baja*.|Y sus pacientes|entran|en *diez minutos*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Le escribes: ¿qué estaba haciendo Marta? Y te contesta: lo de siempre.",
+   "sub": "Le escribes:|¿qué estaba haciendo|*Marta*?|Y te contesta:|*lo de siempre*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Abres su libreta, y pone igual que el otro día, más peso. ¿Qué otro día? ¿Cuánto peso?",
+   "sub": "Abres su libreta,|y pone|*igual que el otro*|*día, más peso*.|¿Qué otro día?|¿*Cuánto* peso?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Así que sales, sonríes y le preguntas a Marta qué le toca a Marta.",
+   "sub": "Así que sales,|sonríes|y le preguntas|*a Marta* qué le toca|*a Marta*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "¿Y si abrieras su ficha y estuviera su dolor, sus tests y la sesión de hoy, ya preparada?",
+   "sub": "¿Y si abrieras|*su ficha* y estuviera|*su dolor*,|sus tests|y *la sesión de hoy*,|ya preparada?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:5",
+   "sub": "Lo queríamos|a *nuestra manera*.|Así nació *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "Síguenos, y mándaselo a tu compañero. Y comenta acceso: te damos treinta días gratis.",
+   "sub": "*Síguenos*,|y mándaselo|a *tu compañero*.|Y comenta *ACCESO*:|te damos|*treinta días gratis*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "diez",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "Marta",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "igual",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "día",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "Cuánto",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "Síguenos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "ACCESO",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}
