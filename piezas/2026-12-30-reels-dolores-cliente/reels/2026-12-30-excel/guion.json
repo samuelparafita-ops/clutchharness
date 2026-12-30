@@ -1,0 +1,376 @@
+{
+ "nombres": "Excel. Acceso.",
+ "palabra": "ACCESO",
+ "silencio": "r6",
+ "capturas": {
+  "ficha": "ficha.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, playful mischievous pizzicato strings and muted plucks, light comedic groove, soft finger snaps, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 104,
+  "tono": "A minor",
+  "segundos": 62
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Has ordenado una columna del Excel. Y ahora el dolor de un paciente lo tiene otro.",
+   "sub": "Has ordenado|*una columna*|del Excel.|Y ahora *el dolor*|de un paciente|lo tiene *otro*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "El de la rodilla sale con un cero. Y el que ya estaba de alta, con un ocho.",
+   "sub": "El de la rodilla|sale con *un cero*.|Y el que ya estaba|de alta,|con *un ocho*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Le das a deshacer, y no deshace. Buscas la copia, y se llama definitivo dos, este sí. Es de octubre.",
+   "sub": "Le das a *deshacer*,|y no deshace.|Buscas *la copia*,|y se llama|definitivo dos,|*este sí*.|Es de *octubre*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Son las once de la noche. Y a las nueve entra el de la rodilla, y te va a tocar preguntarle otra vez cómo iba.",
+   "sub": "Son *las once*|de la noche.|Y a las *nueve* entra|el de la rodilla,|y te va a tocar|*preguntarle otra vez*|cómo iba.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Y no es que seas un desastre. Es que una hoja de cálculo no está pensada para llevar pacientes.",
+   "sub": "Y no es que seas|*un desastre*.|Es que|una *hoja de cálculo*|no está pensada para|*llevar pacientes*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "Imagínate que cada uno tuviera su ficha. Su dolor, su carga y sus tests, siempre en su sitio.",
+   "sub": "Imagínate que cada|uno tuviera|*su ficha*.|*Su dolor*,|*su carga*|y *sus tests*,|siempre *en su sitio*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "CLUTCH:9",
+   "sub": "Hartos de *Excel*|y *libretas*,|creamos *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r8",
+   "voz": "Síguenos, y mándaselo a ese compañero que sigue con su Excel. Y comenta acceso: te damos treinta días gratis, para probarlo con tus pacientes.",
+   "sub": "*Síguenos*,|y mándaselo|a *ese compañero*|que sigue|con *su Excel*.|Y comenta *ACCESO*:|te damos|*treinta días gratis*,|para probarlo|con tus pacientes.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "una",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "otro",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "deshacer",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "este",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "octubre",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "las",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "nueve",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "preguntarle",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "hoja",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r5",
+   "llevar",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r6",
+   "sus",
+   -0.05,
+   [
+    1046,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r8",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r8",
+   "Síguenos",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "ese",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r8",
+   "ACCESO",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r8",
+   "treinta",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "tic",
+   "r1",
+   "ordenado",
+   0,
+   [
+    0.1
+   ],
+   6,
+   0.09
+  ],
+  [
+   "tic",
+   "r3",
+   "deshacer",
+   0.1,
+   [
+    0.12
+   ],
+   5,
+   0.16
+  ]
+ ]
+}

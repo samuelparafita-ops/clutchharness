@@ -1,0 +1,5 @@
+reels/*/*
+!reels/*/escenas.js
+!reels/*/guion.json
+!reels/*/reel.html
+!reels/*/pie-de-foto.txt
