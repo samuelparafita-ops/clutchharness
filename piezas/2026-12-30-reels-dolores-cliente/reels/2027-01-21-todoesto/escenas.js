@@ -1,7 +1,7 @@
 // Todo esto te ha pasado · de los problemas en gris al rojo y naranja de Clutch, con la cámara siempre avanzando
 const GS='#3b3f4c',GS2='#08090c',FU='#b8321f',FU2='#1c0504',PA={r:{...JUG,top:'#ff8f4c',pan:'#23262f',raya:'#fff'},cara:{piel:'#C98F6C',pelo:'#2b1a12'}};
 const vin=(i,x,y,e,t)=>{g.save();g.translate(x,y);g.scale(e,e);g.shadowColor='rgba(0,0,0,.5)';g.shadowBlur=40;g.fillStyle='#fff';g.fill(caja(-400,-250,800,500,40));g.shadowColor='transparent';g.save();g.clip(caja(-400,-250,800,500,40));
- if(i==0){g.fillStyle='#1F7244';g.fillRect(-400,-250,800,90);for(let r=0;r<5;r++)for(let c=0;c<4;c++){const j=(r>2?14*Math.sin(t*20+r):0);g.strokeStyle='#cfdcd5';g.lineWidth=3;g.strokeRect(-400+c*200+j,-160+r*82,200,82);letra(c==2&&r%2?'#¡REF!':['Luis','7','4×8','ok'][c],-300+c*200+j,-104+r*82,SEMI(42),c==2&&r%2?RO:'#4b5a52')}}
+ if(i==0){g.fillStyle='#1F7244';g.fillRect(-400,-250,800,90);for(let r=0;r<5;r++)for(let c=0;c<4;c++){const j=(r>2?14*Math.sin(t*20+r):0);g.strokeStyle='#cfdcd5';g.lineWidth=3;g.strokeRect(-400+c*200+j,-160+r*82,200,82);letra(c==2&&r%2?'#¡REF!':[['Luis','Ana','Iván','Sara','Leo'][r],'73546'[r],'4×8','ok'][c],-300+c*200+j,-104+r*82,SEMI(42),c==2&&r%2?RO:'#4b5a52')}}
  if(i==1){g.fillStyle='#e7efe4';g.fillRect(-400,-250,800,500);g.fillStyle='#fff';g.fill(caja(-350,-140,560,130,34));letra('Me duele un 7',-315,-56,TIT(66),TT,1,'left');letra('lunes 9:12',-350,60,SEMI(46),'#5d6b5a',1,'left');chapa('Leído: jueves',90,160,56,'#fff',1,RO,'#ffd0c0')}
  if(i==2){g.fillStyle='#1b2140';g.fillRect(-400,-250,800,500);luz(200,-40,300,'#ffd080',.7);letra('DOM 21:30',-20,-70,MONO(110),'#ffd080');letra('Informe_v4.doc',-20,60,TIT(66),'#fff');barra_(-300,130,600,.35+.05*Math.sin(t),OR)}
  g.restore();g.restore()};
