@@ -123,1290 +123,650 @@ Nos cambia a nosotros.
 F: https://pmc.ncbi.nlm.nih.gov/articles/PMC13896635
 N: Estimaciones Kaplan-Meier: 3,3 % a 60 días, 6,3 % al año (4,2 a 9,5), 13,9 % a 5 años. 260 de 333 casos eran de fútbol (78 %). El 54 % es de trabajos anteriores que el propio artículo cita (Entwisle, Kayani), con otras definiciones. Estudio retrospectivo de un solo centro, con fecha de vuelta solo en el 39 % de los casos. Tema médico: no aconsejar operar ni no operar.
 
-### 2026-12-30 | Fútbol | Opinión: el orden de los ejercicios en el isquio | 28 o 51 | NADA
-I: LA MISMA LESIÓN. *28 DÍAS O 51* | 28 vs 51 | días para volver
-La misma lesión de isquios.
-El mismo país, el mismo nivel.
-Unos volvieron en 28 días. Otros, en 51.
+### 2026-12-30 | Fútbol | Recurso: los 8 criterios del isquio | El dedo | VUELTA
+X: enlace
+I: ANTES DE DEJARLE VOLVER, *APRIETA EL ISQUIO CON EL DEDO* | 8 | criterios de vuelta para un isquio
+Antes de que vuelva a jugar, apriétale con el dedo donde se rompió el isquio.
 
-75 futbolistas de élite en Suecia, con la lesión confirmada por resonancia (Askling et al., 2013).
-Se repartieron al azar en dos programas:
+Parece poca cosa, con todo lo que se puede medir hoy. Pero en un estudio con 64 deportistas que acababan de volver, los que todavía notaban molestia al palpar un punto concreto tuvieron casi 4 veces más probabilidades de recaer (De Vos et al., 2014).
 
-→ Uno trabajaba el isquio en estiramiento: fuerza con el músculo largo.
-→ El otro, con ejercicios convencionales.
+En ese trabajo salieron otras dos señales: que la rodilla no se estirase igual que la otra en el test activo y que faltara fuerza con la pierna casi estirada.
 
-23 días de diferencia de media.
-Y en el año siguiente, una sola recaída. Fue en el grupo convencional.
+Con esas tres, y cinco más que acordaron 58 expertos, he preparado una lista de 8 criterios para el isquio. Entran, por ejemplo, esprintar y frenar varias veces sin dolor, o que él mismo se sienta preparado. Ninguno decide por sí solo, y al lado de cada uno pone de dónde sale.
 
-La respuesta fácil: «Pues le copio los ejercicios».
-No es toda la verdad.
-
-Los ejercicios de los dos grupos los conoce cualquiera.
-Lo que cambia es a qué le pides al músculo que se acostumbre.
-
-Un isquio se suele romper esprintando, o en un gesto con la pierna muy arriba.
-Si solo lo trabajas corto y cómodo, le preparas para algo que no va a pasar.
-
-Longitud. Carga. Velocidad.
-Tarde o temprano se las va a encontrar.
-
-Ahora bien, un estudio no es una receta.
-En otro con 90 deportistas, empezar antes o después con ese trabajo no cambió los plazos de forma clara (Vermeulen et al., 2022).
-Y 28 días es una media, no una fecha para decirle a nadie.
-
-Lo que me llevo es más sencillo.
-Dos semanas de «ya está trabajando» no dicen nada.
-¿Trabajando qué? ¿Y en qué posición?
-
-Porque puede estar yendo al gimnasio cada día.
-Y no haberse acercado todavía a lo que le rompió.
-
-¿En qué momento empiezas tú a cargar el isquio en posición larga?
-F: https://bjsm.bmj.com/content/47/15/953.long · https://pmc.ncbi.nlm.nih.gov/articles/PMC9252858
-N: Medias de 28 y 51 días hasta entrenar con el grupo. Una recaída en 12 meses, en el grupo convencional. En el segundo estudio, 23 días frente a 33 de mediana, sin diferencia significativa (p = 0,84).
+C: Eliges «Isquio» y marcas lo que cumple, lo que no y lo que aún no has medido. Es gratis y sin registro:
+P: La lista te resuelve un jugador y un día. Lo difícil llega cuando llevas a quince, cada uno en una fase, y alguien te pregunta quién dijo que ese isquio ya podía esprintar.\n\nPor eso estoy construyendo Clutch. Ahí los criterios están en la ficha de cada deportista, con quién los marcó y qué día.\n\n¿Cuál de los 8 se te suele quedar sin medir?
+F: https://repub.eur.nl/pub/57440 · https://bjsm.bmj.com/content/51/22/1583 · https://clutch-herramientas.vercel.app/vuelta
+N: Pedido por Fabián el 30-12: isquios, con herramienta e hilando con Clutch. «Casi 4 veces» son probabilidades (odds) y se midió justo después de volver. Una revisión de 2016 no encontró ningún criterio validado. El 4 de 8 de la imagen es un ejemplo.
 
 ### 2026-12-31 | Fútbol | App: quién llega cargado | La pantalla del jueves | ACCESO
 X: palabra
 I: ¿QUIÉN LLEGA *CARGADO* AL PARTIDO? | 4 | Los que hay que mirar hoy
-Es jueves. El partido es el domingo.
-Llevas a 15 futbolistas.
-¿A cuál le quitas hoy el sprint?
+Si hoy solo pudieras llamar a cuatro de tus futbolistas, ¿a cuáles llamarías?
 
-Si tienes que pensarlo mucho, no es que te falte criterio.
-Te falta verlo junto.
+Yo empezaría por el que no se queja. Ha hecho el doble que hace tres semanas, te dice que va perfecto y por eso nadie le mira. Después, por el que lleva dos días sin contestarte.
 
-Uno te lo dijo en un wasap el martes.
-A otro se lo notaste en la cara.
-El tercero lleva dos días sin contestarte, y eso también es un dato.
+Los otros dos son el que está durmiendo peor y el que te contó el martes, en un wasap que ya se ha quedado abajo, que le molestaba el aductor.
 
-Lo normal es repasarlo de memoria.
-Y la memoria siempre te trae al que más se queja.
+Dicho así parece fácil. Pero uno está en el Excel, otro en el móvil y otro en tu cabeza, y un jueves por la tarde, con partido el domingo, nadie se sienta a juntarlos. Así que acabas pendiente del que más protesta.
 
-El que me preocupa a mí es el otro.
-El que dice que va perfecto y ha hecho el doble que hace tres semanas.
+Por eso la primera pantalla que quise tener fue una lista corta: quién se ha salido de su carga habitual, quién tiene más dolor o duerme peor y quién no responde.
 
-Por eso la primera pantalla que quise tener fue esta:
+No te dice qué hacer con ellos. A uno le quitarás el sprint y a otro le bastará con que le llames, y eso lo sabes tú.
 
-→ Quién se ha salido de su carga habitual
-→ Quién duerme peor o tiene más dolor
-→ Quién lleva 48 horas sin responder
-
-Cuatro nombres. Los abres y decides.
-«Hoy le quito el sprint». «A este le llamo».
-
-La decisión sigue siendo tuya.
-Solo que la tomas el jueves y no el lunes siguiente.
-
-C: Esa pantalla está en Clutch, el sistema que estoy construyendo. Puedes probarlo 30 días gratis con los tuyos.
-P: ¿Cómo sabes hoy quién llega cargado al partido?
+C: La de la imagen es de Clutch, el sistema que estoy construyendo. Puedes probarlo 30 días gratis con tus deportistas.
 F: Pantalla real de Clutch con datos de ejemplo
 N: Ejemplo inventado; la pantalla lleva atletas de prueba. No decir que evita lesiones.
 
 ### 2027-01-01 | Fútbol | Historia: Mikel Oyarzabal | El gol empezó en un entrenamiento | NADA
 I: EL GOL DE LA EUROCOPA EMPEZÓ CON UN *CRUZADO ROTO* | 86' | Berlín, 14 de julio de 2024
-Todos recordamos el gol.
-Casi nadie recuerda el entrenamiento en el que se rompió.
-Entre una cosa y otra pasaron más de dos años.
+Ayer hizo cuatro años de un partido del que casi nadie se acuerda.
 
-Mikel Oyarzabal. Marzo de 2022.
-Un entrenamiento cualquiera. El cruzado de la rodilla izquierda.
+31 de diciembre de 2022. Mikel Oyarzabal entra al campo con el partido acabando y juega unos minutos. Llevaba más de nueve meses fuera, desde que se rompió el cruzado de la rodilla izquierda en un entrenamiento.
 
-Vuelve un 31 de diciembre.
-Unos minutos, con el partido acabando.
-Mientras tú y yo preparábamos las uvas.
+El otro partido sí lo recuerdas. 14 de julio de 2024, final de la Eurocopa en Berlín. Minuto 86, empate a uno con Inglaterra, y marca él.
 
-14 de julio de 2024. Final de la Eurocopa.
-Minuto 86. España 2, Inglaterra 1.
+Me gusta contar las dos fechas juntas, sobre todo un 1 de enero.
 
-De aquel 31 de diciembre no hay camisetas.
-Y para mí es el día importante.
+Porque esta semana va a entrar por tu puerta gente que quiere estar en julio de 2024. Quiere correr ya, pesar menos ya, que no le duela ya. Y tú sabes que le toca un 31 de diciembre: diez minutos, sin foto, que además le van a saber a poco.
 
-Hoy es 1 de enero.
-Mañana te va a llegar gente queriendo ser otra en tres semanas.
+A esa gente yo le explicaría tres cosas el primer día: qué toca ahora, qué tiene que cumplir para pasar a lo siguiente y qué viene después. No acorta el camino, pero enero se lleva mejor cuando sabes por dónde vas.
 
-A mí me gusta contarles esto.
-Que lo grande suele venir de un día muy pequeño, muy bien hecho.
-Y de saber cuál es el siguiente.
-
-→ Qué toca ahora
-→ Qué tiene que cumplir para pasar
-→ Qué viene después
-
-Si tu paciente sabe responder a esas tres, enero se le hace menos largo.
-
-¿Cuál es el día pequeño que más celebras tú en una readaptación?
+Feliz año.
 F: https://en.wikipedia.org/wiki/Mikel_Oyarzabal
 N: Si se quiere actualizar, España ganó también el Mundial de 2026 y Oyarzabal marcó cinco goles (misma fuente).
 
 ### 2027-01-02 | Fútbol | Opinión: el primer partido tras la lesión | El alta no es el final | NADA
 I: EL PARTIDO MÁS DELICADO ES *EL PRIMERO* | +87 % | de lesiones
-El partido que más respeto me da no es la final.
-Es el primero después de una lesión.
-Y lo tratamos como si fuera la meta.
+Dos jugadores llevan dos meses de baja y los dos están disponibles para este fin de semana.
 
-En el fútbol profesional se siguieron 4.805 vueltas a jugar tras bajas de más de una semana (Bengtsson et al., 2019).
-En ese primer partido, las lesiones subían un 87 % sobre la media de la temporada.
+El primero ha hecho ocho entrenamientos completos con el grupo. El segundo ha hecho dos.
 
-La respuesta fácil: «Volvió demasiado pronto».
-A veces.
+En la convocatoria aparecen igual. En las piernas no lo están, y hay datos para defenderlo delante de un entrenador.
 
-Pero miraron otra cosa, y es la que me parece importante.
-Cuántos entrenamientos completos había hecho cada uno antes de jugar.
+Un trabajo de 2019 siguió 4.805 vueltas a jugar en el fútbol profesional, todas después de bajas de más de una semana. En ese primer partido, las lesiones subían un 87 % sobre la media de la temporada.
 
-→ Por cada sesión completa, un 7 % menos de probabilidad de lesionarse.
-→ En las lesiones musculares, un 13 % menos.
+Hasta ahí, lo esperable. Lo útil viene luego: por cada entrenamiento completo que el jugador había hecho antes, la probabilidad de lesionarse era un 7 % menor. En las lesiones musculares, un 13 %.
 
-Fíjate en que no habla de semanas.
-Habla de entrenamientos.
+Es una asociación, no un seguro. Y en las lesiones que no eran musculares esa relación no apareció.
 
-Puedes llevar dos meses de baja y haber hecho dos sesiones con el grupo.
-En el papel, dos meses.
-En las piernas, dos días.
+Aun así, a mí me cambia la frase con la que informaría. «Ya ha entrenado con el equipo» deja que cada uno entienda lo que quiera. «Lleva dos sesiones completas» obliga a hablar de cuántos minutos juega.
 
-Ahora bien, es una asociación y no una garantía.
-En las lesiones que no eran musculares no se vio esa relación.
-Y a veces el calendario manda más que tú.
+Con las ligas volviendo del parón, ¿hay un mínimo de entrenamientos que intentes respetar, aunque aprieten?
 
-Pero «ya ha entrenado con el equipo» no es un dato.
-«Lleva seis sesiones completas» sí.
-
-Esta semana vuelven muchas ligas después del parón.
-Y habrá más de un primer partido.
-
-¿Cuántos entrenamientos completos le pides a un jugador antes de dejarle competir?
+(Bengtsson et al., 2019)
 F: https://bjsm.bmj.com/content/early/2019/08/28/bjsports-2019-100655.full
-N: Son probabilidades (odds): OR 0,93 por sesión y 0,87 en musculares. El «seis sesiones» es un ejemplo de cómo decirlo, no una recomendación. No escribir «previene».
+N: Son probabilidades (odds): OR 0,93 por sesión y 0,87 en musculares. Los dos jugadores del principio son un ejemplo inventado. No escribir «previene».
 
-### 2027-01-03 | Fútbol | Recurso: los 83 criterios | Todo en verde | VUELTA
+### 2027-01-03 | Fútbol | Recurso: horas de papeleo | El segundo partido | PAPELEO
 X: enlace
-I: «TODO EN VERDE» NO ES *UN ALTA* | 83 | criterios, 8 lesiones
-«Me encuentro perfecto, ¿juego el domingo?»
+I: ¿CUÁNTOS *PARTIDOS AL MES* JUEGAS CONTRA EL PAPELEO? | 90' | que nadie te paga
+Cinco minutos no son nada. Es lo que se tarda en pasar los tests de un jugador al Excel.
 
-Le has medido la fuerza. Bien.
-Ha corrido. Bien.
-Todo en verde.
+Con veinte jugadores ya son 100 minutos, más que un partido.
 
-¿Y lo que no le has medido?
+Si lo haces cada semana, a final de mes son 400. Casi siete horas, más de cuatro partidos completos, en una sola tarea.
 
-Eso no sale en rojo.
-No sale en ningún sitio.
+Y luego están las demás: montar cada sesión desde cero, escribir a quien no contesta, el informe del domingo por la noche. De cada una por separado dirías que se hace en un momento. Por eso cuesta tanto ver a dónde se va la semana.
 
-Es lo que más me inquieta de un alta.
-No el test que sale mal, porque ese lo ves.
-El que nadie se ha acordado de hacer.
+He hecho una calculadora para sumarlas. Le dices cuántos pacientes llevas, cuántos minutos te lleva cada tarea y cuánto vale tu hora. Te devuelve las horas al mes y lo que valdrían si las cobraras.
 
-❌ Pasó los saltos, pero nadie le vio esprintar cansado
-❌ Tiene fuerza, pero nadie le preguntó si se fía
-❌ Entrenó con el grupo, pero nadie apuntó cuántas veces
+El ejemplo que trae es inventado, así que cámbialo por tus números. No te va a quitar trabajo, pero sabrás por cuál empezar.
 
-Un hueco no es un aprobado.
-
-Así que separé las tres cosas:
-
-→ Qué has medido y cumple
-→ Qué has medido y no llega
-→ Qué te falta por medir
-
-Son 83 criterios repartidos en 8 lesiones. Pocos tienen un estudio que los relacione con recaer, y la lista te dice cuáles.
-La decisión sigue siendo tuya. Pero ya no la tomas de memoria.
-
-C: La he dejado gratis y sin registro, para que marques la de tu próximo jugador:
-P: ¿Qué criterio no te saltas nunca antes de dejarle volver?
-F: https://clutch-herramientas.vercel.app/vuelta
-N: Solo 5 de los 83 criterios tienen un estudio que los relacione con recaer (post del 25-12). Otro ángulo de la misma herramienta: no repetir aquel gancho.
+C: Es gratis y se tarda un minuto.
+P: Si la haces, cuéntame cuántas horas te han salido.
+F: https://clutch-herramientas.vercel.app/papeleo
+N: 5 min × 20 jugadores × 4 semanas = 400 minutos (6 h 40 min), si es una vez por semana.
 
 ### 2027-01-04 | Fútbol | Opinión: estirar para las agujetas | Los diez minutos del final | NADA
 I: ESTIRAR DESPUÉS DE ENTRENAR *NO QUITA* LAS AGUJETAS | 1 punto | de 100
-«Estira bien, que mañana tendrás agujetas».
-Lo hemos oído todos.
-Lo hemos dicho casi todos.
+Un punto sobre cien. Eso es lo que bajan las agujetas del día siguiente por estirar al acabar de entrenar.
 
-Los estudios dicen que la diferencia es de un punto.
-Sobre cien.
+Si estiras antes, medio punto.
 
-Una revisión Cochrane juntó 12 estudios sobre estirar y agujetas (Herbert et al., 2011):
-→ Estirar antes: medio punto menos de dolor al día siguiente.
-→ Estirar después: un punto menos.
-→ Antes y después, en el estudio más grande, con más de 2.000 personas: unos 4 puntos menos en la semana.
+Sale de una revisión Cochrane que juntó 12 estudios. En el más grande, con más de 2.000 personas que estiraban antes y después, la diferencia llegó a unos 4 puntos en la peor parte de la semana. Sigue siendo muy poco para que alguien lo note bajando unas escaleras.
 
-En una escala de 0 a 100, eso no lo nota nadie.
+Hoy vuelven a entrenar muchos equipos y mañana va a haber agujetas en todos. Yo no buscaría la causa en los diez minutos del final. La buscaría en el plan: dos semanas casi parados y, el primer día, series, partidillo y cuestas.
 
-¿Significa que estirar no sirve para nada?
-No. La revisión habla de agujetas.
-No responde a si mejora la movilidad ni a si al jugador le gusta.
+Dicho esto, no quitaría el estiramiento. Es un rato en el que el grupo se sienta, baja pulsaciones y te cuenta cosas que de pie no te cuenta. Hay a quien le sienta bien, y la revisión solo habla de agujetas, no de movilidad.
 
-Y hoy, que muchos equipos vuelven a entrenar, va a haber agujetas.
-Muchas.
+Lo que sí cambiaría es la explicación. Si le prometes a un chaval que así mañana no le va a doler, y mañana le duele, te has gastado un poco de su confianza en algo que no hacía falta prometer.
 
-A mí me interesa más por qué salen.
-Dos semanas sin correr y, el primer día, todo de golpe.
-Eso no lo arreglas con diez minutos en el césped.
-
-Lo arreglas antes. Cuando decides cuánto hace el primer día.
-
-Ahora bien, si el estiramiento del final es el rato en el que el grupo se sienta, habla y baja pulsaciones, yo no lo quitaría.
-Solo le cambiaría el motivo.
-
-Porque si le decimos que es por las agujetas y mañana no puede bajar las escaleras, la próxima vez nos cree un poco menos.
-
-¿Sigues estirando al acabar? ¿Qué le dices al jugador que consigue con eso?
+(Herbert et al., 2011)
 F: https://www.cochrane.org/evidence/CD004577_stretching-prevent-or-reduce-muscle-soreness-after-exercise
 N: Diferencias: -0,52 (antes), -1,04 (después) y -3,80 (antes y después, pico de la semana, estudio de más de 2.300 personas). Once de los 12 estudios eran pequeños. No son estudios de futbolistas.
 
 ### 2027-01-05 | Fútbol | Recurso: calculadora de asimetría | El 95 % que engaña | ASIMETRIA
 X: palabra
 I: 95 % DE SIMETRÍA. *Y LAS DOS PIERNAS, PEOR* | 95 % | y no es buena noticia
-Tu futbolista sale con un 95 % de simetría.
-Buenas noticias, ¿no?
+Un problema de matemáticas, de los del colegio.
 
-Depende.
+Antes de lesionarse, un futbolista movía 100 kilos con cada pierna. Hoy mueve 76 con la lesionada y 80 con la sana. ¿Cómo está?
 
-El porcentaje compara la pierna lesionada con la sana.
-Y nadie le ha preguntado a la sana cómo está.
+Si solo miras la simetría, está de maravilla: 76 entre 80 es un 95 %. En muchas hojas esa casilla sale en verde.
 
-Ponle números:
+Si miras los kilos, ha perdido fuerza en las dos. Un 24 % en una y un 20 % en la otra. Se parecen mucho porque la sana también ha bajado.
 
-→ Antes de la lesión: 100 kilos con cada pierna
-→ Hoy, la lesionada: 76
-→ Hoy, la sana: 80
+Los números me los he inventado, pero la trampa es real. Un porcentaje entre dos piernas te dice si van igualadas. No te dice si alguna de las dos está para jugar un partido.
 
-76 entre 80. Un 95 %.
-En la hoja sale en verde.
-Y las dos piernas han perdido más de una quinta parte de su fuerza.
+La forma de no caer es tener un dato suyo de antes, o al menos del primer día, y mirarlo al lado del porcentaje.
 
-❌ «Ya estás al 95»
-❌ «Las tienes iguales»
-❌ «Te falta nada»
+Con esa idea hice una calculadora. Metes la fuerza y los saltos de cada pierna, te da la diferencia y te avisa cuando ese porcentaje puede estar engañándote.
 
-Iguales, sí.
-Igual de flojas.
-
-He creado una calculadora de asimetría para que esto no se te escape 👇
-
-→ Metes fuerza y salto de cada pierna
-→ Te da la diferencia y cuál va por detrás
-→ Y te avisa de cuándo el porcentaje puede engañar
-
-Lo único que no puede hacer por ti es medir el primer día.
-Ese dato, o lo guardas entonces o ya no existe.
-
-C: ¿La quieres GRATIS?
-P: ¿Mides también la pierna sana el primer día?
+C: Es gratis.
 F: https://calculadora-asimetria.vercel.app
 N: Los kilos son un ejemplo inventado y se presentan así. 76/80 = 95 %. Otro ángulo que el post del 24-12.
 
 ### 2027-01-06 | Fútbol | Opinión: volver del cruzado antes de los 9 meses | Cada mes cuenta | NADA
 I: CRUZADO: *4 DE CADA 10* SE LESIONARON OTRA VEZ | 39,5 % | de los que volvieron antes de los 9 meses
-«Ha vuelto en seis meses».
-Lo celebramos como un récord.
-Quizá deberíamos preocuparnos.
+A un jugador que quiere volver del cruzado a los seis meses:
 
-Un grupo noruego siguió durante dos años a 106 personas operadas del cruzado (Grindem et al., 2016). La mayoría venía de deportes como el fútbol o el balonmano.
+Entiendo la prisa. Has visto a alguien hacerlo en cinco y medio y seguro que te encuentras bien. Antes de decidir, me gustaría que vieras unos números.
 
-→ De los que volvieron a ese tipo de deporte antes de los 9 meses, casi el 40 % se lesionó otra vez la rodilla.
-→ Por cada mes que se retrasó la vuelta, hasta el noveno, la tasa de nuevas lesiones bajó a la mitad.
-→ De los 18 que cumplieron todos los criterios antes de volver, recayó uno.
-→ De los 55 que no los cumplieron, 21.
+En Noruega siguieron durante dos años a 106 personas operadas como tú. De las que volvieron antes de los nueve meses a deportes como el fútbol, casi 4 de cada 10 se lesionaron otra vez la rodilla. Por cada mes que esperaron, hasta el noveno, esa tasa bajaba a la mitad.
 
-La respuesta fácil: «Entonces, nueve meses y a jugar».
-No es toda la verdad.
+Tampoco te voy a decir que en el mes nueve se arregle solo. Se puede llegar a esa fecha con el cuádriceps del mes cuatro. En ese mismo estudio, 18 cumplieron todos los criterios antes de volver y recayó uno. De los 55 que no los cumplieron, 21.
 
-El calendario no te devuelve la fuerza.
-Puedes llegar al mes nueve con el cuádriceps del mes cuatro.
-Y ese jugador tiene la fecha, pero no tiene la rodilla.
+Son pocas personas y no puedo prometerte que a ti te vaya igual. Puede que volvieras en seis y no pasara nada.
 
-Tiempo. Fuerza. Saltos. Confianza.
-Hacen falta los cuatro.
+Pero de los que lo intentaron en seis y se rompieron otra vez no se hacen reportajes. Por eso solo conoces a los otros.
 
-Ahora bien, son pocas personas, y con 18 no se puede cerrar ningún debate.
-Es una asociación.
-Y en el fútbol profesional hay presiones que en un estudio no aparecen.
+Vamos a por la fuerza y los saltos. La fecha la hablamos cuando los tengas.
 
-Pero cuando un jugador me enseña el titular de alguien que volvió en cinco meses y medio, pienso en lo que no sale en la foto.
-Los que lo intentaron igual y no volvieron.
-
-De esos no se escriben noticias.
-
-¿Tenéis un mínimo de meses para el cruzado, o decidís solo por criterios?
+(Grindem et al., 2016)
 F: https://pmc.ncbi.nlm.nih.gov/articles/PMC4912389
 N: 15 de 38 volvieron antes de 9 meses y se lesionaron (39,5 %). Son lesiones de rodilla de cualquier tipo, no solo roturas de cruzado. La reducción por mes es del 51 %. La diferencia por criterios (1 de 18 frente a 21 de 55) no fue estadísticamente significativa en su análisis principal (p = 0,075): por eso el texto pide cautela.
 
 ### 2027-01-07 | Fútbol | App: quién dijo que podía correr | El criterio con fecha | ACCESO
 X: enlace
 I: «¿QUIÉN DIJO QUE *YA PODÍA ESPRINTAR*?» | 20 dic | Cada criterio, con quién lo marcó y qué día
-«¿Quién dijo que ya podía esprintar?»
+Así cambia un criterio en una semana de partido.
 
-Silencio.
+Lunes: «Esprinta cuando llegue al 95 % de su velocidad».
+Miércoles: «Ha llegado al 90 y se le ve muy bien».
+Viernes: «Con lo que ha hecho esta semana, sobra».
+Sábado: juega.
+Martes: «¿Quién dijo que ya podía esprintar?».
 
-Esta pregunta llega siempre tarde.
-Cuando el isquio ha vuelto a molestar y todos hacen memoria.
+Nadie ha hecho nada raro. Cada día se ha movido un poquito y, como no estaba escrito, no se ha enterado nadie.
 
-Alguien midió la fuerza. Eso seguro.
-Fue antes de Navidad. Creo.
-Y estaba bien. Más o menos.
+A mí me parece que la solución es aburrida: apuntarlo antes de que haya prisa. Qué tiene que cumplir, qué cumple ya, quién lo marcó y qué día. Si el viernes decides saltártelo, te lo saltas, que para eso está el criterio de cada uno. Pero sabes que te lo estás saltando.
 
-No es falta de profesionalidad.
-Es que en su momento parecía obvio y nadie lo escribió.
+Tiene otra ventaja que no esperaba nadie: el jugador deja de preguntar cuánto le queda, porque puede ver qué le falta.
 
-Un criterio que no está escrito cambia con las prisas.
-El lunes era «cuando esprinte al 95 %».
-El sábado, con partido, ya es «lo veo bien».
-
-A mí me ayuda tenerlo así:
-
-→ Qué tiene que cumplir para pasar de fase
-→ Qué cumple ya
-→ Quién lo marcó, y qué día
-
-Tres líneas.
-Y si mañana lo ve otra persona, no empieza de cero.
-
-Además, al jugador le cambia la cara.
-Deja de preguntar «¿cuánto me queda?» y empieza a preguntar «¿qué me falta?».
-
-C: Así están los criterios en Clutch, el sistema que estoy construyendo: los marcas tú y se guarda quién y cuándo. Tienes 30 días gratis aquí:
-P: Si hoy te preguntan por qué le dejaste esprintar, ¿dónde lo buscas?
+C: En Clutch, el sistema que estoy construyendo, cada criterio guarda quién lo marcó y cuándo. Lo puedes probar 30 días gratis:
 F: Pantalla real de Clutch con datos de ejemplo
 N: La fecha y los criterios de la imagen son de prueba. Los criterios los marca la persona: no decir que Clutch da el alta.
 
 ### 2027-01-08 | Fútbol | Opinión: el PRP en el isquio | La jeringuilla | NADA
 I: UNOS RECIBIERON PLASMA. OTROS, *AGUA CON SAL* | 42 días | los dos grupos
-A la mitad le pincharon plasma rico en plaquetas.
-A la otra mitad, agua con sal.
-Tardaron lo mismo en volver.
+Ni el deportista ni quien le trataba sabían qué llevaba la jeringuilla.
 
-80 deportistas con una lesión aguda de isquios.
-Dos inyecciones cada uno. Ni ellos ni quien les trataba sabían qué llevaba la jeringuilla (Reurink et al., 2014).
+Podía ser plasma rico en plaquetas o podía ser agua con sal. Eran 80 deportistas con una lesión aguda de isquios, con dos inyecciones cada uno, y todos hicieron la rehabilitación.
 
-→ Con plasma: 42 días hasta volver (mediana).
-→ Con agua con sal: 42 días.
-→ Recaídas: alrededor del 15 % en los dos grupos.
+Cuando se abrieron los sobres, la mediana hasta volver era de 42 días con plasma. Con agua con sal, también 42. Las recaídas rondaban el 15 % en los dos grupos, y al año seguían sin diferencias claras.
 
-Al año, tampoco había diferencias claras en las recaídas.
+No me sirve para decir que el plasma sea un engaño. Se probó una preparación concreta en una lesión concreta, y con otra dosis u otro tejido la historia puede ser distinta.
 
-La respuesta fácil: «Es un engaño».
-Yo no diría eso.
+Lo que me hace pensar es la conversación de después. Imagino que muchos de los que recibieron agua con sal habrían jurado que el pinchazo les ayudó. Estaban mejor, claro. Llevaban seis semanas trabajando.
 
-Se probó una preparación concreta, en una lesión concreta.
-Con otra dosis o en otro tejido, puede que la historia cambie.
+Y entiendo al jugador que lo pide. Tiene miedo, tiene prisa y alguien le ofrece hacer algo hoy mismo.
 
-Pero me hace pensar en algo incómodo.
-Si a esos deportistas les hubieras preguntado, muchos habrían dicho que el pinchazo les ayudó.
-También los del agua con sal.
+Si al final se lo ponen, yo solo querría que tuviera claro a qué atribuir la mejora. Si se la apunta al pinchazo, la próxima vez querrá el pinchazo y le sobrará el gimnasio.
 
-Tiempo. Carga. Paciencia.
-No salen en ninguna foto.
-Y es lo que compartían los dos grupos.
+¿Cómo llevas tú esa conversación?
 
-Ahora bien, entiendo al jugador que lo pide.
-Tiene miedo, tiene prisa y alguien le ofrece hacer algo hoy.
-Decirle «no hace falta» cuesta mucho más que decirle «vamos a probar».
-
-Lo que intento es que no se confunda.
-Que el pinchazo no se lleve el mérito de seis semanas de trabajo.
-Porque la próxima vez pedirá el pinchazo y se saltará el trabajo.
-
-¿Qué le contestas a un jugador que te pide plasma para volver antes?
+(Reurink et al., 2014)
 F: https://medicalxpress.com/news/2014-06-treatment-hamstring-injuries.pdf · https://repub.eur.nl/pub/79653
-N: Al año: HR de recaída 0,89, sin diferencia significativa. «Muchos habrían dicho que les ayudó» es opinión, no un dato del estudio. Tema médico: no aconsejar ni desaconsejar el tratamiento.
+N: Al año: HR de recaída 0,89, sin diferencia significativa. «Habrían jurado que les ayudó» es una suposición, no un dato del estudio. Tema médico: no aconsejar ni desaconsejar el tratamiento.
 
 ### 2027-01-09 | Fútbol | Historia: Éric Abidal | El brazalete | NADA
 I: DOS MESES DESPUÉS DEL QUIRÓFANO *LEVANTÓ LA COPA* | 72 | días entre la operación y la final
-En marzo le encontraron un tumor en el hígado.
-Lo operaron a los dos días.
-En mayo levantó la Champions.
+A Puyol le tocaba levantar la Champions. Era el capitán.
 
-Éric Abidal, 2011.
+Se quitó el brazalete y se lo puso a Éric Abidal.
 
-28 de mayo, Wembley. Juega los 90 minutos contra el Manchester United.
-Ganan 3-1.
+Era el 28 de mayo de 2011, en Wembley. A Abidal lo habían operado en marzo de un tumor en el hígado, y 72 días después acababa de jugar la final entera contra el Manchester United.
 
-Le tocaba levantar la copa a Puyol, el capitán.
-Puyol se quita el brazalete y se lo pone a él.
+Al año siguiente necesitó un trasplante. El donante fue su primo Gérard. En abril de 2013 volvió a jugar.
 
-Al año siguiente necesitó un trasplante. El donante fue su primo Gérard.
-Volvió a jugar 20 minutos en abril de 2013. 5-0, el partido decidido.
-Dos semanas después jugó los 90.
+De toda esa historia, yo me quedo con el gesto de Puyol. Sin discurso, delante de todo el mundo, le dijo que seguía siendo uno de ellos.
 
-He visto esa imagen de la copa muchas veces.
-Y cada vez miro a Puyol.
+Un jugador lesionado se pierde muchas cosas además de los partidos. Deja de salir en las fotos, en el grupo de WhatsApp se habla de un viaje al que no va, y poco a poco se va notando de fuera. A veces la única persona del fútbol que le pregunta cómo está eres tú.
 
-Porque entendió lo que casi siempre se nos olvida:
-el que está fuera necesita saber que sigue dentro.
-
-Tu paciente lleva cuatro meses sin entrenar con su equipo.
-No le preguntan en el grupo de WhatsApp.
-No sale en las fotos.
-
-Igual tú eres la única persona que le pregunta cómo va.
-
-No se arregla con un ejercicio.
-Se arregla con un mensaje un martes que no tocaba.
-
-¿A quién se lo mandas hoy?
+Si mientras leías esto te ha venido alguien a la cabeza, escríbele hoy. Que no sea para preguntarle por la rodilla.
 F: https://en.wikipedia.org/wiki/Eric_Abidal
 N: Enfermedad grave de una persona real: sin herramienta ni venta. La operación fue el 17-03-2011.
 
 ### 2027-01-10 | Fútbol | Recurso: calculadora de adherencia | «Casi todos los días» | CASA
 X: palabra
 I: ¿HACE LOS EJERCICIOS O *DICE QUE LOS HACE*? | % | y qué día falla
-Tu futbolista hace todos los ejercicios.
-Bueno, dice que los hace.
+Antes de cambiarle un ejercicio a alguien que no progresa, comprobaría una cosa: si lo está haciendo.
 
-Piensa en un lateral de regional. Isquio. Cuatro días por semana en casa.
+Suena a desconfianza, y no lo digo por eso. Si le preguntas, te dirá «sí, casi todos los días», y lo dirá convencido. Yo tampoco sabría decirte cuántas veces he hecho algo en las últimas tres semanas.
 
-Le preguntas:
+Piensa en un lateral de regional con cuatro sesiones en casa por semana. Si ha hecho la mitad, no sabes si el ejercicio funciona, porque todavía no lo has probado. Y si se lo cambias, empiezas de cero con el mismo problema.
 
-❌ «Sí, sí, casi todos los días»
-❌ «Esta semana un poco menos»
-❌ «El viernes no pude»
+Ahora imagina que ves en un calendario que falla siempre los viernes. Ya no hace falta un ejercicio nuevo ni una charla sobre compromiso. Le quitas el viernes y sigues.
 
-Y tú cambias el ejercicio, porque no progresa.
+La calculadora que he hecho sirve para eso. Marcas los días que ha cumplido y te da el porcentaje, la tendencia y el día que más falla. También te escribe un mensaje para mandárselo, sin bronca.
 
-A lo mejor el ejercicio estaba bien.
-Lo que pasa es que lo ha hecho la mitad de las veces.
+Si lo hizo bien o mal no lo puede saber. Eso lo tienes que ver tú.
 
-He creado una calculadora para salir de dudas 👇
-
-→ Marcas en un calendario lo que ha hecho y lo que se ha saltado
-→ Te sale su porcentaje
-→ Ves si va a más o a menos
-→ Y te dice qué día falla
-
-Lo del día es lo que más me gusta.
-Si falla los viernes, igual le sobra una sesión los viernes.
-Eso se arregla en un minuto.
-
-Al final te escribe un mensaje para mandárselo.
-Sin bronca.
-
-No mide si lo hizo bien. Eso sigue siendo cosa tuya.
-
-C: ¿La quieres GRATIS?
-P: ¿Cómo compruebas tú que hace en casa lo que le mandas?
+C: Es gratis.
 F: https://clutch-herramientas.vercel.app/adherencia
 N: El lateral es un ejemplo inventado y así se lee («Piensa en»). No contarlo como un caso real.
 
 ### 2027-01-11 | Fútbol | Opinión: los tests que predicen lesiones | La bola de cristal | NADA
 I: NINGÚN TEST TE DICE *QUIÉN SE VA A LESIONAR* | 0 | tests validados para predecirlo
-Ningún test te dice quién se va a lesionar.
-Ninguno.
-Y seguimos vendiéndolos como si lo hicieran.
+Dos maneras de contarle a un jugador el mismo resultado:
 
-Lo revisó Roald Bahr en 2016, con un título que ya avisa: por qué los tests para predecir lesiones no funcionan, y probablemente nunca lo harán.
+«Has salido en rojo. Tienes riesgo de romperte».
 
-La respuesta fácil: «Pero si hay estudios que relacionan la fuerza con las lesiones».
-Es verdad.
-Y no es lo mismo.
+«Aquí tienes margen. Vamos a trabajarlo».
 
-→ Que un grupo con menos fuerza se lesione más te ayuda a entender por qué pasa.
-→ Para señalar a un jugador concreto, los resultados de los que se lesionan y los que no se mezclan demasiado.
-→ Pones el corte donde lo pongas, se te escapan muchos y asustas a otros tantos.
+La primera no la puedo defender. En 2016, Roald Bahr revisó los tests que se usan para predecir lesiones y puso la conclusión en el título: no funcionan y probablemente nunca lo harán.
 
-Asociar no es predecir.
+Cuesta aceptarlo, porque sí hay estudios que relacionan, por ejemplo, tener menos fuerza con lesionarse más. Lo que pasa es que eso describe a un grupo. Cuando miras a los jugadores uno a uno, los resultados de los que se lesionan y los de los que no se mezclan tanto que, pongas el corte donde lo pongas, se te escapan muchos y asustas a otros tantos.
 
-Entonces, ¿dejo de medir?
-Yo no.
+¿Dejaría de medir? No. Medir me dice de dónde parte, qué necesita entrenar y, si un día se lesiona, a dónde tiene que volver. Son tres razones muy buenas y ninguna es adivinar.
 
-Mido por otras razones:
-→ Para saber de dónde parte.
-→ Para decidir qué entrena.
-→ Para tener con qué compararlo el día que se lesione.
-
-Ahora bien, tengo cuidado con lo que digo después.
-«Has salido en rojo, tienes riesgo de romperte» es una frase que un jugador no olvida.
-Y con los datos que hay, no la puedo defender.
-
-«Aquí tienes margen y vamos a trabajarlo» habla del mismo número.
-Y le deja en otro sitio.
-
-Un test no es una bola de cristal.
-Es un punto de partida.
-
-¿Qué haces tú con un jugador que sale «en rojo» y se encuentra perfectamente?
+Por eso cuido tanto la frase que va detrás del número. El jugador se olvidará de los kilos en una semana. De que le dijiste que se iba a romper, no.
 F: https://nih.brage.unit.no/nih-xmlui/handle/11250/2394569
 N: Es una revisión crítica de 2016: «0 tests validados» es lo que concluye el autor entonces. Coherente con Clutch, que no promete predecir lesiones.
 
-### 2027-01-12 | Fútbol | Recurso: horas de papeleo | El segundo partido | PAPELEO
+### 2027-01-12 | Fútbol | Recurso: los 83 criterios | Todo en verde | VUELTA
 X: pendiente
-I: ¿CUÁNTOS *PARTIDOS AL MES* JUEGAS CONTRA EL PAPELEO? | 90' | que nadie te paga
-Un partido dura 90 minutos.
-¿Cuántos partidos al mes juegas contra el papeleo?
+I: «TODO EN VERDE» NO ES *UN ALTA* | 83 | criterios, 8 lesiones
+«Me encuentro perfecto. ¿Juego el domingo?»
 
-Trabajar con futbolistas suena muy bien.
-Y luego la semana es esto:
+«¿Has esprintado?»
 
-❌ Pasar los tests al Excel
-❌ Montar la sesión de cada uno desde cero
-❌ Perseguir por WhatsApp a quien no contesta
-❌ Hacer un informe un domingo por la noche
+«Sí, y muy bien».
 
-Cada cosa son cinco minutos.
-Cinco minutos, por veinte jugadores, por cuatro semanas.
+«¿También cansado, al final del entrenamiento?»
 
-Casi siete horas.
-De una sola tarea.
+«Eso no».
 
-He creado una calculadora que te pide tres datos:
+«¿Te fías de la pierna?»
 
-→ Cuántos pacientes llevas
-→ Cuántos minutos se te van en cada tarea
-→ Cuánto vale tu hora
+«Hombre… casi siempre».
 
-Y te devuelve tus horas al mes, en qué se van y lo que valdrían si las cobraras.
+Con dos preguntas más, el «perfecto» ya no era tan perfecto. Y nadie había mentido.
 
-Las cifras del ejemplo son inventadas. Pon las tuyas.
+El test que sale mal no me preocupa demasiado, porque se ve y se trabaja. Me preocupa el que nadie se ha acordado de hacer. No aparece en rojo en ninguna hoja, así que es muy fácil contarlo como aprobado.
 
-No te va a quitar trabajo.
-Te va a decir cuál quitar primero.
+Para no depender de la memoria he ordenado 83 criterios de vuelta a jugar en 8 lesiones. Vas marcando lo que cumple, lo que no llega y lo que todavía no has medido, que suele ser la parte que da más conversación.
 
-C: Es gratis y se hace en un minuto.
-P: ¿Qué tarea quitarías mañana mismo de tu semana?
-F: https://clutch-herramientas.vercel.app/papeleo
-N: 5 min × 20 jugadores × 4 semanas = 400 minutos (6 h 40 min), si es una vez por semana.
+Un aviso honesto: muy pocos de esos criterios tienen un estudio que los relacione con recaer. La lista te dice cuáles son, para que sepas en qué te estás apoyando.
+
+C: Es gratis y no hay que registrarse. Ábrela con tu próximo jugador delante:
+P: Y si echas en falta alguno, dímelo en comentarios.
+F: https://clutch-herramientas.vercel.app/vuelta
+N: Solo 5 de los 83 criterios tienen un estudio que los relacione con recaer (post del 25-12). Otro ángulo de la misma herramienta: no repetir aquel gancho.
 
 ### 2027-01-13 | Fútbol | Opinión: empezar el segundo día | Siete días de diferencia | NADA
 I: EMPEZAR UNA SEMANA ANTES. *VOLVER TRES SEMANAS ANTES* | 62 vs 83 | días para volver
-«Reposo esta semana y el lunes que viene empezamos».
-Suena prudente.
-Puede costarle tres semanas.
+Hay un miedo del que hablamos poco. Si le pongo carga pronto a una rotura muscular y recae, la culpa parece mía. Si lo dejo parado una semana más y tarda más en volver, nadie me va a decir nada.
 
-50 deportistas aficionados con una rotura muscular en el muslo o el gemelo (Bayer et al., 2017).
-Se repartieron al azar:
+Creo que muchas veces ese miedo decide por nosotros. Y tiene un precio.
 
-→ Un grupo empezó el trabajo a los 2 días.
-→ El otro, a los 9.
+En 2017 repartieron al azar a 50 deportistas aficionados con una rotura en el muslo o el gemelo. La mitad empezó a trabajar a los 2 días. La otra mitad, a los 9.
 
-Una semana de diferencia al empezar.
-Los primeros volvieron a su deporte en 62 días.
-Los otros, en 83.
+La diferencia al empezar fue de una semana. Al volver a su deporte fue de tres: 62 días frente a 83. En todo el estudio hubo una recaída.
 
-Y las recaídas no se dispararon: hubo una en todo el estudio.
+Empezar a los 2 días significaba carga controlada. Nadie se puso a esprintar esa semana. Y hablamos de roturas musculares en gente aficionada; con un tendón afectado o una rotura completa yo no me apoyaría en este trabajo.
 
-La respuesta fácil: «Pues desde el primer día, a tope».
-Cuidado.
+Me quedo con un cambio pequeño para el primer día. En lugar de decirle cuánto tiene que parar, buscar con él qué puede hacer hoy.
 
-Empezar a los 2 días era empezar con carga controlada.
-Nadie se puso a esprintar un miércoles.
+¿Tú qué sueles esperar, y qué te frena para empezar antes?
 
-Lo que me llama la atención es de dónde viene nuestro miedo.
-Si le pones carga y recae, la culpa parece tuya.
-Si le dejas parado y tarda más, nadie te dice nada.
-
-El reposo tiene un coste.
-Solo que no viene con tu nombre.
-
-Ahora bien, eran aficionados y lesiones concretas.
-Un tendón afectado o una rotura completa son otra conversación, y otro diagnóstico.
-
-Pero la pregunta del primer día yo la cambiaría.
-En vez de «¿cuánto tiene que parar?», «¿qué puede hacer hoy?».
-
-Casi siempre hay algo.
-
-¿Cuánto tardas en meter carga después de una rotura muscular? ¿Qué te frena?
+(Bayer et al., 2017)
 F: https://learnmuscles.com/?p=24671 · https://pubmed.ncbi.nlm.nih.gov/30043997/
 N: El artículo original (N Engl J Med, 2017) es de pago: las cifras salen de un resumen y de un trabajo posterior del mismo ensayo. Una recaída en el grupo temprano y ninguna en el otro. Los autores no supieron explicar el porqué de la diferencia.
 
 ### 2027-01-14 | Fútbol | App: el dolor que vuelve | Del cero al seis | ACCESO
 X: pendiente
 I: EL DOLOR LLEGÓ A CERO. *Y VOLVIÓ A SEIS* | 0 → 6 | De 0 a 6 en 18 días
-El dolor llegó a cero.
-Dejaste de preguntarle.
-Y menos de tres semanas después volvía a estar en un seis.
+Cuando a un jugador deja de dolerle, dejamos de preguntarle. Y es justo cuando empieza a hacer cosas difíciles.
 
-Pasa mucho, y tiene lógica.
+Fíjate en la gráfica de la imagen. Son datos de prueba, pero el dibujo te sonará: el dolor baja a cero y 18 días después está en un seis.
 
-Cuando duele, preguntamos cada día.
-Cuando deja de doler, damos el tema por cerrado.
-Justo entonces es cuando el jugador empieza a hacer cosas de verdad.
+En esos 18 días es fácil que haya jugado más minutos, haya esprintado más y haya completado su primer partido. Todo buenas noticias, y por eso nadie sospechaba.
 
-Más minutos.
-Más sprints.
-El primer partido entero.
+Si solo ves el seis, sabes que le duele. Si ves la línea entera, puedes sentarte con él y buscar qué cambió esa semana. A veces es una tontería. Otras veces toca bajar un poco, y es mucho mejor hablarlo un martes que cuando ya no puede entrenar.
 
-El cero es una buena noticia.
-También es el día en que deberías seguir mirando.
+Para eso no hace falta perseguir a nadie. Le llega un enlace al móvil, contesta en unos segundos y la línea se dibuja sola.
 
-Y no hace falta perseguir a nadie:
-
-→ Le llega un enlace al móvil
-→ Contesta en unos segundos
-→ Tú ves su línea entera, no solo el último número
-
-Un seis suelto no te dice gran cosa.
-Un seis después de dos semanas en cero, sí.
-Ahí hay una pregunta que hacer: ¿qué ha cambiado esta semana?
-
-A veces es una tontería.
-A veces es el momento de levantar el pie.
-Pero lo hablas un martes, y no cuando ya no puede entrenar.
-
-C: Esa línea está en la ficha de cada deportista en Clutch, el sistema que estoy construyendo. Son 30 días gratis para probarlo.
-P: ¿Cuánto tiempo le sigues preguntando por el dolor cuando ya no le duele?
+C: Así funciona en Clutch, el sistema que estoy construyendo para quien trabaja uno a uno. Tienes 30 días gratis para probarlo.
 F: Pantalla real de Clutch con datos de ejemplo
 N: La gráfica de la imagen es de prueba: 0 el 30 de noviembre y 6 el 18 de diciembre (18 días). No contarlo como un caso real.
 
 ### 2027-01-15 | Fútbol | Opinión: operar o no el cruzado | La mitad no pasó por quirófano | NADA
 I: CRUZADO ROTO. *LA MITAD* NO SE OPERÓ | 49 % | a los cinco años
-Cruzado roto, quirófano.
-Lo damos por hecho.
-En un estudio, la mitad del grupo que empezó por rehabilitar no llegó a operarse.
+Tres preguntas sobre el cruzado que me haría antes de pedir fecha de quirófano.
 
-121 adultos jóvenes y activos, con el cruzado recién roto (Frobell et al., 2013).
-Se repartieron al azar:
+¿Hay que operarse siempre?
+En un estudio con 121 adultos jóvenes y activos, un grupo se operó pronto y otro empezó por rehabilitar, con la opción de operarse más adelante. A los cinco años, el 49 % de ese segundo grupo seguía sin operarse. No hubo diferencias claras entre los dos en síntomas, función o artrosis.
 
-→ Un grupo se operó pronto y luego rehabilitó.
-→ El otro empezó por rehabilitar, con la opción de operarse más adelante.
+¿Entonces sobran cirugías?
+De ahí no se puede sacar eso. La otra mitad del grupo sí acabó en quirófano. Y solo uno de cada cinco, operado pronto o no, había recuperado su nivel de actividad de antes.
 
-Cinco años después, el 51 % del segundo grupo había pasado por quirófano.
-El 49 %, no.
+¿Vale para un futbolista?
+Para uno profesional, no: el estudio los dejó fuera. Para quien juega los jueves con los amigos, puede que sí, y es a quien menos se lo contamos.
 
-Y entre los dos grupos no hubo diferencias claras en síntomas, en función, en artrosis ni en operaciones de menisco.
+La decisión es suya y de su cirujano. A nosotros nos toca que llegue a esa consulta sabiendo que hay dos caminos y que en los dos le espera mucho trabajo.
 
-La respuesta fácil: «Entonces nos sobran cirugías».
-No es toda la verdad.
+¿Tú se lo cuentas, o das por hecho que ya se lo han explicado?
 
-→ El estudio dejó fuera a los deportistas profesionales.
-→ Solo uno de cada cinco, en los dos grupos, había recuperado su nivel de actividad de antes.
-→ Y la mitad del segundo grupo acabó necesitando la operación.
-
-Un futbolista que vive de girar sobre esa rodilla no es la persona de este estudio.
-Pero el que juega los jueves con los amigos quizá sí.
-
-Y a ese muchas veces le damos una fecha de quirófano antes que una explicación.
-
-Edad. Deporte. Inestabilidad. Lo que quiere hacer con su vida.
-Eso no lo ve la resonancia.
-
-Ahora bien, la decisión es suya y de su cirujano.
-Lo nuestro es que llegue sabiendo que había dos caminos.
-
-Y que en los dos hay que trabajar muchísimo.
-
-¿Les cuentas a tus pacientes que existe la opción de empezar sin operar?
+(Frobell et al., 2013)
 F: https://pmc.ncbi.nlm.nih.gov/articles/PMC3553934
 N: 59 personas en el grupo de rehabilitación con cirugía opcional; 30 (51 %) operadas a los cinco años. Los autores excluyeron a profesionales (Tegner 10) y a poco activos. Tema médico: no aconsejar.
 
 ### 2027-01-16 | Fútbol | Historia: Franco Baresi | 25 días | NADA
 I: MENISCO OPERADO. *25 DÍAS* DESPUÉS, UNA FINAL DEL MUNDO | 25 | días
-Se rompió el menisco en el segundo partido.
-Lo operaron.
-25 días después jugó la final del Mundial. Entera.
+«Pues Baresi volvió en 25 días».
 
-Franco Baresi. Estados Unidos, 1994. 34 años.
+Es verdad. En el Mundial de 1994 se rompió el menisco en el segundo partido, lo operaron y 25 días después jugó la final contra el Brasil de Romário y Bebeto. Con 34 años y prórroga incluida. No les marcaron ni un gol.
 
-Enfrente, el Brasil de Romário y Bebeto.
-Prórroga incluida. No le marcaron ni un gol.
+Luego falló su penalti, con calambres, y hay una foto suya llorando que ha dado la vuelta al mundo.
 
-Y llegaron los penaltis.
-Le tocó tirar, con calambres y sin piernas.
-Lo falló.
+Siempre hay un Baresi. Tu paciente ha leído que alguien volvió en tres semanas y quiere saber por qué él no.
 
-Se le ve llorando en todas las fotos.
+Yo no le discutiría el dato. Le preguntaría qué se jugaba Baresi y qué se juega él. Uno tenía delante una final del mundo que no se iba a repetir. El otro, muchas veces, un partido de liga contra el tercero.
 
-Cada vez que un paciente dice «pues fulanito volvió en tres semanas», me acuerdo de Baresi.
+Con esa pregunta la conversación cambia de sitio. Tú pones lo que cumple hoy y lo que todavía no. Él decide si ese partido merece el riesgo, sabiendo cuál es.
 
-Porque tiene razón. Fulanito volvió.
-Lo que no sale en el titular es lo demás.
+Habrá algún caso en el que te diga que sí y tenga razón.
 
-Que era una final del mundo.
-Que tenía 34 años y no iba a haber otra.
-Que sabía lo que se jugaba y lo decidió él.
-
-¿Qué se juega tu paciente el domingo?
-¿Un partido de liga contra el tercero?
-
-El plazo de otro no me vale. Me vale:
-→ Qué cumple hoy
-→ Qué no
-→ Y si merece la pena correr ese riesgo por ese partido
-
-La tercera la contesta él. Las dos primeras, tú.
-
-¿Por qué partido dejarías tú que alguien arriesgara?
+¿Por qué partido lo entenderías tú?
 F: https://www.fanpage.it/sport/calcio/franco-baresi-compie-60-anni-per-litalia-gioco-la-finale-mondiale-25-giorni-dopo-la-rottura-del-menisco/ · https://en.wikipedia.org/wiki/Franco_Baresi
 N: Las fuentes no coinciden en si los 25 días cuentan desde la lesión o desde la operación: el texto no lo precisa.
 
 ### 2027-01-17 | Fútbol | Recurso: cuadrante de fuerza y velocidad | El mismo plan para los dos | PERFIL
 X: pendiente
 I: DOS DELANTEROS. EL MISMO SALTO. *PLANES CONTRARIOS* | 2 | jugadores, 2 planes
-Dos delanteros.
-Saltan lo mismo.
-Y no deberían entrenar lo mismo.
+El delantero A empuja una pared, pero le cuesta hacerlo rápido.
 
-El primero empuja una pared, pero le cuesta hacerlo rápido.
-El segundo es un muelle, y con peso encima se apaga.
+El delantero B es un muelle. Con peso encima, se apaga.
 
-El salto te da el mismo número para los dos.
-Y con ese número les montas el mismo plan.
+Les haces un salto y los dos dan la misma altura, así que les pones el mismo plan. En marzo, A ha ganado una fuerza que ya tenía, B ha repetido los saltos que ya le salían y ninguno ha cambiado gran cosa.
 
-❌ A uno le das más fuerza, que ya le sobra
-❌ Al otro, más saltos, que ya le salen
-❌ Y en marzo los dos siguen donde estaban
+Me los he inventado, pero seguro que tienes una pareja parecida.
 
-La pregunta útil no es cuánto salta.
-Es qué le falta.
+La altura del salto es el resultado. Para saber de dónde sale hay que ver qué pasa cuando les añades carga, y ahí es donde A y B se separan.
 
-He creado un cuadrante para verlo:
+Eso se puede dibujar. Metes los saltos sin peso y con peso, y cada jugador cae en su lado del cuadrante: al que le falta fuerza y al que le falta velocidad.
 
-→ Metes sus saltos, sin carga y con carga
-→ Te coloca a cada jugador en su sitio
-→ Y te dice si le falta fuerza o velocidad
+Después toca verlos jugar. Uno que vive de proteger el balón y otro que vive del espacio no tienen por qué acabar en el mismo punto. Pero al menos sabes por dónde empezar con cada uno.
 
-Con eso no tienes un plan.
-Tienes por dónde empezarlo, que es la parte que más cuesta.
-
-No sustituye verlo jugar.
-Un delantero que vive de proteger el balón y uno que vive del espacio no necesitan ser iguales.
-
-C: Es gratis y sin registro.
-P: ¿En qué te fijas tú para decidir si a un jugador le toca fuerza o velocidad?
+C: El cuadrante es gratis y sin registro.
 F: https://clutch-herramientas.vercel.app/cuadrante
 N: Los dos delanteros son un ejemplo inventado.
 
 ### 2027-01-18 | Fútbol | Opinión: el calentamiento de la FIFA | El mismo nombre | NADA
 I: UN CALENTAMIENTO, *CERO*. EL SIGUIENTE, *UN 39 %* | 39 % | menos lesiones con el FIFA 11+
-Dos calentamientos.
-Casi el mismo nombre.
-Uno no redujo las lesiones. El otro, un 39 %.
+Martes, nueve de la noche. Medio campo, una hora y dieciocho jugadores que llevan todo el día esperando el balón. Y tú quieres quitarles veinte minutos para calentar.
 
-Son el FIFA 11 y su sucesor, el FIFA 11+.
-Se juntaron 6 ensayos con equipos de fútbol (Thorborg et al., 2017):
+Más te vale que esos veinte minutos sirvan.
 
-→ FIFA 11: ninguna diferencia con calentar como siempre.
-→ FIFA 11+: un 39 % menos de lesiones.
+La FIFA ha tenido dos programas de calentamiento con casi el mismo nombre. Al juntar los ensayos, el primero, el FIFA 11, no cambió nada respecto a calentar como siempre. Con el segundo, el FIFA 11+, hubo un 39 % menos de lesiones.
 
-Sin máquinas y sin presupuesto.
-Un balón, un campo y unos 20 minutos.
+Desde la banda te costaría distinguirlos: un balón, un campo, unos ejercicios.
 
-La respuesta fácil: «Pues ponemos el 11+ y listo».
-Ojalá.
+Y hay letra pequeña. Otra revisión pide hacerlo al menos dos días por semana, y habla de 10 a 12 semanas para empezar a verlo. Además, casi todo se ha estudiado en aficionados y jóvenes, así que en un equipo profesional no lo daría por hecho.
 
-Porque otra revisión recuerda lo de siempre: depende de cuántas veces se haga y de cómo se haga.
-Al menos dos días por semana. Y de 10 a 12 semanas para empezar a verlo.
+Por eso, cuando alguien me dice «nosotros hacemos prevención», me quedo con ganas de preguntar tres cosas: cuál, cuántos días y desde cuándo.
 
-Y aquí llega la vida real.
-Entrenas a las nueve de la noche, con medio campo.
-Tienes una hora.
-Y le vas a quitar veinte minutos de balón a gente que lleva todo el día esperando el balón.
+Si el martes solo te dejaran diez minutos, ¿con qué parte te quedarías?
 
-Constancia. Tiempo. Ganas.
-Ningún programa funciona sin ellas.
-
-Ahora bien, casi todos los estudios son con aficionados y jóvenes.
-En profesionales no está tan claro, porque muchos ya hacen algo parecido.
-
-Lo que me llevo es otra cosa.
-«Hacemos prevención» no significa nada.
-Hay que decir cuál, cuántos días y desde cuándo.
-
-Dos programas pueden parecerse mucho por fuera.
-Y uno de los dos no estar haciendo nada.
-
-¿Qué parte de tu calentamiento mantendrías si solo tuvieras diez minutos?
+(Thorborg et al., 2017)
 F: https://vbn.aau.dk/en/publications/effect-of-specific-exercise-based-football-injury-prevention-prog · https://pmc.ncbi.nlm.nih.gov/articles/PMC5704377/
 N: Dos ensayos del FIFA 11 (razón de tasas 0,99) y cuatro del 11+ (0,61; intervalo 0,48 a 0,77). La otra revisión da un 30 % en 6 ensayos. No escribir «evita lesiones».
 
 ### 2027-01-19 | Fútbol | Recurso: el dolor del día siguiente | La nota del lunes | DOLOR
 X: pendiente
 I: LA RODILLA NO HABLA EL DOMINGO. *HABLA EL LUNES* | 24 h | después del partido
-Durante el partido no le dolió.
-Al acabar, tampoco.
-El lunes no podía bajar las escaleras.
+Cambia una pregunta esta semana.
 
-Y a ti te dijo que el domingo fue perfecto.
-No mentía. Le preguntaste el domingo.
+En vez de «¿te dolió jugando?», prueba con «¿cómo te has levantado hoy?».
 
-En caliente casi todo aguanta.
-La respuesta de verdad suele llegar al día siguiente.
+En caliente, casi todo aguanta. Por eso el domingo te dice que fue perfecto, y no te miente. Es el lunes, bajando las escaleras, cuando la rodilla da su opinión.
 
-Por eso yo cambiaría la pregunta:
+Si se lo preguntas siempre a la mañana siguiente, de 0 a 10, y apuntas al lado lo que hizo el día antes, en tres o cuatro semanas empiezas a ver un patrón. Por ejemplo, que con 60 minutos se levanta en un 2 y con 90, en un 5.
 
-❌ «¿Te dolió jugando?»
-✅ «¿Cómo te has levantado hoy?»
+Con eso delante ya no tenéis que discutir si juega o no juega. Podéis hablar de cuántos minutos. Y se lo cree más, porque los números los ha puesto él.
 
-Y la haría siempre igual:
-
-→ El mismo momento, la mañana siguiente
-→ La misma escala, de 0 a 10
-→ Con lo que hizo el día antes al lado
-
-En tres o cuatro semanas empiezas a ver su dosis.
-Con 60 minutos, el lunes está en un 2.
-Con 90, en un 5.
-
-Ya no discutes si puede jugar.
-Hablas de cuánto.
-
-Y él lo entiende, porque la línea es suya.
-
-C: He hecho una herramienta que dibuja esa línea y te escribe el mensaje para mandársela. Es gratis.
-P: ¿Cuándo le preguntas tú por el dolor: al acabar o al día siguiente?
+C: He hecho una herramienta que dibuja esa línea y te deja escrito el mensaje para enviárselo. Es gratis.
+P: ¿Lo preguntas al acabar o al día siguiente?
 F: https://clutch-herramientas.vercel.app/dolor
 N: Los minutos y las notas son un ejemplo inventado. La herramienta guarda el dolor por semanas.
 
 ### 2027-01-20 | Fútbol | Opinión: trabajar con dolor | El cero no es obligatorio | NADA
 I: «SI DUELE, *PARA*» | 15 % | más de fuerza recuperada con algo de dolor
-«Si te duele, para».
-Es el consejo más prudente que damos.
-Y puede que le esté costando fuerza.
+¿Volvieron antes los que trabajaron con algo de dolor? No. 15 días frente a 17, sin diferencia real.
 
-43 hombres con una lesión aguda de isquios (Hickey et al., 2020). El mismo programa para todos, con una diferencia:
+¿Recayeron más? Tampoco. Dos en cada grupo.
 
-→ Unos solo avanzaban si no notaban nada de dolor.
-→ Otros podían trabajar con dolor, hasta un límite marcado.
+¿Entonces qué cambió? La fuerza. Recuperaron un 15 % más, y dos meses después la conservaban.
 
-¿Volvieron antes los segundos?
-No. 15 días frente a 17. Sin diferencia real.
+Es un ensayo con 43 hombres que tenían una lesión aguda de isquios. Todos hicieron el mismo programa. A unos solo se les dejaba avanzar sin nada de dolor y a otros se les permitía un poco, hasta un límite que se controlaba en cada sesión.
 
-¿Recayeron más?
-Tampoco. Dos en cada grupo.
+Ese límite es la parte que más fácil se pierde al contarlo. Si se pasaban, se bajaba la carga. Nadie estaba apretando los dientes. Y es una lesión concreta: no lo llevaría a un hueso, ni a un dolor que no ha valorado nadie.
 
-Pero los que trabajaron con algo de dolor recuperaron un 15 % más de fuerza.
-Y a los dos meses la seguían teniendo.
+A mí me interesa sobre todo por lo que aprende el jugador. Si durante un mes le paras cada vez que nota algo, el primer aviso en un partido le va a asustar. Si ha trabajado con un 2 y al día siguiente estaba bien, ya sabe qué es un 2.
 
-La respuesta fácil: «Pues que aguante».
-No. Y es peligroso leerlo así.
+¿Tú le pones un número al dolor que permites, o lo decides sobre la marcha?
 
-Había un límite.
-Alguien lo medía en cada sesión.
-Y si se pasaba, se bajaba.
-
-Permitir no es aguantar.
-
-Ahora bien, son 43 personas y una lesión concreta.
-No lo aplicaría a un hueso, ni a un dolor que nadie ha valorado.
-
-Lo que más me interesa es lo que aprende el jugador.
-Si le enseñas que todo dolor es una señal de stop, el día que note algo en un partido se va a asustar.
-Si ha trabajado con un 2 y no ha pasado nada, ya sabe lo que es un 2.
-
-Dolor cero es un objetivo.
-No tiene por qué ser la norma de cada sesión.
-
-¿Hasta qué número dejas trabajar a un jugador con una lesión de isquios?
+(Hickey et al., 2020)
 F: https://mural.maynoothuniversity.ie/17929/
 N: Medianas de 15 y 17 días hasta el alta (p = 0,37). El 15 % es de fuerza isométrica de flexión de rodilla, al alta y a los dos meses. El límite exacto de dolor no está en el resumen: no poner una cifra. El «2» es un ejemplo.
 
 ### 2027-01-21 | Fútbol | App: la semana de todos | Domingo por la noche | ACCESO
 X: pendiente
 I: LA SEMANA DE TODOS, *EN UNA PANTALLA* | 1 | Y ves quién la tiene lista y quién no
-Domingo, diez de la noche.
-Doce futbolistas en una hoja.
-Y tú intentando recordar quién juega el miércoles.
+22:00. Abres la hoja del domingo. Doce futbolistas.
+22:10. Copias la semana pasada y cambias los pesos.
+22:25. Te acuerdas de que uno ya no hace impacto. Vuelves atrás.
+22:40. ¿Quién jugaba el miércoles?
+23:05. Mandas doce mensajes, uno por uno.
+Lunes, 8:15. «No me abre».
 
-Copias la semana pasada.
-Cambias el peso de uno.
-Te acuerdas de que otro ya no hace impacto.
-Mandas doce mensajes.
+He pasado meses construyendo algo para que ese domingo sea más corto.
 
-El lunes te contesta uno: «No me abre».
+En una pantalla ves la semana de todos. La sesión que te funcionó la guardas y la reutilizas. A cada deportista le llega la suya en un enlace, y tú ves quién la tiene lista y quién no.
 
-He pasado meses construyendo algo para que esa noche dure menos.
+Quién hace impacto y quién descansa lo sigues decidiendo tú. Eso no quiero quitártelo, porque es tu trabajo. Lo de copiar y pegar, sí.
 
-→ Ves la semana de todos en una sola pantalla
-→ La sesión que ya te funcionó la guardas y la reutilizas
-→ A cada uno le llega la suya por un enlace
-→ Y tú ves quién la tiene lista y quién no
+Se llama Clutch, que es como llaman en baloncesto al que quiere el balón cuando quedan pocos minutos y el partido está apretado. Me gustó el nombre porque quien trabaja con deportistas tiene minutos así cada semana, y conviene llegar a ellos descansado.
 
-No piensa por ti.
-Quién hace impacto y quién no lo sigues decidiendo tú, que para eso le conoces.
-
-Solo te quita lo de copiar y pegar.
-
-Se llama Clutch.
-Por el jugador que quiere el balón en los últimos minutos, con el partido apretado.
-Tú tienes esos minutos todas las semanas.
-Y casi nunca son un domingo por la noche.
-
-C: Si trabajas uno a uno con deportistas, son 30 días de prueba gratis.
-P: ¿Cuándo preparas tú la semana: el viernes, el domingo o sobre la marcha?
+C: Si trabajas uno a uno con deportistas, puedes probarlo 30 días gratis.
 F: Pantalla real de Clutch con datos de ejemplo
 N: FECHA DE LANZAMIENTO SIN CONFIRMAR. El texto vale salga o no salga ese día. Si se confirma, abrir con «Hoy abre Clutch.» y seguir igual. El post de lanzamiento largo que había está en reserva.txt.
 
 ### 2027-01-22 | Fútbol | Opinión: ultrasonidos en el esguince | La máquina apagada | NADA
 I: ENCENDIDA O *APAGADA*, EL TOBILLO IBA IGUAL | 606 | personas con un esguince
-Pusieron ultrasonidos a un grupo de esguinces de tobillo.
-A otro le pusieron la máquina apagada.
-Mejoraron igual.
+En una sesión de cuarenta minutos, diez de ultrasonidos son una cuarta parte.
 
-Una revisión Cochrane juntó 6 ensayos con 606 personas con un esguince agudo.
-En los cinco que compararon la máquina encendida con la apagada, ninguno encontró una diferencia clara.
-Ni en dolor, ni en hinchazón, ni en recuperación.
+Lo digo así porque a menudo discutimos si la máquina funciona y se nos olvida preguntar qué estamos dejando de hacer.
 
-La respuesta fácil: «El que lo usa no se ha actualizado».
-Yo ahí iría con más cuidado.
+Sobre si funciona, en el esguince agudo de tobillo hay una revisión Cochrane con 6 ensayos y 606 personas. Cinco de ellos compararon la máquina encendida con la máquina apagada. Ninguno encontró una diferencia clara en dolor, hinchazón o recuperación.
 
-→ Los estudios eran mejorables, y varios no contaban bien cómo se hicieron.
-→ No se puede descartar que alguna dosis concreta sirva.
-→ Y el jugador sale contento. Eso también lo sabemos todos.
+Los estudios tenían sus defectos y no se puede descartar que alguna dosis concreta sirva. Tampoco voy a negar que mucha gente se levanta contenta de la camilla. Si el primer día no puede ni apoyar y eso le tranquiliza, no me voy a pelear por diez minutos.
 
-Mi problema con la máquina es otro.
-Son diez minutos.
+En la tercera semana ya lo veo distinto. Ese tobillo necesita equilibrio, carga y aprender a frenar, y todo eso pide tiempo. Un esguince casi nadie se lo toma en serio, y creo que por eso muchos se quedan a medio hacer.
 
-Diez minutos en los que ese tobillo podría estar haciendo equilibrio.
-O cargando peso.
-O aprendiendo a frenar.
-
-En una sesión de cuarenta, es una cuarta parte.
-
-Lo que hacemos importa.
-Lo que dejamos de hacer mientras tanto, también.
-
-Ahora bien, si el primer día no puede ni apoyar y eso le tranquiliza, no voy a pelearme.
-Pero la tercera semana ya no tiene excusa.
-
-El esguince es la lesión que todo el mundo se toma a broma.
-Hielo, máquina, unos días y a jugar.
-Y ahí se quedan muchos tobillos a medio hacer.
-
-Si mañana te quitaran todas las máquinas, ¿qué cambiaría en tu sesión de un esguince?
+Haz la prueba con tu última sesión de tobillo: ¿cuántos minutos fueron de trabajo y cuántos de máquina?
 F: https://www.cochrane.org/evidence/CD001250_therapeutic-ultrasound-acute-ankle-sprains
-N: Mejoría general a la semana: riesgo relativo 1,04 (0,92 a 1,17). «Ahí se quedan muchos tobillos a medio hacer» es opinión. No señalar a nadie.
+N: Mejoría general a la semana: riesgo relativo 1,04 (0,92 a 1,17). «Muchos se quedan a medio hacer» es opinión. No señalar a nadie.
 
 ### 2027-01-23 | Otro | Historia: Rafa Nadal | El pie dormido | NADA
 I: GANÓ ROLAND GARROS *SIN SENTIR EL PIE* | 14 | Roland Garros
-Ganó Roland Garros sin sentir el pie.
-Literalmente.
-Y ese mismo día dijo que así no quería seguir.
+«Ya no me duele» es una gran noticia que contesta a una sola pregunta.
 
-Rafa Nadal, París, 2022. Título número 14.
+Rafa Nadal ganó su Roland Garros número 14 con el pie dormido. Lo contó él mismo: jugó con infiltraciones y no lo sentía. No le dolía nada, y ese mismo día dijo que así no quería seguir.
 
-Jugaba con el pie dormido por las infiltraciones.
-Lo contó él.
+Es un caso extremo, y él sabía muy bien lo que estaba haciendo. Tu paciente suele estar en otro punto. Un martes entra sonriendo, te dice que ya no le duele y da por hecho que ha terminado.
 
-No le dolía nada.
-Y estaba muy lejos de estar bien.
+Y a ti te queda la parte menos agradable, que es explicarle que ahora empieza lo que antes no podíais mirar. Cuánta fuerza tiene. Si aguanta un sprint, y también el décimo. Cómo se levanta al día siguiente. Si se fía.
 
-Es el ejemplo más claro que conozco de algo que se escucha cada semana:
+Yo empezaría por celebrarlo con él, porque se lo ha ganado. Y luego le enseñaría la lista de lo que falta, a ser posible corta y con algo que pueda hacer ese mismo día.
 
-«Ya no me duele».
-
-Lo dice con una sonrisa, y es una gran noticia.
-Pero contesta a una pregunta.
-Quedan otras:
-
-→ ¿Cuánta fuerza tiene?
-→ ¿Aguanta un sprint? ¿Y el décimo?
-→ ¿Cómo está al día siguiente?
-→ ¿Se fía?
-
-Que no duela te deja empezar a mirar lo demás.
-
-Nadal sabía perfectamente lo que hacía y por qué.
-Tu paciente muchas veces cree que ha llegado.
-
-Y el que tiene que explicarle la diferencia eres tú, sin quitarle la sonrisa.
-
-¿Qué le dices tú a alguien que ya no tiene dolor y todavía no está listo?
+¿Cómo se lo dices tú sin quitarle la alegría?
 F: IG:2027-01-22
 
 ### 2027-01-24 | Fútbol | Recurso: criterios de vuelta | «¿Cuánto me queda?» | VUELTA
 X: pendiente
 I: «¿CUÁNTO ME QUEDA?» *NO CONTESTES CON SEMANAS* | 3 | cosas que le faltan
-«¿Cuánto me queda?»
+Te preguntan «¿cuánto me queda?» y tienes dos formas de contestar.
 
-Es la pregunta que más vas a oír esta semana.
-Y contestar con una fecha es una trampa.
+Con una fecha: «Unas tres semanas». Él apunta el domingo 14 y se lo cuenta a todo el mundo. Si ese día no está, has fallado. Si está justo, juega igual, porque ya es el día 14.
 
-Si dices «tres semanas», él apunta el domingo 14.
-Y el 14 ya no hay conversación.
-Hay una promesa.
+Con lo que falta: «La fuerza ya la tienes. Te quedan dos saltos y esprintar cansado. Cuando salgan, hablamos de fecha». Puede que tarde las mismas tres semanas, pero el lunes sabe qué tiene que hacer.
 
-❌ Si no llega, has fallado tú
-❌ Si llega justo, juega igual
-❌ Y nadie mira lo que falta, porque falta poco
+La segunda me gusta más y también es más difícil, porque te obliga a tener claro qué le falta. Decir «tres semanas» es mucho más cómodo.
 
-Prueba a contestar con lo que le queda por cumplir:
-
-→ «La fuerza ya está»
-→ «Te faltan dos saltos y esprintar cansado»
-→ «Cuando salgan, hablamos de fecha»
-
-Es la misma información.
-Pero ahora tiene algo que hacer el lunes.
-Antes solo tenía algo que esperar.
-
-Para eso preparé la lista de 83 criterios, repartidos en 8 lesiones.
-Marcas lo que ya cumple.
-Lo que queda en blanco es la respuesta a su pregunta.
-
-Y no todos valen lo mismo: la lista te dice qué respaldo tiene cada uno.
+Para tenerlo delante preparé una lista de 83 criterios repartidos en 8 lesiones. Marcas los que ya cumple, y con los que quedan en blanco le contestas. Cada uno lleva apuntado qué respaldo tiene, porque no todos valen lo mismo.
 
 C: Es gratis y sin registro.
-P: ¿Qué contestas tú cuando te preguntan cuánto queda?
 F: https://clutch-herramientas.vercel.app/vuelta
 N: Las respuestas entre comillas son ejemplos. El 14 de febrero de 2027 es domingo, a tres semanas justas de este post.
 
 ### 2027-01-25 | Fútbol | Opinión: la resonancia antes del alta | Clínicamente recuperados | NADA
 I: 53 ALTAS. *47 RESONANCIAS* CON LA LESIÓN A LA VISTA | 89 % | el día que volvieron
-«Hasta que la resonancia no salga limpia, no juegas».
-Si aplicas esa norma, casi nadie jugaría.
+A 53 deportistas con una lesión de isquios les dieron permiso para volver. Casi todos jugaban al fútbol. Ese mismo momento se aprovechó para hacerles una resonancia.
 
-Hicieron una resonancia a 53 deportistas con una lesión de isquios (Reurink et al., 2014).
-La mayoría, futbolistas.
-Todos acababan de recibir el permiso para volver.
+En 47 el músculo seguía sin verse normal.
 
-→ En 47 de los 53, el músculo seguía teniendo la señal alterada.
-→ En los dos meses siguientes recayeron 5.
+Si la norma fuera «hasta que la imagen no salga limpia, no juegas», se habrían quedado en casa 47 personas. En los dos meses siguientes recayeron 5.
 
-Recuperados por fuera.
-La imagen iba por otro lado.
+El estudio es pequeño y no permite saber si la imagen avisa de quién va a recaer. Pero los autores sí se mojan en una cosa: no creen que haga falta esperar a que se normalice para dar el alta.
 
-La respuesta fácil: «Entonces volvieron demasiado pronto».
-Podría ser. Pero recayeron 5, y con señal alterada había 47.
-Si la imagen mandara, los números no se parecerían a estos.
+Entiendo por qué se pide. Una prueba limpia deja tranquilo al club, al jugador y a quien firma. Yo también querría esa tranquilidad. El problema es que nadie se rompe por lo que se ve en una pantalla, se rompe esprintando, y eso hay que haberlo comprobado en el campo.
 
-Los propios autores lo dicen: no parece necesario esperar a que la señal se normalice, y el alta no debería depender de ella.
+Si hay un tendón afectado o algo no me cuadra, la querría sin dudarlo. Como peaje obligatorio para todos, me cuesta más verla.
 
-Ahora bien, el estudio es pequeño para saber quién recae y quién no.
-Y no sirve para todo.
-Si hay un tendón afectado, o algo no te cuadra, la imagen puede ser justo lo que necesitas.
+¿En qué casos la pides tú?
 
-Lo que intento evitar es usarla para quedarme tranquilo.
-Porque una prueba limpia calma a todo el mundo: al club, al jugador y a mí.
-Y nadie ha comprobado todavía si esprinta al cien por cien.
-
-Fuerza. Velocidad. Fatiga. Confianza.
-Nada de eso sale en una resonancia.
-
-¿Pides una imagen antes de dar el alta en un isquio, o solo si algo no te encaja?
+(Reurink et al., 2014)
 F: https://pmc.ncbi.nlm.nih.gov/articles/PMC4174122
 N: 40 de 53 jugaban al fútbol y 6 al fútbol sala. Lesiones de grado 1 y 2. La relación con las recaídas no se pudo analizar por el tamaño del estudio: el texto lo dice. No recomendar prescindir de pruebas médicas.
 
 ### 2027-01-26 | Fútbol | Recurso: la pierna que nadie midió | La hoja de octubre | ASIMETRIA
 X: pendiente
 I: ¿AL 90 % *DE QUÉ*? | 90 % | de una pierna que también ha cambiado
-«Está al 90 %».
-¿Al 90 % de qué?
+A la pierna sana yo le haría tres mediciones.
 
-De la otra pierna.
-Que lleva cinco meses sin jugar al fútbol.
+1. El primer día. Parece absurdo medir la que está bien, pero es el dato que luego no se puede recuperar.
 
-Durante una readaptación hay una pierna protagonista.
-La mides, la enfrías, le haces fotos.
+2. Cada vez que midas la lesionada. Lleva meses sin jugar al fútbol, igual que la otra, y puede haber perdido fuerza. O haberla ganado, porque está haciendo el trabajo de las dos.
 
-La otra es «la buena».
-Y a la buena nadie le pregunta nada.
+3. El día del alta. Cuando digas «está al 90 %», alguien debería preguntarte al 90 % de qué.
 
-Ha podido perder fuerza por no jugar.
-O ganarla por hacer el trabajo de las dos.
-En los dos casos, tu vara de medir se ha movido.
+Si tienes sus números de pretemporada, mejor todavía: lo comparas con él mismo cuando estaba bien y te ahorras media discusión.
 
-Yo la mediría tres veces:
+En total son unos dos minutos más por sesión de test. A cambio, sabes si la diferencia se ha reducido porque la mala ha mejorado o porque la buena ha empeorado, y son dos noticias muy distintas.
 
-→ El primer día, aunque parezca absurdo
-→ Cada vez que midas la lesionada
-→ Y el día del alta
-
-Son dos minutos más.
-
-Si tienes su dato de pretemporada, mejor todavía.
-Esa es la comparación buena: con él mismo, cuando estaba sano.
-
-He hecho una calculadora que pone las dos piernas una al lado de la otra.
-Y te avisa cuando el porcentaje puede estar engañando.
+La calculadora que he hecho pone las dos piernas una al lado de la otra y te avisa cuando el porcentaje puede engañar.
 
 C: Es gratis y sin registro.
-P: ¿Con qué comparas tú la pierna lesionada?
+P: ¿Tú con qué comparas la lesionada?
 F: https://calculadora-asimetria.vercel.app
 N: Ejemplo inventado. Distinto del post del 5-01: aquel explica la trampa con números y este, cuándo medir.
 
 ### 2027-01-27 | Fútbol | Opinión: el nórdico en la Champions | Saber y hacer | NADA
 I: HABÍA ESTUDIOS DE SOBRA. *EL 83 %* NO LO HACÍA | 83 % | de las temporadas analizadas
-Tenían los estudios.
-Tenían el dinero.
-Y el 83 % no lo hacía.
+Todos sabemos cosas que no hacemos. Que hay que medir la pierna sana. Que hay que preguntar cómo ha dormido. Llega el jueves, vas con veinte minutos de retraso y se te pasa.
 
-Hablo de equipos de Champions.
+Consuela un poco saber que en la Champions también ocurre.
 
-Preguntaron a 50 equipos profesionales por el programa de nórdicos para los isquios (Bahr et al., 2015).
-32 de Champions y 18 de la liga noruega. Tres temporadas.
+En 2015 se publicó una encuesta a 50 equipos profesionales, 32 de Champions y 18 de la liga noruega, sobre el programa de nórdicos para los isquios. Ya había estudios a favor. Miraron tres temporadas de cada equipo, 150 en total, y en 125 no se hizo. Entero, solo en 16.
 
-De 150 temporadas de equipo:
-→ 16 hicieron el programa entero.
-→ 9, una parte.
-→ 125, no.
+Es un 83 %, y no creo que fuera por no leer. Me imagino las agujetas, un calendario con tres partidos en siete días, un vestuario que protesta y un entrenador que no quiere piernas cansadas.
 
-La respuesta fácil: «No se actualizan».
-No me lo creo.
+Los datos son de 2012 a 2014 y ojalá hoy sean mejores. Pero me hacen pensar que a lo que ya sabemos le falta sitio en la semana, más que otro curso.
 
-Seguro que tenían sus razones.
-Las agujetas. El calendario. Un vestuario que protesta.
-Un entrenador que no quería piernas cansadas el jueves.
+Yo probaría a elegir una sola de esas cosas y a dejarla tan fácil que salga hasta el jueves del retraso.
 
-Y ahí está lo interesante.
-Un ejercicio puede funcionar en un estudio y no caber en una semana de tres partidos.
+¿Cuál sería la tuya?
 
-Evidencia. Calendario. Convicción. Costumbre.
-La primera es la que más discutimos.
-Las otras tres son las que deciden.
-
-Ahora bien, son datos de 2012 a 2014.
-Puede que hoy sea distinto, y ojalá.
-
-A mí me sirve para mirarnos.
-Todos sabemos cosas que no hacemos.
-Que hay que medir la pierna sana.
-Que hay que preguntar por el sueño.
-Y llega el jueves, con veinte minutos de retraso, y se nos pasa.
-
-Otro curso no arregla eso.
-Lo arregla ponerlo tan fácil que salga solo.
-
-¿Qué sabes que funciona y no estás haciendo con tus jugadores?
+(Bahr et al., 2015)
 F: https://read.qxmd.com/read/25995308/evidence-based-hamstring-injury-prevention-is-not-adopted-by-the-majority-of-champions-league-or-norwegian-premier-league-football-teams-the-nordic-hamstring-survey
 N: El 83 % es de temporadas de equipo, no de equipos, y solo parte eran de Champions.
 
 ### 2027-01-28 | Fútbol | App: el informe del domingo | Una hoja que lean todos | ACCESO
 X: pendiente
 I: SU HISTORIA, *EN UNA HOJA* | 1 | Eliges las gráficas y añades tu comentario
-«Mándame algo por escrito para el médico».
-Son las ocho de la tarde.
-Y tienes sus datos en cuatro sitios.
-
-La fuerza, en una hoja.
-El dolor, en WhatsApp.
-Los saltos, en una foto del móvil.
-Y lo más importante, en tu cabeza.
-
-Al final escribes tres líneas:
 «Evoluciona bien. Buenas sensaciones. Seguimos progresando».
 
-Has trabajado cuatro meses con ese jugador.
-Y en el papel no se nota.
+Cuatro meses de trabajo resumidos en tres frases que valen para cualquiera.
 
-Eso es lo que me da rabia.
-Porque quien lee esas tres líneas decide cosas.
-Y lo que no está escrito, para él no ha pasado.
+Compáralo con esto, que es inventado pero cabe en el mismo espacio:
 
-Un buen informe no tiene que ser largo:
+«Empezó con un 6 de dolor y lleva tres semanas en 1. La fuerza está al 92 % de su dato de pretemporada. Le falta esprintar cansado. Yo esperaría a tenerlo antes de que compita».
 
-→ Cómo empezó
-→ Cómo está hoy
-→ Qué le falta
-→ Y dos frases tuyas que lo expliquen
+Quien lee el segundo puede decidir algo. Quien lee el primero tiene que llamarte, o decidir sin ti.
 
-Las gráficas salen de lo que ya has ido apuntando.
-El criterio lo pones tú.
+Casi nadie escribe el primero por gusto. Se escribe a las ocho de la tarde, con la fuerza en una hoja, el dolor en WhatsApp y los saltos en una foto del móvil. Buscarlo todo lleva más tiempo que redactarlo.
 
-C: En Clutch eliges al deportista, marcas las gráficas, añades tu comentario y tienes el informe. Es el sistema que estoy construyendo, y son 30 días gratis.
-P: ¿Cuánto tardas tú en hacer un informe que te deje contento?
+C: En Clutch, el sistema que estoy construyendo, esos datos ya están en la ficha: eliges las gráficas, añades tu comentario y sale el informe. Son 30 días gratis para probarlo.
+P: ¿Cuál de los dos se parece más al último que mandaste?
 F: Pantalla real de Clutch con datos de ejemplo
 N: Situación inventada. No decir que el informe lo escribe Clutch: el comentario es de la persona.
 
 ### 2027-01-29 | Fútbol | Opinión: lo que falta para volver a competir | La rodilla ya está | NADA
 I: 81 VUELVEN AL DEPORTE. *55, A COMPETIR* | 55 % | vuelve a competir tras el cruzado
-De cada 100 personas operadas del cruzado, 81 vuelven a hacer deporte.
-Solo 55 vuelven a competir.
-Y no siempre es por la rodilla.
+Llega medio segundo tarde al balón dividido. Lo suelta antes del choque. Cuando gira, mira al suelo.
 
-Son datos de 69 estudios y 7.556 personas (Ardern et al., 2014).
-Entre los que vuelven y los que no, había varias diferencias:
+En los tests ha salido bien. La rodilla está fuerte y salta parecido con las dos piernas. Y sin embargo, no está jugando.
 
-→ Más simetría en los saltos.
-→ Menos edad.
-→ Competir al máximo nivel antes de romperse.
-→ Y cómo estaban de cabeza para volver.
+De cada 100 personas operadas del cruzado, 81 vuelven a hacer deporte y 55 vuelven a competir. Es la cuenta de una revisión de 69 estudios con más de 7.500 personas.
 
-La última casi nunca tiene su casilla en el informe.
+Al mirar qué distinguía a los que volvían salieron cosas esperables, como la edad, la simetría en los saltos o haber competido al máximo nivel. Y salió otra que casi nunca tiene casilla en un informe: cómo estaban de cabeza para volver.
 
-La respuesta fácil: «Le falta fuerza».
-A veces. Y a veces tiene fuerza de sobra y no mete la pierna.
+No todos los que faltan son un fracaso. Hay quien tiene un hijo, cambia de trabajo o descubre que los domingos sin partido están muy bien.
 
-Se le nota en cosas pequeñas.
-Llega medio segundo tarde.
-Suelta el balón antes del choque.
-Mira al suelo cuando gira.
+Pienso en el que quiere y no se atreve. Con ese, decir «es cosa suya» me parece quedarse corto. Le preguntaría el primer mes cuánto se fía de su rodilla, lo apuntaría y volvería a preguntárselo, igual que se hace con la fuerza. Y buscaría en el campo justo lo que está evitando.
 
-Fuerza. Saltos. Edad. Miedo.
-Tres los medimos. El cuarto lo damos por supuesto.
+¿Cómo lo trabajas tú?
 
-Ahora bien, volver a competir no es obligatorio.
-Hay quien termina la carrera, tiene un hijo o descubre que vive mejor sin jugar los domingos.
-Eso no es un fracaso, y en un 55 % no se ve la diferencia.
-
-Pero si alguien quiere volver y no se atreve, no me vale «es cosa suya».
-El miedo también se entrena.
-Se pregunta el primer mes, se escribe y se vuelve a preguntar.
-
-Porque el día del alta ya es tarde para descubrirlo.
-
-¿Cómo mides tú si un jugador se fía de su rodilla?
+(Ardern et al., 2014)
 F: https://bjsm.bmj.com/content/early/2014/08/24/bjsports-2013-093398.short
-N: 81 % a algún deporte, 65 % a su nivel previo, 55 % a competir. El estudio también asocia ser hombre y el tipo de injerto. «El miedo también se entrena» es opinión.
+N: 81 % a algún deporte, 65 % a su nivel previo, 55 % a competir. El estudio también asocia ser hombre y el tipo de injerto. El jugador del principio es un ejemplo; la propuesta de preguntar y apuntarlo es opinión.
 
 ### 2027-01-30 | Fútbol | Historia: Radamel Falcao | La lista | NADA
 I: DIJO QUE NO A UN MUNDIAL. *CUATRO AÑOS DESPUÉS* MARCÓ EN OTRO | 4 | años
-Llevaba toda la vida esperando un Mundial.
-Llegó a estar en la lista.
-Y dijo que no.
+Colombia entera contaba los días para ver si Falcao llegaba al Mundial.
 
-Radamel Falcao. Enero de 2014, el cruzado de la rodilla izquierda.
-Quedan cinco meses para el Mundial de Brasil.
+Se había roto el cruzado en enero de 2014 y Brasil empezaba en junio. Entró en la primera lista de 30. El 2 de junio, él mismo dijo que no iba: no quería ocupar una plaza sin estar al cien por cien.
 
-Colombia entera cuenta los días.
-Entra en la primera lista de 30.
+En agosto volvió a jugar, y marcó. Cuatro años más tarde, en Rusia, hizo contra Polonia su primer gol en un Mundial. Tenía 32 años.
 
-2 de junio. Él mismo decide no ir.
-No le parecía bien ocupar una plaza sin estar al cien por cien.
+El final es bonito, pero a mí me interesa más el 2 de junio. Renunciar a lo que llevas toda la vida esperando, y que nadie tenga que decírtelo.
 
-Vuelve a competir en agosto. Y marca.
+Tú también tienes a alguien con una fecha. Una boda, una carrera, el torneo de julio. Y si no va a llegar, alguien se lo va a tener que decir.
 
-Cuatro años después, Rusia.
-24 de junio de 2018. Gol a Polonia.
-El primero de su vida en un Mundial. Con 32 años.
-
-Todos tenemos un paciente con una fecha.
-La boda, la carrera, el torneo de julio.
-
-Y es durísimo ser quien le dice que no llega.
-
-Lo que cambia esa conversación es cuándo la tienes.
-Si se la das la semana de antes, es un disgusto.
-Si lleváis dos meses viendo juntos lo que falta, muchas veces lo dice él.
-
-Como Falcao.
-
-¿Con cuánto tiempo le dices tú a alguien que no va a llegar?
+Creo que casi todo depende de cuándo. La semana de antes es un disgusto. Si lleváis dos meses mirando juntos lo que falta, es bastante probable que lo diga él primero.
 F: https://en.wikipedia.org/wiki/Radamel_Falcao
 
 ### 2027-01-31 | Fútbol | Recurso: plantilla de informe | Tres versiones de un muslo | INFORME
 X: pendiente
 I: EL JUGADOR HACE DE *MENSAJERO* | 1 | hoja para todos
-El traumatólogo le dice una cosa.
-Tú, otra.
-Y el entrenador se entera por él.
+Lo que dijo el traumatólogo: «Puede empezar a correr, en línea recta y en días alternos».
 
-Tu futbolista lleva meses haciendo de mensajero.
-De memoria, y contando la parte que le conviene.
+Lo que te cuenta el jugador: «Dice que ya puedo correr».
 
-Es normal. Yo haría lo mismo si quisiera jugar el domingo.
+Lo que le llega al entrenador: «Ya está».
 
-❌ «El médico dice que ya puedo»
-❌ «Me han dicho que con cuidado»
-❌ «Creo que era cada dos días»
+Es un ejemplo inventado, aunque seguro que has jugado a este teléfono roto. Y el jugador no lo hace con mala intención. Lleva meses de mensajero entre tres personas, de memoria, y con muchas ganas de jugar el domingo.
 
-Con tres frases así se toma una decisión sobre una rodilla.
+Yo le quitaría ese trabajo. Una hoja, la misma para todos, con lo que se le ha medido, cómo va el dolor, qué hace ya y qué le falta. Una sola, porque la segunda página no la lee nadie.
 
-Lo que falta es una hoja que lean todos:
+Seguiréis sin estar de acuerdo en todo, y es normal. Pero discutiréis sobre los mismos datos.
 
-→ Qué se le ha medido y cuánto dio
-→ Cómo va el dolor
-→ Qué hace ya
-→ Qué le falta
-
-Una página.
-Si ocupa más, no la lee nadie.
-
-He creado una plantilla para hacerla.
-La rellenas en el navegador y te sale el PDF, listo para mandar.
-
-No hace falta que os pongáis de acuerdo en todo.
-Hace falta que discutáis sobre los mismos datos.
+Para no empezarla de cero he hecho una plantilla. La rellenas en el navegador y te descargas el PDF.
 
 C: Es gratis y sin registro.
-P: ¿Cómo os pasáis la información entre los que tratáis al mismo jugador?
+P: Pídele permiso a él antes de compartirla, que son sus datos.
 F: https://clutch-herramientas.vercel.app/informe
 N: Situación inventada. Lleva datos de salud: cada uno decide a quién se la manda y con qué permiso.

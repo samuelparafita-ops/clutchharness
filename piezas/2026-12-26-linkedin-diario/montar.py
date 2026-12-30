@@ -31,7 +31,7 @@ FEM = {"VUELTA", "DOLOR", "INFORME", "SESION", "CASA", "AVISO", "PAPELEO", "FUER
 # El 11-01 se comparan los dos cierres: poner aquí el que gane («enlace» o «palabra») y volver a montar.
 CIERRE_GANADOR = "enlace"
 FOTOS = json.loads((AQUI / "imagenes" / "fotos.json").read_text())  # fecha: foto limpia de los posts de opinión
-PANTALLAS = {"2026-12-31": "app-atencion", "2027-01-07": "app-criterios", "2027-01-14": "app-dolor", "2027-01-21": "app-semana", "2027-01-28": "app-informe",
+PANTALLAS = {"2026-12-30": "vuelta-isquio", "2026-12-31": "app-atencion", "2027-01-07": "app-criterios", "2027-01-14": "app-dolor", "2027-01-21": "app-semana", "2027-01-28": "app-informe",
              "2027-01-05": "asimetria", "2027-01-26": "asimetria"}
 DIAS = "lunes martes miércoles jueves viernes sábado domingo".split()
 MESES = {12: "Diciembre", 1: "Enero", 2: "Febrero", 3: "Marzo"}
@@ -74,7 +74,7 @@ def leer():
             for l in resto.strip().split("\n"):
                 m = re.match(r"([ICFNXP]): (.*)", l)
                 if m:
-                    campos[m[1]] = m[2].strip()
+                    campos[m[1]] = m[2].strip().replace("\\n", "\n")
                 else:
                     cuerpo.append(l)
             texto = "\n".join(cuerpo).strip()
@@ -86,11 +86,11 @@ def leer():
             formato = next((f for f in ("Opinión", "Historia", "App", "Recurso", "Estudio") if tema.startswith(f)), "Lanzamiento" if tipo == "Marca" else "Historia")
             cierre, otro = campos["X"], ""
             if cierre:
-                if cierre not in ("enlace", "palabra", "pendiente") or not campos["P"] or clave == "NADA":
-                    fallos.append(f"{fecha}: revisa X, P y la clave"); continue
+                if cierre not in ("enlace", "palabra", "pendiente") or clave == "NADA":
+                    fallos.append(f"{fecha}: revisa X y la clave"); continue
                 fin = "Comenta «ACCESO» y te envío el enlace 👇" if clave == "ACCESO" else f"Comenta «{clave}» y te {'la' if clave in FEM else 'lo'} envío por privado 👇"
                 c = campos["C"]
-                con = {"enlace": f"{texto}\n\n{c}\n👉 {enlace}\n\n{campos['P']}",
+                con = {"enlace": f"{texto}\n\n{c}\n👉 {enlace}\n\n{campos['P']}".rstrip(),
                        "palabra": f"{texto}\n\n{re.sub(r' (aquí|Sin registro):$|:$', lambda m: ' sin registro.' if 'registro' in m[0] else '.', c)}\n\n{fin}"}
                 real = CIERRE_GANADOR if cierre == "pendiente" else cierre
                 if cierre == "pendiente":
@@ -148,9 +148,14 @@ def comprobar(posts, fallos):
         if re.search(r"\b(su|sus|un|unos|el|los|otros?) (fisio|fisios|readaptador|preparador)\b", t, re.I): fallos.append(f"{p['fecha']}: habla de otros fisios (Fabián pidió que no)")
         if re.search(r"(?<!\.)\bapp\b", t): avisos.append(f"{p['fecha']}: dice «app»")
         if p["formato"] == "Opinión":
-            if re.search(r"clutch|comenta «|vercel", t, re.I) or not t.rstrip().endswith("?"): fallos.append(f"{p['fecha']}: los de opinión van sin Clutch ni enlace y acaban en pregunta")
+            if re.search(r"clutch|comenta «|vercel", t, re.I): fallos.append(f"{p['fecha']}: los de opinión van sin Clutch ni enlace")
             if not p["foto"]: avisos.append(f"{p['fecha']}: falta la foto (imagenes/fotos.json)")
         if not p["fuente"]: fallos.append(f"{p['fecha']}: sin fuente")
+    # Fabián, 30-12: «son muy parecidos todos los posts». Muletillas que no se repiten entre posts cercanos.
+    for a, b in zip(posts, posts[1:]):
+        if a["fecha"] < "2026-12-31": continue
+        for m in ("la respuesta fácil", "ahora bien", "no es toda la verdad", "→", "❌", "he creado"):
+            if m in a["texto"].lower() and m in b["texto"].lower(): avisos.append(f"{a['fecha']} y {b['fecha']}: los dos usan «{m}»")
     futbol = 1 + sum(p["tipo"] == "Fútbol" for p in posts)
     pct = futbol / (len(posts) + 1) * 100
     if pct < 80: fallos.append(f"fútbol: {pct:.0f} %")

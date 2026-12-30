@@ -21,7 +21,8 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 - Al menos el 80 % de fútbol. Si la historia de Instagram de ese día es de otro deporte, casi siempre se cambia por una de fútbol.
 - **No se habla de otros fisios** (Fabián, 26-12). La historia va del deportista. Al lector sí se le habla como fisio o preparador.
 - **Reparto de enero** (aprobado por Fabián el 27-12): cada semana, 3 de opinión con un dato (L, X y V), 2 con herramienta gratis (M y D), 1 de Clutch con un problema y una pantalla (J) y 1 historia (S). El 1 y el 2 de enero van cambiados. Febrero y marzo siguen con el reparto anterior.
-- **Opinión:** como sus 4 posts del 12 al 16-12. Un dato leído en su fuente, «La respuesta fácil», «Ahora bien» y una pregunta profesional. Sin Clutch, sin enlace, sin palabra. Imagen: una foto limpia apaisada y libre de derechos (`imagenes/fotos.json`); la foto no está en el repo.
+- **Redacción variada** (Fabián, 30-12: «son muy parecidos todos los post»): cada post tiene su forma (carta, diálogo, preguntas y respuestas, horas, dos jugadores, antes y después…). Sin plantilla fija de gancho en tres líneas, «La respuesta fácil», flechas, palabras sueltas y «Ahora bien». Frases y párrafos más largos, y la pregunta final solo cuando aporta. `montar.py` avisa si dos posts seguidos repiten muletilla. Aplicado del 30-12 al 31-01; febrero y marzo, pendientes.
+- **Opinión:** un dato leído en su fuente y sus límites. Sin Clutch, sin enlace, sin palabra. Imagen: una foto limpia apaisada y libre de derechos (`imagenes/fotos.json`); la foto no está en el repo.
 - **Prueba de cierres** (28-12 al 10-01, solo herramienta y app): se alternan enlace con pregunta y «Comenta PALABRA». A las 72 h se apuntan impresiones, comentarios y peticiones en el Excel. El 11-01 se comparan y se pone el ganador en `CIERRE_GANADOR` de `montar.py`; hasta entonces el visor da las dos versiones.
 - CTA en febrero y marzo: una palabra en el texto y en la imagen, y la herramienta por privado. Los posts de salud delicada van sin palabra ni venta.
 
@@ -45,7 +46,7 @@ Ficha de la pieza. El estado de arriba nombra el último paso aprobado (ver `CON
 - `I:` titular de la imagen, con la parte en color entre asteriscos, número grande y texto pequeño, separados por `|`.
 - Cuerpo del post.
 - `C:` frase que ofrece la herramienta. La línea «Comenta…» la pone `montar.py`.
-- `X:` cierre en herramienta y app: `enlace`, `palabra` o `pendiente` (el que gane). `P:` su pregunta final.
+- `X:` cierre en herramienta y app: `enlace`, `palabra` o `pendiente` (el que gane). `P:` lo que va detrás del enlace (opcional; `\n` salta de línea).
 - `F:` fuentes, o `IG` para usar la del reel de ese día (`IG:fecha` si es de otro).
 - `N:` avisos para quien revise.
 

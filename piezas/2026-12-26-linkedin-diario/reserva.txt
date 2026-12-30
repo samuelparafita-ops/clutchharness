@@ -1335,3 +1335,21 @@ C: He hecho una herramienta gratis que dibuja esa línea y te escribe el mensaje
 P: ¿Qué le preguntas tú para saber si de verdad está mejor?
 F: https://clutch-herramientas.vercel.app/dolor
 N: Ejemplo inventado, no un caso real. Es el recurso que estaba previsto para el 28-01.
+
+### 2026-12-30 | Fútbol | Opinión: el orden de los ejercicios en el isquio | 28 o 51 | NADA
+I: LA MISMA LESIÓN. *28 DÍAS O 51* | 28 vs 51 | días para volver
+«Ya está trabajando el isquio».
+
+Es una frase que tranquiliza a todo el mundo. A mí me deja con una duda, porque no dice lo que más me interesa: en qué posición lo está trabajando.
+
+En Suecia compararon dos programas con 75 futbolistas de élite que se habían lesionado el isquio. Unos cargaban el músculo estirado y otros hacían ejercicios convencionales. Los primeros volvieron en 28 días de media y los segundos, en 51. En el año siguiente solo hubo una recaída, y fue en el grupo convencional.
+
+Me parece lógico si pienso en cómo se rompe un isquio: esprintando, o con la pierna muy arriba. Si durante semanas solo lo trabajo corto y cómodo, el jugador puede ir al gimnasio cada día y no haberse acercado todavía a lo que le lesionó.
+
+No me lo tomo como una receta. Otro estudio, con 90 deportistas, no encontró una diferencia clara en los plazos por empezar antes o después con ese trabajo. Y esos 28 días son una media, no una fecha que yo le daría a nadie.
+
+Pero desde que lo leí, cuando oigo «ya está trabajando», pregunto cómo de largo está el músculo mientras trabaja.
+
+Estudios: Askling et al., 2013 y Vermeulen et al., 2022.
+F: https://bjsm.bmj.com/content/47/15/953.long · https://pmc.ncbi.nlm.nih.gov/articles/PMC9252858
+N: Medias de 28 y 51 días hasta entrenar con el grupo. Una recaída en 12 meses, en el grupo convencional. En el segundo estudio, 23 días frente a 33 de mediana, sin diferencia significativa (p = 0,84).
