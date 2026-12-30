@@ -1353,3 +1353,262 @@ Pero desde que lo leí, cuando oigo «ya está trabajando», pregunto cómo de l
 Estudios: Askling et al., 2013 y Vermeulen et al., 2022.
 F: https://bjsm.bmj.com/content/47/15/953.long · https://pmc.ncbi.nlm.nih.gov/articles/PMC9252858
 N: Medias de 28 y 51 días hasta entrenar con el grupo. Una recaída en 12 meses, en el grupo convencional. En el segundo estudio, 23 días frente a 33 de mediana, sin diferencia significativa (p = 0,84).
+
+# Versiones con estudios de 2011 a 2020, sustituidas el 30-12-2026 por otros de 2025 y 2026. Llevaban la misma foto que el post de ese día.
+
+### 2027-01-02 | Fútbol | Opinión: el primer partido tras la lesión | El alta no es el final | NADA
+I: EL PARTIDO MÁS DELICADO ES *EL PRIMERO* | +87 % | de lesiones
+Dos jugadores llevan dos meses de baja y los dos están disponibles para este fin de semana.
+
+El primero ha hecho ocho entrenamientos completos con el grupo. El segundo ha hecho dos.
+
+En la convocatoria aparecen igual. En las piernas no lo están, y hay datos para defenderlo delante de un entrenador.
+
+Un trabajo de 2019 siguió 4.805 vueltas a jugar en el fútbol profesional, todas después de bajas de más de una semana. En ese primer partido, las lesiones subían un 87 % sobre la media de la temporada.
+
+Hasta ahí, lo esperable. Lo útil viene luego: por cada entrenamiento completo que el jugador había hecho antes, la probabilidad de lesionarse era un 7 % menor. En las lesiones musculares, un 13 %.
+
+Es una asociación, no un seguro. Y en las lesiones que no eran musculares esa relación no apareció.
+
+Aun así, a mí me cambia la frase con la que informaría. «Ya ha entrenado con el equipo» deja que cada uno entienda lo que quiera. «Lleva dos sesiones completas» obliga a hablar de cuántos minutos juega.
+
+Con las ligas volviendo del parón, ¿hay un mínimo de entrenamientos que intentes respetar, aunque aprieten?
+
+(Bengtsson et al., 2019)
+F: https://bjsm.bmj.com/content/early/2019/08/28/bjsports-2019-100655.full
+N: Son probabilidades (odds): OR 0,93 por sesión y 0,87 en musculares. Los dos jugadores del principio son un ejemplo inventado. No escribir «previene».
+
+### 2027-01-04 | Fútbol | Opinión: estirar para las agujetas | Los diez minutos del final | NADA
+I: ESTIRAR DESPUÉS DE ENTRENAR *NO QUITA* LAS AGUJETAS | 1 punto | de 100
+Un punto sobre cien. Eso es lo que bajan las agujetas del día siguiente por estirar al acabar de entrenar.
+
+Si estiras antes, medio punto.
+
+Sale de una revisión Cochrane que juntó 12 estudios. En el más grande, con más de 2.000 personas que estiraban antes y después, la diferencia llegó a unos 4 puntos en la peor parte de la semana. Sigue siendo muy poco para que alguien lo note bajando unas escaleras.
+
+Hoy vuelven a entrenar muchos equipos y mañana va a haber agujetas en todos. Yo no buscaría la causa en los diez minutos del final. La buscaría en el plan: dos semanas casi parados y, el primer día, series, partidillo y cuestas.
+
+Dicho esto, no quitaría el estiramiento. Es un rato en el que el grupo se sienta, baja pulsaciones y te cuenta cosas que de pie no te cuenta. Hay a quien le sienta bien, y la revisión solo habla de agujetas, no de movilidad.
+
+Lo que sí cambiaría es la explicación. Si le prometes a un chaval que así mañana no le va a doler, y mañana le duele, te has gastado un poco de su confianza en algo que no hacía falta prometer.
+
+(Herbert et al., 2011)
+F: https://www.cochrane.org/evidence/CD004577_stretching-prevent-or-reduce-muscle-soreness-after-exercise
+N: Diferencias: -0,52 (antes), -1,04 (después) y -3,80 (antes y después, pico de la semana, estudio de más de 2.300 personas). Once de los 12 estudios eran pequeños. No son estudios de futbolistas.
+
+### 2027-01-06 | Fútbol | Opinión: volver del cruzado antes de los 9 meses | Cada mes cuenta | NADA
+I: CRUZADO: *4 DE CADA 10* SE LESIONARON OTRA VEZ | 39,5 % | de los que volvieron antes de los 9 meses
+A un jugador que quiere volver del cruzado a los seis meses:
+
+Entiendo la prisa. Has visto a alguien hacerlo en cinco y medio y seguro que te encuentras bien. Antes de decidir, me gustaría que vieras unos números.
+
+En Noruega siguieron durante dos años a 106 personas operadas como tú. De las que volvieron antes de los nueve meses a deportes como el fútbol, casi 4 de cada 10 se lesionaron otra vez la rodilla. Por cada mes que esperaron, hasta el noveno, esa tasa bajaba a la mitad.
+
+Tampoco te voy a decir que en el mes nueve se arregle solo. Se puede llegar a esa fecha con el cuádriceps del mes cuatro. En ese mismo estudio, 18 cumplieron todos los criterios antes de volver y recayó uno. De los 55 que no los cumplieron, 21.
+
+Son pocas personas y no puedo prometerte que a ti te vaya igual. Puede que volvieras en seis y no pasara nada.
+
+Pero de los que lo intentaron en seis y se rompieron otra vez no se hacen reportajes. Por eso solo conoces a los otros.
+
+Vamos a por la fuerza y los saltos. La fecha la hablamos cuando los tengas.
+
+(Grindem et al., 2016)
+F: https://pmc.ncbi.nlm.nih.gov/articles/PMC4912389
+N: 15 de 38 volvieron antes de 9 meses y se lesionaron (39,5 %). Son lesiones de rodilla de cualquier tipo, no solo roturas de cruzado. La reducción por mes es del 51 %. La diferencia por criterios (1 de 18 frente a 21 de 55) no fue estadísticamente significativa en su análisis principal (p = 0,075): por eso el texto pide cautela.
+
+### 2027-01-08 | Fútbol | Opinión: el PRP en el isquio | La jeringuilla | NADA
+I: UNOS RECIBIERON PLASMA. OTROS, *AGUA CON SAL* | 42 días | los dos grupos
+Ni el deportista ni quien le trataba sabían qué llevaba la jeringuilla.
+
+Podía ser plasma rico en plaquetas o podía ser agua con sal. Eran 80 deportistas con una lesión aguda de isquios, con dos inyecciones cada uno, y todos hicieron la rehabilitación.
+
+Cuando se abrieron los sobres, la mediana hasta volver era de 42 días con plasma. Con agua con sal, también 42. Las recaídas rondaban el 15 % en los dos grupos, y al año seguían sin diferencias claras.
+
+No me sirve para decir que el plasma sea un engaño. Se probó una preparación concreta en una lesión concreta, y con otra dosis u otro tejido la historia puede ser distinta.
+
+Lo que me hace pensar es la conversación de después. Imagino que muchos de los que recibieron agua con sal habrían jurado que el pinchazo les ayudó. Estaban mejor, claro. Llevaban seis semanas trabajando.
+
+Y entiendo al jugador que lo pide. Tiene miedo, tiene prisa y alguien le ofrece hacer algo hoy mismo.
+
+Si al final se lo ponen, yo solo querría que tuviera claro a qué atribuir la mejora. Si se la apunta al pinchazo, la próxima vez querrá el pinchazo y le sobrará el gimnasio.
+
+¿Cómo llevas tú esa conversación?
+
+(Reurink et al., 2014)
+F: https://medicalxpress.com/news/2014-06-treatment-hamstring-injuries.pdf · https://repub.eur.nl/pub/79653
+N: Al año: HR de recaída 0,89, sin diferencia significativa. «Habrían jurado que les ayudó» es una suposición, no un dato del estudio. Tema médico: no aconsejar ni desaconsejar el tratamiento.
+
+### 2027-01-11 | Fútbol | Opinión: los tests que predicen lesiones | La bola de cristal | NADA
+I: NINGÚN TEST TE DICE *QUIÉN SE VA A LESIONAR* | 0 | tests validados para predecirlo
+Dos maneras de contarle a un jugador el mismo resultado:
+
+«Has salido en rojo. Tienes riesgo de romperte».
+
+«Aquí tienes margen. Vamos a trabajarlo».
+
+La primera no la puedo defender. En 2016, Roald Bahr revisó los tests que se usan para predecir lesiones y puso la conclusión en el título: no funcionan y probablemente nunca lo harán.
+
+Cuesta aceptarlo, porque sí hay estudios que relacionan, por ejemplo, tener menos fuerza con lesionarse más. Lo que pasa es que eso describe a un grupo. Cuando miras a los jugadores uno a uno, los resultados de los que se lesionan y los de los que no se mezclan tanto que, pongas el corte donde lo pongas, se te escapan muchos y asustas a otros tantos.
+
+¿Dejaría de medir? No. Medir me dice de dónde parte, qué necesita entrenar y, si un día se lesiona, a dónde tiene que volver. Son tres razones muy buenas y ninguna es adivinar.
+
+Por eso cuido tanto la frase que va detrás del número. El jugador se olvidará de los kilos en una semana. De que le dijiste que se iba a romper, no.
+F: https://nih.brage.unit.no/nih-xmlui/handle/11250/2394569
+N: Es una revisión crítica de 2016: «0 tests validados» es lo que concluye el autor entonces. Coherente con Clutch, que no promete predecir lesiones.
+
+### 2027-01-13 | Fútbol | Opinión: empezar el segundo día | Siete días de diferencia | NADA
+I: EMPEZAR UNA SEMANA ANTES. *VOLVER TRES SEMANAS ANTES* | 62 vs 83 | días para volver
+Hay un miedo del que hablamos poco. Si le pongo carga pronto a una rotura muscular y recae, la culpa parece mía. Si lo dejo parado una semana más y tarda más en volver, nadie me va a decir nada.
+
+Creo que muchas veces ese miedo decide por nosotros. Y tiene un precio.
+
+En 2017 repartieron al azar a 50 deportistas aficionados con una rotura en el muslo o el gemelo. La mitad empezó a trabajar a los 2 días. La otra mitad, a los 9.
+
+La diferencia al empezar fue de una semana. Al volver a su deporte fue de tres: 62 días frente a 83. En todo el estudio hubo una recaída.
+
+Empezar a los 2 días significaba carga controlada. Nadie se puso a esprintar esa semana. Y hablamos de roturas musculares en gente aficionada; con un tendón afectado o una rotura completa yo no me apoyaría en este trabajo.
+
+Me quedo con un cambio pequeño para el primer día. En lugar de decirle cuánto tiene que parar, buscar con él qué puede hacer hoy.
+
+¿Tú qué sueles esperar, y qué te frena para empezar antes?
+
+(Bayer et al., 2017)
+F: https://learnmuscles.com/?p=24671 · https://pubmed.ncbi.nlm.nih.gov/30043997/
+N: El artículo original (N Engl J Med, 2017) es de pago: las cifras salen de un resumen y de un trabajo posterior del mismo ensayo. Una recaída en el grupo temprano y ninguna en el otro. Los autores no supieron explicar el porqué de la diferencia.
+
+### 2027-01-15 | Fútbol | Opinión: operar o no el cruzado | La mitad no pasó por quirófano | NADA
+I: CRUZADO ROTO. *LA MITAD* NO SE OPERÓ | 49 % | a los cinco años
+Tres preguntas sobre el cruzado que me haría antes de pedir fecha de quirófano.
+
+¿Hay que operarse siempre?
+En un estudio con 121 adultos jóvenes y activos, un grupo se operó pronto y otro empezó por rehabilitar, con la opción de operarse más adelante. A los cinco años, el 49 % de ese segundo grupo seguía sin operarse. No hubo diferencias claras entre los dos en síntomas, función o artrosis.
+
+¿Entonces sobran cirugías?
+De ahí no se puede sacar eso. La otra mitad del grupo sí acabó en quirófano. Y solo uno de cada cinco, operado pronto o no, había recuperado su nivel de actividad de antes.
+
+¿Vale para un futbolista?
+Para uno profesional, no: el estudio los dejó fuera. Para quien juega los jueves con los amigos, puede que sí, y es a quien menos se lo contamos.
+
+La decisión es suya y de su cirujano. A nosotros nos toca que llegue a esa consulta sabiendo que hay dos caminos y que en los dos le espera mucho trabajo.
+
+¿Tú se lo cuentas, o das por hecho que ya se lo han explicado?
+
+(Frobell et al., 2013)
+F: https://pmc.ncbi.nlm.nih.gov/articles/PMC3553934
+N: 59 personas en el grupo de rehabilitación con cirugía opcional; 30 (51 %) operadas a los cinco años. Los autores excluyeron a profesionales (Tegner 10) y a poco activos. Tema médico: no aconsejar.
+
+### 2027-01-18 | Fútbol | Opinión: el calentamiento de la FIFA | El mismo nombre | NADA
+I: UN CALENTAMIENTO, *CERO*. EL SIGUIENTE, *UN 39 %* | 39 % | menos lesiones con el FIFA 11+
+Martes, nueve de la noche. Medio campo, una hora y dieciocho jugadores que llevan todo el día esperando el balón. Y tú quieres quitarles veinte minutos para calentar.
+
+Más te vale que esos veinte minutos sirvan.
+
+La FIFA ha tenido dos programas de calentamiento con casi el mismo nombre. Al juntar los ensayos, el primero, el FIFA 11, no cambió nada respecto a calentar como siempre. Con el segundo, el FIFA 11+, hubo un 39 % menos de lesiones.
+
+Desde la banda te costaría distinguirlos: un balón, un campo, unos ejercicios.
+
+Y hay letra pequeña. Otra revisión pide hacerlo al menos dos días por semana, y habla de 10 a 12 semanas para empezar a verlo. Además, casi todo se ha estudiado en aficionados y jóvenes, así que en un equipo profesional no lo daría por hecho.
+
+Por eso, cuando alguien me dice «nosotros hacemos prevención», me quedo con ganas de preguntar tres cosas: cuál, cuántos días y desde cuándo.
+
+Si el martes solo te dejaran diez minutos, ¿con qué parte te quedarías?
+
+(Thorborg et al., 2017)
+F: https://vbn.aau.dk/en/publications/effect-of-specific-exercise-based-football-injury-prevention-prog · https://pmc.ncbi.nlm.nih.gov/articles/PMC5704377/
+N: Dos ensayos del FIFA 11 (razón de tasas 0,99) y cuatro del 11+ (0,61; intervalo 0,48 a 0,77). La otra revisión da un 30 % en 6 ensayos. No escribir «evita lesiones».
+
+### 2027-01-20 | Fútbol | Opinión: trabajar con dolor | El cero no es obligatorio | NADA
+I: «SI DUELE, *PARA*» | 15 % | más de fuerza recuperada con algo de dolor
+¿Volvieron antes los que trabajaron con algo de dolor? No. 15 días frente a 17, sin diferencia real.
+
+¿Recayeron más? Tampoco. Dos en cada grupo.
+
+¿Entonces qué cambió? La fuerza. Recuperaron un 15 % más, y dos meses después la conservaban.
+
+Es un ensayo con 43 hombres que tenían una lesión aguda de isquios. Todos hicieron el mismo programa. A unos solo se les dejaba avanzar sin nada de dolor y a otros se les permitía un poco, hasta un límite que se controlaba en cada sesión.
+
+Ese límite es la parte que más fácil se pierde al contarlo. Si se pasaban, se bajaba la carga. Nadie estaba apretando los dientes. Y es una lesión concreta: no lo llevaría a un hueso, ni a un dolor que no ha valorado nadie.
+
+A mí me interesa sobre todo por lo que aprende el jugador. Si durante un mes le paras cada vez que nota algo, el primer aviso en un partido le va a asustar. Si ha trabajado con un 2 y al día siguiente estaba bien, ya sabe qué es un 2.
+
+¿Tú le pones un número al dolor que permites, o lo decides sobre la marcha?
+
+(Hickey et al., 2020)
+F: https://mural.maynoothuniversity.ie/17929/
+N: Medianas de 15 y 17 días hasta el alta (p = 0,37). El 15 % es de fuerza isométrica de flexión de rodilla, al alta y a los dos meses. El límite exacto de dolor no está en el resumen: no poner una cifra. El «2» es un ejemplo.
+
+### 2027-01-22 | Fútbol | Opinión: ultrasonidos en el esguince | La máquina apagada | NADA
+I: ENCENDIDA O *APAGADA*, EL TOBILLO IBA IGUAL | 606 | personas con un esguince
+En una sesión de cuarenta minutos, diez de ultrasonidos son una cuarta parte.
+
+Lo digo así porque a menudo discutimos si la máquina funciona y se nos olvida preguntar qué estamos dejando de hacer.
+
+Sobre si funciona, en el esguince agudo de tobillo hay una revisión Cochrane con 6 ensayos y 606 personas. Cinco de ellos compararon la máquina encendida con la máquina apagada. Ninguno encontró una diferencia clara en dolor, hinchazón o recuperación.
+
+Los estudios tenían sus defectos y no se puede descartar que alguna dosis concreta sirva. Tampoco voy a negar que mucha gente se levanta contenta de la camilla. Si el primer día no puede ni apoyar y eso le tranquiliza, no me voy a pelear por diez minutos.
+
+En la tercera semana ya lo veo distinto. Ese tobillo necesita equilibrio, carga y aprender a frenar, y todo eso pide tiempo. Un esguince casi nadie se lo toma en serio, y creo que por eso muchos se quedan a medio hacer.
+
+Haz la prueba con tu última sesión de tobillo: ¿cuántos minutos fueron de trabajo y cuántos de máquina?
+F: https://www.cochrane.org/evidence/CD001250_therapeutic-ultrasound-acute-ankle-sprains
+N: Mejoría general a la semana: riesgo relativo 1,04 (0,92 a 1,17). «Muchos se quedan a medio hacer» es opinión. No señalar a nadie.
+
+### 2027-01-25 | Fútbol | Opinión: la resonancia antes del alta | Clínicamente recuperados | NADA
+I: 53 ALTAS. *47 RESONANCIAS* CON LA LESIÓN A LA VISTA | 89 % | el día que volvieron
+A 53 deportistas con una lesión de isquios les dieron permiso para volver. Casi todos jugaban al fútbol. Ese mismo momento se aprovechó para hacerles una resonancia.
+
+En 47 el músculo seguía sin verse normal.
+
+Si la norma fuera «hasta que la imagen no salga limpia, no juegas», se habrían quedado en casa 47 personas. En los dos meses siguientes recayeron 5.
+
+El estudio es pequeño y no permite saber si la imagen avisa de quién va a recaer. Pero los autores sí se mojan en una cosa: no creen que haga falta esperar a que se normalice para dar el alta.
+
+Entiendo por qué se pide. Una prueba limpia deja tranquilo al club, al jugador y a quien firma. Yo también querría esa tranquilidad. El problema es que nadie se rompe por lo que se ve en una pantalla, se rompe esprintando, y eso hay que haberlo comprobado en el campo.
+
+Si hay un tendón afectado o algo no me cuadra, la querría sin dudarlo. Como peaje obligatorio para todos, me cuesta más verla.
+
+¿En qué casos la pides tú?
+
+(Reurink et al., 2014)
+F: https://pmc.ncbi.nlm.nih.gov/articles/PMC4174122
+N: 40 de 53 jugaban al fútbol y 6 al fútbol sala. Lesiones de grado 1 y 2. La relación con las recaídas no se pudo analizar por el tamaño del estudio: el texto lo dice. No recomendar prescindir de pruebas médicas.
+
+### 2027-01-27 | Fútbol | Opinión: el nórdico en la Champions | Saber y hacer | NADA
+I: HABÍA ESTUDIOS DE SOBRA. *EL 83 %* NO LO HACÍA | 83 % | de las temporadas analizadas
+Todos sabemos cosas que no hacemos. Que hay que medir la pierna sana. Que hay que preguntar cómo ha dormido. Llega el jueves, vas con veinte minutos de retraso y se te pasa.
+
+Consuela un poco saber que en la Champions también ocurre.
+
+En 2015 se publicó una encuesta a 50 equipos profesionales, 32 de Champions y 18 de la liga noruega, sobre el programa de nórdicos para los isquios. Ya había estudios a favor. Miraron tres temporadas de cada equipo, 150 en total, y en 125 no se hizo. Entero, solo en 16.
+
+Es un 83 %, y no creo que fuera por no leer. Me imagino las agujetas, un calendario con tres partidos en siete días, un vestuario que protesta y un entrenador que no quiere piernas cansadas.
+
+Los datos son de 2012 a 2014 y ojalá hoy sean mejores. Pero me hacen pensar que a lo que ya sabemos le falta sitio en la semana, más que otro curso.
+
+Yo probaría a elegir una sola de esas cosas y a dejarla tan fácil que salga hasta el jueves del retraso.
+
+¿Cuál sería la tuya?
+
+(Bahr et al., 2015)
+F: https://read.qxmd.com/read/25995308/evidence-based-hamstring-injury-prevention-is-not-adopted-by-the-majority-of-champions-league-or-norwegian-premier-league-football-teams-the-nordic-hamstring-survey
+N: El 83 % es de temporadas de equipo, no de equipos, y solo parte eran de Champions.
+
+### 2027-01-29 | Fútbol | Opinión: lo que falta para volver a competir | La rodilla ya está | NADA
+I: 81 VUELVEN AL DEPORTE. *55, A COMPETIR* | 55 % | vuelve a competir tras el cruzado
+Llega medio segundo tarde al balón dividido. Lo suelta antes del choque. Cuando gira, mira al suelo.
+
+En los tests ha salido bien. La rodilla está fuerte y salta parecido con las dos piernas. Y sin embargo, no está jugando.
+
+De cada 100 personas operadas del cruzado, 81 vuelven a hacer deporte y 55 vuelven a competir. Es la cuenta de una revisión de 69 estudios con más de 7.500 personas.
+
+Al mirar qué distinguía a los que volvían salieron cosas esperables, como la edad, la simetría en los saltos o haber competido al máximo nivel. Y salió otra que casi nunca tiene casilla en un informe: cómo estaban de cabeza para volver.
+
+No todos los que faltan son un fracaso. Hay quien tiene un hijo, cambia de trabajo o descubre que los domingos sin partido están muy bien.
+
+Pienso en el que quiere y no se atreve. Con ese, decir «es cosa suya» me parece quedarse corto. Le preguntaría el primer mes cuánto se fía de su rodilla, lo apuntaría y volvería a preguntárselo, igual que se hace con la fuerza. Y buscaría en el campo justo lo que está evitando.
+
+¿Cómo lo trabajas tú?
+
+(Ardern et al., 2014)
+F: https://bjsm.bmj.com/content/early/2014/08/24/bjsports-2013-093398.short
+N: 81 % a algún deporte, 65 % a su nivel previo, 55 % a competir. El estudio también asocia ser hombre y el tipo de injerto. El jugador del principio es un ejemplo; la propuesta de preguntar y apuntarlo es opinión.

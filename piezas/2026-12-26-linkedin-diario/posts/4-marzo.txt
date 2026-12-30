@@ -145,7 +145,7 @@ Coge a ese que tiene fecha y escribe hacia atrás:
 
 Si la primera línea no sale, mejor saberlo hoy.
 
-C: Para la primera línea tengo una lista: 8 lesiones, 83 criterios. Gratis.
+C: Para la primera línea tengo una lista: 8 lesiones, 86 criterios. Gratis.
 F: IG
 N: No presentar el plazo como ejemplo.
 
@@ -181,7 +181,7 @@ Lo que sí funciona es que lo tuyo sea más concreto que lo de ellos.
 «Unas seis semanas» lo dice cualquiera.
 «Te faltan estas dos cosas y las miramos el jueves» solo se lo puedes decir tú.
 
-C: He creado una lista para poder decírselo así: 8 lesiones, 83 criterios. Gratis.
+C: He creado una lista para poder decírselo así: 8 lesiones, 86 criterios. Gratis.
 F: IG
 N: La herramienta no incluye fracturas de metatarsiano: no insinuarlo.
 
@@ -616,7 +616,7 @@ La deciden personas, con prisa y con miedo.
 Los datos sirven para que esa conversación empiece en el mismo sitio.
 «Esto es lo que hay. ¿Qué hacemos?».
 
-C: Para poner «lo que hay» encima de la mesa tengo una lista: 8 lesiones, 83 criterios. Gratis.
+C: Para poner «lo que hay» encima de la mesa tengo una lista: 8 lesiones, 86 criterios. Gratis.
 F: https://www.theplayerstribune.com/articles/angel-di-maria-argentina-english · https://en.wikipedia.org/wiki/Ángel_Di_María
 N: Es su versión. No repetir lo que él cree sobre los motivos del club.
 
@@ -786,7 +786,7 @@ En qué momento estuvo a punto de dejarlo.
 Es la mejor información que vas a tener.
 Y la tiene él.
 
-C: Lo demás lo puedes ordenar con mi lista: 8 lesiones, 83 criterios. Gratis.
+C: Lo demás lo puedes ordenar con mi lista: 8 lesiones, 86 criterios. Gratis.
 F: https://en.wikipedia.org/wiki/Djibril_Cissé
 N: Trece meses van de mayo de 2005 a junio de 2006. La herramienta no incluye fracturas. No presentar los plazos como ejemplo.
 
@@ -869,7 +869,7 @@ Con el plan delante, hoja por hoja:
 
 Si no guardaste nada, te tocará repetir el mismo plan y cruzar los dedos.
 
-C: Yo uso una lista para no dejarme nada la segunda vez: 8 lesiones, 83 criterios. Gratis.
+C: Yo uso una lista para no dejarme nada la segunda vez: 8 lesiones, 86 criterios. Gratis.
 F: https://en.wikipedia.org/wiki/Manuel_Neuer
 N: La herramienta no incluye fracturas del pie. No insinuar que volvió antes de tiempo. Nació el 27-03-1986.
 
@@ -1061,7 +1061,7 @@ Se arregla con algo pequeño: «hoy la doblamos hasta aquí».
 Si esta semana te toca un lunes de esos, ánimo.
 Se empieza por ahí.
 
-C: Si te sirve, tengo una lista para ir marcando lo que consigue: 8 lesiones y 83 criterios. Gratis.
+C: Si te sirve, tengo una lista para ir marcando lo que consigue: 8 lesiones y 86 criterios. Gratis.
 F: https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)
 N: Sin hablar de su fisio (pedido por Fabián). No decir que volvió antes de tiempo. La herramienta no incluye el tendón rotuliano.
 
@@ -1141,7 +1141,7 @@ Qué ganamos si sale bien.
 Qué perdemos si sale mal.
 Y qué le falta hoy, exactamente.
 
-C: Para lo último tengo una lista: 8 lesiones, 83 criterios. Gratis.
+C: Para lo último tengo una lista: 8 lesiones, 86 criterios. Gratis.
 F: https://en.wikipedia.org/wiki/Zinedine_Zidane
 N: No afirmar que perdieran por él.
 

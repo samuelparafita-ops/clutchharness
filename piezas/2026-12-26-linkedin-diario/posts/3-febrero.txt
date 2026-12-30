@@ -29,7 +29,7 @@ Con fecha.
 Con número.
 Por escrito.
 
-C: He reunido 83 criterios de 8 lesiones para tenerlo así. No prometen nada, y lo pone dentro. Es gratis.
+C: He reunido 86 criterios de 8 lesiones para tenerlo así. No prometen nada, y lo pone dentro. Es gratis.
 F: IG
 
 ### 2027-02-02 | Fútbol | Dani Carvajal | Al día siguiente | AVISO
@@ -141,7 +141,7 @@ Algunos, un estudio. Otros, el acuerdo de un grupo de expertos. Lo pone
 La lista no da el alta. La das tú
 Pero ya no discutís de meses
 
-8 lesiones. 83 criterios. 1 respuesta.
+8 lesiones. 86 criterios. 1 respuesta.
 
 C: ¿La quieres GRATIS?
 F: https://clutch-herramientas.vercel.app/vuelta
@@ -218,7 +218,7 @@ Cree que ha vuelto mal.
 
 ¿En cuál está hoy el tuyo?
 
-C: Tengo una lista para saber qué le falta para el siguiente: 8 lesiones y 83 criterios. Gratis.
+C: Tengo una lista para saber qué le falta para el siguiente: 8 lesiones y 86 criterios. Gratis.
 F: IG
 
 ### 2027-02-07 | Fútbol | Cesc Fàbregas | El penalti | DOLOR
@@ -293,7 +293,7 @@ O puedes sacar lo aburrido:
 Lo aburrido tiene mala prensa.
 Pero cuesta mucho discutirle.
 
-C: He puesto lo aburrido en una lista: 8 lesiones, 83 criterios. Gratis.
+C: He puesto lo aburrido en una lista: 8 lesiones, 86 criterios. Gratis.
 F: IG
 
 ### 2027-02-09 | Fútbol | Gabriel Batistuta | A tres metros | DOLOR
@@ -365,7 +365,7 @@ Dile que ha hecho algo difícil.
 Y dale algo a cambio de la espera:
 qué va a poder hacer en tres semanas que hoy no puede.
 
-C: Eso sale de una lista. La mía tiene 83 criterios de 8 lesiones y es gratis.
+C: Eso sale de una lista. La mía tiene 86 criterios de 8 lesiones y es gratis.
 F: https://en.wikipedia.org/wiki/Virgil_van_Dijk
 N: 51 partidos contando todas las competiciones. No decir que esperar fue la causa.
 
@@ -836,7 +836,7 @@ Habría que mirar qué sabíamos ese día.
 Si lo escribiste, puedes volver a leerlo y aprender algo.
 Si no, solo te queda la culpa o la suerte.
 
-C: Para escribirlo antes de decir que sí, tengo una lista: 8 lesiones y 83 criterios. Gratis.
+C: Para escribirlo antes de decir que sí, tengo una lista: 8 lesiones y 86 criterios. Gratis.
 F: IG
 N: No relacionar el gemelo con el Aquiles.
 

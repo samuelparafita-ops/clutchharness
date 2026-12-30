@@ -11,7 +11,7 @@
 | dom 27 | Opinión: la resonancia sin dolor | Rodillas de profesional | Opinión | Fútbol | Pregunta |
 | lun 28 | Opinión: hielo después de la fuerza | La bañera | Opinión | Fútbol | Pregunta |
 | mar 29 | Opinión: la rotura de isquios en la T | 54 o 6 | Opinión | Fútbol | Pregunta |
-| mié 30 | Recurso: los 8 criterios del isquio | El dedo | Recurso | Fútbol | Enlace (VUELTA) |
+| mié 30 | Recurso: los criterios del isquio | El dedo | Recurso | Fútbol | Enlace (VUELTA) |
 | jue 31 | App: quién llega cargado | La pantalla del jueves | App | Fútbol | Comenta ACCESO |
 
 ## Enero
@@ -19,34 +19,34 @@
 | Día | Tema | Título | Formato | Deporte | Cierre |
 |---|---|---|---|---|---|
 | vie 1 | Historia: Mikel Oyarzabal | El gol empezó en un entrenamiento | Historia | Fútbol | Nada |
-| sáb 2 | Opinión: el primer partido tras la lesión | El alta no es el final | Opinión | Fútbol | Nada |
+| sáb 2 | Opinión: el primer partido tras la lesión | Las semanas de después | Opinión | Fútbol | Nada |
 | dom 3 | Recurso: horas de papeleo | El segundo partido | Recurso | Fútbol | Enlace (PAPELEO) |
 | lun 4 | Opinión: estirar para las agujetas | Los diez minutos del final | Opinión | Fútbol | Nada |
 | mar 5 | Recurso: calculadora de asimetría | El 95 % que engaña | Recurso | Fútbol | Comenta ASIMETRIA |
-| mié 6 | Opinión: volver del cruzado antes de los 9 meses | Cada mes cuenta | Opinión | Fútbol | Nada |
+| mié 6 | Opinión: volver del cruzado antes de los 5 meses | La carta | Opinión | Fútbol | Nada |
 | jue 7 | App: quién dijo que podía correr | El criterio con fecha | App | Fútbol | Enlace (ACCESO) |
-| vie 8 | Opinión: el PRP en el isquio | La jeringuilla | Opinión | Fútbol | Nada |
+| vie 8 | Opinión: el PRP en la lesión muscular | La jeringuilla | Opinión | Fútbol | Nada |
 | sáb 9 | Historia: Éric Abidal | El brazalete | Historia | Fútbol | Nada |
 | dom 10 | Recurso: calculadora de adherencia | «Casi todos los días» | Recurso | Fútbol | Comenta CASA |
-| lun 11 | Opinión: los tests que predicen lesiones | La bola de cristal | Opinión | Fútbol | Nada |
-| mar 12 | Recurso: los 83 criterios | Todo en verde | Recurso | Fútbol | Según la prueba (VUELTA) |
-| mié 13 | Opinión: empezar el segundo día | Siete días de diferencia | Opinión | Fútbol | Nada |
+| lun 11 | Opinión: los datos que predicen lesiones | La moneda | Opinión | Fútbol | Nada |
+| mar 12 | Recurso: los 86 criterios | Todo en verde | Recurso | Fútbol | Según la prueba (VUELTA) |
+| mié 13 | Opinión: el muslo después del cruzado | La siguiente lesión | Opinión | Fútbol | Nada |
 | jue 14 | App: el dolor que vuelve | Del cero al seis | App | Fútbol | Según la prueba (ACCESO) |
-| vie 15 | Opinión: operar o no el cruzado | La mitad no pasó por quirófano | Opinión | Fútbol | Nada |
+| vie 15 | Opinión: operar o no el cruzado | Los dos caminos | Opinión | Fútbol | Nada |
 | sáb 16 | Historia: Franco Baresi | 25 días | Historia | Fútbol | Pregunta |
 | dom 17 | Recurso: cuadrante de fuerza y velocidad | El mismo plan para los dos | Recurso | Fútbol | Según la prueba (PERFIL) |
-| lun 18 | Opinión: el calentamiento de la FIFA | El mismo nombre | Opinión | Fútbol | Nada |
+| lun 18 | Opinión: el calentamiento de los niños | Los veinte minutos | Opinión | Fútbol | Nada |
 | mar 19 | Recurso: el dolor del día siguiente | La nota del lunes | Recurso | Fútbol | Según la prueba (DOLOR) |
 | mié 20 | Opinión: trabajar con dolor | El cero no es obligatorio | Opinión | Fútbol | Nada |
 | jue 21 | App: la semana de todos | Domingo por la noche | App | Fútbol | Según la prueba (ACCESO) |
-| vie 22 | Opinión: ultrasonidos en el esguince | La máquina apagada | Opinión | Fútbol | Pregunta |
+| vie 22 | Opinión: el esguince que se repite | Solo un esguince | Opinión | Fútbol | Nada |
 | sáb 23 | Historia: Rafa Nadal | El pie dormido | Historia | Otro | Pregunta |
 | dom 24 | Recurso: criterios de vuelta | «¿Cuánto me queda?» | Recurso | Fútbol | Según la prueba (VUELTA) |
-| lun 25 | Opinión: la resonancia antes del alta | Clínicamente recuperados | Opinión | Fútbol | Nada |
+| lun 25 | Opinión: la resonancia antes del alta | Con cicatriz y sin ella | Opinión | Fútbol | Nada |
 | mar 26 | Recurso: la pierna que nadie midió | La hoja de octubre | Recurso | Fútbol | Según la prueba (ASIMETRIA) |
-| mié 27 | Opinión: el nórdico en la Champions | Saber y hacer | Opinión | Fútbol | Nada |
+| mié 27 | Opinión: qué piden en la élite para volver | Los 25 | Opinión | Fútbol | Nada |
 | jue 28 | App: el informe del domingo | Una hoja que lean todos | App | Fútbol | Según la prueba (ACCESO) |
-| vie 29 | Opinión: lo que falta para volver a competir | La rodilla ya está | Opinión | Fútbol | Nada |
+| vie 29 | Opinión: el miedo a volver | La rodilla ya está | Opinión | Fútbol | Nada |
 | sáb 30 | Historia: Radamel Falcao | La lista | Historia | Fútbol | Nada |
 | dom 31 | Recurso: plantilla de informe | Tres versiones de un muslo | Recurso | Fútbol | Según la prueba (INFORME) |
 
