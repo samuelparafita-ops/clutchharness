@@ -1,0 +1,264 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "SESION",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "sesion": "app-sesion.png",
+  "ej": "ej1.png",
+  "tool": "t-sesion.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, heavy distorted bass stabs, clanking metal percussion, comic pauses, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 110,
+  "tono": "G minor",
+  "segundos": 49
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Le has puesto los kilos de otro paciente.",
+   "sub": "Le has puesto|*los kilos*|de *otro paciente*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Él mira la barra. Mira el papel. Y como se fía de ti, se mete debajo.",
+   "sub": "Él mira la barra.|Mira *el papel*.|Y como se fía de ti,|*se mete debajo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "No pasa nada. Esta vez te das cuenta. Pero te vas a casa pensando en la próxima.",
+   "sub": "No pasa nada.|Esta vez|*te das cuenta*.|Pero te vas a casa|pensando|en *la próxima*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "No fue descuido. Fue copiar y pegar, a las once de la noche, por sexta vez.",
+   "sub": "No fue *descuido*.|Fue *copiar y pegar*,|a las once|de la noche,|*por sexta vez*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Imagínate que la sesión fuera la suya. Con su nombre, sus series y su carga.",
+   "sub": "Imagínate|que la sesión fuera|*la suya*.|Con *su nombre*,|sus series|y *su carga*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:1",
+   "sub": "*Deja* de imaginártelo.|Se llama *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "¿Te ha pasado? Síguenos, y comenta sesion: te damos gratis la herramienta para montarla.",
+   "sub": "¿Te ha pasado?|*Síguenos*,|y comenta *SESION*:|te damos gratis|la herramienta|para *montarla*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "los",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "otro",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "descuido",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "copiar",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "por",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "Síguenos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "SESION",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "montarla",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ]
+ ]
+}

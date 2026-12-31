@@ -1,0 +1,266 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "CASA",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "sesion": "app-sesion.png",
+  "aviso": "app-atencion.png",
+  "tool": "t-adherencia.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, cheeky ukulele, kazoo-like synth, finger snaps, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 112,
+  "tono": "C major",
+  "segundos": 47
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Le mandas los ejercicios en un PDF. ¿Los ha hecho? Ni idea.",
+   "sub": "Le mandas|los ejercicios|en *un PDF*.|¿Los *ha hecho*?|*Ni idea*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Lo abrió una vez. En el autobús. Y ahora vive entre una factura y las fotos de una boda.",
+   "sub": "Lo abrió *una vez*.|En el autobús.|Y ahora vive entre|*una factura*|y las fotos|de *una boda*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "El jueves le preguntas. Y te dice que casi todos. Casi todos son dos.",
+   "sub": "El jueves|le preguntas.|Y te dice|que *casi todos*.|*Casi todos* son *dos*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Y tú le subes la carga pensando que ha entrenado.",
+   "sub": "Y tú le subes|la carga pensando|que *ha entrenado*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "¿Y si al acabar cada sesión te contestara qué hizo, y cuánto le dolió?",
+   "sub": "¿Y si al acabar cada|sesión te contestara|*qué hizo*,|y *cuánto le dolió*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:2",
+   "sub": "Eso es *justo*|lo que hace *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "Síguenos, y comenta casa: te damos gratis la calculadora para ver cuánto cumple.",
+   "sub": "*Síguenos*,|y comenta *CASA*:|te damos gratis|la calculadora|para ver|*cuánto cumple*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "una",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "casi",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "dos",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "qué",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "cuánto",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "Síguenos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "CASA",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "cuánto",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ]
+ ]
+}

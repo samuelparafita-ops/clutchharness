@@ -1,0 +1,244 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "AVISO",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "criterios": "criterios.png",
+  "aviso": "app-atencion.png",
+  "tool": "t-abandono.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, gentle music box, hollow kick, wistful strings, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 92,
+  "tono": "E minor",
+  "segundos": 48
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Se encuentra bien, así que ha dejado de venir. Y le faltaba la mitad.",
+   "sub": "Se encuentra bien,|así que|*ha dejado de venir*.|Y le faltaba|*la mitad*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Para él, curarse es que no duela. Y ya no duele.",
+   "sub": "Para él,|curarse|es que *no duela*.|Y ya *no duele*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Lo que falta no se ve. Fuerza, salto, aguantar noventa minutos.",
+   "sub": "Lo que falta|no se ve.|*Fuerza*,|*salto*,|aguantar|*noventa minutos*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Y como no se ve, y nadie se lo ha enseñado, piensa que le estabas alargando las sesiones.",
+   "sub": "Y como *no se ve*,|y nadie se lo ha|enseñado,|piensa|que le estabas|*alargando*|las sesiones.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Imagínate que desde el primer día viera el camino entero. Y en qué punto está.",
+   "sub": "Imagínate que desde|*el primer día* viera|el camino entero.|Y *en qué punto* está.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:6",
+   "sub": "Se llama *Clutch*.|Y la hemos hecho|*para ti*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "¿Cuántos se te van a la mitad? Síguenos, y comenta aviso: te damos gratis la calculadora.",
+   "sub": "¿Cuántos se te van|*a la mitad*?|*Síguenos*,|y comenta *AVISO*:|te damos gratis|*la calculadora*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "Fuerza",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "salto",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "noventa",
+   -0.04,
+   [
+    540,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "alargando",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "Síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "AVISO",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ]
+ ]
+}

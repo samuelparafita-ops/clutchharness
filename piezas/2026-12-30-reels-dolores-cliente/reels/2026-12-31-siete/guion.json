@@ -1,0 +1,272 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "ACCESO",
+ "silencio": "r5",
+ "capturas": {
+  "inicio": "inicio.png",
+  "noti": "noti.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, curious pulsing analog synth, soft vibraphone notes, muted phone-like blips, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 100,
+  "tono": "D minor",
+  "segundos": 58
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Tu paciente te avisó el lunes. Le dolía un siete. Y tú lo has leído el jueves.",
+   "sub": "Tu paciente te avisó|*el lunes*.|Le dolía *un siete*.|Y tú lo has leído|*el jueves*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "No es que te dé igual. Es que estaba debajo de doce audios, un meme y la foto de una comida.",
+   "sub": "No es que te dé|igual.|Es que estaba debajo|de *doce audios*,|*un meme* y la foto|de una *comida*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Así que el martes entrenó. Y el miércoles, también.",
+   "sub": "Así que *el martes*|entrenó.|Y *el miércoles*,|también.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Cuando llevas a veinte, el que se queja mucho no se te escapa. Se te escapa el que avisa una sola vez.",
+   "sub": "Cuando llevas|a *veinte*,|el que se queja|mucho no se te|escapa.|Se te escapa|el que avisa|*una sola vez*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Imagínate abrir el día y ver primero a quién mirar. El que marca dolor alto, el que ha disparado la carga y el que no contesta.",
+   "sub": "Imagínate abrir|el día y ver primero|*a quién mirar*.|El que marca|*dolor alto*,|el que ha disparado|*la carga*|y el que *no contesta*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:10",
+   "sub": "Que *no se te escape*|nada.|Por eso existe *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "¿A quién tendrías que mirar hoy? Síguenos, y comenta acceso: te damos treinta días gratis.",
+   "sub": "¿A quién tendrías|que mirar *hoy*?|*Síguenos*,|y comenta *ACCESO*:|te damos|*treinta días gratis*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "doce",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "comida",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "veinte",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "una",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "dolor",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "hoy",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "Síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "ACCESO",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

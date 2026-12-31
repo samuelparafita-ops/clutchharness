@@ -1,0 +1,234 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "DOLOR",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "evolucion": "app-dolor.png",
+  "tool": "t-dolor.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, intimate felt piano, warm cello, soft heartbeat kick, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 92,
+  "tono": "F major",
+  "segundos": 45
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "No se enfadó. No se quejó. Un día, simplemente, dejó de venir.",
+   "sub": "No se enfadó.|No se quejó.|Un día,|simplemente,|*dejó de venir*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "La última vez decía que no notaba cambios. Y tú sabías que había pasado de un siete a un tres.",
+   "sub": "La última vez decía|que *no notaba cambios*.|Y tú sabías|que había pasado|de *un siete*|a *un tres*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Pero no se lo enseñaste.",
+   "sub": "Pero|*no se lo enseñaste*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Se compara con ayer. Y de ayer a hoy no cambia casi nada.",
+   "sub": "Se compara con *ayer*.|Y de ayer a hoy|no cambia *casi nada*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "¿Y si en cada revisión le enseñaras su propia línea, desde el primer día?",
+   "sub": "¿Y si en cada|revisión|le enseñaras|*su propia línea*,|desde *el primer día*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:6",
+   "sub": "Se llama *Clutch*.|Y la hemos hecho|*para ti*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "Síguenos, y comenta dolor: te damos gratis la herramienta para enseñarle su evolución.",
+   "sub": "*Síguenos*,|y comenta *DOLOR*:|te damos gratis|la herramienta|para enseñarle|*su evolución*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "dejó",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "ayer",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "casi",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "Síguenos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "DOLOR",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

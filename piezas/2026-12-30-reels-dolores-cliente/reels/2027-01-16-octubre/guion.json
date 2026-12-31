@@ -1,0 +1,262 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "ACCESO",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "dat": "dat.png",
+  "evolucion": "evolucion.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, mysterious vibraphone, walking bass, record crackle, detective groove, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 100,
+  "tono": "B minor",
+  "segundos": 50
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Ese test se lo hiciste en octubre. ¿Dónde lo apuntaste?",
+   "sub": "Ese test|se lo hiciste|en *octubre*.|¿Dónde lo *apuntaste*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "En la libreta azul, no. En las fotos del móvil hay tres mil, y sale tu perro.",
+   "sub": "En la libreta *azul*,|no. En las fotos|del móvil hay|*tres mil*,|y sale *tu perro*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Lo repites hoy. Le sale un ochenta y dos. Y él te pregunta: ¿eso es bueno?",
+   "sub": "Lo repites hoy.|Le sale|*un ochenta y dos*.|Y él te pregunta:|¿eso es *bueno*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Y es buena pregunta. Porque sin el de octubre, no lo sabes.",
+   "sub": "Y es buena pregunta.|Porque|sin el de octubre,|*no lo sabes*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Lo suyo sería que cada test se guardara en su ficha, con su fecha, uno detrás de otro.",
+   "sub": "Lo suyo sería|que cada test|se guardara|*en su ficha*,|con *su fecha*,|uno detrás de otro.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:7",
+   "sub": "Con *Clutch*,|lo ves|*de un vistazo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "Síguenos, y comenta acceso: te damos treinta días gratis, para que el próximo no se pierda.",
+   "sub": "*Síguenos*,|y comenta *ACCESO*:|te damos|*treinta días gratis*,|para que el próximo|*no se pierda*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "octubre",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "apuntaste",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "azul",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "tres",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "bueno",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "Síguenos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "ACCESO",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "treinta",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ]
+ ]
+}

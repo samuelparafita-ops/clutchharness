@@ -1,0 +1,274 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "VUELTA",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "criterios": "criterios.png",
+  "tool": "t-vuelta.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, gossipy bossa nova guitar, shaker, playful flute, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 104,
+  "tono": "A minor",
+  "segundos": 48
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Tú le dices ocho semanas. Su primo le dice que cuatro.",
+   "sub": "Tú le dices|*ocho semanas*.|Su primo le dice|que *cuatro*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Su primo tuvo lo mismo. Bueno, en la otra pierna. Bueno, era el tobillo.",
+   "sub": "Su primo tuvo|*lo mismo*.|Bueno,|en *la otra pierna*.|Bueno,|era *el tobillo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Y tiene una cosa que tú no tienes. Lo dice muy seguro.",
+   "sub": "Y tiene una cosa|que tú no tienes.|Lo dice *muy seguro*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "No le ganas con más semanas. Le ganas cambiando la fecha por una lista.",
+   "sub": "No le ganas|con *más semanas*.|Le ganas cambiando|*la fecha*|por *una lista*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "¿Y si supiera qué tiene que cumplir para volver, y lo fuera viendo en verde?",
+   "sub": "¿Y si supiera qué|tiene que *cumplir*|para volver,|y lo fuera viendo|*en verde*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:8",
+   "sub": "*Tú* pones el criterio.|*Clutch* te pone|los datos *delante*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "Síguenos, y mándaselo a alguien que tenga ese primo. Comenta vuelta, y te damos gratis la lista.",
+   "sub": "*Síguenos*,|y mándaselo|a alguien que tenga|*ese primo*.|Comenta *VUELTA*,|y te damos gratis|*la lista*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "ocho",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "cuatro",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "muy",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "más",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "una",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "cumplir",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "Síguenos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "ese",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "VUELTA",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ]
+ ]
+}

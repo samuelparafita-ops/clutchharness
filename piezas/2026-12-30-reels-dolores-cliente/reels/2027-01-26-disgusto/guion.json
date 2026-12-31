@@ -1,0 +1,274 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "ACCESO",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "inicio": "inicio.png",
+  "aviso": "app-atencion.png",
+  "noti": "noti.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, suspenseful radar pings, sub bass pulses, crisp electronic drums, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 106,
+  "tono": "F minor",
+  "segundos": 51
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Llevas a veinte. ¿Cuál te va a dar un disgusto esta semana?",
+   "sub": "Llevas a *veinte*.|¿Cuál te va a dar|*un disgusto* esta|semana?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Piensas en el que más se queja. Y no es ese. Ese te escribe todos los días.",
+   "sub": "Piensas en|el que *más se queja*.|Y *no es ese*.|Ese te escribe|*todos los días*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Es el que está en la fila del medio. Duerme mal, le ha subido el dolor y no ha dicho nada.",
+   "sub": "Es el que está|*en la fila del medio*.|Duerme mal,|le ha subido|el dolor|y *no ha dicho nada*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Estaba en los datos. Pero nadie tiene tiempo de abrir veinte fichas cada mañana.",
+   "sub": "Estaba *en los datos*.|Pero nadie tiene|tiempo de abrir|*veinte fichas* cada|mañana.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Imagínate que esas tres señales te esperaran arriba, en la primera pantalla.",
+   "sub": "Imagínate|que *esas tres señales*|te esperaran arriba,|en *la primera pantalla*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:10",
+   "sub": "Que *no se te escape*|nada.|Por eso existe *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "Si llevas a más de diez, síguenos. Y comenta acceso: te damos treinta días gratis.",
+   "sub": "Si llevas|a *más de diez*,|*síguenos*.|Y comenta *ACCESO*:|te damos|*treinta días gratis*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "veinte",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "más",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "todos",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "veinte",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "esas",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "más",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "ACCESO",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

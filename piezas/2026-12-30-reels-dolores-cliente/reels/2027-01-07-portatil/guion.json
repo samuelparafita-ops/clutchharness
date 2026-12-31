@@ -1,0 +1,281 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "ACCESO",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "prog": "prog.png",
+  "ficha": "ficha.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, glitchy electronic clicks, detuned music box, driving synth bass, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 112,
+  "tono": "F minor",
+  "segundos": 48
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Se te ha roto el portátil. ¿A cuántos pacientes has perdido?",
+   "sub": "Se te ha roto|*el portátil*.|¿A cuántos pacientes|*has perdido*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Porque allí estaba todo. Las sesiones, los tests y lo que le dolía a cada uno.",
+   "sub": "Porque allí estaba|*todo*.|Las sesiones,|los tests|y lo que le dolía|*a cada uno*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Y la copia de seguridad la ibas a hacer este fin de semana. Desde septiembre.",
+   "sub": "Y la copia|de seguridad la ibas|a hacer|*este fin de semana*.|Desde *septiembre*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Mañana, a las nueve, entra el primero. Y no te acuerdas ni de qué rodilla era.",
+   "sub": "Mañana,|a las nueve,|entra *el primero*.|Y no te acuerdas ni|de *qué rodilla* era.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Imagínate abrir otro ordenador, entrar con tu usuario y que sigan todos ahí.",
+   "sub": "Imagínate abrir|*otro ordenador*,|entrar|con *tu usuario*|y que sigan|*todos ahí*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:0",
+   "sub": "Por eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "¿Cuándo hiciste la última copia? Síguenos, y comenta acceso: te damos treinta días gratis.",
+   "sub": "¿Cuándo hiciste|*la última copia*?|*Síguenos*,|y comenta *ACCESO*:|te damos|*treinta días gratis*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "has",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "todo",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "este",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "septiembre",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "qué",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "otro",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "todos",
+   -0.05,
+   [
+    880,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "Síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "ACCESO",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

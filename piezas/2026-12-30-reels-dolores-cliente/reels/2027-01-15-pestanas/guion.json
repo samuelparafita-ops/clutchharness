@@ -1,0 +1,311 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "ACCESO",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "ficha": "ficha.png",
+  "inicio": "inicio.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, quirky toy piano, typewriter clicks, bouncy synth bass, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 118,
+  "tono": "A minor",
+  "segundos": 47
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Tu Excel tiene catorce pestañas. Y solo lo entiendes tú.",
+   "sub": "Tu Excel tiene|*catorce pestañas*.|Y solo lo entiendes|*tú*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "El amarillo es lesionado. El naranja, casi. Y el verde clarito, pregúntame.",
+   "sub": "El amarillo|es *lesionado*.|El naranja,|*casi*.|Y el verde clarito,|*pregúntame*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Hay una que se llama hoja tres copia. Y nadie se atreve a borrarla.",
+   "sub": "Hay una que se llama|*hoja tres copia*.|Y nadie se atreve|a *borrarla*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Un día entra alguien nuevo a trabajar. Y le dices: es muy fácil, mira. Y han pasado dos horas.",
+   "sub": "Un día entra alguien|*nuevo* a trabajar.|Y le dices:|es *muy fácil*,|mira. Y han pasado|*dos horas*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "¿Y si cada paciente tuviera su ficha, y se entendiera sin manual?",
+   "sub": "¿Y si cada paciente|tuviera *su ficha*,|y se entendiera|*sin manual*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:5",
+   "sub": "Lo queríamos|a *nuestra manera*.|Así nació *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "¿Cuántas pestañas tiene el tuyo? Síguenos, y comenta acceso: te damos treinta días gratis.",
+   "sub": "¿Cuántas pestañas|tiene *el tuyo*?|*Síguenos*,|y comenta *ACCESO*:|te damos|*treinta días gratis*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "catorce",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "lesionado",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "casi",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "pregúntame",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "hoja",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "borrarla",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "nuevo",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "muy",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "dos",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "sin",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "Síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "ACCESO",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

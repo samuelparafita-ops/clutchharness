@@ -15,3 +15,5 @@
 - [Lo que hacían los cuatro equipos con menos bajas de isquio](2026-12-23-ekstrand-comunicacion-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn sobre el estudio de Ekstrand (UEFA, 2025) que asocia comunicación del staff y menos baja por isquio (borrador)
 - [21 años perdiendo contra la misma lesión](2026-12-23-isquio-21-anos-linkedin/CONTEXT.md) · linkedin · fabian - Post de LinkedIn sobre la lesión de isquio, sus recaídas y los criterios antes del alta (borrador)
 - [Un reel al día hasta el 31 de marzo](2026-12-25-reels-diarios/CONTEXT.md) · instagram · fabian - 96 días de reels virales con historias de deportistas, guiones completos y motor para fabricarlos sin créditos (borrador)
+- [15 carruseles sobre los dolores del cliente (2 a 30-01)](2026-12-30-carruseles-dolores/CONTEXT.md) · instagram · fabian - Un carrusel en días pares de enero; cada uno ataca un problema de quien puede comprar Clutch. (borrador)
+- [Los dolores del cliente en reels](2026-12-30-reels-dolores-cliente/CONTEXT.md) · instagram · fabian - Análisis de los puntos de dolor que llevan a comprar Clutch, 8 guiones de reel animado y el primero montado (borrador)

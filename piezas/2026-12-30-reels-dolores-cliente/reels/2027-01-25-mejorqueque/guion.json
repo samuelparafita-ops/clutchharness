@@ -1,0 +1,272 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "DOLOR",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "evolucion": "evolucion.png",
+  "dolor": "app-dolor.png",
+  "tool": "t-dolor.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, dry comedic bass clarinet, ticking clock, light jazz brushes, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 98,
+  "tono": "B minor",
+  "segundos": 46
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Abres su ficha, y pone mejor. ¿Mejor que qué?",
+   "sub": "Abres su ficha,|y pone *mejor*.|¿Mejor *que qué*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Lo escribiste tú. Con prisa, y con el siguiente ya en la puerta.",
+   "sub": "Lo escribiste *tú*.|Con prisa,|y con *el siguiente*|ya en la puerta.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Debajo pone igual. Y debajo, algo cargado. ¿Cargado él, o cargado tú?",
+   "sub": "Debajo pone *igual*.|Y debajo,|*algo cargado*.|¿Cargado él,|o cargado *tú*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Tres semanas de trabajo, y no hay ni un número para saber si funciona.",
+   "sub": "Tres semanas|de trabajo,|y no hay|*ni un número*|para saber si|*funciona*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Lo suyo sería tocar un número, y que la línea se dibujara sola.",
+   "sub": "Lo suyo sería|*tocar un número*,|y que la línea|*se dibujara sola*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:7",
+   "sub": "Con *Clutch*,|lo ves|*de un vistazo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "¿Qué pone en las tuyas? Síguenos, y comenta dolor: te damos gratis la herramienta para ver su evolución.",
+   "sub": "¿Qué pone|*en las tuyas*?|*Síguenos*,|y comenta *DOLOR*:|te damos gratis|la herramienta para|*ver su evolución*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "mejor",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "que",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "igual",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "algo",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "funciona",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "tocar",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "Síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "DOLOR",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "ver",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

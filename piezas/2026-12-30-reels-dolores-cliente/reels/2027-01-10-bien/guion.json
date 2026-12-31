@@ -1,0 +1,291 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "ACCESO",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "evolucion": "app-dolor.png",
+  "escala": "escala.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, sneaky pizzicato strings, dry rimshots, curious clarinet, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 102,
+  "tono": "D minor",
+  "segundos": 47
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "¿Qué tal la rodilla? Bien. Vale. ¿Y ahora qué apuntas?",
+   "sub": "¿Qué tal *la rodilla*?|*Bien*.|Vale. ¿Y ahora qué|*apuntas*?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Porque el lunes estaba bien. El jueves, mejor. Y hoy, ahí va.",
+   "sub": "Porque el lunes|estaba *bien*.|El jueves,|*mejor*.|Y hoy,|*ahí va*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Tres semanas después lees tus notas. Y no sabes si ha mejorado, o si es que ese día venía contento.",
+   "sub": "Tres semanas después|lees tus notas.|Y no sabes si|*ha mejorado*,|o si es que ese día|venía *contento*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Un bien no se compara. Un cuatro, sí.",
+   "sub": "Un *bien*|no se compara.|*Un cuatro*,|sí.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Imagínate que él marcara un número al acabar cada sesión, y que tú vieras la línea entera.",
+   "sub": "Imagínate que él|marcara *un número*|al acabar cada|sesión,|y que tú vieras|*la línea entera*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:0",
+   "sub": "Por eso hemos|creado *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "¿Qué te contestan los tuyos? Síguenos, y comenta acceso: te damos treinta días gratis.",
+   "sub": "¿Qué te contestan|*los tuyos*?|*Síguenos*,|y comenta *ACCESO*:|te damos|*treinta días gratis*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "Bien",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "apuntas",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "bien",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "mejor",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "ahí",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "contento",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "bien",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "los",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "Síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "ACCESO",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "treinta",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

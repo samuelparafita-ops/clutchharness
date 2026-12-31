@@ -1,0 +1,272 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "SESION",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "prog": "prog.png",
+  "sesion": "app-sesion.png",
+  "tool": "t-sesion.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, groggy tuba and brushed snare waking into bright funk guitar, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 108,
+  "tono": "F major",
+  "segundos": 47
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Lunes, siete de la mañana. Y te faltan seis sesiones por escribir.",
+   "sub": "*Lunes*,|siete de la mañana.|Y te faltan|*seis sesiones*|por escribir.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "La primera te queda perfecta. Con sus descansos, con sus notas y hasta con un dibujito.",
+   "sub": "La primera te queda|*perfecta*.|Con sus descansos,|con sus notas|y hasta|con *un dibujito*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "La cuarta ya es la primera, con otro nombre.",
+   "sub": "La cuarta ya|es *la primera*,|con *otro nombre*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Y la sexta la escribes de pie, con el paciente mirándote.",
+   "sub": "Y la sexta|la escribes *de pie*,|con el paciente|*mirándote*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Imagínate ver la semana entera, coger una de tus plantillas y ajustar solo lo de cada uno.",
+   "sub": "Imagínate ver|*la semana entera*,|coger|una de *tus plantillas*|y ajustar solo|*lo de cada uno*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:4",
+   "sub": "Nos *faltaba*|algo así.|Y creamos *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "¿A qué hora programas tú? Síguenos, y comenta sesion: te damos gratis la herramienta para montarla.",
+   "sub": "¿A qué hora|programas *tú*?|*Síguenos*,|y comenta *SESION*:|te damos gratis|la herramienta|para *montarla*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "Lunes",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "seis",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "perfecta",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "otro",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "mirándote",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "tus",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "Síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "SESION",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "montarla",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}

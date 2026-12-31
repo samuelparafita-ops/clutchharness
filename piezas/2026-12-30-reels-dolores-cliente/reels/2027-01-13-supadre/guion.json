@@ -1,0 +1,254 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "VUELTA",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "criterios": "criterios.png",
+  "tool": "t-vuelta.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, spaghetti western whistle and twangy guitar, slow hand claps, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 94,
+  "tono": "E minor",
+  "segundos": 52
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Te llama su padre. ¿Por qué no juega mi hijo?",
+   "sub": "Te llama *su padre*.|¿Por qué *no juega* mi|hijo?",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Tú le explicas la fuerza, el salto y los plazos. Y él te dice que en casa lo ve muy bien.",
+   "sub": "Tú le explicas|*la fuerza*,|el salto|y *los plazos*.|Y él te dice|que en casa|*lo ve muy bien*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Que ayer subió las escaleras corriendo. Y que hay un ojeador el sábado.",
+   "sub": "Que ayer subió|*las escaleras*|corriendo.|Y que hay *un ojeador*|el sábado.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Y te quedas buscando palabras, cuando lo que te falta es una hoja.",
+   "sub": "Y te quedas buscando|palabras,|cuando lo que te|falta es *una hoja*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "¿Y si le enseñaras la lista? Esto ya lo tiene, esto le falta. Y lo mide otra vez en dos semanas.",
+   "sub": "¿Y si le enseñaras|*la lista*?|Esto *ya lo tiene*,|esto *le falta*.|Y lo mide *otra vez*|en dos semanas.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:8",
+   "sub": "*Tú* pones el criterio.|*Clutch* te pone|los datos *delante*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "Síguenos, y mándaselo a quien haya cogido esa llamada. Comenta vuelta, y te damos gratis la lista.",
+   "sub": "*Síguenos*,|y mándaselo a quien|haya cogido|*esa llamada*.|Comenta *VUELTA*,|y te damos gratis|*la lista*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "los",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r3",
+   "las",
+   -0.04,
+   [
+    420,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "una",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "otra",
+   -0.05,
+   [
+    1046,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "Síguenos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "esa",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "VUELTA",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ]
+ ]
+}

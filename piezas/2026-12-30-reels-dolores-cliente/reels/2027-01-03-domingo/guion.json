@@ -1,0 +1,276 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "INFORME",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "ficha": "ficha.png",
+  "informe": "app-informe.png",
+  "tool": "t-informe.png",
+  "evolucion": "evolucion.png",
+  "carga": "carga.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, slow swing brushes and sleepy upright piano, comic bassoon and pizzicato, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 98,
+  "tono": "G minor",
+  "segundos": 48
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Domingo, nueve y media de la noche. En tu casa están viendo una serie. Y tú, pegando una gráfica en un Word.",
+   "sub": "*Domingo*,|nueve y media|de la noche.|En tu casa están|viendo *una serie*.|Y tú, pegando|*una gráfica*|en un Word.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "La mueves un milímetro, y el texto entero se te va a la página cuatro.",
+   "sub": "La mueves|*un milímetro*,|y el texto entero|se te va|a *la página cuatro*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "La vuelves a poner. Y ahora ha desaparecido el logo.",
+   "sub": "La vuelves a poner.|Y ahora ha|desaparecido|*el logo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "No te hiciste fisio para pelearte con los márgenes.",
+   "sub": "No te hiciste fisio|para *pelearte*|con *los márgenes*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Lo suyo sería abrir su ficha, darle a generar informe y que saliera con sus gráficas.",
+   "sub": "Lo suyo sería abrir|*su ficha*,|darle|a *generar informe*|y que saliera|*con sus gráficas*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:4",
+   "sub": "Nos *faltaba*|algo así.|Y creamos *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "¿Cuántos domingos llevas así? Síguenos, y comenta informe: te damos gratis la plantilla.",
+   "sub": "¿Cuántos *domingos*|llevas así?|*Síguenos*,|y comenta *INFORME*:|te damos gratis|*la plantilla*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "pop",
+   "r1",
+   "Domingo",
+   -0.04,
+   [
+    300,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r1",
+   "una",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "pelearte",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "los",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "generar",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "con",
+   -0.05,
+   [
+    880,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "domingos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "Síguenos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "INFORME",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ]
+ ]
+}

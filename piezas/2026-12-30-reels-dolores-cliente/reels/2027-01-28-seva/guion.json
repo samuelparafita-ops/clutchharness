@@ -1,0 +1,292 @@
+{
+ "nombres": "WhatsApp. PDF. Acceso.",
+ "palabra": "INFORME",
+ "anchoHerramienta": 850,
+ "silencio": "r5",
+ "capturas": {
+  "informe": "app-informe.png",
+  "evolucion": "evolucion.png",
+  "tool": "t-informe.png"
+ },
+ "musica": {
+  "estilo": "Intriguing documentary science explainer instrumental, nostalgic accordion touch, train rhythm brushes, warm bass, ticking percussion, deep warm sub bass pulse, steady groove from the first second, tension building, then optimistic modern electronic groove opens up with warm strings, clean minimal mix, no vocals",
+  "partes": "[Verse - ticking plucks and bass]\n[Build up]\n[Climax]\n[Outro]",
+  "bpm": 96,
+  "tono": "G major",
+  "segundos": 50
+ },
+ "frases": [
+  {
+   "k": "r1",
+   "voz": "Tu paciente se cambia de ciudad. Y te pide su historial.",
+   "sub": "Tu paciente|se cambia *de ciudad*.|Y te pide|*su historial*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r2",
+   "voz": "Un año contigo. Y lo tienes en dos libretas, un Excel y tu cabeza.",
+   "sub": "Un año *contigo*.|Y lo tienes|en *dos libretas*,|un Excel|y *tu cabeza*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r3",
+   "voz": "Le dices que se lo mandas el viernes. No dices qué viernes.",
+   "sub": "Le dices|que se lo mandas|*el viernes*.|No dices|*qué viernes*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r4",
+   "voz": "Y al otro lado, su nuevo fisio empieza de cero. Le repite los tests, y prueba lo que tú ya sabías que no iba.",
+   "sub": "Y al otro lado,|su nuevo fisio|*empieza de cero*.|Le repite *los tests*,|y prueba lo que tú|ya sabías|que *no iba*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r5",
+   "voz": "Lo suyo sería elegir sus gráficas, escribir dos líneas y que se fuera con todo.",
+   "sub": "Lo suyo sería elegir|sus *gráficas*,|escribir *dos líneas*|y que se fuera|*con todo*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r6",
+   "voz": "CLUTCH:4",
+   "sub": "Nos *faltaba*|algo así.|Y creamos *Clutch*.",
+   "pausa": 0.42
+  },
+  {
+   "k": "r7",
+   "voz": "Síguenos, y comenta informe: te damos gratis la plantilla, en una página.",
+   "sub": "*Síguenos*,|y comenta *INFORME*:|te damos gratis|*la plantilla*,|en *una página*.",
+   "pausa": 0.9
+  }
+ ],
+ "efectos": [
+  [
+   "golpe",
+   "r1",
+   "",
+   -0.12,
+   [
+    0.5
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r2",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r2",
+   "contigo",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r2",
+   "dos",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r3",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r3",
+   "qué",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r4",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r4",
+   "empieza",
+   -0.04,
+   [
+    480,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r4",
+   "los",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r5",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r5",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "gráficas",
+   -0.05,
+   [
+    659,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "dos",
+   -0.05,
+   [
+    784,
+    0.08
+   ]
+  ],
+  [
+   "piano",
+   "r5",
+   "con",
+   -0.05,
+   [
+    880,
+    0.08
+   ]
+  ],
+  [
+   "golpe",
+   "r6",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r6",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "",
+   -0.12,
+   [
+    0.4
+   ]
+  ],
+  [
+   "soplo",
+   "r7",
+   "",
+   -0.4,
+   [
+    0.5,
+    0.12
+   ]
+  ],
+  [
+   "pop",
+   "r7",
+   "Síguenos",
+   -0.04,
+   [
+    360,
+    0.13
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "INFORME",
+   -0.03,
+   [
+    0.45
+   ]
+  ],
+  [
+   "golpe",
+   "r7",
+   "una",
+   -0.03,
+   [
+    0.45
+   ]
+  ]
+ ]
+}
