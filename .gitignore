@@ -20,3 +20,4 @@ render/
 
 # Fotos de terceros: no van al repo público
 piezas/*/diseno/fotos/
+piezas/*/img/_fotos/

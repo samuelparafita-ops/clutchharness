@@ -1,0 +1,16 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Portada con foto</title><style>
+@font-face{font-family:ID;src:url(/_shared/marca/fuentes/InterDisplay-ExtraBold.otf)}@font-face{font-family:IS;src:url(/_shared/marca/fuentes/Inter-SemiBold.otf)}@font-face{font-family:JB;src:url(/_shared/marca/fuentes/JetBrainsMono-Bold.ttf)}
+*{box-sizing:border-box;margin:0}body{background:#000;color:#fff}
+.p{width:1080px;height:1350px;position:relative;overflow:hidden;background:#000}
+.f{position:absolute;inset:0;background-repeat:no-repeat}
+.v{position:absolute;inset:0}
+.t{position:absolute;left:64px;right:64px;bottom:128px}
+h1{font:400 100px/1.02 ID;letter-spacing:-.035em;white-space:nowrap;text-shadow:0 4px 40px rgba(0,0,0,.6)}
+.c{display:inline-block;background:linear-gradient(90deg,#FF3734,#FF8F4C);border-radius:22px;padding:14px 30px 20px;margin-top:22px;font:400 96px/1 ID;letter-spacing:-.035em;white-space:nowrap}
+.b{position:absolute;left:64px;right:64px;bottom:48px;display:flex;justify-content:space-between;align-items:center;font:20px/1 JB;color:#ffffffb0}.b img{height:44px}
+.d{position:absolute;right:64px;top:56px;font:30px/1 JB;background:#000a;border-radius:30px;padding:14px 24px}
+</style><body><script src="../fotos.js"></script><script>
+const id=location.search.slice(1),F=FOTOS[id],p=F.p;
+document.body.innerHTML=`<div class="p"><div class="f" style="background-image:url(../img/_fotos/${p.f}.jpg);background-size:${p.z?p.z+'px auto':'cover'};background-position:${p.x??50}${p.z?'px':'%'} ${p.y??30}${p.z?'px':'%'}"></div><div class="v" style="background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,0) 14%,rgba(0,0,0,0) 42%,rgba(0,0,0,.72) 64%,rgba(0,0,0,.95) 86%)"></div><div class="d">1/${F.n||6} →</div><div class="t">${F.t.map(s=>`<h1>${s}</h1>`).join('')}<div class="c">${F.c}</div></div><div class="b"><span>Foto: ${FICHAS[p.f].a} · ${FICHAS[p.f].l}</span><img src="/_shared/marca/logos/letras/clutch-letras-color.png"></div></div>`;
+document.fonts.ready.then(async()=>{await Promise.all([document.fonts.load('100px ID'),document.fonts.load('20px JB')]);for(const e of document.querySelectorAll('h1,.c')){let z=parseFloat(getComputedStyle(e).fontSize);while(e.scrollWidth>952||e.getBoundingClientRect().width>952&&e.className=='c'){e.style.fontSize=--z+'px';if(z<40)break}}window.ok=1});
+</script></body></html>

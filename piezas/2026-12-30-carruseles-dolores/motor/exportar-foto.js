@@ -1,0 +1,14 @@
+// node motor/exportar-foto.js <carpeta de salida> 0102 [0104…]: portada con foto (01.png) y diapositivas 02 a 06, más pie.txt para Buffer.
+const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path'),root=path.resolve(__dirname,'../../..'),pz=path.resolve(__dirname,'..'),[,,out,...ids]=process.argv;
+const L=[...require('../contenido.js'),...require('../heredados.js')],{FOTOS,FICHAS}=require('../fotos.js');
+const mime={html:'text/html',js:'text/javascript',png:'image/png',otf:'font/otf',ttf:'font/ttf',jpg:'image/jpeg'};
+const srv=http.createServer((q,r)=>{const f=path.join(root,decodeURIComponent(q.url.split('?')[0]));if(!f.startsWith(root)||!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':mime[f.split('.').pop()]||'application/octet-stream'});fs.createReadStream(f).pipe(r)});
+const pie=(c,F)=>{const k=[...new Set([F.p.f,...(F.d?[F.d.f]:[]),...c.dias.flatMap(d=>d.v.filter(v=>v[0]=='banda').map(v=>v[1].f.replace(/^_fotos\/|\.jpg$/g,'')))])].filter(x=>FICHAS[x]),n=[...new Set(k.map(x=>FICHAS[x].n))],s=c.pie.replace(/\n\nEn la foto, [\s\S]*?recortada\./,''),i=s.lastIndexOf('\n\n#');
+ return s.slice(0,i)+`\n\nEn la${n.length>1?'s fotos':' foto'}, ${n.join(' y ')}. Lo que contamos no es sobre ${n.length>1?'ellos':FICHAS[k[0]].el||'él'}.\nFoto${k.length>1?'s':''}: ${[...new Set(k.map(x=>FICHAS[x].a+', '+FICHAS[x].l))].join('; ')}. Recortada${k.length>1?'s':''}.`+s.slice(i)+'\n'};
+(async()=>{await new Promise(r=>srv.listen(0,r));const base=`http://localhost:${srv.address().port}/${path.relative(root,pz)}/motor/`,b=await chromium.launch();
+for(const id of ids){const c=L.find(x=>x.id==id),d=path.join(out,c.carpeta.slice(0,10)+'-carrusel'),log=p=>{p.on('pageerror',e=>console.log(id,e.message));p.on('response',r=>r.status()>=400&&!r.url().includes('favicon')&&console.log(id,r.status(),decodeURIComponent(r.url())))};fs.mkdirSync(d,{recursive:true});
+ const p=await b.newPage({viewport:{width:1080,height:1350}});log(p);await p.goto(base+'foto.html?'+id);await p.waitForFunction('window.ok');await p.waitForLoadState('networkidle');await p.screenshot({path:d+'/01.png'});
+ await p.setViewportSize({width:1080,height:1400});await p.goto(base+'carrusel.html?'+id);await p.evaluate(()=>window.pinta(''));await p.evaluate(()=>document.fonts.ready);await p.waitForLoadState('networkidle');
+ for(const m of await p.evaluate(()=>[...document.querySelectorAll('.s')].flatMap((s,i)=>{const c=s.querySelector('.cu');return c&&c.scrollHeight>c.clientHeight+2?['se sale '+(i+2)+' por '+(c.scrollHeight-c.clientHeight)]:[]})))console.log(id,m);
+ let i=2;for(const s of await p.$$('.s'))await s.screenshot({path:`${d}/0${i++}.png`});await p.close();fs.writeFileSync(d+'/pie.txt',pie(c,FOTOS[id]))}
+await b.close();srv.close()})();
