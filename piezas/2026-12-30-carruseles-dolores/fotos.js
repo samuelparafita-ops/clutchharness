@@ -32,6 +32,7 @@ federer:{n:'Roger Federer',a:DS,l:B2,u:FL+'dohastadiumplusqatar/6770966823'},
 raul:{n:'Raúl González',a:DS,l:B2,u:FL+'dohastadiumplusqatar/8423419003'},
 };
 const FOTOS={
+'1231':{t:['El médico','abre tu informe.'],c:'¿Qué lee primero?',p:{f:'serena',x:62,y:0},d:{i:1,f:'federer',y:27,alto:245}},
 '0102':{t:['Tu último paciente','se fue a las ocho.'],c:'¿Y tú?',p:{f:'ancelotti',z:1180,x:-60,y:-20},d:{i:2,f:'nadal-bolsa',y:20,alto:400}},
 '0104':{t:['Tienes 23 pacientes','en un Excel.'],c:'¿Quién va peor?',p:{f:'mourinho',x:50,y:0},d:{i:2,f:'curry',y:8,alto:300}},
 '0106':{t:['Tu paciente está','peor que el lunes.'],c:'¿Lo sabes?',p:{f:'klopp',x:50,y:0}},

@@ -1,5 +1,106 @@
-// Los cinco que salen de piezas/2026-12-27-carruseles-nutricion, con su fecha nueva.
+// Los seis que salen de piezas/2026-12-27-carruseles-nutricion, con su fecha nueva.
 const HEREDADOS=[
+ {
+  "id": "1231",
+  "carpeta": "2026-12-31-informe-medico",
+  "slug": "clutch-informe",
+  "titulo": "El médico abre tu informe. ¿Qué lee primero?",
+  "dias": [
+   {
+    "e": "EL PROBLEMA",
+    "h": "Este informe|*cuesta leerlo.*",
+    "v": [
+     [
+      "html",
+      "<div class=\"card\" style=\"font-size:36px;line-height:1.45;color:#a9a9a9\">«Paciente que acude a nuestro centro tras intervención de LCA, con buena evolución general. Se ha trabajado movilidad, fuerza y control motor. Refiere mejoría. Se continuará con el plan previsto según tolerancia…»</div>"
+     ],
+     [
+      "lista",
+      {
+       "f": [
+        "-¿Cuánto es «buena evolución»?",
+        "-¿Qué le falta?",
+        "-¿Qué necesitas que te conteste?"
+       ],
+       "gap": 20
+      }
+     ]
+    ],
+    "n": "Ejemplo inventado."
+   },
+   {
+    "e": "EL ORDEN",
+    "h": "Cinco líneas.|*En este orden.*",
+    "v": [
+     [
+      "html",
+      "<div class=\"card\" style=\"display:flex;flex-direction:column;gap:32px;padding:46px 44px\"><div style=\"display:flex;gap:28px;align-items:center\"><span class=\"a\" style=\"font:70px/1 ID;width:52px;flex:none\">1</span><div><h3 style=\"font-size:40px\">Quién y qué</h3><p style=\"font-size:33px;color:#cfcfcf;margin-top:6px\">LCA derecho, 24 semanas</p></div></div><div style=\"display:flex;gap:28px;align-items:center\"><span class=\"a\" style=\"font:70px/1 ID;width:52px;flex:none\">2</span><div><h3 style=\"font-size:40px\">Cómo está</h3><p style=\"font-size:33px;color:#cfcfcf;margin-top:6px\">Dolor al entrenar: de 6 a 1</p></div></div><div style=\"display:flex;gap:28px;align-items:center\"><span class=\"a\" style=\"font:70px/1 ID;width:52px;flex:none\">3</span><div><h3 style=\"font-size:40px\">Los números</h3><p style=\"font-size:33px;color:#cfcfcf;margin-top:6px\">Cuádriceps, 86 % de la otra pierna</p></div></div><div style=\"display:flex;gap:28px;align-items:center\"><span class=\"a\" style=\"font:70px/1 ID;width:52px;flex:none\">4</span><div><h3 style=\"font-size:40px\">Qué le falta</h3><p style=\"font-size:33px;color:#cfcfcf;margin-top:6px\">Pasar del 90 % y entrenar con contacto</p></div></div><div style=\"display:flex;gap:28px;align-items:center\"><span class=\"a\" style=\"font:70px/1 ID;width:52px;flex:none\">5</span><div><h3 style=\"font-size:40px\">Tu pregunta</h3><p style=\"font-size:33px;color:#cfcfcf;margin-top:6px\">¿Ves algún motivo para esperar?</p></div></div></div>"
+     ]
+    ],
+    "n": "Propuesta nuestra, con un ejemplo inventado."
+   },
+   {
+    "e": "LA CLAVE",
+    "h": "Acaba con|*una pregunta.*",
+    "p": "Si no preguntas, no te suelen contestar.",
+    "v": [
+     [
+      "dos",
+      [
+       [
+        "Así no",
+        "«Quedo a su disposición para cualquier duda.»"
+       ],
+       [
+        "*Así sí*",
+        "«¿Ves algún motivo para no empezar con contacto cuando llegue al 90 %?»",
+        1
+       ]
+      ]
+     ],
+     [
+      "tarjeta",
+      {
+       "h": "Que se pueda contestar con un sí o un no.",
+       "p": "Y que ocupe una línea."
+      }
+     ]
+    ],
+    "n": "Propuesta nuestra."
+   },
+   {
+    "e": "LA HERRAMIENTA",
+    "h": "Una página,|*ya ordenada*",
+    "v": [
+     [
+      "cap",
+      {
+       "f": "h-informe-2.png",
+       "W": 1579,
+       "r": [
+        36,
+        215,
+        1500,
+        1580
+       ],
+       "w": 760
+      }
+     ]
+    ],
+    "n": "Herramienta gratis de Clutch.|Datos de ejemplo."
+   }
+  ],
+  "fin": {
+   "fondo": {"f": "h-informe-2.png", "W": 1579, "r": [36, 215, 1500, 1580], "w": 760},
+   "pal": "INFORME",
+   "p": "Te enviamos *gratis* la plantilla: rellenas los datos y sale el informe en PDF."
+  },
+  "pie": "El médico abre tu informe entre un paciente y otro. ¿Qué es lo primero que lee?\n\nSi empieza con tres párrafos de historia, puede que no llegue a lo importante. Nosotros lo ordenamos así:\n\n1. Quién es y qué tiene.\n2. Cómo está hoy.\n3. Los números.\n4. Qué le falta.\n5. Tu pregunta.\n\nLo último es lo que más se olvida: si no preguntas nada, lo normal es que no te conteste nadie.\n\nSíguenos y comenta INFORME. Te enviamos gratis la plantilla.\n\n#fisioterapia #readaptacion #LCA #preparacionfisica",
+  "resp": "Aquí la tienes: https://clutch-herramientas.vercel.app/informe. Rellenas los datos y lo guardas en PDF. ¿A quién se lo vas a mandar primero?",
+  "notas": [
+   "No usa estudios: la estructura es propuesta nuestra y así lo dice."
+  ]
+ },
  {
   "id": "0102",
   "carpeta": "2027-01-02-y-tu",

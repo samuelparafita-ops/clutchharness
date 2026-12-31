@@ -31,6 +31,8 @@ lleva_video: no
 - Solo fotos con licencia de uso comercial (CC BY, dominio público), con crédito en la imagen y en el pie, y aclarando que el texto no va de esa persona. Nunca en la diapositiva final, para que no parezca que recomiendan la app.
 - 0 créditos.
 
+- Fabián dio el sí el 31-12. Programados en Buffer: 31-12 (el informe, id 1231, Serena Williams) y 2-01. Los demás los programa el hilo de Buffer.
+
 ## Para Samu
 - Los consejos sin fuente van marcados como «propuesta nuestra» o «de nuestra experiencia». Falta que Fabián los valide.
 
